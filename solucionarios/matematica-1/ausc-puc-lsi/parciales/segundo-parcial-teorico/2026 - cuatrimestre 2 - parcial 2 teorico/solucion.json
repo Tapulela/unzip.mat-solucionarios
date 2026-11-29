@@ -1478,6 +1478,253 @@
      "texto": "Nota para el estudiante: si el paso 1 no se cumple, la propiedad no vale para todo n ≥ 1 y no hace falta seguir con los pasos 2 y 3. Antes de demostrar algo por inducción conviene probarlo con un valor chico de n.",
      "color": "gris",
      "tam": "S"
+    },
+    {
+     "texto": "Nota para el estudiante: durante el examen la profesora aclaró que la consigna tenía un error y que la igualdad a demostrar era 1 · 1! + 2 · 2! + ⋯ + n · n! = (n + 1)! − 1. Esa igualdad sí vale para todo n ≥ 1, y se demuestra a continuación.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "1 · 1! + 2 · 2! + ⋯ + n · n! = (n + 1)! − 1"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 1: Probar para n = 1",
+        "color": "azul"
+       }
+      },
+      {
+       "izq": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " · ",
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        "!"
+       ],
+       "rel": "=",
+       "der": [
+        "(",
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " + 1)! − 1"
+       ],
+       "nota": "Reemplazar n = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "1 · ",
+        {
+         "t": "1",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "t": "2",
+         "color": "suma"
+        },
+        "! − 1"
+       ],
+       "nota": "1! = 1 y resolver el paréntesis",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "t": "1",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "t": "2",
+         "color": "producto"
+        },
+        " − 1"
+       ],
+       "nota": "Resolver el producto y 2! = 2 · 1 = 2",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "1",
+       "rel": "=",
+       "der": [
+        {
+         "t": "1",
+         "color": "suma"
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Resolver la resta",
+       "notaColor": "suma"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 2: Plantear para n = k (hipótesis de inducción)",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": "1 · 1! + 2 · 2! + ⋯ + k · k! = (k + 1)! − 1",
+       "caja": "#e8590c"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 3: Probar para n = k + 1",
+        "color": "azul"
+       }
+      },
+      {
+       "der": [
+        "1 · 1! + ⋯ + k · k!",
+        " + ",
+        {
+         "t": "(k + 1)",
+         "color": "producto"
+        },
+        " · ",
+        {
+         "t": "(k + 1)",
+         "color": "producto"
+        },
+        "!",
+        " = (",
+        {
+         "t": "(k + 1)",
+         "color": "producto"
+        },
+        " + 1)! − 1"
+       ],
+       "libre": true,
+       "nota": "Reemplazar n = k + 1",
+       "notaColor": "producto",
+       "arriba": [
+        {
+         "de": 0,
+         "a": 0,
+         "texto": "k términos",
+         "color": "suma"
+        },
+        {
+         "de": 2,
+         "a": 5,
+         "texto": "término k + 1",
+         "color": "suma"
+        }
+       ],
+       "marcar": {
+        "de": 0,
+        "a": 0,
+        "texto": [
+         "Aplicar hipótesis de inducción"
+        ],
+        "color": "#e8590c"
+       }
+      },
+      {
+       "izq": [
+        {
+         "t": "(k + 1)! − 1",
+         "color": "#e8590c"
+        },
+        " + (k + 1) · (k + 1)!"
+       ],
+       "rel": "=",
+       "der": [
+        "(",
+        {
+         "t": "k + 2",
+         "color": "suma"
+        },
+        ")! − 1"
+       ],
+       "nota": "Resolver la suma: k + 1 + 1 = k + 2",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "t": "(k + 1)!",
+         "color": "producto"
+        },
+        " · (1 + (k + 1)) − 1"
+       ],
+       "rel": "=",
+       "der": "(k + 2)! − 1",
+       "nota": "Sacar factor común (k + 1)!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "(k + 1)! · ",
+        {
+         "t": "(k + 2)",
+         "color": "suma"
+        },
+        " − 1"
+       ],
+       "rel": "=",
+       "der": "(k + 2)! − 1",
+       "nota": "Resolver el paréntesis",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "t": "(k + 2)!",
+         "color": "producto"
+        },
+        " − 1"
+       ],
+       "rel": "=",
+       "der": [
+        "(k + 2)! − 1 ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": [
+        "(k + 2) · (k + 1)! = (k + 2)!",
+        "(definición de factorial)"
+       ],
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "texto": "Vale para n = k + 1: por inducción, 1 · 1! + 2 · 2! + ⋯ + n · n! = (n + 1)! − 1 vale para todo n ≥ 1.",
+     "color": "azul"
     }
    ]
   },
