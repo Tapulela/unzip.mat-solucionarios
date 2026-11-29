@@ -3563,25 +3563,59 @@
      "enunciado": "∀x ∈ ℕ, x + 2 ≥ 5",
      "bloques": [
       {
-       "texto": "La proposición es falsa. Se demuestra con un contraejemplo:",
-       "color": "azul"
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x: x ∈ ℕ → x + 2 ≥ 5",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "1 ∈ ℕ es verdadera, y 1 + 2 ≥ 5 es falsa porque 1 + 2 = 3 y 3 < 5.",
+       "color": "azul",
+       "unir": true
       },
       {
        "pasos": [
         {
-         "der": "x = 1  ⇒  1 + 2 ≥ 5"
+         "rel": "",
+         "der": "x = 1  ⇒  1 ∈ ℕ → 1 + 2 ≥ 5"
         },
         {
-         "der": "                 3 ≥ 5"
+         "rel": "",
+         "der": [
+          {
+           "t": "                   V",
+           "color": "verde"
+          },
+          "     →",
+          {
+           "t": "       F",
+           "color": "rojo"
+          }
+         ]
         },
         {
-         "der": "3 ≥ 5 es falsa",
-         "color": "azul"
+         "rel": "",
+         "der": [
+          {
+           "t": "                           F",
+           "color": "rojo"
+          }
+         ]
         }
-       ]
+       ],
+       "entero": true
       },
       {
-       "texto": "Para x = 1 la proposición es falsa, por lo tanto no se cumple para todo x natural.",
+       "texto": "Para x = 1 la implicación es falsa, por lo tanto no se cumple para todo x natural.",
        "color": "azul"
       },
       {
@@ -3656,25 +3690,59 @@
      "enunciado": "∀x ∈ ℚ, x² ≥ 9",
      "bloques": [
       {
-       "texto": "La proposición es falsa. Se demuestra con un contraejemplo:",
-       "color": "azul"
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x: x ∈ ℚ → x² ≥ 9",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "0 ∈ ℚ es verdadera, y 0² ≥ 9 es falsa porque 0² = 0 y 0 < 9.",
+       "color": "azul",
+       "unir": true
       },
       {
        "pasos": [
         {
-         "der": "x = 0  ⇒  0² ≥ 9"
+         "rel": "",
+         "der": "x = 0  ⇒  0 ∈ ℚ → 0² ≥ 9"
         },
         {
-         "der": "               0 ≥ 9"
+         "rel": "",
+         "der": [
+          {
+           "t": "                   V",
+           "color": "verde"
+          },
+          "     →",
+          {
+           "t": "     F",
+           "color": "rojo"
+          }
+         ]
         },
         {
-         "der": "0 ≥ 9 es falsa",
-         "color": "azul"
+         "rel": "",
+         "der": [
+          {
+           "t": "                           F",
+           "color": "rojo"
+          }
+         ]
         }
-       ]
+       ],
+       "entero": true
       },
       {
-       "texto": "Para x = 0 (que es racional) la proposición es falsa, por lo tanto no se cumple para todo x racional.",
+       "texto": "Para x = 0 la implicación es falsa, por lo tanto no se cumple para todo x racional.",
        "color": "azul"
       },
       {
@@ -3693,25 +3761,63 @@
      "enunciado": "Si x ∈ ℝ, x² > 0",
      "bloques": [
       {
-       "texto": "«Si x ∈ ℝ, x² > 0» dice que todo número real tiene cuadrado positivo: ∀x ∈ ℝ, x² > 0. Es falsa y se demuestra con un contraejemplo:",
+       "texto": "«Si x ∈ ℝ, x² > 0» dice que todo número real tiene cuadrado positivo: ∀x ∈ ℝ, x² > 0.",
        "color": "azul"
+      },
+      {
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x: x ∈ ℝ → x² > 0",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "0 ∈ ℝ es verdadera, y 0² > 0 es falsa porque 0² = 0.",
+       "color": "azul",
+       "unir": true
       },
       {
        "pasos": [
         {
-         "der": "x = 0  ⇒  0² > 0"
+         "rel": "",
+         "der": "x = 0  ⇒  0 ∈ ℝ → 0² > 0"
         },
         {
-         "der": "               0 > 0"
+         "rel": "",
+         "der": [
+          {
+           "t": "                   V",
+           "color": "verde"
+          },
+          "     →",
+          {
+           "t": "     F",
+           "color": "rojo"
+          }
+         ]
         },
         {
-         "der": "0 > 0 es falsa",
-         "color": "azul"
+         "rel": "",
+         "der": [
+          {
+           "t": "                           F",
+           "color": "rojo"
+          }
+         ]
         }
-       ]
+       ],
+       "entero": true
       },
       {
-       "texto": "Para x = 0 la proposición es falsa, por lo tanto no se cumple para todo x real.",
+       "texto": "Para x = 0 la implicación es falsa, por lo tanto no se cumple para todo x real.",
        "color": "azul"
       },
       {
@@ -3730,18 +3836,59 @@
      "enunciado": "∀x ∈ ℝ, x⁰ = 1",
      "bloques": [
       {
-       "texto": "La proposición es falsa. Se demuestra con un contraejemplo:",
-       "color": "azul"
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x: x ∈ ℝ → x⁰ = 1",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "0 ∈ ℝ es verdadera, y 0⁰ = 1 es falsa porque 0⁰ es una expresión indeterminada (no está definida).",
+       "color": "azul",
+       "unir": true
       },
       {
        "pasos": [
         {
-         "der": "x = 0  ⇒  0⁰ = 1"
+         "rel": "",
+         "der": "x = 0  ⇒  0 ∈ ℝ → 0⁰ = 1"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                   V",
+           "color": "verde"
+          },
+          "     →",
+          {
+           "t": "     F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                           F",
+           "color": "rojo"
+          }
+         ]
         }
-       ]
+       ],
+       "entero": true
       },
       {
-       "texto": "0⁰ es una expresión indeterminada (no está definida), así que 0⁰ = 1 no es verdadera. Para x = 0 la proposición es falsa, por lo tanto no se cumple para todo x real.",
+       "texto": "Para x = 0 la implicación es falsa, por lo tanto no se cumple para todo x real.",
        "color": "azul"
       },
       {
@@ -3865,14 +4012,45 @@
      ],
      "bloques": [
       {
-       "texto": "La proposición es falsa. Se demuestra con un contraejemplo:",
-       "color": "azul"
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
       },
       {
        "pasos": [
         {
+         "rel": "",
          "der": [
-          "x = −2  ⇒  ",
+          "∀x: x ∈ ℝ → ",
+          {
+           "frac": [
+            "x² − 4",
+            "x + 2"
+           ]
+          },
+          " = x − 2"
+         ],
+         "color": "azul"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "texto": "−2 ∈ ℝ es verdadera, y la igualdad es falsa porque para x = −2 el denominador vale 0 y la división por 0 no está definida.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "x = −2  ⇒  −2 ∈ ℝ → ",
           {
            "frac": [
             "(−2)² − 4",
@@ -3883,21 +4061,33 @@
          ]
         },
         {
+         "rel": "",
          "der": [
-          "               ",
           {
-           "frac": [
-            "4 − 4",
-            "0"
-           ]
+           "t": "                       V",
+           "color": "verde"
           },
-          " = −4"
+          "     →",
+          {
+           "t": "               F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                F",
+           "color": "rojo"
+          }
          ]
         }
-       ]
+       ],
+       "entero": true
       },
       {
-       "texto": "La división por 0 no está definida, así que para x = −2 el miembro izquierdo no existe y la igualdad es falsa. Por lo tanto no se cumple para todo x real.",
+       "texto": "Para x = −2 la implicación es falsa, por lo tanto no se cumple para todo x real.",
        "color": "azul"
       },
       {

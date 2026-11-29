@@ -140,6 +140,14 @@
   {
    "ruta": "../tps/logica-proposicional-c/solucion.json",
    "rotulo": "T.P. 1"
+  },
+  {
+   "ruta": "../tps/logica-proposicional-2-b/solucion.json",
+   "rotulo": "T.P. 2"
+  },
+  {
+   "ruta": "../tps/teoria-de-conjuntos-c/solucion.json",
+   "rotulo": "T.P. 3"
   }
  ]
 }

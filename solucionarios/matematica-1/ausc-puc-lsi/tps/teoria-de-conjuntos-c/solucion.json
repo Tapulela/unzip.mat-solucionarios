@@ -1,0 +1,3181 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Solucionario Matemática 1 — Teoría de conjuntos",
+ "tema": "Teoría de conjuntos",
+ "cabecera": "Matemática 1\nTeoría de conjuntos",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Teoría de conjuntos",
+  "fuente": "Guía de Trabajos Prácticos 3: Teoría de Conjuntos 1, Matemática I LSI-ASC-PUC, primer cuatrimestre 2025",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": true,
+   "enunciado": "Define por extensión cada uno de los siguientes conjuntos, usando la notación «…» cuando sea necesario:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: para escribir los resultados, a los conjuntos de los ítems a, b, c, d y e los llamamos A, B, C, D y E.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "{x | x es entero y −3 < x < 4}",
+     "bloques": [
+      {
+       "texto": "Son los enteros mayores que −3 y menores que 4. Ni el −3 ni el 4 están, porque las desigualdades son estrictas.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = {−2, −1, 0, 1, 2, 3}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "{x | x es entero positivo y x es un múltiplo de 3}",
+     "bloques": [
+      {
+       "texto": "Son los números 3 · 1, 3 · 2, 3 · 3, 3 · 4… Como son infinitos, se escriben los primeros y «…».",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {3, 6, 9, 12, 15, …}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "{x | (3x − 1)(x + 2) = 0}",
+     "bloques": [
+      {
+       "texto": "Un producto es igual a 0 cuando alguno de sus factores es 0, así que 3x − 1 = 0 o x + 2 = 0.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "3x − 1",
+         "der": "0"
+        },
+        {
+         "izq": [
+          "3x − 1 ",
+          {
+           "t": "+ 1",
+           "color": "suma"
+          }
+         ],
+         "der": [
+          "0 ",
+          {
+           "t": "+ 1",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar 1 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "3x",
+         "der": "1"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "3x",
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            "1",
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 3 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "3"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "alLado": true,
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "x + 2",
+         "der": "0"
+        },
+        {
+         "izq": [
+          "x + 2 ",
+          {
+           "t": "− 2",
+           "color": "suma"
+          }
+         ],
+         "der": [
+          "0 ",
+          {
+           "t": "− 2",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x",
+         "der": "−2"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "C = {−2, ",
+          {
+           "frac": [
+            "1",
+            "3"
+           ]
+          },
+          "}"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "{x | x es entero y (3x − 1)(x + 2) = 0}",
+     "bloques": [
+      {
+       "texto": "Las soluciones de (3x − 1)(x + 2) = 0 son 1/3 y −2 (ítem 1.c). De las dos, solo −2 es un número entero.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "D = {−2}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "{x | 2x es entero positivo}",
+     "bloques": [
+      {
+       "texto": "2x tiene que valer 1, 2, 3, 4, 5…, así que x vale la mitad de cada uno de esos números.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "E = {",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          ", 1, ",
+          {
+           "frac": [
+            "3",
+            "2"
+           ]
+          },
+          ", 2, ",
+          {
+           "frac": [
+            "5",
+            "2"
+           ]
+          },
+          ", 3, …}"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": true,
+   "enunciado": "Describe por extensión cada uno de los siguientes conjuntos o escribe ∅ si son vacíos:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: a los conjuntos de los ítems a, b, c, d, e y f los llamamos A, B, C, D, E y F. En la materia ℕ = {1, 2, 3, …}.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "{n | n ∈ ℕ y n² = 9}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "n²",
+         "der": "9"
+        },
+        {
+         "izq": [
+          {
+           "raiz": "n²"
+          }
+         ],
+         "der": [
+          {
+           "raiz": "9"
+          }
+         ],
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|n|",
+         "der": "3",
+         "nota": "√(n²) = |n|",
+         "llave": true
+        },
+        {
+         "rama": "n₁",
+         "der": "3"
+        },
+        {
+         "rama": "n₂",
+         "der": "−3"
+        }
+       ]
+      },
+      {
+       "texto": "−3 ∉ ℕ, así que solo queda el 3.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = {3}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "{x | x ∈ ℝ y x² = 9}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "x²",
+         "der": "9"
+        },
+        {
+         "izq": [
+          {
+           "raiz": "x²"
+          }
+         ],
+         "der": [
+          {
+           "raiz": "9"
+          }
+         ],
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|x|",
+         "der": "3",
+         "nota": "√(x²) = |x|",
+         "llave": true
+        },
+        {
+         "rama": "x₁",
+         "der": "3"
+        },
+        {
+         "rama": "x₂",
+         "der": "−3"
+        }
+       ]
+      },
+      {
+       "texto": "Los dos son números reales.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {−3, 3}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "{n | n ∈ ℤ y 3 < |n| < 7}",
+     "bloques": [
+      {
+       "texto": "Si n es entero, |n| también es entero. Con 3 < |n| < 7, |n| vale 4, 5 o 6. Cada valor de |n| sale de dos enteros, uno positivo y otro negativo (|−4| = |4| = 4).",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "C = {−6, −5, −4, 4, 5, 6}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "{x | x ∈ ℝ, x < 1 y x ≥ 2}",
+     "bloques": [
+      {
+       "texto": "Ningún número real es menor que 1 y a la vez mayor o igual que 2, porque todo número mayor o igual que 2 también es mayor que 1.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "D = ∅",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "{x | x ∈ ℚ, x² = 3}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "x²",
+         "der": "3"
+        },
+        {
+         "izq": [
+          {
+           "raiz": "x²"
+          }
+         ],
+         "der": [
+          {
+           "raiz": "3"
+          }
+         ],
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|x|",
+         "der": "√3",
+         "nota": "√(x²) = |x|",
+         "llave": true
+        },
+        {
+         "rama": "x₁",
+         "der": "√3"
+        },
+        {
+         "rama": "x₂",
+         "der": "−√3"
+        }
+       ]
+      },
+      {
+       "texto": "√3 y −√3 son números irracionales (no se pueden escribir como una fracción), así que no son elementos de ℚ.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "E = ∅",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "{3n + 1 | n ∈ ℕ y n ≤ 6}",
+     "bloques": [
+      {
+       "texto": "n toma los valores 1, 2, 3, 4, 5 y 6, y para cada uno se calcula 3n + 1:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": {
+          "tabla": [
+           [
+            "n",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+           ],
+           [
+            "3n + 1",
+            "4",
+            "7",
+            "10",
+            "13",
+            "16",
+            "19"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro"
+         }
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "F = {4, 7, 10, 13, 16, 19}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": true,
+   "enunciado": "Sea X = {0, 1, 2}. Lista los elementos de cada uno de los siguientes conjuntos:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: a los conjuntos de los ítems a, b, c, d y e los llamamos A, B, C, D y E. Un elemento que aparece varias veces se escribe una sola vez.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "{z | z = 2x y x ∈ X}",
+     "bloques": [
+      {
+       "texto": "Para cada x de X se calcula z = 2x:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": {
+          "tabla": [
+           [
+            "x",
+            "0",
+            "1",
+            "2"
+           ],
+           [
+            "z = 2x",
+            "0",
+            "2",
+            "4"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro"
+         }
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = {0, 2, 4}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "{z | z = x + y donde x e y son elementos de X}",
+     "bloques": [
+      {
+       "texto": "Se suman todos los pares de elementos de X. En la tabla, x está en la columna de la izquierda e y en la fila de arriba:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": {
+          "tabla": [
+           [
+            "+",
+            "0",
+            "1",
+            "2"
+           ],
+           [
+            "0",
+            "0",
+            "1",
+            "2"
+           ],
+           [
+            "1",
+            "1",
+            "2",
+            "3"
+           ],
+           [
+            "2",
+            "2",
+            "3",
+            "4"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro"
+         }
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {0, 1, 2, 3, 4}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "{z | z ∈ X o −z ∈ X}",
+     "bloques": [
+      {
+       "texto": "z ∈ X para z = 0, 1 y 2.",
+       "color": "azul"
+      },
+      {
+       "texto": "−z ∈ X para z = 0, −1 y −2, porque −0 = 0, −(−1) = 1 y −(−2) = 2.",
+       "color": "azul"
+      },
+      {
+       "texto": "Con «o» alcanza con que se cumpla una de las dos condiciones.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "C = {−2, −1, 0, 1, 2}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "{z | x = z + y donde x e y son elementos de X}",
+     "bloques": [
+      {
+       "texto": "Se despeja z de la ecuación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "x",
+         "der": "z + y"
+        },
+        {
+         "izq": [
+          "x ",
+          {
+           "t": "− y",
+           "color": "suma"
+          }
+         ],
+         "der": [
+          "z + y ",
+          {
+           "t": "− y",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar y en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x − y",
+         "der": "z"
+        }
+       ]
+      },
+      {
+       "texto": "z es la resta x − y. En la tabla, x está en la columna de la izquierda e y en la fila de arriba:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": {
+          "tabla": [
+           [
+            "x − y",
+            "0",
+            "1",
+            "2"
+           ],
+           [
+            "0",
+            "0",
+            "−1",
+            "−2"
+           ],
+           [
+            "1",
+            "1",
+            "0",
+            "−1"
+           ],
+           [
+            "2",
+            "2",
+            "1",
+            "0"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro"
+         }
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "D = {−2, −1, 0, 1, 2}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "{z | z es entero y z² ∈ X}",
+     "bloques": [
+      {
+       "texto": "z² tiene que valer 0, 1 o 2.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "z² = 0",
+         "rel": "⇒",
+         "der": "z = 0"
+        },
+        {
+         "izq": "z² = 1",
+         "rel": "⇒",
+         "der": "z = 1 o z = −1"
+        },
+        {
+         "izq": "z² = 2",
+         "rel": "⇒",
+         "der": "z = √2 o z = −√2, que no son enteros"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "E = {−1, 0, 1}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": true,
+   "enunciado": "Determina la cardinalidad de cada uno de los siguientes conjuntos:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: a los conjuntos de los ítems a, b, c, d y e los llamamos A, B, C, D y E. La cardinalidad de A es la cantidad de elementos de A, y se escribe |A|.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": [
+      [
+       "{x | x es entero y ",
+       {
+        "frac": [
+         "1",
+         "8"
+        ]
+       },
+       " < x < ",
+       {
+        "frac": [
+         "17",
+         "2"
+        ]
+       },
+       "}"
+      ]
+     ],
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": [
+          {
+           "frac": [
+            "1",
+            "8"
+           ]
+          },
+          " < x < ",
+          {
+           "frac": [
+            "17",
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "der": [
+          {
+           "t": "0,125",
+           "color": "producto"
+          },
+          " < x < ",
+          {
+           "t": "8,5",
+           "color": "producto"
+          }
+         ],
+         "nota": "Escribir las fracciones como decimales",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Los enteros mayores que 0,125 y menores que 8,5 son del 1 al 8.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = {1, 2, 3, 4, 5, 6, 7, 8}",
+         "color": "azul"
+        },
+        {
+         "der": "|A| = 8",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "{x | x ∈ ℝ y √x es entero}",
+     "bloques": [
+      {
+       "texto": "√x solo es un número real si x ≥ 0, y en ese caso √x ≥ 0.",
+       "color": "azul"
+      },
+      {
+       "texto": "√x es entero cuando x es el cuadrado de un entero no negativo, porque",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "√0 = 0,  √1 = 1,  √4 = 2,  √9 = 3,  √16 = 4, …",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {0, 1, 4, 9, 16, …}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Hay un elemento por cada entero no negativo, así que B tiene infinitos elementos.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B es un conjunto infinito",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "{x | x ∈ ℝ, x² = 1 o 2x² = 1}",
+     "bloques": [
+      {
+       "texto": "Se resuelven las dos ecuaciones. Con «o», x es elemento si cumple alguna de las dos.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "x²",
+         "der": "1"
+        },
+        {
+         "izq": [
+          {
+           "raiz": "x²"
+          }
+         ],
+         "der": [
+          {
+           "raiz": "1"
+          }
+         ],
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|x|",
+         "der": "1",
+         "nota": "√(x²) = |x|",
+         "llave": true
+        },
+        {
+         "rama": "x₁",
+         "der": "1"
+        },
+        {
+         "rama": "x₂",
+         "der": "−1"
+        }
+       ]
+      },
+      {
+       "alLado": true,
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "2x²",
+         "der": "1"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "2x²",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            "1",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 2 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x²",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "raiz": "x²"
+          }
+         ],
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             "1",
+             "2"
+            ]
+           }
+          }
+         ],
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|x|",
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             "1",
+             "2"
+            ]
+           }
+          }
+         ],
+         "nota": "√(x²) = |x|",
+         "llave": true
+        },
+        {
+         "rama": "x₃",
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             "1",
+             "2"
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "rama": "x₄",
+         "der": [
+          "− ",
+          {
+           "raiz": {
+            "frac": [
+             "1",
+             "2"
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "texto": "Los cuatro números son distintos.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "C = {−1, − ",
+          {
+           "raiz": {
+            "frac": [
+             "1",
+             "2"
+            ]
+           }
+          },
+          ", ",
+          {
+           "raiz": {
+            "frac": [
+             "1",
+             "2"
+            ]
+           }
+          },
+          ", 1}"
+         ],
+         "color": "azul"
+        },
+        {
+         "der": "|C| = 4",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "{a, b, c, {a, b, c}}",
+     "bloques": [
+      {
+       "texto": "Sus elementos son a, b, c y {a, b, c}. El conjunto {a, b, c} cuenta como un solo elemento de D, aunque adentro tenga tres.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "|D| = 4",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "{a, {b, c}, {a, b, c}}",
+     "bloques": [
+      {
+       "texto": "Sus elementos son a, {b, c} y {a, b, c}.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "|E| = 3",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": true,
+   "enunciado": "Defina por extensión los siguientes subconjuntos de ℕ:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: a los conjuntos de los ítems a, b, c, d y e los llamamos A, B, C, D y E. En la materia ℕ = {1, 2, 3, …}.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": [
+      [
+       "{x | x + 1 es par y x < ",
+       {
+        "frac": [
+         "19",
+         "3"
+        ]
+       },
+       "}"
+      ]
+     ],
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": [
+          "x < ",
+          {
+           "frac": [
+            "19",
+            "3"
+           ]
+          }
+         ]
+        },
+        {
+         "der": [
+          "x < ",
+          {
+           "t": "6,33…",
+           "color": "producto"
+          }
+         ],
+         "nota": "Dividir 19 por 3",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Los naturales menores que 6,33… son 1, 2, 3, 4, 5 y 6. x + 1 es par cuando x es impar, así que quedan 1, 3 y 5.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = {1, 3, 5}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": [
+      [
+       "{x | x + 1 es impar y x < ",
+       {
+        "frac": [
+         "22",
+         "3"
+        ]
+       },
+       "}"
+      ]
+     ],
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": [
+          "x < ",
+          {
+           "frac": [
+            "22",
+            "3"
+           ]
+          }
+         ]
+        },
+        {
+         "der": [
+          "x < ",
+          {
+           "t": "7,33…",
+           "color": "producto"
+          }
+         ],
+         "nota": "Dividir 22 por 3",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Los naturales menores que 7,33… son del 1 al 7. x + 1 es impar cuando x es par, así que quedan 2, 4 y 6.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {2, 4, 6}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": [
+      [
+       "{2x − 1 | x ∈ ℕ y x < ",
+       {
+        "frac": [
+         "32",
+         "5"
+        ]
+       },
+       "}"
+      ]
+     ],
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": [
+          "x < ",
+          {
+           "frac": [
+            "32",
+            "5"
+           ]
+          }
+         ]
+        },
+        {
+         "der": [
+          "x < ",
+          {
+           "t": "6,4",
+           "color": "producto"
+          }
+         ],
+         "nota": "Dividir 32 por 5",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "x toma los valores del 1 al 6, y para cada uno se calcula 2x − 1:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": {
+          "tabla": [
+           [
+            "x",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+           ],
+           [
+            "2x − 1",
+            "1",
+            "3",
+            "5",
+            "7",
+            "9",
+            "11"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro"
+         }
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "C = {1, 3, 5, 7, 9, 11}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "{3x − 1 | x ∈ ℕ y 5 ≤ x ≤ 8}",
+     "bloques": [
+      {
+       "texto": "x toma los valores 5, 6, 7 y 8, y para cada uno se calcula 3x − 1:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": {
+          "tabla": [
+           [
+            "x",
+            "5",
+            "6",
+            "7",
+            "8"
+           ],
+           [
+            "3x − 1",
+            "14",
+            "17",
+            "20",
+            "23"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro"
+         }
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "D = {14, 17, 20, 23}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "{n | n ∈ ℕ y 2n + 3 < 15}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "2n + 3",
+         "rel": "<",
+         "der": "15"
+        },
+        {
+         "izq": [
+          "2n + 3 ",
+          {
+           "t": "− 3",
+           "color": "suma"
+          }
+         ],
+         "rel": "<",
+         "der": [
+          "15 ",
+          {
+           "t": "− 3",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 3 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2n",
+         "rel": "<",
+         "der": "12"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "2n",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "<",
+         "der": [
+          {
+           "frac": [
+            "12",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 2 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n",
+         "rel": "<",
+         "der": "6"
+        }
+       ]
+      },
+      {
+       "texto": "Los naturales menores que 6 son del 1 al 5.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "E = {1, 2, 3, 4, 5}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "marcador": true,
+   "enunciado": "Para cada uno de los siguientes pares de conjuntos A y B definir por extensión A y B y decir si A ⊆ B, B ⊆ A o ninguna de las anteriores.",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en la materia ℕ = {1, 2, 3, …}. A ⊆ B quiere decir que todo elemento de A es elemento de B. Para ver que no se cumple, alcanza con un elemento de A que no esté en B.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "A = {x ∈ ℕ | x es par y x² ≤ 149}\nB = {x ∈ ℕ | x + 1 es impar y x ≤ 10}",
+     "bloques": [
+      {
+       "texto": "Los cuadrados de los pares son 2² = 4, 4² = 16, 6² = 36, 8² = 64, 10² = 100, 12² = 144 y 14² = 196. Hasta el 12 son menores o iguales que 149, y desde el 14 ya son mayores.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = {2, 4, 6, 8, 10, 12}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "x + 1 es impar cuando x es par.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {2, 4, 6, 8, 10}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Todo elemento de B está en A. En cambio, 12 ∈ A y 12 ∉ B, así que A ⊄ B.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B ⊆ A",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "A = {x ∈ ℕ | x es par y x² ≤ 130}\nB = {x ∈ ℕ | x + 1 es par y x ≤ 12}",
+     "bloques": [
+      {
+       "texto": "Los cuadrados de los pares son 2² = 4, 4² = 16, 6² = 36, 8² = 64, 10² = 100 y 12² = 144. Hasta el 10 son menores o iguales que 130, y desde el 12 ya son mayores.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = {2, 4, 6, 8, 10}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "x + 1 es par cuando x es impar.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {1, 3, 5, 7, 9, 11}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "2 ∈ A y 2 ∉ B, así que A ⊄ B. 1 ∈ B y 1 ∉ A, así que B ⊄ A. No tienen elementos en común.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Ninguna de las anteriores, A ⊄ B y B ⊄ A",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "A = {x ∈ ℕ | x es impar y x² ≥ 4 y x² ≤ 141}\nB = {x ∈ ℕ | x − 1 es par y x ≤ 9}",
+     "bloques": [
+      {
+       "texto": "Los cuadrados de los impares son 1² = 1, 3² = 9, 5² = 25, 7² = 49, 9² = 81, 11² = 121 y 13² = 169. El 1 no está porque 1 < 4, y desde el 13 son mayores que 141.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = {3, 5, 7, 9, 11}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "x − 1 es par cuando x es impar.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {1, 3, 5, 7, 9}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "11 ∈ A y 11 ∉ B, así que A ⊄ B. 1 ∈ B y 1 ∉ A, así que B ⊄ A.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Ninguna de las anteriores, A ⊄ B y B ⊄ A",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "A = {x ∈ ℕ | x es par y x² ≤ 150}\nB = {x ∈ ℕ | x − 1 es impar y x ≤ 11}",
+     "bloques": [
+      {
+       "texto": "Los cuadrados de los pares hasta el 12 son menores o iguales que 150 (12² = 144), y 14² = 196 ya es mayor.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = {2, 4, 6, 8, 10, 12}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "x − 1 es impar cuando x es par.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {2, 4, 6, 8, 10}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Todo elemento de B está en A. En cambio, 12 ∈ A y 12 ∉ B, así que A ⊄ B.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B ⊆ A",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "marcador": true,
+   "enunciado": "En cada uno de los siguientes casos establece si x ∈ A, x ⊆ A, ambas cosas o ninguna:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: x ∈ A dice que x es uno de los elementos de A. x ⊆ A dice que x es un conjunto y que todos sus elementos están en A.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "x = {1}\nA = {1, 2, 3}",
+     "bloques": [
+      {
+       "texto": "{1} ∉ A porque los elementos de A son 1, 2 y 3, y ninguno es el conjunto {1}.",
+       "color": "azul"
+      },
+      {
+       "texto": "{1} ⊆ A porque su único elemento, 1, está en A.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Solo x ⊆ A (x ∉ A)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "x = {1}\nA = {{1}, {2}, {3}}",
+     "bloques": [
+      {
+       "texto": "{1} ∈ A porque {1} es uno de los tres elementos de A.",
+       "color": "azul"
+      },
+      {
+       "texto": "{1} ⊄ A porque 1 ∉ A (los elementos de A son conjuntos).",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Solo x ∈ A (x ⊄ A)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "x = {1}\nA = {1, 2, {1, 2}}",
+     "bloques": [
+      {
+       "texto": "{1} ∉ A porque los elementos de A son 1, 2 y {1, 2}, y ninguno es {1}.",
+       "color": "azul"
+      },
+      {
+       "texto": "{1} ⊆ A porque 1 ∈ A.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Solo x ⊆ A (x ∉ A)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "x = {1, 2}\nA = {1, 2, {1, 2}}",
+     "bloques": [
+      {
+       "texto": "{1, 2} ∈ A porque {1, 2} es el tercer elemento de A.",
+       "color": "azul"
+      },
+      {
+       "texto": "{1, 2} ⊆ A porque 1 ∈ A y 2 ∈ A.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Ambas cosas, x ∈ A y x ⊆ A",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "x = {1}\nA = {{1, 2, 3}}",
+     "bloques": [
+      {
+       "texto": "{1} ∉ A porque el único elemento de A es {1, 2, 3}, que es distinto de {1}.",
+       "color": "azul"
+      },
+      {
+       "texto": "{1} ⊄ A porque 1 ∉ A.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Ninguna, x ∉ A y x ⊄ A",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "x = 1\nA = {{1}, {2}, {3}}",
+     "bloques": [
+      {
+       "texto": "1 ∉ A porque los elementos de A son {1}, {2} y {3}, y 1 no es ninguno de ellos (1 ≠ {1}).",
+       "color": "azul"
+      },
+      {
+       "texto": "1 ⊄ A porque 1 es un número y no un conjunto, así que no puede ser subconjunto de A.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Ninguna, x ∉ A y x ⊄ A",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "marcador": true,
+   "enunciado": "En cada uno de los siguientes casos, muestra que A ⊆ B, es decir, que todo elemento de A es un elemento de B.",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": [
+      "A = {x | 2x² + 5x = 3}",
+      [
+       "B = {x | 2x² + 17x + 27 = ",
+       {
+        "frac": [
+         "18",
+         "x"
+        ]
+       },
+       "}"
+      ]
+     ],
+     "bloques": [
+      {
+       "texto": "Primero se buscan los elementos de A resolviendo su ecuación.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "2x² + 5x",
+         "der": "3"
+        },
+        {
+         "izq": [
+          "2x² + 5x ",
+          {
+           "t": "− 3",
+           "color": "suma"
+          }
+         ],
+         "der": [
+          "3 ",
+          {
+           "t": "− 3",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 3 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2x² + 5x − 3",
+         "der": "0"
+        }
+       ]
+      },
+      {
+       "texto": "Es una ecuación de segundo grado. Se resuelve con la fórmula cuadrática.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "a = ",
+          {
+           "t": "2",
+           "color": "a"
+          },
+          "    b = ",
+          {
+           "t": "5",
+           "color": "b"
+          },
+          "    c = ",
+          {
+           "t": "−3",
+           "color": "c"
+          }
+         ]
+        },
+        {
+         "izq": "x₁,₂",
+         "der": {
+          "frac": [
+           [
+            "−",
+            {
+             "t": "5",
+             "color": "b"
+            },
+            " ± ",
+            {
+             "raiz": [
+              {
+               "t": "5",
+               "color": "b"
+              },
+              "² − 4 · ",
+              {
+               "t": "2",
+               "color": "a"
+              },
+              " · (",
+              {
+               "t": "−3",
+               "color": "c"
+              },
+              ")"
+             ]
+            }
+           ],
+           [
+            "2 · ",
+            {
+             "t": "2",
+             "color": "a"
+            }
+           ]
+          ]
+         },
+         "nota": [
+          "Fórmula cuadrática:",
+          "x = (−b ± √(b² − 4ac)) / (2a)"
+         ]
+        },
+        {
+         "izq": "x₁,₂",
+         "der": {
+          "frac": [
+           [
+            "−5 ± ",
+            {
+             "raiz": {
+              "t": "25 + 24",
+              "color": "producto"
+             }
+            }
+           ],
+           {
+            "t": "4",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "Resolver la potencia y los productos",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x₁,₂",
+         "der": {
+          "frac": [
+           [
+            "−5 ± ",
+            {
+             "raiz": {
+              "t": "49",
+              "color": "suma"
+             }
+            }
+           ],
+           "4"
+          ]
+         },
+         "nota": "Resolver la suma",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x₁,₂",
+         "der": {
+          "frac": [
+           [
+            "−5 ± ",
+            {
+             "t": "7",
+             "color": "producto"
+            }
+           ],
+           "4"
+          ]
+         },
+         "nota": "√49 = 7",
+         "notaColor": "producto",
+         "llave": true
+        },
+        {
+         "rama": "x₁",
+         "der": [
+          {
+           "frac": [
+            "−5 + 7",
+            "4"
+           ]
+          },
+          " = ",
+          {
+           "frac": [
+            "2",
+            "4"
+           ]
+          },
+          " = ",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          }
+         ],
+         "nota": "Calcular las dos raíces"
+        },
+        {
+         "rama": "x₂",
+         "der": [
+          {
+           "frac": [
+            "−5 − 7",
+            "4"
+           ]
+          },
+          " = ",
+          {
+           "frac": [
+            "−12",
+            "4"
+           ]
+          },
+          " = −3"
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "A = {−3, ",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          "}"
+         ],
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Ahora se muestra que cada elemento de A cumple la ecuación de B. En B se divide por x, así que x ≠ 0, y los dos elementos de A son distintos de 0.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Para x = 1/2",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": [
+            "2 · (",
+            {
+             "frac": [
+              "1",
+              "2"
+             ]
+            },
+            ")² + 17 · ",
+            {
+             "frac": [
+              "1",
+              "2"
+             ]
+            },
+            " + 27"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "2 · ",
+            {
+             "frac": [
+              "1",
+              "4"
+             ]
+            },
+            " + ",
+            {
+             "frac": [
+              "17",
+              "2"
+             ]
+            },
+            " + 27"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "1",
+              "2"
+             ]
+            },
+            " + ",
+            {
+             "frac": [
+              "17",
+              "2"
+             ]
+            },
+            " + 27"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "18",
+              "2"
+             ]
+            },
+            " + 27"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": "9 + 27"
+          },
+          {
+           "rel": "=",
+           "der": "36"
+          }
+         ]
+        },
+        {
+         "alLado": true,
+         "pasos": [
+          {
+           "der": [
+            {
+             "frac": [
+              "18",
+              {
+               "frac": [
+                "1",
+                "2"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": "18 · 2"
+          },
+          {
+           "rel": "=",
+           "der": "36"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": [
+            "36 = 36 ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Para x = −3",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "2 · (−3)² + 17 · (−3) + 27"
+          },
+          {
+           "rel": "=",
+           "der": "2 · 9 − 51 + 27"
+          },
+          {
+           "rel": "=",
+           "der": "18 − 51 + 27"
+          },
+          {
+           "rel": "=",
+           "der": "−6"
+          }
+         ]
+        },
+        {
+         "alLado": true,
+         "pasos": [
+          {
+           "der": [
+            {
+             "frac": [
+              "18",
+              "−3"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": "−6"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": [
+            "−6 = −6 ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "texto": "Los dos elementos de A cumplen la ecuación de B, así que son elementos de B. Por lo tanto, A ⊆ B.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A ⊆ B",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: B tiene un elemento más, −6, porque 2x³ + 17x² + 27x − 18 = (2x² + 5x − 3)(x + 6). No hace falta para mostrar que A ⊆ B, pero muestra que A ≠ B.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "A = {x | x es un entero positivo y x es par}\nB = {x | x es un entero positivo y x² es par}",
+     "bloques": [
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "der": "Sea x ∈ A."
+        },
+        {
+         "izq": "x ∈ A",
+         "rel": "⇒",
+         "der": "x es entero positivo y x = 2k, con k ∈ ℤ",
+         "nota": "Definición de A y de número par"
+        },
+        {
+         "rel": "⇒",
+         "der": [
+          "x² = ",
+          {
+           "t": "(2k)²",
+           "color": "producto"
+          }
+         ],
+         "nota": "Elevar x = 2k al cuadrado",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "⇒",
+         "der": "x² = 4k²"
+        },
+        {
+         "rel": "⇒",
+         "der": [
+          "x² = ",
+          {
+           "t": "2 · (2k²)",
+           "color": "producto"
+          },
+          ", con 2k² ∈ ℤ"
+         ],
+         "nota": "Escribir 4 = 2 · 2 (2k² es entero porque k lo es)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "⇒",
+         "der": "x² es par y x es entero positivo",
+         "nota": "Definición de número par"
+        },
+        {
+         "rel": "⇒",
+         "der": "x ∈ B",
+         "nota": "Definición de B"
+        }
+       ]
+      },
+      {
+       "texto": "Todo elemento de A es elemento de B, por lo tanto A ⊆ B.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A ⊆ B",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "A = {x | x es un entero y x es un múltiplo de 6}\nB = {x | x es entero y x es múltiplo de 3}",
+     "bloques": [
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "der": "Sea x ∈ A."
+        },
+        {
+         "izq": "x ∈ A",
+         "rel": "⇒",
+         "der": "x = 6k, con k ∈ ℤ",
+         "nota": "Definición de A"
+        },
+        {
+         "rel": "⇒",
+         "der": [
+          "x = ",
+          {
+           "t": "3 · 2",
+           "color": "producto"
+          },
+          " · k"
+         ],
+         "nota": "Escribir 6 = 3 · 2",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "⇒",
+         "der": "x = 3 · (2k), con 2k ∈ ℤ",
+         "nota": "2k es entero porque k es entero"
+        },
+        {
+         "rel": "⇒",
+         "der": "x es entero y x es múltiplo de 3",
+         "nota": "Definición de múltiplo"
+        },
+        {
+         "rel": "⇒",
+         "der": "x ∈ B",
+         "nota": "Definición de B"
+        }
+       ]
+      },
+      {
+       "texto": "Todo elemento de A es elemento de B, por lo tanto A ⊆ B.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A ⊆ B",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "marcador": true,
+   "enunciado": "Dados los conjuntos:\nA = {1, 2}\nB = {2, 3, 4} y\nC = {2}.\n¿Cuántos subconjuntos tiene (A ∩ B ∩ C)?",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "izq": "A ∩ B ∩ C",
+       "der": "(A ∩ B) ∩ C"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(",
+        {
+         "t": "{1, 2}",
+         "color": "producto"
+        },
+        " ∩ ",
+        {
+         "t": "{2, 3, 4}",
+         "color": "producto"
+        },
+        ") ∩ ",
+        {
+         "t": "{2}",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "{2} ∩ {2}",
+       "nota": "El 2 es el único elemento común a A y B"
+      },
+      {
+       "rel": "=",
+       "der": "{2}"
+      },
+      {
+       "seccion": true,
+       "der": "A ∩ B ∩ C = {2}",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Un conjunto con n elementos tiene 2ⁿ subconjuntos. A ∩ B ∩ C tiene un elemento, así que tiene 2¹ = 2 subconjuntos, que son ∅ y {2}.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "A ∩ B ∩ C tiene 2 subconjuntos, que son ∅ y {2}",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "marcador": true,
+   "enunciado": "Sean los conjuntos:\nA = {1, 2}\nB = {2, 3, 4}\nC = {1, 5}\nD = {1, 4}\nE = {1}\n¿Cuáles de todos ellos es subconjunto de todos los demás?",
+   "bloques": [
+    {
+     "texto": "Si un conjunto es subconjunto de todos los demás, también es subconjunto de E = {1}. Los únicos subconjuntos de E son ∅ y {1}, y de la lista solo E es uno de ellos. Entonces el único candidato es E.",
+     "color": "azul"
+    },
+    {
+     "texto": "E ⊆ A, E ⊆ C y E ⊆ D, porque 1 está en A, en C y en D.",
+     "color": "azul"
+    },
+    {
+     "texto": "E ⊄ B, porque 1 ∉ B.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "Ninguno es subconjunto de todos los demás",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "marcador": true,
+   "enunciado": "Sea el conjunto, A = {x | x ∈ ℕ, x < 5} ¿Cuántos subconjuntos podemos construir a partir de A?",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en la materia ℕ = {1, 2, 3, …}.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "der": "A = {1, 2, 3, 4}",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "A tiene 4 elementos. Un conjunto con n elementos tiene 2ⁿ subconjuntos.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "|P(A)|",
+       "der": "2⁴"
+      },
+      {
+       "rel": "=",
+       "der": "16"
+      },
+      {
+       "seccion": true,
+       "der": "|P(A)| = 16",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Se pueden construir 16 subconjuntos de A.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "marcador": true,
+   "enunciado": "Describe por extensión el conjunto de partes de cada uno de los siguientes conjuntos y calcula su cardinal:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: el conjunto de partes P(A) es el conjunto de todos los subconjuntos de A, incluidos ∅ y A. Si A tiene n elementos, |P(A)| = 2ⁿ. Los subconjuntos se ordenan por cantidad de elementos, de menor a mayor.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "A = {1}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "P(A)",
+         "der": "{∅, {1}}",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "|P(A)| = 2¹ = 2",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "B = {a, b}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "P(B)",
+         "der": "{∅, {a}, {b}, {a, b}}",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "|P(B)| = 2² = 4",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "S = {1, 2, 3}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "P(S)",
+         "der": "{∅, {1}, {2}, {3},",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": " {1, 2}, {1, 3}, {2, 3}, {1, 2, 3}}",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "|P(S)| = 2³ = 8",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "C = {1, a, x, w}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "P(C)",
+         "der": "{∅, {1}, {a}, {x}, {w},",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": " {1, a}, {1, x}, {1, w}, {a, x}, {a, w}, {x, w},",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": " {1, a, x}, {1, a, w}, {1, x, w}, {a, x, w},",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": " {1, a, x, w}}",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "|P(C)| = 2⁴ = 16",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "marcador": true,
+   "enunciado": "Dado el conjunto A = {t, a, d}, represente al conjunto potencia de A?",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: el conjunto potencia de A es el conjunto de partes P(A). Los subconjuntos se ordenan por cantidad de elementos, de menor a mayor.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "P(A)",
+       "der": "{∅, {t}, {a}, {d},",
+       "color": "azul"
+      },
+      {
+       "rel": "",
+       "der": " {t, a}, {t, d}, {a, d}, {t, a, d}}",
+       "color": "azul"
+      },
+      {
+       "seccion": true,
+       "der": "|P(A)| = 2³ = 8",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "A tiene 3 elementos, así que P(A) tiene 2³ = 8 elementos.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "marcador": true,
+   "enunciado": "Dados los conjuntos:\nH = {x ∈ ℤ | x − 2 = 0},\nI = {x ∈ ℤ | 2x − 6 = 0},\nJ = {x ∈ ℤ | 2 ≤ x ≤ 3}\nEntonces es verdadero que:",
+   "bloques": [
+    {
+     "texto": "Primero se escribe cada conjunto por extensión.",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "x − 2",
+       "der": "0"
+      },
+      {
+       "izq": [
+        "x − 2 ",
+        {
+         "t": "+ 2",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "0 ",
+        {
+         "t": "+ 2",
+         "color": "suma"
+        }
+       ],
+       "nota": "Sumar 2 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "x",
+       "der": "2"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "izq": "2x − 6",
+       "der": "0"
+      },
+      {
+       "izq": [
+        "2x − 6 ",
+        {
+         "t": "+ 6",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "0 ",
+        {
+         "t": "+ 6",
+         "color": "suma"
+        }
+       ],
+       "nota": "Sumar 6 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "2x",
+       "der": "6"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "2x",
+          {
+           "t": "2",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "der": [
+        {
+         "frac": [
+          "6",
+          {
+           "t": "2",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "nota": "Dividir por 2 en los dos miembros",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "x",
+       "der": "3"
+      }
+     ]
+    },
+    {
+     "texto": "2 y 3 son enteros. Los enteros entre 2 y 3, incluidos los dos, son 2 y 3.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "H = {2}",
+       "color": "azul"
+      },
+      {
+       "der": "I = {3}",
+       "color": "azul"
+      },
+      {
+       "der": "J = {2, 3}",
+       "color": "azul"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "La cardinalidad de H e I es la misma",
+     "bloques": [
+      {
+       "texto": "Verdadera, porque H y I tienen un elemento cada uno.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "|H| = |I| = 1",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "H ∪ I = J",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "H ∪ I",
+         "der": "{2} ∪ {3}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 3}"
+        },
+        {
+         "rel": "=",
+         "der": "J"
+        }
+       ]
+      },
+      {
+       "texto": "Verdadera.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "H ∪ I = J",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "H ∩ I = J",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "H ∩ I",
+         "der": "{2} ∩ {3}"
+        },
+        {
+         "rel": "=",
+         "der": "∅",
+         "nota": "No tienen elementos en común"
+        }
+       ]
+      },
+      {
+       "texto": "Falsa, porque ∅ ≠ {2, 3}.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "H ∩ I ≠ J",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "marcador": true,
+   "enunciado": "Si x toma el valor −1 o 1, ¿Cuál de las siguientes alternativas representa pares de conjuntos iguales?",
+   "bloques": [
+    {
+     "texto": "La consigna está mal redactada. En «x² ∈ 1» se usa el símbolo ∈ (pertenece) entre dos elementos, x² y 1. Pero ∈ está definido solo para relacionar un elemento con un conjunto, y 1 no es un conjunto sino un número. Por eso, así escrito, «x² ∈ 1» no tiene sentido.",
+     "color": "azul"
+    },
+    {
+     "texto": "Para poder resolver el ejercicio, se interpreta «x² ∈ 1» como x² = 1 (que es lo mismo que x² ∈ {1}), y cada conjunto escrito con una ecuación es el de los valores de x que la cumplen. Así, «x toma el valor −1 o 1» son las soluciones de x² = 1.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: dos conjuntos son iguales si tienen los mismos elementos.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "A = {x / x² ∈ 1}; A′ = {x / x² ∈ 1}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "x²",
+         "der": "1"
+        },
+        {
+         "izq": [
+          {
+           "raiz": "x²"
+          }
+         ],
+         "der": [
+          {
+           "raiz": "1"
+          }
+         ],
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|x|",
+         "der": "1",
+         "nota": "√(x²) = |x|",
+         "llave": true
+        },
+        {
+         "rama": "x₁",
+         "der": "1"
+        },
+        {
+         "rama": "x₂",
+         "der": "−1"
+        }
+       ]
+      },
+      {
+       "texto": "A y A′ tienen la misma condición, así que A = {−1, 1} y A′ = {−1, 1}.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = A′",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "B = {1, −1}; B′ = {2x² − 1 = 1}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "2x² − 1",
+         "der": "1"
+        },
+        {
+         "izq": [
+          "2x² − 1 ",
+          {
+           "t": "+ 1",
+           "color": "suma"
+          }
+         ],
+         "der": [
+          "1 ",
+          {
+           "t": "+ 1",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar 1 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2x²",
+         "der": "2"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "2x²",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            "2",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 2 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x²",
+         "der": "1"
+        },
+        {
+         "izq": [
+          {
+           "raiz": "x²"
+          }
+         ],
+         "der": [
+          {
+           "raiz": "1"
+          }
+         ],
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|x|",
+         "der": "1",
+         "nota": "√(x²) = |x|",
+         "llave": true
+        },
+        {
+         "rama": "x₁",
+         "der": "1"
+        },
+        {
+         "rama": "x₂",
+         "der": "−1"
+        }
+       ]
+      },
+      {
+       "texto": "B′ = {−1, 1}, que tiene los mismos elementos que B.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = B′",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "C = {0, 1}; C′ = {x/(1 − x)² = 0}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": [
+          {
+           "frac": [
+            "x",
+            "(1 − x)²"
+           ]
+          },
+          " = 0"
+         ]
+        }
+       ]
+      },
+      {
+       "texto": "Una fracción vale 0 cuando el numerador es 0 y el denominador no es 0. Entonces x = 0, y (1 − 0)² = 1 ≠ 0. El 1 no cumple la ecuación, porque con x = 1 el denominador vale (1 − 1)² = 0 y no se puede dividir por 0.",
+       "color": "azul"
+      },
+      {
+       "texto": "C′ = {0}, pero 1 ∈ C y 1 ∉ C′.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "C ≠ C′",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
