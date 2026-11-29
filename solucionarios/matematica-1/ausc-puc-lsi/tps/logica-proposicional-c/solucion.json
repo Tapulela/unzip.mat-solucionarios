@@ -1,0 +1,3756 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Solucionario Matemática 1 — Lógica proposicional",
+ "tema": "Lógica proposicional",
+ "cabecera": "Matemática 1\nLógica proposicional",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Lógica proposicional",
+  "fuente": "Trabajo Práctico: Lógica proposicional 1, Matemática I ASC-LSI-PUC, primer cuatrimestre 2025",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": true,
+   "enunciado": "Indique cual (es) de los siguientes enunciados son proposiciones:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: una proposición es un enunciado del que se puede decir si es verdadero o falso (pero no las dos cosas). Las preguntas, las órdenes y las exclamaciones no son proposiciones.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "8 + 7 = 19 − 4",
+     "bloques": [
+      {
+       "texto": "Es proposición y es una proposición simple. Es verdadera, porque 8 + 7 = 15 y 19 − 4 = 15.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "¡Estudie lógica proposicional!",
+     "bloques": [
+      {
+       "texto": "No es proposición por ser una orden (exclamación).",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Los hombres no pueden vivir sin agua",
+     "bloques": [
+      {
+       "texto": "Es proposición y es una proposición compuesta (negación de «los hombres pueden vivir sin agua»). Es verdadera.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "2 · 6 = 13 + 1 y 6 − 2 = 2 · 5",
+     "bloques": [
+      {
+       "texto": "Es proposición y es una proposición compuesta (conjunción).",
+       "color": "azul"
+      },
+      {
+       "texto": "Es falsa, porque 2 · 6 = 12 y 13 + 1 = 14, así que la primera es falsa (y también la segunda, porque 6 − 2 = 4 y 2 · 5 = 10).",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "¿El silencio es fundamental para dormir?",
+     "bloques": [
+      {
+       "texto": "No es proposición por ser una pregunta.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "20 − 16 = 4",
+     "bloques": [
+      {
+       "texto": "Es proposición y es una proposición simple. Es verdadera, porque 20 − 16 = 4.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "g",
+     "enunciado": "Candelaria es un departamento de la provincia de Misiones",
+     "bloques": [
+      {
+       "texto": "Es proposición y es una proposición simple. Es verdadera.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "h",
+     "enunciado": "Un lápiz no es un elemento de librería",
+     "bloques": [
+      {
+       "texto": "Es proposición y es una proposición compuesta (negación de «un lápiz es un elemento de librería»). Es falsa.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "i",
+     "enunciado": "¿Eres estudiante de Informática?",
+     "bloques": [
+      {
+       "texto": "No es proposición por ser una pregunta.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "j",
+     "enunciado": "15 < 18",
+     "bloques": [
+      {
+       "texto": "Es proposición y es una proposición simple. Es verdadera.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "k",
+     "enunciado": "Ponga atención",
+     "bloques": [
+      {
+       "texto": "No es proposición por ser una orden.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": true,
+   "enunciado": "Halle el valor de verdad de las siguientes proposiciones:",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Brasilia es la capital del Brasil y Guyana se encuentra ubicada en América del Sur.",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: Brasilia es la capital del Brasil",
+         "color": "azul"
+        },
+        {
+         "der": "    q: Guyana se encuentra ubicada en América del Sur",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "Valores de verdad:",
+         "color": "azul"
+        },
+        {
+         "der": "    p = V",
+         "color": "azul"
+        },
+        {
+         "der": "    q = V",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "p ∧ q"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ ",
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "∧ es V sólo si las dos son V"
+        },
+        {
+         "der": "p ∧ q = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Si 3 > 1, entonces 5 > 2 ó 21 < 8",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: 3 > 1",
+         "color": "azul"
+        },
+        {
+         "der": "    q: 5 > 2",
+         "color": "azul"
+        },
+        {
+         "der": "    r: 21 < 8",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "Valores de verdad:",
+         "color": "azul"
+        },
+        {
+         "der": "    p = V",
+         "color": "azul"
+        },
+        {
+         "der": "    q = V",
+         "color": "azul"
+        },
+        {
+         "der": "    r = F",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "p → (q ∨ r)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " → (",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "V → V",
+         "nota": [
+          "Resolver el paréntesis:",
+          "∨ es V si alguna es V"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "→ es F sólo si es V → F"
+        },
+        {
+         "der": "p → (q ∨ r) = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "28 es un número par y 45 es un número impar",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: 28 es un número par",
+         "color": "azul"
+        },
+        {
+         "der": "    q: 45 es un número impar",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "Valores de verdad:",
+         "color": "azul"
+        },
+        {
+         "der": "    p = V, porque 28 = 2 · 14",
+         "color": "azul"
+        },
+        {
+         "der": "    q = V, porque 45 = 2 · 22 + 1",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "p ∧ q"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ ",
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "∧ es V sólo si las dos son V"
+        },
+        {
+         "der": "p ∧ q = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "Si Bolivia limita con el Paraguay, entonces Bolivia limita con Chile.",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: Bolivia limita con el Paraguay",
+         "color": "azul"
+        },
+        {
+         "der": "    q: Bolivia limita con Chile",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "Valores de verdad:",
+         "color": "azul"
+        },
+        {
+         "der": "    p = V",
+         "color": "azul"
+        },
+        {
+         "der": "    q = V",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "p → q"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " → ",
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "→ es F sólo si es V → F"
+        },
+        {
+         "der": "p → q = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": true,
+   "enunciado": "Formalice las siguientes proposiciones:",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Si ella no viene entonces nos vamos al club",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: ella viene",
+         "color": "azul"
+        },
+        {
+         "der": "    q: nos vamos al club",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": [
+          "Proposición compuesta:  ",
+          "¬p → q"
+         ],
+         "color": "azul",
+         "caja": "azul",
+         "nota": "«no viene» es ¬p"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Si trabajas y estudias te preparas mejor para el futuro",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: trabajas",
+         "color": "azul"
+        },
+        {
+         "der": "    q: estudias",
+         "color": "azul"
+        },
+        {
+         "der": "    r: te preparas mejor para el futuro",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": [
+          "Proposición compuesta:  ",
+          "(p ∧ q) → r"
+         ],
+         "color": "azul",
+         "caja": "azul",
+         "nota": "«si…, (entonces)…» es →"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Si dominas las asignaturas y te relacionas bien con todas las personas de la Facultad entonces no has perdido el tiempo",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: dominas las asignaturas",
+         "color": "azul"
+        },
+        {
+         "der": "    q: te relacionas bien con todas las personas de la Facultad",
+         "color": "azul"
+        },
+        {
+         "der": "    r: has perdido el tiempo",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": [
+          "Proposición compuesta:  ",
+          "(p ∧ q) → ¬r"
+         ],
+         "color": "azul",
+         "caja": "azul",
+         "nota": "«no has perdido» es ¬r"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": true,
+   "enunciado": "Consideremos las proposiciones p: «4 es positivo» y q: «√2 es racional». Exprese en forma coloquial las siguientes formulaciones:",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "¬p",
+     "bloques": [
+      {
+       "texto": "4 no es positivo.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "p ∧ q",
+     "bloques": [
+      {
+       "texto": "4 es positivo y √2 es racional.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "¬p ∧ q",
+     "bloques": [
+      {
+       "texto": "4 no es positivo y √2 es racional.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "p ∨ q",
+     "bloques": [
+      {
+       "texto": "4 es positivo o √2 es racional.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": true,
+   "enunciado": "Formalice las siguientes proposiciones:",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Si tengo muchos exámenes que preparar y he descansado un poco al mediodía, trabajo hasta las doce de la noche. Pero hoy no trabajo hasta las doce. Por tanto, será que no he descansado al mediodía",
+     "bloques": [
+      {
+       "texto": "Es un argumento: dos premisas y una conclusión («por tanto»).",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: tengo muchos exámenes que preparar",
+         "color": "azul"
+        },
+        {
+         "der": "    q: he descansado un poco al mediodía",
+         "color": "azul"
+        },
+        {
+         "der": "    r: trabajo hasta las doce de la noche",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "Premisas:  (p ∧ q) → r,   ¬r",
+         "color": "azul"
+        },
+        {
+         "der": "Conclusión:  ¬q",
+         "color": "azul"
+        },
+        {
+         "der": [
+          "Forma:  ",
+          "{[(p ∧ q) → r] ∧ ¬r} → ¬q"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: la forma de un argumento es [premisas] → conclusión, con las premisas unidas por ∧.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Si te cuesta entender las cosas, pero te esfuerzas diariamente, seguro que no suspendes",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: te cuesta entender las cosas",
+         "color": "azul"
+        },
+        {
+         "der": "    q: te esfuerzas diariamente",
+         "color": "azul"
+        },
+        {
+         "der": "    r: suspendes",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": [
+          "Proposición compuesta:  ",
+          "(p ∧ q) → ¬r"
+         ],
+         "color": "azul",
+         "caja": "azul",
+         "nota": "«pero» se traduce como ∧"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Estudio Matemática si y solo si estudio programación, o si no estudio Programación entonces estudio Matemática",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: estudio Matemática",
+         "color": "azul"
+        },
+        {
+         "der": "    q: estudio Programación",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": [
+          "Proposición compuesta:  ",
+          "(p ↔ q) ∨ (¬q → p)"
+         ],
+         "color": "azul",
+         "caja": "azul",
+         "nota": [
+          "«si y solo si» es ↔,",
+          "«o» es ∨"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "Roberto estudia o trabaja pero si no estudia entonces trabaja. En consecuencia, Roberto no trabaja hoy no es lunes.",
+     "bloques": [
+      {
+       "texto": "La consigna está mal escrita: en la conclusión «Roberto no trabaja hoy no es lunes» falta un conector entre «Roberto no trabaja» y «hoy no es lunes», así que no es una oración. Se interpreta como «Roberto no trabaja si hoy no es lunes».",
+       "color": "azul"
+      },
+      {
+       "texto": "Es un argumento: la conclusión viene después de «en consecuencia».",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: Roberto estudia",
+         "color": "azul"
+        },
+        {
+         "der": "    q: Roberto trabaja",
+         "color": "azul"
+        },
+        {
+         "der": "    r: hoy es lunes",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "Premisas:  (p ∨ q) ∧ (¬p → q)",
+         "color": "azul"
+        },
+        {
+         "der": "Conclusión:  ¬r → ¬q",
+         "color": "azul"
+        },
+        {
+         "der": [
+          "Forma:  ",
+          "[(p ∨ q) ∧ (¬p → q)] → (¬r → ¬q)"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: «pero» une las dos partes de la premisa con ∧, y «A si B» se escribe B → A.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "marcador": true,
+   "enunciado": "Clasifique como tautología, contradicción y contingencia los siguientes esquemas compuestos utilizando las tablas de verdad:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: un esquema es tautología si la última columna tiene solo V, contradicción si tiene solo F, y contingencia si tiene V y F.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "[(p ∧ q) → q] ∨ p",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ∧ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p ∧ q) → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "[(p ∧ q) → q] ∨ p",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[(p ∧ q) → q] ∨ p: Tautología",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "¬(p ∧ q) ∨ p",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ∧ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(p ∧ q)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(p ∧ q) ∨ p",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "¬(p ∧ q) ∨ p: Tautología",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "(p → q) ∧ p",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p → q) ∧ p",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(p → q) ∧ p: Contingencia",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "[(p → ¬q) ∨ p] → q",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p → ¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p → ¬q) ∨ p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "[(p → ¬q) ∨ p] → q",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[(p → ¬q) ∨ p] → q: Contingencia",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "p → (p ∨ q)",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ∨ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p → (p ∨ q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "p → (p ∨ q): Tautología",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "¬p ∧ ¬(p ∧ q)",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ∧ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(p ∧ q)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p ∧ ¬(p ∧ q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "¬p ∧ ¬(p ∧ q): Contingencia",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "marcador": true,
+   "enunciado": "Si p y q son proposiciones falsa y verdadera respectivamente, halle el valor de verdad de las siguientes proposiciones:",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": "p = F  y  q = V",
+       "color": "azul"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "p ∧ (p → q)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "p ∧ (p → q)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " ∧ (",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " → ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "F ∧ V",
+         "nota": "F → V es V"
+        },
+        {
+         "rel": "=",
+         "der": "F",
+         "nota": "F ∧ V es F"
+        },
+        {
+         "der": "p ∧ (p → q) = F",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "(p ∧ q) → p",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(p ∧ q) → p"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " ∧ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ") → ",
+          {
+           "t": "F",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "F → F",
+         "nota": "F ∧ V es F"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "F → F es V"
+        },
+        {
+         "der": "(p ∧ q) → p = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "p ∨ (p → q)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "p ∨ (p → q)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " ∨ (",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " → ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "F ∨ V",
+         "nota": "F → V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "F ∨ V es V"
+        },
+        {
+         "der": "p ∨ (p → q) = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "(p ∨ q) ↔ [p ∨ (p → q)]",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(p ∨ q) ↔ [p ∨ (p → q)]"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ") ↔ [",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " ∨ (",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " → ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ")]"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "V ↔ [F ∨ (F → V)]",
+         "nota": "F ∨ V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V ↔ (F ∨ V)",
+         "nota": "F → V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V ↔ V",
+         "nota": "F ∨ V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": [
+          "↔ es V si los dos",
+          "valen igual"
+         ]
+        },
+        {
+         "der": "(p ∨ q) ↔ [p ∨ (p → q)] = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "marcador": true,
+   "enunciado": "Suponiendo p y q verdaderos, y r y s falsos, indica los valores de verdad de las siguientes expresiones:",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "p ∨ (q ∧ r)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "p ∨ (q ∧ r)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ (",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ ",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "V ∨ F",
+         "nota": [
+          "Resolver el paréntesis:",
+          "∧ es V sólo si las dos son V"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "∨ es V si alguna es V"
+        },
+        {
+         "der": "p ∨ (q ∧ r) = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "(p ∧ (q ∧ r)) ∨ ¬((p ∨ q) ∧ (r ∨ s))",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(p ∧ (q ∧ r)) ∨ ¬((p ∨ q) ∧ (r ∨ s))"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ (",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ ",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          ")) ∨ ¬((",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ") ∧ (",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          "))"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(V ∧ F) ∨ ¬((V ∨ V) ∧ (F ∨ F))",
+         "nota": "V ∧ F es F"
+        },
+        {
+         "rel": "=",
+         "der": "F ∨ ¬((V ∨ V) ∧ (F ∨ F))",
+         "nota": "V ∧ F es F"
+        },
+        {
+         "rel": "=",
+         "der": "F ∨ ¬(V ∧ (F ∨ F))",
+         "nota": "V ∨ V es V"
+        },
+        {
+         "rel": "=",
+         "der": "F ∨ ¬(V ∧ F)",
+         "nota": "F ∨ F es F"
+        },
+        {
+         "rel": "=",
+         "der": "F ∨ ¬F",
+         "nota": "V ∧ F es F"
+        },
+        {
+         "rel": "=",
+         "der": "F ∨ V",
+         "nota": "Negar: ¬F = V"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "∨ es V si alguna es V"
+        },
+        {
+         "der": "(p ∧ (q ∧ r)) ∨ ¬((p ∨ q) ∧ (r ∨ s)) = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "(¬(p ∧ q) ∨ ¬r) ∨ (((¬p ∧ q) ∨ ¬r) ∧ s)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(¬(p ∧ q) ∨ ¬r) ∨ (((¬p ∧ q) ∨ ¬r) ∧ s)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(¬(",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ") ∨ ¬",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          ") ∨ (((¬",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ") ∨ ¬",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          ") ∧ ",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(¬V ∨ ¬F) ∨ (((¬V ∧ V) ∨ ¬F) ∧ F)",
+         "nota": "V ∧ V es V"
+        },
+        {
+         "rel": "=",
+         "der": "(F ∨ ¬F) ∨ (((¬V ∧ V) ∨ ¬F) ∧ F)",
+         "nota": "Negar: ¬V = F"
+        },
+        {
+         "rel": "=",
+         "der": "(F ∨ V) ∨ (((¬V ∧ V) ∨ ¬F) ∧ F)",
+         "nota": "Negar: ¬F = V"
+        },
+        {
+         "rel": "=",
+         "der": "V ∨ (((¬V ∧ V) ∨ ¬F) ∧ F)",
+         "nota": "F ∨ V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V ∨ (((F ∧ V) ∨ ¬F) ∧ F)",
+         "nota": "Negar: ¬V = F"
+        },
+        {
+         "rel": "=",
+         "der": "V ∨ ((F ∨ ¬F) ∧ F)",
+         "nota": "F ∧ V es F"
+        },
+        {
+         "rel": "=",
+         "der": "V ∨ ((F ∨ V) ∧ F)",
+         "nota": "Negar: ¬F = V"
+        },
+        {
+         "rel": "=",
+         "der": "V ∨ (V ∧ F)",
+         "nota": "F ∨ V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V ∨ F",
+         "nota": "V ∧ F es F"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "∨ es V si alguna es V"
+        },
+        {
+         "der": "(¬(p ∧ q) ∨ ¬r) ∨ (((¬p ∧ q) ∨ ¬r) ∧ s) = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "marcador": true,
+   "enunciado": "Si p = V, q = V, r = F. Halle el valor de verdad de los siguientes esquemas moleculares:",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "(p ∨ q) → (¬p ∧ r)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(p ∨ q) → (¬p ∧ r)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ") → (¬",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ ",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "V → (¬V ∧ F)",
+         "nota": "V ∨ V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V → (F ∧ F)",
+         "nota": "Negar: ¬V = F"
+        },
+        {
+         "rel": "=",
+         "der": "V → F",
+         "nota": "F ∧ F es F"
+        },
+        {
+         "rel": "=",
+         "der": "F",
+         "nota": [
+          "→ es F sólo si",
+          "V → F"
+         ]
+        },
+        {
+         "der": "(p ∨ q) → (¬p ∧ r) = F",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "p ∇ q → r",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: en este trabajo práctico ∇ es la disyunción excluyente, que también se escribe ⊻: p ⊻ q es verdadera cuando exactamente una de las dos es verdadera.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Nota para el estudiante: sin paréntesis, ⊻ (como ∨) se resuelve antes que →. Por eso p ⊻ q → r se lee (p ⊻ q) → r.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "pasos": [
+        {
+         "der": "p ⊻ q → r"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(p ⊻ q)",
+           "color": "producto"
+          },
+          " → r"
+         ],
+         "nota": [
+          "⊻ se resuelve",
+          "antes que →"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ⊻ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ") → ",
+          {
+           "t": "F",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "F → F",
+         "nota": [
+          "⊻ es V sólo si",
+          "una sola es V"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": [
+          "→ es F sólo si",
+          "V → F"
+         ]
+        },
+        {
+         "der": "p ⊻ q → r = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "(p ↔ ¬q) → r",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(p ↔ ¬q) → r"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ↔ ¬",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ") → ",
+          {
+           "t": "F",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(V ↔ F) → F",
+         "nota": "Negar: ¬V = F"
+        },
+        {
+         "rel": "=",
+         "der": "F → F",
+         "nota": "V ↔ F es F"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "F → F es V"
+        },
+        {
+         "der": "(p ↔ ¬q) → r = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "¬r ∧ [p → (r ∨ q)]",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "¬r ∧ [p → (r ∨ q)]"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "¬",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " ∧ [",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " → (",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ")]"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "V ∧ [V → (F ∨ V)]",
+         "nota": "Negar: ¬F = V"
+        },
+        {
+         "rel": "=",
+         "der": "V ∧ (V → V)",
+         "nota": "F ∨ V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V ∧ V",
+         "nota": "V → V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "V ∧ V es V"
+        },
+        {
+         "der": "¬r ∧ [p → (r ∨ q)] = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "[(p ∧ q) → (q ∨ r)] ↔ ¬p",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "[(p ∧ q) → (q ∨ r)] ↔ ¬p"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[(",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ") → (",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          ")] ↔ ¬",
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "[V → (V ∨ F)] ↔ ¬V",
+         "nota": "V ∧ V es V"
+        },
+        {
+         "rel": "=",
+         "der": "(V → V) ↔ ¬V",
+         "nota": "V ∨ F es V"
+        },
+        {
+         "rel": "=",
+         "der": "V ↔ ¬V",
+         "nota": "V → V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V ↔ F",
+         "nota": "Negar: ¬V = F"
+        },
+        {
+         "rel": "=",
+         "der": "F",
+         "nota": [
+          "↔ es F si los dos",
+          "valen distinto"
+         ]
+        },
+        {
+         "der": "[(p ∧ q) → (q ∨ r)] ↔ ¬p = F",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "(¬p ∨ q) → (¬r ∧ q)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(¬p ∨ q) → (¬r ∧ q)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(¬",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ") → (¬",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          " ∧ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(F ∨ V) → (¬F ∧ V)",
+         "nota": "Negar: ¬V = F"
+        },
+        {
+         "rel": "=",
+         "der": "(F ∨ V) → (V ∧ V)",
+         "nota": "Negar: ¬F = V"
+        },
+        {
+         "rel": "=",
+         "der": "V → (V ∧ V)",
+         "nota": "F ∨ V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V → V",
+         "nota": "V ∧ V es V"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "V → V es V"
+        },
+        {
+         "der": "(¬p ∨ q) → (¬r ∧ q) = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "marcador": true,
+   "enunciado": "Determine el valor de verdad pedido en cada caso.",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Si la proposición p → (¬p ∨ q) es falsa, determine el valor de verdad de ¬(p ∨ q).",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "p → (¬p ∨ q) = F"
+        },
+        {
+         "der": "p = V  y  ¬p ∨ q = F",
+         "nota": [
+          "→ es F sólo si",
+          "V → F"
+         ]
+        },
+        {
+         "der": "¬p = F  y  q = F",
+         "nota": [
+          "∨ es F sólo si",
+          "las dos son F"
+         ]
+        },
+        {
+         "der": "p = V  y  q = F",
+         "color": "azul",
+         "nota": "Se juntan los valores"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "¬(p ∨ q)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "¬(",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "F",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "¬V",
+         "nota": "V ∨ F es V"
+        },
+        {
+         "rel": "=",
+         "der": "F",
+         "nota": "Negar: ¬V = F"
+        },
+        {
+         "der": "¬(p ∨ q) = F",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Si la proposición (p ∧ q) → (q → r) es falsa, determine el valor de p ∨ r.",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(p ∧ q) → (q → r) = F"
+        },
+        {
+         "der": "p ∧ q = V  y  q → r = F",
+         "nota": [
+          "→ es F sólo si",
+          "V → F"
+         ]
+        },
+        {
+         "der": "p = V,  q = V  y  q → r = F",
+         "nota": [
+          "∧ es V sólo si",
+          "las dos son V"
+         ]
+        },
+        {
+         "der": "p = V,  q = V  y  r = F",
+         "color": "azul",
+         "nota": [
+          "q → r = F sólo si",
+          "q = V y r = F"
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "p ∨ r"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "F",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "V",
+         "nota": "V ∨ F es V"
+        },
+        {
+         "der": "p ∨ r = V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "marcador": true,
+   "enunciado": "Formaliza los siguientes razonamientos. ¿Son tautologías, contradicciones o indeterminaciones (contingencias)?",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Si tengo razón, entonces estoy loco. Pero si estoy loco, entonces tengo razón. Por tanto, no estoy loco.",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: tengo razón",
+         "color": "azul"
+        },
+        {
+         "der": "    q: estoy loco",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "Premisas:  p → q,   q → p",
+         "color": "azul"
+        },
+        {
+         "der": "Conclusión:  ¬q",
+         "color": "azul"
+        },
+        {
+         "der": "Forma:  [(p → q) ∧ (q → p)] → ¬q",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: se arma la tabla de verdad de la forma [premisas] → conclusión. El razonamiento es válido si es una tautología.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "q → p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p → q) ∧ (q → p)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "[(p → q) ∧ (q → p)] → ¬q",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[(p → q) ∧ (q → p)] → ¬q: Contingencia",
+       "color": "azul"
+      },
+      {
+       "texto": "El razonamiento no es válido, porque en la fila p = V, q = V las premisas son verdaderas y la conclusión ¬q es falsa.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Contingencia: el razonamiento no es válido",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Si tengo razón, entonces estoy loco. Pero si estoy loco, entonces tengo razón. Por tanto, no tengo razón.",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: tengo razón",
+         "color": "azul"
+        },
+        {
+         "der": "    q: estoy loco",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "Premisas:  p → q,   q → p",
+         "color": "azul"
+        },
+        {
+         "der": "Conclusión:  ¬p",
+         "color": "azul"
+        },
+        {
+         "der": "Forma:  [(p → q) ∧ (q → p)] → ¬p",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: se arma la tabla de verdad de la forma [premisas] → conclusión. El razonamiento es válido si es una tautología.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "q → p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p → q) ∧ (q → p)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "[(p → q) ∧ (q → p)] → ¬p",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[(p → q) ∧ (q → p)] → ¬p: Contingencia",
+       "color": "azul"
+      },
+      {
+       "texto": "El razonamiento no es válido, porque en la fila p = V, q = V las premisas son verdaderas y la conclusión ¬p es falsa.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Contingencia: el razonamiento no es válido",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "A menos que me equivoque, estoy loco. Pero si estoy loco, tengo que estar equivocado. Por tanto, estoy equivocado.",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: me equivoco",
+         "color": "azul"
+        },
+        {
+         "der": "    q: estoy loco",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "Premisas:  ¬p → q,   q → p",
+         "color": "azul"
+        },
+        {
+         "der": "Conclusión:  p",
+         "color": "azul"
+        },
+        {
+         "der": "Forma:  [(¬p → q) ∧ (q → p)] → p",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: «A menos que me equivoque, estoy loco» significa «si no me equivoco, entonces estoy loco»: ¬p → q. «Me equivoco» y «estar equivocado» son la misma proposición p.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Nota para el estudiante: se arma la tabla de verdad de la forma [premisas] → conclusión. El razonamiento es válido si es una tautología.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "q → p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(¬p → q) ∧ (q → p)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "[(¬p → q) ∧ (q → p)] → p",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[(¬p → q) ∧ (q → p)] → p: Tautología",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Tautología: el razonamiento es válido",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "Si tengo razón, entonces tú estás loco. Si yo estoy loco, no tengo razón. Si tú eres un loco, tengo razón. Por tanto, no estamos los dos locos al mismo tiempo.",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: tengo razón",
+         "color": "azul"
+        },
+        {
+         "der": "    q: tú estás loco",
+         "color": "azul"
+        },
+        {
+         "der": "    r: yo estoy loco",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "Premisas:  p → q,   r → ¬p,   q → p",
+         "color": "azul"
+        },
+        {
+         "der": "Conclusión:  ¬(r ∧ q)",
+         "color": "azul"
+        },
+        {
+         "der": "Forma:  [(p → q) ∧ (r → ¬p) ∧ (q → p)] → ¬(r ∧ q)",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: «no estamos los dos locos al mismo tiempo» niega que tú y yo estemos locos a la vez: ¬(r ∧ q).",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Nota para el estudiante: se arma la tabla de verdad de la forma [premisas] → conclusión. El razonamiento es válido si es una tautología.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "r → ¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "q → p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "r ∧ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(r ∧ q)",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, q, r",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(La tabla continúa)",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Continuación de la tabla:",
+       "color": "gris",
+       "tam": "S",
+       "unir": true,
+       "continua": ""
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "(p → q) ∧ (r → ¬p)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p → q) ∧ (r → ¬p) ∧ (q → p)",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, q, r",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(La tabla continúa)",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Continuación de la tabla:",
+       "color": "gris",
+       "tam": "S",
+       "unir": true,
+       "continua": ""
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "[(p → q) ∧ (r → ¬p) ∧ (q → p)] → ¬(r ∧ q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, q, r",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[(p → q) ∧ (r → ¬p) ∧ (q → p)] → ¬(r ∧ q): Tautología",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Tautología: el razonamiento es válido",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "Si la prima de Mayra no quiere cenar, entonces come su empanada. Si come su empanada, no le dan torta. La prima de Mayra no quiere cenar y se retira de la mesa. Por lo tanto no le dan torta.",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: la prima de Mayra quiere cenar",
+         "color": "azul"
+        },
+        {
+         "der": "    q: la prima de Mayra come su empanada",
+         "color": "azul"
+        },
+        {
+         "der": "    r: a la prima de Mayra le dan torta",
+         "color": "azul"
+        },
+        {
+         "der": "    s: la prima de Mayra se retira de la mesa",
+         "color": "azul"
+        },
+        {
+         "seccion": true,
+         "der": "Premisas:  ¬p → q,   q → ¬r,   ¬p ∧ s",
+         "color": "azul"
+        },
+        {
+         "der": "Conclusión:  ¬r",
+         "color": "azul"
+        },
+        {
+         "der": "Forma:  [(¬p → q) ∧ (q → ¬r) ∧ (¬p ∧ s)] → ¬r",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: se arma la tabla de verdad de la forma [premisas] → conclusión. El razonamiento es válido si es una tautología.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬r",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "q → ¬r",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p ∧ s",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 4,
+        "nombres": "p, q, r, s",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(La tabla continúa)",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Continuación de la tabla:",
+       "color": "gris",
+       "tam": "S",
+       "unir": true,
+       "continua": ""
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "(¬p → q) ∧ (q → ¬r)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(¬p → q) ∧ (q → ¬r) ∧ (¬p ∧ s)",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 4,
+        "nombres": "p, q, r, s",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(La tabla continúa)",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Continuación de la tabla:",
+       "color": "gris",
+       "tam": "S",
+       "unir": true,
+       "continua": ""
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "[(¬p → q) ∧ (q → ¬r) ∧ (¬p ∧ s)] → ¬r",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 4,
+        "nombres": "p, q, r, s",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[(¬p → q) ∧ (q → ¬r) ∧ (¬p ∧ s)] → ¬r: Tautología",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Tautología: el razonamiento es válido",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "marcador": true,
+   "enunciado": "Demuestre que cada uno de los siguientes argumentos es válido (es decir, que la proposición es una tautología), usando el álgebra de proposiciones.",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en los ejercicios 12, 13 y 14 el enunciado usa ⇒, ⇔ y ∼ para el condicional, el bicondicional y la negación. En la resolución se escriben →, ↔ y ¬, como en el resto del trabajo práctico.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "[(p ⇒ q) ∧ p] ⇒ q",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "[(p → q) ∧ p] → q"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "[",
+          {
+           "t": "(¬p ∨ q)",
+           "color": "producto"
+          },
+          " ∧ p] → q"
+         ],
+         "nota": [
+          "Ley del condicional:",
+          "a → b ≡ ¬a ∨ b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "[",
+          {
+           "t": "p ∧ (¬p ∨ q)",
+           "color": "producto"
+          },
+          "] → q"
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(p ∧ q)",
+           "color": "producto"
+          },
+          " → q"
+         ],
+         "nota": [
+          "Absorción parcial:",
+          "a ∧ (¬a ∨ b) ≡ a ∧ b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬(p ∧ q) ∨",
+           "color": "producto"
+          },
+          " q"
+         ],
+         "nota": [
+          "Ley del condicional:",
+          "a → b ≡ ¬a ∨ b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(¬p ∨ ¬q)",
+           "color": "producto"
+          },
+          " ∨ q"
+         ],
+         "nota": [
+          "Ley de De Morgan:",
+          "¬(a ∧ b) ≡ ¬a ∨ ¬b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬p ∨ ¬q ∨ q",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "quitar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬p ∨ ",
+          {
+           "t": "(¬q ∨ q)",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "agregar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬p ∨ ",
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Ley de complemento:",
+          "¬q ∨ q ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Ley de dominación:",
+          "a ∨ V ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "[(p → q) ∧ p] → q ≡ V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Es una tautología, por lo tanto el argumento es válido.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "[(p ⇒ q) ∧ (∼p)] ⇒ ∼p",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "[(p → q) ∧ ¬p] → ¬p"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬[(p → q) ∧ ¬p] ∨",
+           "color": "producto"
+          },
+          " ¬p"
+         ],
+         "nota": [
+          "Ley del condicional:",
+          "a → b ≡ ¬a ∨ b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "[¬(p → q) ∨ ¬¬p]",
+           "color": "producto"
+          },
+          " ∨ ¬p"
+         ],
+         "nota": [
+          "Ley de De Morgan:",
+          "¬(a ∧ b) ≡ ¬a ∨ ¬b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "[¬(p → q) ∨ ",
+          {
+           "t": "p",
+           "color": "producto"
+          },
+          "] ∨ ¬p"
+         ],
+         "nota": [
+          "Ley de involución:",
+          "¬¬a ≡ a"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬(p → q) ∨ p ∨ ¬p",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "quitar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬(p → q) ∨ ",
+          {
+           "t": "(p ∨ ¬p)",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "agregar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬(p → q) ∨ ",
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Ley de complemento:",
+          "p ∨ ¬p ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Ley de dominación:",
+          "a ∨ V ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "[(p → q) ∧ ¬p] → ¬p ≡ V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Es una tautología, por lo tanto el argumento es válido.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "[(p ⇒ q) ∧ (q ⇒ r)] ⇒ (p ⇒ r)",
+     "bloques": [
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "der": "[(p → q) ∧ (q → r)] → (p → r)"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "[",
+          {
+           "t": "(¬p ∨ q)",
+           "color": "producto"
+          },
+          " ∧ ",
+          {
+           "t": "(¬q ∨ r)",
+           "color": "producto"
+          },
+          "] → ",
+          {
+           "t": "(¬p ∨ r)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Ley del condicional en los tres paréntesis: a → b ≡ ¬a ∨ b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬[(¬p ∨ q) ∧ (¬q ∨ r)] ∨",
+           "color": "producto"
+          },
+          " (¬p ∨ r)"
+         ],
+         "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "[¬(¬p ∨ q) ∨ ¬(¬q ∨ r)]",
+           "color": "producto"
+          },
+          " ∨ (¬p ∨ r)"
+         ],
+         "nota": "Ley de De Morgan: ¬(a ∧ b) ≡ ¬a ∨ ¬b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "[",
+          {
+           "t": "(¬¬p ∧ ¬q)",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "(¬¬q ∧ ¬r)",
+           "color": "producto"
+          },
+          "] ∨ (¬p ∨ r)"
+         ],
+         "nota": "Ley de De Morgan: ¬(a ∨ b) ≡ ¬a ∧ ¬b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "[(",
+          {
+           "t": "p",
+           "color": "producto"
+          },
+          " ∧ ¬q) ∨ (",
+          {
+           "t": "q",
+           "color": "producto"
+          },
+          " ∧ ¬r)] ∨ (¬p ∨ r)"
+         ],
+         "nota": "Ley de involución: ¬¬a ≡ a",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(p ∧ ¬q) ∨ (q ∧ ¬r) ∨ ¬p ∨ r",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad asociativa: quitar paréntesis",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬p",
+           "color": "producto"
+          },
+          " ∨ (p ∧ ¬q) ∨ (q ∧ ¬r) ∨ r"
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "[¬p ∨ (p ∧ ¬q)]",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "[(q ∧ ¬r) ∨ r]",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad asociativa: agregar paréntesis",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(¬p ∨ ¬q)",
+           "color": "producto"
+          },
+          " ∨ [(q ∧ ¬r) ∨ r]"
+         ],
+         "nota": "Absorción parcial: ¬p ∨ (p ∧ ¬q) ≡ ¬p ∨ ¬q",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "(¬p ∨ ¬q) ∨ ",
+          {
+           "t": "[r ∨ (¬r ∧ q)]",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "(¬p ∨ ¬q) ∨ ",
+          {
+           "t": "(r ∨ q)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Absorción parcial: r ∨ (¬r ∧ q) ≡ r ∨ q",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬p ∨ ¬q ∨ r ∨ q",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad asociativa: quitar paréntesis",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬p ∨ ",
+          {
+           "t": "r ∨ ¬q",
+           "color": "producto"
+          },
+          " ∨ q"
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬p ∨ r ∨ ",
+          {
+           "t": "(¬q ∨ q)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad asociativa: agregar paréntesis",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬p ∨ r ∨ ",
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": "Ley de complemento: ¬q ∨ q ≡ V",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": "Ley de dominación: a ∨ V ≡ V",
+         "notaColor": "producto"
+        },
+        {
+         "der": "[(p → q) ∧ (q → r)] → (p → r) ≡ V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Es una tautología, por lo tanto el argumento es válido.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "marcador": true,
+   "enunciado": "Demuestre por medio de tablas de verdad si las siguientes proposiciones son Tautología (T), Contingencia (K) o Contradicción (C)",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "[(p ⇒ q) ∧ ∼p] ⇒ q",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p → q) ∧ ¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "[(p → q) ∧ ¬p] → q",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[(p → q) ∧ ¬p] → q: Contingencia (K)",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "[(p ∨ q) r] ⇔ [(∼p ⇔ ∼q) ∨ ∼r]",
+     "bloques": [
+      {
+       "texto": "La consigna está mal escrita: en [(p ∨ q) r] falta el conector entre (p ∨ q) y r.",
+       "color": "azul"
+      },
+      {
+       "texto": "Dos proposiciones solo forman una proposición compuesta si están unidas por un conector (∧, ∨, ⊻, →, ↔). Sin él, [(p ∨ q) r] no es una fórmula de la lógica proposicional y no tiene valor de verdad, así que no se puede armar la tabla de verdad ni clasificar la proposición.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "∼{[∼p ∧ (∼q ∇ p)] ⇒ q}",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: ∇ es la disyunción excluyente (⊻), como en el ejercicio 9.b. Las llaves { } se escriben como paréntesis.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬q ⊻ p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p ∧ (¬q ⊻ p)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "[¬p ∧ (¬q ⊻ p)] → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬([¬p ∧ (¬q ⊻ p)] → q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "S",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "¬([¬p ∧ (¬q ⊻ p)] → q): Contingencia (K)",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "marcador": true,
+   "enunciado": "Esquemas equivalentes. Se dice que son esquemas equivalentes cuando los valores veritativos de ambas tablas son iguales. Determine si las siguientes proposiciones son equivalentes o no.",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "[(p ∧ ∼q) ∨ ∼(q ∧ ∼p)] con [(p ⇒ q) ⇒ (q ⇒ p)]",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ∧ ¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "q ∧ ¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(q ∧ ¬p)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p ∧ ¬q) ∨ ¬(q ∧ ¬p)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "q → p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p → q) → (q → p)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "Las columnas de (p ∧ ¬q) ∨ ¬(q ∧ ¬p) y de (p → q) → (q → p) son iguales ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "der": "[(p ∧ ¬q) ∨ ¬(q ∧ ¬p)] ≡ [(p → q) → (q → p)]: son equivalentes",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "(p ⇔ q) con (∼p ⇔ ∼q)",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ↔ q",
+          "color": "#1971c2"
+         },
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p ↔ ¬q",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "Las columnas de p ↔ q y de ¬p ↔ ¬q son iguales ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "der": "(p ↔ q) ≡ (¬p ↔ ¬q): son equivalentes",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "[p ⇒ (q ∨ r)] con [(p ⇒ q) ∨ (q ⇒ r)]",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "q ∨ r",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p → (q ∨ r)",
+          "color": "#1971c2"
+         },
+         {
+          "texto": "p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "q → r",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p → q) ∨ (q → r)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, q, r",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "Las columnas no son iguales ",
+          {
+           "marca": "mal"
+          }
+         ]
+        },
+        {
+         "der": "En la fila p = V, q = F, r = F, p → (q ∨ r) es F y (p → q) ∨ (q → r) es V."
+        },
+        {
+         "der": "[p → (q ∨ r)] y [(p → q) ∨ (q → r)] no son equivalentes",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

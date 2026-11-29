@@ -278,7 +278,10 @@ solucionarios/matematica-1/ausc-puc-lsi/
 
 - **Qué es el mismo TP:** el mismo enunciado, con los mismos ejercicios, ítems y datos.
   Si cambia cualquier cosa (un número, un ítem, un ejercicio de más), es otra versión
-  y va en otra carpeta. No se comparten ejercicios sueltos entre versiones.
+  y va en otra carpeta. No se comparten ejercicios sueltos entre versiones (cada
+  versión tiene su archivo completo), pero los ejercicios ya resueltos se copian a la
+  versión nueva en vez de resolverlos de nuevo: ver «Antes de resolver» en
+  [REGLAS.md](REGLAS.md).
 - **Nombres de las carpetas:** el tema, sin fecha (los TP se van cargando de la cursada
   más nueva a la más vieja, así que no se sabe cuál fue la primera). Si hay más de una
   versión de un tema, todas llevan letra: `-a`, `-b`…

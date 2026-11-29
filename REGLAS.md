@@ -5,6 +5,38 @@ todas las resoluciones nuevas, además de lo que dice [FORMATO.md](FORMATO.md) s
 formato del archivo. Si una regla nueva contradice una de acá, se actualiza este
 documento.
 
+## Antes de resolver: buscar lo ya resuelto y reciclarlo
+
+Vale **siempre**, aunque no se pida: antes de escribir una sola resolución nueva se
+revisa qué está resuelto en el repositorio.
+
+1. **¿El trabajo práctico ya está resuelto?** Se compara el enunciado completo con
+   todas las soluciones del banco de la materia (`tps/*/solucion.json`), no solo con
+   las del mismo tema: el mismo TP puede estar con otro nombre de carpeta o con otro
+   número. Si es idéntico (los mismos ejercicios, ítems y datos), no se resuelve de
+   nuevo: solo se agrega al `cuadernillo.json` de la cursada.
+2. **Si no es idéntico, se busca ejercicio por ejercicio e ítem por ítem** qué ya está
+   resuelto en otras soluciones (otras versiones del tema, otros TP, parciales,
+   supuestos teóricos). Todo ítem con el mismo enunciado y los mismos datos se copia
+   tal cual (el desarrollo, las notas, las tablas, los colores), aunque esté en otro
+   orden o con otra letra: solo se ajustan la letra o el número del ítem.
+3. **Lo que cambia poco se arma a partir de lo resuelto**: si un ítem es igual salvo
+   un dato (otro número, otro país), se copia su estructura (los mismos rótulos,
+   notas, nombres de las leyes y forma del desarrollo) y se cambian solo los datos y
+   las cuentas. Lo que es nuevo de verdad se escribe con el mismo estilo que los
+   ejercicios parecidos del banco.
+4. **Al copiar se revisa lo copiado contra el enunciado nuevo**: una aclaración que
+   dependía del PDF anterior (por ejemplo, «la consigna tiene un paréntesis de más»)
+   se saca si el enunciado nuevo no tiene ese problema, y una referencia a otro
+   ejercicio («como en el ejercicio 9.b») se corrige con la numeración nueva.
+5. **Al entregar se dice qué se recicló**: qué ejercicios se copiaron y de qué
+   solución, cuáles se adaptaron y cuáles son nuevos. Si al comparar aparece un error
+   en una solución del banco (una transcripción distinta del PDF), se avisa; no se
+   corrige sin preguntar.
+
+Las versiones siguen siendo archivos separados (ver «Banco de trabajos prácticos» en
+[FORMATO.md](FORMATO.md)): reciclar es copiar el contenido, no compartir el archivo.
+
 ## Consigna y respuesta
 
 - **Siempre se escribe la consigna**: el enunciado de cada ejercicio y el de cada ítem,

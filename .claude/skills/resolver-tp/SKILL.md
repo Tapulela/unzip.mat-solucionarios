@@ -25,16 +25,22 @@ sirve para otras resoluciones, agrégalo ahí.
 1. **Leer el enunciado completo.** Si es un PDF o una foto, transcribe cada ejercicio con
    cuidado: exponentes, signos, fracciones. Si algo no se lee bien, pregúntalo; no lo
    adivines.
-2. **Buscarlo en el banco antes de resolverlo.** Cada TP está una sola vez, en
+2. **Buscarlo en el banco antes de resolverlo, siempre, aunque el usuario no lo
+   pida.** Sigue «Antes de resolver: buscar lo ya resuelto y reciclarlo» en
+   `REGLAS.md`. Cada TP está una sola vez, en
    `solucionarios/<materia>/<institucion>/tps/<tema>/solucion.json`, sin número ni
    cursada (ver «Banco de trabajos prácticos» en `FORMATO.md`). Compara el enunciado
-   con los del banco del mismo tema:
+   con todos los del banco (no solo los del mismo tema):
    - **idéntico** (los mismos ejercicios, ítems y datos): no se resuelve de nuevo; solo
      se agrega la parte en el `cuadernillo.json` de la cursada, con su `rotulo`;
    - **con cualquier diferencia** (un dato, un ítem, un ejercicio de más): es otra
      versión, en una carpeta nueva del banco. Si ya hay una del mismo tema, las dos
      llevan letra (`estructuras-algebraicas-a`, `-b`; al renombrar la que no tenía, se
-     actualizan las rutas de los cuadernillos).
+     actualizan las rutas de los cuadernillos). Antes de resolver la versión nueva,
+     se copian de las soluciones del banco todos los ejercicios e ítems que ya estén
+     resueltos con el mismo enunciado y los mismos datos, y los que cambian poco se
+     arman a partir de la resolución parecida, para que todas las versiones queden
+     consistentes. Al entregar, se dice qué se copió, qué se adaptó y qué es nuevo.
    La carpeta va en minúsculas, sin tildes y con guiones. La solución lleva `tema`
    (y `temaCabecera` si en la cabecera va otro texto), un `titulo` y una `cabecera`
    genéricos, sin número ni cuatrimestre, y `meta.tp` con el tema. Lo que vale para una
