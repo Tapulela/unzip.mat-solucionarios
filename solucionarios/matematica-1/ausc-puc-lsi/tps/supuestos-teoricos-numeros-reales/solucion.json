@@ -644,23 +644,67 @@
      ],
      "bloques": [
       {
-       "texto": "La afirmación es falsa. Lo demostramos con un contraejemplo: a = 0.",
-       "color": "azul"
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
       },
       {
-       "texto": "0 ∈ ℝ, pero 1/0 no está definido, porque el 0 no tiene inverso multiplicativo: no existe ningún real b con 0 · b = 1, dado que 0 · b = 0 para todo b ∈ ℝ.",
-       "color": "azul"
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
       },
       {
-       "texto": "Para a = 0 la expresión (1/a) · a no tiene sentido, por lo tanto la afirmación no vale para todo a real.",
+       "texto": "∀a: a ∈ ℝ → (1/a) · a = 1",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "0 ∈ ℝ es verdadera, y (1/0) · 0 = 1 es falsa porque 1/0 no está definido: el 0 no tiene inverso multiplicativo, ya que 0 · b = 0 para todo b ∈ ℝ.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a = 0  ⇒  0 ∈ ℝ → (1/0) · 0 = 1"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                   V",
+           "color": "verde"
+          },
+          "    →",
+          {
+           "t": "          F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                           F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para a = 0 la implicación es falsa, por lo tanto no se cumple para todo a real.",
        "color": "azul"
       },
       {
        "pasos": [
         {
-         "der": "«(1/a) · a = 1 para todo a real» es falsa",
-         "color": "azul",
-         "caja": "azul"
+         "der": "∀a ∈ ℝ, (1/a) · a = 1 es falsa",
+         "caja": "azul",
+         "color": "azul"
         }
        ]
       },

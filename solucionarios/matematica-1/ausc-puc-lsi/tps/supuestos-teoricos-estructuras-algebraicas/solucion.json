@@ -5715,7 +5715,7 @@
        "seccion": "Primera parte: S₁ = {3n + 1 / n ∈ ℤ}",
        "bloques": [
         {
-         "texto": "S₁ no es un subanillo porque ∘ no es ley de composición interna en S₁. Lo demostramos con un contraejemplo.",
+         "texto": "S₁ no es un subanillo porque ∘ no es ley de composición interna en S₁. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
          "color": "azul"
         },
         {
@@ -5848,7 +5848,63 @@
          "entero": true
         },
         {
-         "texto": "Para a = 1 y b = 4 la proposición es falsa (1 ∈ S₁ y 4 ∈ S₁, pero 1 ∘ 4 = 6 ∉ S₁), por lo tanto ∘ no es ley de composición interna en S₁.",
+         "texto": "1 ∈ S₁ y 4 ∈ S₁ son verdaderas, y 1 ∘ 4 ∈ S₁ es falsa porque 1 ∘ 4 = 6 y 6 ∉ S₁.",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a = 1, b = 4  ⇒  1 ∈ S₁ ∧ 4 ∈ S₁ → 1 ∘ 4 ∈ S₁"
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "                              V",
+             "color": "verde"
+            },
+            "     ∧",
+            {
+             "t": "     V",
+             "color": "verde"
+            },
+            "     →",
+            {
+             "t": "        F",
+             "color": "rojo"
+            }
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "                                      V",
+             "color": "verde"
+            },
+            "            →",
+            {
+             "t": "        F",
+             "color": "rojo"
+            }
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "                                                     F",
+             "color": "rojo"
+            }
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Para a = 1 y b = 4 la implicación es falsa, por lo tanto ∘ no es ley de composición interna en S₁.",
          "color": "azul"
         },
         {

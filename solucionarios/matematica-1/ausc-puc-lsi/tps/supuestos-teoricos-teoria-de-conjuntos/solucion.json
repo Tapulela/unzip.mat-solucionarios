@@ -712,6 +712,10 @@
    "enunciado": "Si M y N son dos conjuntos con tres elementos cada uno. ¿Cuál de las siguientes afirmaciones es (son) siempre verdadera(s)?",
    "bloques": [
     {
+     "texto": "«Siempre verdadera» es un «para todo»: la afirmación tiene que valer para cualquier par de conjuntos de tres elementos, ∀M, N: |M| = 3 ∧ |N| = 3 → afirmación.",
+     "color": "azul"
+    },
+    {
      "texto": "Nota para el estudiante: para ver que una afirmación no es siempre verdadera alcanza con un contraejemplo, dos conjuntos de tres elementos para los que falla.",
      "color": "gris",
      "tam": "S"
@@ -723,8 +727,88 @@
      "enunciado": "M = N",
      "bloques": [
       {
-       "texto": "No es siempre verdadera. Contraejemplo: M = {1, 2, 3} y N = {4, 5, 6}. Los dos tienen tres elementos y M ≠ N porque 1 ∈ M y 1 ∉ N.",
+       "texto": "La afirmación no es siempre verdadera. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀M, N: |M| = 3 ∧ |N| = 3 → M = N",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "Con M = {1, 2, 3} y N = {4, 5, 6}, |M| = 3 y |N| = 3 son verdaderas, y M = N es falsa porque 1 ∈ M y 1 ∉ N.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "M = {1, 2, 3}, N = {4, 5, 6}  ⇒  |M| = 3 ∧ |N| = 3 → M = N"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                       V",
+           "color": "verde"
+          },
+          "      ∧",
+          {
+           "t": "     V",
+           "color": "verde"
+          },
+          "      →",
+          {
+           "t": "     F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                               V",
+           "color": "verde"
+          },
+          "              →",
+          {
+           "t": "     F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                                                F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para estos conjuntos la implicación es falsa, por lo tanto M = N no es siempre verdadera.",
        "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "M = N no es siempre verdadera",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
       }
      ]
     },
@@ -733,8 +817,88 @@
      "enunciado": "M ∪ N tiene 6 elementos",
      "bloques": [
       {
-       "texto": "No es siempre verdadera. Contraejemplo: M = N = {1, 2, 3}. Entonces M ∪ N = {1, 2, 3}, que tiene 3 elementos. Solo tiene 6 si M ∩ N = ∅.",
+       "texto": "La afirmación no es siempre verdadera. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀M, N: |M| = 3 ∧ |N| = 3 → |M ∪ N| = 6",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "Con M = N = {1, 2, 3}, |M| = 3 y |N| = 3 son verdaderas, y |M ∪ N| = 6 es falsa porque M ∪ N = {1, 2, 3}, que tiene 3 elementos.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "M = N = {1, 2, 3}  ⇒  |M| = 3 ∧ |N| = 3 → |M ∪ N| = 6"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                        V",
+           "color": "verde"
+          },
+          "      ∧",
+          {
+           "t": "     V",
+           "color": "verde"
+          },
+          "     →",
+          {
+           "t": "          F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                V",
+           "color": "verde"
+          },
+          "             →",
+          {
+           "t": "          F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                                 F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para estos conjuntos la implicación es falsa, por lo tanto M ∪ N no siempre tiene 6 elementos. Solo tiene 6 si M ∩ N = ∅.",
        "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "M ∪ N tiene 6 elementos no es siempre verdadera",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
       }
      ]
     },
@@ -743,15 +907,95 @@
      "enunciado": "M − N = ∅",
      "bloques": [
       {
-       "texto": "No es siempre verdadera. Contraejemplo: M = {1, 2, 3} y N = {4, 5, 6}. Entonces M − N = {1, 2, 3} ≠ ∅.",
+       "texto": "La afirmación no es siempre verdadera. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀M, N: |M| = 3 ∧ |N| = 3 → M − N = ∅",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "Con M = {1, 2, 3} y N = {4, 5, 6}, |M| = 3 y |N| = 3 son verdaderas, y M − N = ∅ es falsa porque M − N = {1, 2, 3}.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "M = {1, 2, 3}, N = {4, 5, 6}  ⇒  |M| = 3 ∧ |N| = 3 → M − N = ∅"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                       V",
+           "color": "verde"
+          },
+          "      ∧",
+          {
+           "t": "     V",
+           "color": "verde"
+          },
+          "      →",
+          {
+           "t": "        F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                               V",
+           "color": "verde"
+          },
+          "              →",
+          {
+           "t": "        F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                                                F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para estos conjuntos la implicación es falsa, por lo tanto M − N = ∅ no es siempre verdadera.",
        "color": "azul"
       },
       {
        "pasos": [
         {
+         "der": "M − N = ∅ no es siempre verdadera",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
          "der": "Ninguna de las tres es siempre verdadera",
-         "color": "azul",
-         "caja": "azul"
+         "caja": "azul",
+         "color": "azul"
         }
        ]
       }
@@ -764,7 +1008,7 @@
    "enunciado": "Si A ∪ B = U, entonces, es siempre verdadero que:",
    "bloques": [
     {
-     "texto": "Para los contraejemplos de a), b) y c) usamos U = {1, 2} y A = B = U, que cumplen la hipótesis porque A ∪ B = {1, 2} = U.",
+     "texto": "«Es siempre verdadero» es un «para todo»: ∀A, B: A ∪ B = U → afirmación. Para los contraejemplos de a), b) y c) usamos U = {1, 2} y A = B = U, que cumplen la hipótesis porque A ∪ B = {1, 2} = U.",
      "color": "azul"
     }
    ],
@@ -774,8 +1018,69 @@
      "enunciado": "B = A′",
      "bloques": [
       {
-       "texto": "No es siempre verdadero. Con el contraejemplo, A′ = ∅ y B = {1, 2}, así que B ≠ A′.",
+       "texto": "La afirmación no es siempre verdadera. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀A, B: A ∪ B = U → B = A′",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "A ∪ B = U es verdadera porque A ∪ B = {1, 2} = U, y B = A′ es falsa porque A′ = ∅ y B = {1, 2}.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A = B = U = {1, 2}  ⇒  A ∪ B = U → B = A′"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                             V",
+           "color": "verde"
+          },
+          "        →",
+          {
+           "t": "     F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                         F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para estos conjuntos la implicación es falsa, por lo tanto B = A′ no es siempre verdadero.",
        "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = A′ no es siempre verdadero",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
       }
      ]
     },
@@ -784,8 +1089,69 @@
      "enunciado": "B = A − B",
      "bloques": [
       {
-       "texto": "No es siempre verdadero. Con el contraejemplo, A − B = {1, 2} − {1, 2} = ∅ y B = {1, 2}, así que B ≠ A − B.",
+       "texto": "La afirmación no es siempre verdadera. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀A, B: A ∪ B = U → B = A − B",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "A ∪ B = U es verdadera porque A ∪ B = {1, 2} = U, y B = A − B es falsa porque A − B = {1, 2} − {1, 2} = ∅ y B = {1, 2}.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A = B = U = {1, 2}  ⇒  A ∪ B = U → B = A − B"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                             V",
+           "color": "verde"
+          },
+          "        →",
+          {
+           "t": "        F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                         F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para estos conjuntos la implicación es falsa, por lo tanto B = A − B no es siempre verdadero.",
        "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = A − B no es siempre verdadero",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
       }
      ]
     },
@@ -794,8 +1160,69 @@
      "enunciado": "A ∩ B = ∅",
      "bloques": [
       {
-       "texto": "No es siempre verdadero. Con el contraejemplo, A ∩ B = {1, 2} ≠ ∅.",
+       "texto": "La afirmación no es siempre verdadera. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀A, B: A ∪ B = U → A ∩ B = ∅",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "A ∪ B = U es verdadera porque A ∪ B = {1, 2} = U, y A ∩ B = ∅ es falsa porque A ∩ B = {1, 2}.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A = B = U = {1, 2}  ⇒  A ∪ B = U → A ∩ B = ∅"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                             V",
+           "color": "verde"
+          },
+          "        →",
+          {
+           "t": "        F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                         F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para estos conjuntos la implicación es falsa, por lo tanto A ∩ B = ∅ no es siempre verdadero.",
        "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A ∩ B = ∅ no es siempre verdadero",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
       }
      ]
     },

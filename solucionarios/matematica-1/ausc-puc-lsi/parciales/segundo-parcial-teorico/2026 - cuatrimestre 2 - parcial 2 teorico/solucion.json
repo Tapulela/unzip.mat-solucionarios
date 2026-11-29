@@ -1745,35 +1745,86 @@
      "enunciado": "¿La resta es cerrada en ℕ?",
      "bloques": [
       {
-       "texto": "Definición aplicada: ∀a, b: a ∈ ℕ ∧ b ∈ ℕ → a − b ∈ ℕ",
-       "color": "azul"
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
       },
       {
-       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, a = 2 y b = 5:",
+       "texto": "∀a, b: a ∈ ℕ ∧ b ∈ ℕ → a − b ∈ ℕ",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "2 ∈ ℕ y 5 ∈ ℕ son verdaderas, y 2 − 5 ∈ ℕ es falsa porque 2 − 5 = −3 y −3 ∉ ℕ.",
        "color": "azul",
        "unir": true
       },
       {
        "pasos": [
         {
-         "izq": "2 − 5",
-         "der": "−3"
+         "rel": "",
+         "der": "a = 2, b = 5  ⇒  2 ∈ ℕ ∧ 5 ∈ ℕ → 2 − 5 ∈ ℕ"
         },
         {
+         "rel": "",
          "der": [
-          "2 ∈ ℕ y 5 ∈ ℕ, pero −3 ∉ ℕ ",
           {
-           "marca": "mal"
+           "t": "                              V",
+           "color": "verde"
+          },
+          "    ∧",
+          {
+           "t": "     V",
+           "color": "verde"
+          },
+          "    →",
+          {
+           "t": "        F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                     V",
+           "color": "verde"
+          },
+          "           →",
+          {
+           "t": "        F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                    F",
+           "color": "rojo"
           }
          ]
         }
-       ]
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para a = 2 y b = 5 la implicación es falsa, por lo tanto la resta no es cerrada en ℕ.",
+       "color": "azul"
       },
       {
        "pasos": [
         {
          "der": "La resta no es cerrada en ℕ",
-         "caja": "azul"
+         "caja": "azul",
+         "color": "azul"
         }
        ]
       },
@@ -1790,42 +1841,86 @@
      "enunciado": "¿La división es cerrada en ℤ?",
      "bloques": [
       {
-       "texto": "Definición aplicada: ∀a, b: a ∈ ℤ ∧ b ∈ ℤ → a dividido b ∈ ℤ",
-       "color": "azul"
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
       },
       {
-       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, a = 1 y b = 2:",
+       "texto": "∀a, b: a ∈ ℤ ∧ b ∈ ℤ → a : b ∈ ℤ",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "1 ∈ ℤ y 2 ∈ ℤ son verdaderas, y 1 : 2 ∈ ℤ es falsa porque 1 : 2 = 0,5 y 0,5 ∉ ℤ.",
        "color": "azul",
        "unir": true
       },
       {
        "pasos": [
         {
-         "izq": [
-          {
-           "frac": [
-            "1",
-            "2"
-           ]
-          }
-         ],
-         "der": "0,5"
+         "rel": "",
+         "der": "a = 1, b = 2  ⇒  1 ∈ ℤ ∧ 2 ∈ ℤ → 1 : 2 ∈ ℤ"
         },
         {
+         "rel": "",
          "der": [
-          "1 ∈ ℤ y 2 ∈ ℤ, pero 0,5 ∉ ℤ ",
           {
-           "marca": "mal"
+           "t": "                              V",
+           "color": "verde"
+          },
+          "    ∧",
+          {
+           "t": "    V",
+           "color": "verde"
+          },
+          "    →",
+          {
+           "t": "       F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                     V",
+           "color": "verde"
+          },
+          "          →",
+          {
+           "t": "       F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                   F",
+           "color": "rojo"
           }
          ]
         }
-       ]
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para a = 1 y b = 2 la implicación es falsa, por lo tanto la división no es cerrada en ℤ.",
+       "color": "azul"
       },
       {
        "pasos": [
         {
          "der": "La división no es cerrada en ℤ",
-         "caja": "azul"
+         "caja": "azul",
+         "color": "azul"
         }
        ]
       },
@@ -2023,43 +2118,55 @@
      "enunciado": "Todo número real es racional.",
      "bloques": [
       {
-       "texto": "Este ítem no pregunta por una operación: es una afirmación sobre ℝ y ℚ.",
+       "texto": "Este ítem no pregunta por una operación: es una afirmación sobre ℝ y ℚ. «Todo número real es racional» es un «para todo»: ∀x ∈ ℝ, x ∈ ℚ.",
        "color": "azul"
       },
       {
-       "texto": "Definición aplicada: ∀x: x ∈ ℝ → x ∈ ℚ",
-       "color": "azul"
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
       },
       {
-       "texto": "La afirmación es falsa. Lo demostramos con un contraejemplo, x = √2:",
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x: x ∈ ℝ → x ∈ ℚ",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "√2 ∈ ℝ es verdadera, y √2 ∈ ℚ es falsa porque √2 es irracional.",
        "color": "azul",
        "unir": true
       },
       {
        "pasos": [
         {
-         "der": "x = √2 ⇒ √2 ∈ ℝ → √2 ∈ ℚ"
+         "rel": "",
+         "der": "x = √2  ⇒  √2 ∈ ℝ → √2 ∈ ℚ"
         },
         {
+         "rel": "",
          "der": [
-          "Queda ",
           {
-           "t": "V",
+           "t": "                        V",
            "color": "verde"
           },
-          " → ",
+          "      →",
           {
-           "t": "F",
+           "t": "      F",
            "color": "rojo"
-          },
-          ", que es ",
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
           {
-           "t": "F",
+           "t": "                                  F",
            "color": "rojo"
-          },
-          " ",
-          {
-           "marca": "mal"
           }
          ]
         }
@@ -2067,14 +2174,15 @@
        "entero": true
       },
       {
-       "texto": "√2 es irracional, por lo tanto no todo número real es racional.",
+       "texto": "Para x = √2 la implicación es falsa, por lo tanto no todo número real es racional.",
        "color": "azul"
       },
       {
        "pasos": [
         {
          "der": "Es falso: ℚ ⊂ ℝ, pero ℝ ⊄ ℚ",
-         "caja": "azul"
+         "caja": "azul",
+         "color": "azul"
         }
        ]
       }

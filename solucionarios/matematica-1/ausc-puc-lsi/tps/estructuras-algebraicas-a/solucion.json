@@ -235,7 +235,7 @@
        "entero": true
       },
       {
-       "texto": "x/y solo es entero cuando y divide a x. Si y no divide a x, x/y + 5 no es entero. Por ejemplo, con x = 1 e y = 2:",
+       "texto": "x/y solo es entero cuando y divide a x. Si y no divide a x, x/y + 5 no es entero. La propiedad no se cumple. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa, con x = 1 e y = 2:",
        "color": "azul"
       },
       {
@@ -300,7 +300,63 @@
        "entero": true
       },
       {
-       "texto": "El resultado no siempre está en ℤ − {0}, por lo tanto ∗ no es ley de composición interna.",
+       "texto": "1 ∈ ℤ − {0} y 2 ∈ ℤ − {0} son verdaderas, y 1 ∗ 2 ∈ ℤ − {0} es falsa porque 1 ∗ 2 = 11/2.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x = 1, y = 2  ⇒  1 ∈ ℤ − {0} ∧ 2 ∈ ℤ − {0} → 1 ∗ 2 ∈ ℤ − {0}"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                  V",
+           "color": "verde"
+          },
+          "         ∧",
+          {
+           "t": "         V",
+           "color": "verde"
+          },
+          "         →",
+          {
+           "t": "            F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                              V",
+           "color": "verde"
+          },
+          "                    →",
+          {
+           "t": "            F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                                     F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para x = 1 e y = 2 la implicación es falsa, por lo tanto ∗ no es ley de composición interna.",
        "color": "azul"
       },
       {
@@ -508,7 +564,7 @@
        "entero": true
       },
       {
-       "texto": "a + b − 2 es entero, pero dividido 3 solo da entero cuando a + b − 2 es múltiplo de 3. Por ejemplo, con a = 1 y b = 0:",
+       "texto": "a + b − 2 es entero, pero dividido 3 solo da entero cuando a + b − 2 es múltiplo de 3. La propiedad no se cumple. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa, con a = 1 y b = 0:",
        "color": "azul"
       },
       {
@@ -545,7 +601,63 @@
        "entero": true
       },
       {
-       "texto": "El resultado no siempre es entero, por lo tanto ∗ no es ley de composición interna.",
+       "texto": "1 ∈ ℤ y 0 ∈ ℤ son verdaderas, y 1 ∗ 0 ∈ ℤ es falsa porque 1 ∗ 0 = −1/3.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a = 1, b = 0  ⇒  1 ∈ ℤ ∧ 0 ∈ ℤ → 1 ∗ 0 ∈ ℤ"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                              V",
+           "color": "verde"
+          },
+          "    ∧",
+          {
+           "t": "    V",
+           "color": "verde"
+          },
+          "    →",
+          {
+           "t": "        F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                     V",
+           "color": "verde"
+          },
+          "          →",
+          {
+           "t": "        F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                   F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para a = 1 y b = 0 la implicación es falsa, por lo tanto ∗ no es ley de composición interna.",
        "color": "azul"
       },
       {

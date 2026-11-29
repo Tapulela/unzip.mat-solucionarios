@@ -250,44 +250,92 @@
      "enunciado": "La diferencia de dos números naturales es siempre un número natural.",
      "bloques": [
       {
-       "pasos": [
-        {
-         "der": "Falsa.",
-         "color": "azul",
-         "caja": "azul"
-        }
-       ]
+       "texto": "«La diferencia de dos números naturales es siempre un número natural» es un «para todo»: ∀a, b ∈ ℕ, a − b ∈ ℕ.",
+       "color": "azul"
       },
       {
-       "texto": "Lo demostramos con un contraejemplo: a = 3 y b = 5.",
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀a, b: a ∈ ℕ ∧ b ∈ ℕ → a − b ∈ ℕ",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "3 ∈ ℕ y 5 ∈ ℕ son verdaderas, y 3 − 5 ∈ ℕ es falsa porque 3 − 5 = −2 y −2 ∉ ℕ.",
        "color": "azul",
        "unir": true
       },
       {
        "pasos": [
         {
-         "izq": "a − b",
-         "rel": "=",
-         "der": "3 − 5"
+         "rel": "",
+         "der": "a = 3, b = 5  ⇒  3 ∈ ℕ ∧ 5 ∈ ℕ → 3 − 5 ∈ ℕ"
         },
         {
-         "rel": "=",
-         "der": "−2"
-        },
-        {
+         "rel": "",
          "der": [
-          "−2 ∉ ℕ  ",
           {
-           "marca": "mal"
+           "t": "                              V",
+           "color": "verde"
+          },
+          "    ∧",
+          {
+           "t": "     V",
+           "color": "verde"
+          },
+          "    →",
+          {
+           "t": "        F",
+           "color": "rojo"
           }
-         ],
-         "seccion": true
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                     V",
+           "color": "verde"
+          },
+          "           →",
+          {
+           "t": "        F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                    F",
+           "color": "rojo"
+          }
+         ]
         }
-       ]
+       ],
+       "entero": true
       },
       {
-       "texto": "Para a = 3 y b = 5 la diferencia no es un número natural, por lo tanto la afirmación es falsa.",
+       "texto": "Para a = 3 y b = 5 la implicación es falsa, por lo tanto la diferencia de dos naturales no siempre es un natural.",
        "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "∀a, b ∈ ℕ, a − b ∈ ℕ es falsa",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
       }
      ]
     },
@@ -347,45 +395,90 @@
      "enunciado": "1 es el menor de los racionales positivos.",
      "bloques": [
       {
-       "pasos": [
-        {
-         "der": "Falsa.",
-         "color": "azul",
-         "caja": "azul"
-        }
-       ]
+       "texto": "«1 es el menor de los racionales positivos» dice que todo racional positivo es mayor o igual que 1: ∀q ∈ ℚ, q > 0 → q ≥ 1.",
+       "color": "azul"
       },
       {
-       "texto": "Lo demostramos con un contraejemplo: ½ es un racional positivo y es menor que 1.",
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀q: q ∈ ℚ ∧ q > 0 → q ≥ 1",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "½ ∈ ℚ y ½ > 0 son verdaderas, y ½ ≥ 1 es falsa porque ½ < 1.",
        "color": "azul",
        "unir": true
       },
       {
        "pasos": [
         {
+         "rel": "",
+         "der": "q = ½  ⇒  ½ ∈ ℚ ∧ ½ > 0 → ½ ≥ 1"
+        },
+        {
+         "rel": "",
          "der": [
           {
-           "frac": [
-            "1",
-            "2"
-           ]
+           "t": "                      V",
+           "color": "verde"
           },
-          " ∈ ℚ,   ",
+          "     ∧",
           {
-           "frac": [
-            "1",
-            "2"
-           ]
+           "t": "    V",
+           "color": "verde"
           },
-          " > 0   y   ",
+          "     →",
           {
-           "frac": [
-            "1",
-            "2"
-           ]
-          },
-          " < 1"
+           "t": "     F",
+           "color": "rojo"
+          }
          ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                             V",
+           "color": "verde"
+          },
+          "            →",
+          {
+           "t": "     F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                             F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para q = ½ la implicación es falsa, por lo tanto 1 no es el menor de los racionales positivos.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "«1 es el menor de los racionales positivos» es falsa",
+         "caja": "azul",
+         "color": "azul"
         }
        ]
       },
@@ -737,54 +830,92 @@
      "enunciado": "(−a) × (−b) = −(a . b)",
      "bloques": [
       {
-       "pasos": [
-        {
-         "der": "Falsa.",
-         "color": "azul",
-         "caja": "azul"
-        }
-       ]
+       "texto": "Sin aclarar a y b, se entiende para todos los enteros: ∀a, b ∈ ℤ, (−a) · (−b) = −(a · b).",
+       "color": "azul"
       },
       {
-       "texto": "Lo demostramos con un contraejemplo: a = 2 y b = 3.",
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀a, b: a ∈ ℤ ∧ b ∈ ℤ → (−a) · (−b) = −(a · b)",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "2 ∈ ℤ y 3 ∈ ℤ son verdaderas, y la igualdad es falsa porque (−2) · (−3) = 6 y −(2 · 3) = −6.",
        "color": "azul",
        "unir": true
       },
       {
        "pasos": [
         {
-         "izq": "(−a) · (−b)",
-         "rel": "=",
-         "der": "(−2) · (−3)"
+         "rel": "",
+         "der": "a = 2, b = 3  ⇒  2 ∈ ℤ ∧ 3 ∈ ℤ → (−2) · (−3) = −(2 · 3)"
         },
         {
-         "rel": "=",
-         "der": "6"
-        },
-        {
-         "izq": "−(a · b)",
-         "rel": "=",
-         "der": "−(2 · 3)",
-         "seccion": true
-        },
-        {
-         "rel": "=",
-         "der": "−6"
-        },
-        {
+         "rel": "",
          "der": [
-          "6 ≠ −6  ",
           {
-           "marca": "mal"
+           "t": "                              V",
+           "color": "verde"
+          },
+          "    ∧",
+          {
+           "t": "    V",
+           "color": "verde"
+          },
+          "    →",
+          {
+           "t": "                 F",
+           "color": "rojo"
           }
-         ],
-         "seccion": true
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                     V",
+           "color": "verde"
+          },
+          "          →",
+          {
+           "t": "                 F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                   F",
+           "color": "rojo"
+          }
+         ]
         }
-       ]
+       ],
+       "entero": true
       },
       {
-       "texto": "Para a = 2 y b = 3 los dos miembros son distintos, por lo tanto la afirmación es falsa. Por la regla de los signos, lo correcto es (−a) · (−b) = a · b.",
+       "texto": "Para a = 2 y b = 3 la implicación es falsa, por lo tanto la igualdad no vale para todo a y b enteros. Por la regla de los signos, lo correcto es (−a) · (−b) = a · b.",
        "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "∀a, b ∈ ℤ, (−a) · (−b) = −(a · b) es falsa",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
       }
      ]
     },
@@ -793,17 +924,73 @@
      "enunciado": "el cociente entre un número y su opuesto es igual a −1",
      "bloques": [
       {
-       "pasos": [
-        {
-         "der": "Falsa.",
-         "color": "azul",
-         "caja": "azul"
-        }
-       ]
+       "texto": "La afirmación es un «para todo»: ∀a ∈ ℤ, a : (−a) = −1.",
+       "color": "azul"
       },
       {
-       "texto": "Lo demostramos con un contraejemplo: el número 0, cuyo opuesto es −0 = 0. El cociente entre 0 y su opuesto es 0 dividido 0, que no está definido, así que no es igual a −1.",
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀a: a ∈ ℤ → a : (−a) = −1",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "0 ∈ ℤ es verdadera, y 0 : (−0) = −1 es falsa porque −0 = 0 y 0 : 0 no está definido.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a = 0  ⇒  0 ∈ ℤ → 0 : (−0) = −1"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                   V",
+           "color": "verde"
+          },
+          "    →",
+          {
+           "t": "           F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                           F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para a = 0 la implicación es falsa, por lo tanto no se cumple para todo a entero.",
        "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "∀a ∈ ℤ, a : (−a) = −1 es falsa",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
       },
       {
        "texto": "Nota para el estudiante: para todo número a ≠ 0 la afirmación sí vale: a dividido (−a) = −(a dividido a) = −1, por la regla de los signos y porque a dividido a = 1.",
