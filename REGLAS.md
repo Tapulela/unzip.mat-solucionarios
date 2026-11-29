@@ -261,6 +261,28 @@ Se usa este `estilo` en todas las resoluciones:
   formal. Excepción: en las propiedades que son una igualdad (estructuras
   algebraicas), lo que no se cumple se muestra desarrollando los dos miembros hasta
   ver que son distintos.
+- **Contraejemplo de un cuantificador universal (∀), siempre como en relaciones
+  binarias**: en cualquier tema, cuando un «para todo» es falso, el contraejemplo se
+  muestra con la implicación lógica y su tabla de verdad, igual que el generador de
+  propiedades de relaciones binarias:
+  1. «La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la
+     implicación es falsa.»
+  2. «Como implicación:» y, en el mismo renglón, el cuantificador escrito como
+     implicación: «∀x: x ∈ ℕ → x + 3 ≥ 7» (la pertenencia al conjunto es el
+     antecedente). Si la consigna está en palabras («Si x ∈ ℝ, x² > 0»), antes se dice
+     qué cuantificador expresa.
+  3. Por qué vale cada parte: «1 ∈ ℕ es verdadera, y 1 + 3 ≥ 7 es falsa porque
+     1 + 3 = 4 y 4 < 7».
+  4. El caso evaluado, en un bloque de pasos con `"entero": true`: la implicación con
+     los valores reemplazados («x = 1  ⇒  1 ∈ ℕ → 1 + 3 ≥ 7»); debajo, centrado bajo
+     cada parte, su valor y el conector («V  →  F»); y debajo del conector, el
+     resultado (F). **V siempre en verde (`"verde"`) y F siempre en rojo (`"rojo"`)**,
+     también en el renglón del resultado; el conector en tinta. Con ∧ hay un renglón
+     más (primero se resuelve el ∧).
+  5. «Para x = 1 la implicación es falsa, por lo tanto no se cumple para todo x
+     natural.» y el recuadro «∀x ∈ ℕ, x + 3 ≥ 7 es falsa».
+  Los valores se alinean con espacios medidos con el ancho real de la fuente (ver
+  «Relaciones binarias»; Nunito M: espacio 5,22, y el redondeo por tramo de color).
 - La demostración se escribe completa y como parte de la respuesta: la hipótesis es
   un paso explícito («Hipótesis: A ⊆ C y B ⊆ C»), después «Sea x ∈ …», cada paso con la
   definición o propiedad que usa, y al final la conclusión.
@@ -403,6 +425,15 @@ texto «Reemplazando la factorización, la inecuación queda:».
   es falsa, por lo tanto R no es simétrica».
 - Los valores se alinean con espacios calculados con el ancho de la fuente (Nunito M:
   espacio 5,2, dígitos 12; ∈ ≈ 13,7, → ≈ 20,8, ⇒ ≈ 17,5, medidos en la pizarra).
+- **Redondeo por tramo.** La pizarra dibuja el renglón de V/F en tramos, uno por cada
+  cambio de color (la V verde, el ∧ en tinta, la F roja…), y mide cada tramo redondeando
+  su ancho hacia arriba: cada cambio de color corre lo que sigue hasta 1 px. Para que no
+  se acumule, el ancho de cada tramo se mide como lo hace la pizarra, con
+  `window.__pizarraGeneradores.medir(texto, 20, __pizarraGeneradores.FUENTES.normal)` en
+  la página de unzip.mat; la posición de cada parte del renglón de arriba (que es un solo
+  tramo) se sigue midiendo con `measureText`. Una raíz (`√2`) se dibuja con su trazo y
+  ocupa más que el carácter (28 en vez de 23 para `√2`): lo que va después en el renglón
+  de arriba queda más a la derecha.
 - En los dígrafos, la reflexividad se explica como «cada vértice tiene un lazo consigo
   mismo».
 
