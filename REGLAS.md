@@ -436,6 +436,11 @@ texto «Reemplazando la factorización, la inecuación queda:».
   de arriba queda más a la derecha.
 - En los dígrafos, la reflexividad se explica como «cada vértice tiene un lazo consigo
   mismo».
+- **Representación gráfica por defecto: el grafo dirigido.** Si la consigna pide
+  representar gráficamente una relación (o un conjunto con su relación) sin decir cómo,
+  se dibuja su grafo dirigido (dígrafo) con todos los pares, lazos incluidos (generador
+  `relaciones` con `grafo`). El diagrama de Hasse solo se hace si la consigna lo pide
+  explícitamente.
 
 ## Estructuras algebraicas
 
@@ -540,6 +545,14 @@ texto «Reemplazando la factorización, la inecuación queda:».
   mal escrita y por qué, con la definición que no se respeta. Por ejemplo, en «x² ∈ 1»:
   ∈ relaciona un elemento con un conjunto, y 1 es un número, así que la expresión no
   tiene sentido. Recién después se dice cómo se interpreta («x² = 1») y se resuelve.
+- **Consigna sin sentido o con información de menos: una nota para el estudiante y la
+  interpretación escrita.** Si un dato de la consigna no tiene sentido o falta (un
+  conjunto que no se definió, un símbolo desconocido como «x ∈ χ»), se aclara
+  explícitamente en una nota para el estudiante qué es lo que no tiene sentido o falta.
+  Si se puede asumir una interpretación, se escribe explícitamente cuál se asume y se
+  reescribe lo que corresponde con ella: por ejemplo, cada conjunto otra vez por
+  comprensión, pero con el conjunto que se asume («Se asume que χ es ℕ:
+  E = {x ∈ ℕ | 6 ≤ x < 10}»), y recién después se resuelve.
 - **Se resuelve lo que está escrito, aunque la consigna garantice que se cumple.** Si
   una consigna pide demostrar un «teorema» o una proposición «verdadera» y, tal como
   está escrita, no se cumple (por ejemplo, «A·A = 0», donde se perdió la barra del

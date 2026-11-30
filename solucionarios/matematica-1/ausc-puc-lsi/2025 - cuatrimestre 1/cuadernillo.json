@@ -148,6 +148,18 @@
   {
    "ruta": "../tps/teoria-de-conjuntos-c/solucion.json",
    "rotulo": "T.P. 3"
+  },
+  {
+   "ruta": "../tps/teoria-de-conjuntos-2/solucion.json",
+   "rotulo": "T.P. 4"
+  },
+  {
+   "ruta": "../tps/relaciones-binarias-c/solucion.json",
+   "rotulo": "T.P. 5"
+  },
+  {
+   "ruta": "../tps/estructuras-algebraicas-b/solucion.json",
+   "rotulo": "T.P. 6"
   }
  ]
 }

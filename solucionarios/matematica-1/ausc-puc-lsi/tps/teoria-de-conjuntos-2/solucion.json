@@ -1,0 +1,2759 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Solucionario Matemática 1 — Teoría de conjuntos 2",
+ "tema": "Teoría de conjuntos 2",
+ "cabecera": "Matemática 1\nTeoría de conjuntos 2",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Teoría de conjuntos 2",
+  "fuente": "Trabajo práctico 4: Teoría de Conjuntos 2, Matemática I ASC-PUC-LSI, primer cuatrimestre 2025",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: A ∪ B, A ∩ B y B − A",
+   "enunciado": "Si\nA = {1, 2, 3, 4, 5} y\nB = {3, 5}.\nDetermine el conjunto: A ∪ B, A ∩ B, B − A.",
+   "items": [
+    {
+     "numero": "1",
+     "enunciado": "A ∪ B",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∪ B",
+         "der": "{1, 2, 3, 4, 5} ∪ {3, 5}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 3, 4, 5}",
+         "nota": "Elementos de A o de B"
+        },
+        {
+         "seccion": true,
+         "der": "A ∪ B = {1, 2, 3, 4, 5}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "2",
+     "enunciado": "A ∩ B",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∩ B",
+         "der": "{1, 2, 3, 4, 5} ∩ {3, 5}"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 5}",
+         "nota": "Elementos comunes"
+        },
+        {
+         "seccion": true,
+         "der": "A ∩ B = {3, 5}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "3",
+     "enunciado": "B − A",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "B − A",
+         "der": "{x | x ∈ B ∧ x ∉ A}"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 5} − {1, 2, 3, 4, 5}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "∅",
+         "nota": "3 ∈ A y 5 ∈ A"
+        },
+        {
+         "seccion": true,
+         "der": "B − A = ∅",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Todos los elementos de B están en A (B ⊆ A), así que no queda ninguno.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": true,
+   "enunciado": "Si A = {a, b, c, d, e}, B = {b, c, e} y C = {a, e}, entonces ¿Cuál es el conjunto (A ∩ B) − C?",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "izq": "A ∩ B",
+       "der": "{a, b, c, d, e} ∩ {b, c, e}"
+      },
+      {
+       "rel": "=",
+       "der": "{b, c, e}",
+       "nota": "Elementos que están en A y en B"
+      },
+      {
+       "seccion": true,
+       "izq": "(A ∩ B) − C",
+       "der": [
+        "{b, c, e} − ",
+        {
+         "t": "{a, e}",
+         "color": "producto"
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": "{b, c}",
+       "nota": "Sacar e, que está en C"
+      },
+      {
+       "seccion": true,
+       "der": "(A ∩ B) − C = {b, c}",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": true,
+   "enunciado": [
+    "Sean los conjuntos:",
+    "A = {x ∈ ℤ | x = 3n − 1, y n ∈ ℕ, n < 14}",
+    [
+     "B = {x ∈ ℤ | x = ",
+     {
+      "frac": [
+       "5n",
+       "2"
+      ]
+     },
+     ", y n ∈ ℕ, n ≤ 13}"
+    ],
+    "Entonces A − B = ?"
+   ],
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en la materia ℕ = {1, 2, 3, …}.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "En A, n toma los valores del 1 al 13, y para cada uno se calcula 3n − 1:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "tabla": [
+         [
+          "n",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+         ],
+         [
+          "3n − 1",
+          "2",
+          "5",
+          "8",
+          "11",
+          "14",
+          "17",
+          "20",
+          "23",
+          "26",
+          "29",
+          "32",
+          "35",
+          "38"
+         ]
+        ],
+        "lineas": true,
+        "alinear": "centro"
+       }
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "der": "A = {2, 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38}",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "En B, x tiene que ser entero. 5n/2 es entero solo si n es par, porque si n es impar, 5n también es impar y no se puede dividir por 2. Los pares hasta el 13 son 2, 4, 6, 8, 10 y 12:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "tabla": [
+         [
+          "n",
+          "2",
+          "4",
+          "6",
+          "8",
+          "10",
+          "12"
+         ],
+         [
+          "5n/2",
+          "5",
+          "10",
+          "15",
+          "20",
+          "25",
+          "30"
+         ]
+        ],
+        "lineas": true,
+        "alinear": "centro"
+       }
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "B = {5, 10, 15, 20, 25, 30}",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "A − B tiene los elementos de A que no están en B. De A se sacan el 5 y el 20, que también están en B.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "A − B",
+       "der": "{x | x ∈ A ∧ x ∉ B}"
+      },
+      {
+       "rel": "=",
+       "der": "{2, 8, 11, 14, 17, 23, 26, 29, 32, 35, 38}",
+       "nota": "Sacar 5 y 20"
+      },
+      {
+       "seccion": true,
+       "der": "A − B = {2, 8, 11, 14, 17, 23, 26, 29, 32, 35, 38}",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": true,
+   "enunciado": "Dados los conjuntos:\nA = {1, 2, 3, 4},\nB = {2, 4, 5},\nC = {3, 5, 7}.\nSeñale qué operación deberá efectuarse para que el resultado sea el conjunto {3, 5}.",
+   "bloques": [
+    {
+     "texto": "3 y 5 son elementos de C que están en A o en B (3 ∈ A y 5 ∈ B), y 7 no está ni en A ni en B. Por eso se une A con B y el resultado se interseca con C.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "(A ∪ B) ∩ C",
+       "der": [
+        "(",
+        {
+         "t": "{1, 2, 3, 4}",
+         "color": "producto"
+        },
+        " ∪ ",
+        {
+         "t": "{2, 4, 5}",
+         "color": "producto"
+        },
+        ") ∩ ",
+        {
+         "t": "{3, 5, 7}",
+         "color": "producto"
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": "{1, 2, 3, 4, 5} ∩ {3, 5, 7}",
+       "nota": "Resolver la unión"
+      },
+      {
+       "rel": "=",
+       "der": "{3, 5}",
+       "nota": "Elementos comunes"
+      },
+      {
+       "seccion": true,
+       "der": "(A ∪ B) ∩ C = {3, 5}",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": true,
+   "enunciado": "Dados los conjuntos:\nA = {x ∈ ℕ | x < 3},\nB = {x ∈ ℕ | x + 1 = 3}.\nEntonces ellos verifican que:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en la materia ℕ = {1, 2, 3, …}.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "x + 1",
+       "der": "3"
+      },
+      {
+       "izq": [
+        "x + 1 ",
+        {
+         "t": "− 1",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "3 ",
+        {
+         "t": "− 1",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 1 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "x",
+       "der": "2"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "A = {1, 2}",
+       "color": "azul"
+      },
+      {
+       "der": "B = {2}",
+       "color": "azul"
+      },
+      {
+       "der": "A ∩ B = {2}",
+       "color": "azul"
+      },
+      {
+       "der": "A ∪ B = {1, 2}",
+       "color": "azul"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "A ∩ B = 2",
+     "bloques": [
+      {
+       "texto": "Falsa, porque A ∩ B es un conjunto, {2}, y no el número 2.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "A ∩ B = {1, 2}",
+     "bloques": [
+      {
+       "texto": "Falsa, porque 1 ∉ B, así que 1 ∉ A ∩ B.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "A ∪ B = {1, 2, 3}",
+     "bloques": [
+      {
+       "texto": "Falsa, porque 3 no está ni en A ni en B (A ∪ B = {1, 2}).",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "A ∩ B = {2}",
+     "bloques": [
+      {
+       "texto": "Verdadera, porque el 2 es el único elemento común a A y B.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A ∩ B = {2}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "marcador": true,
+   "enunciado": "Sean los conjuntos:\nP = {x ∈ ℕ | x es divisor de 12}\nQ = {x ∈ ℕ | x es divisor de 24}\n¿Cuál de las siguientes alternativas es incorrecta?",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": "P = {1, 2, 3, 4, 6, 12}",
+       "color": "azul"
+      },
+      {
+       "der": "Q = {1, 2, 3, 4, 6, 8, 12, 24}",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Todo divisor de 12 es divisor de 24, porque 24 = 12 · 2. Por eso P ⊆ Q.",
+     "color": "azul"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "P ∪ Q = {1, 2, 3, 4, 6, 8, 12, 24}",
+     "bloques": [
+      {
+       "texto": "Correcta, porque como P ⊆ Q, P ∪ Q = Q.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "P ∩ Q = {1, 2, 3, 4, 6, 12}",
+     "bloques": [
+      {
+       "texto": "Correcta, porque como P ⊆ Q, P ∩ Q = P.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "P ⊆ Q",
+     "bloques": [
+      {
+       "texto": "Correcta, porque todo elemento de P está en Q.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "P − Q = {8, 24}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "P − Q",
+         "der": "{x | x ∈ P ∧ x ∉ Q}"
+        },
+        {
+         "rel": "=",
+         "der": "∅",
+         "nota": "Todo elemento de P está en Q"
+        }
+       ]
+      },
+      {
+       "texto": "Incorrecta, porque P − Q = ∅. Además, 8 ∉ P y 24 ∉ P.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "(Q − P) ∪ (P − Q) = {8, 24}",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "(Q − P) ∪ (P − Q)",
+         "der": [
+          "{8, 24} ∪ ",
+          {
+           "t": "∅",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "{8, 24}",
+         "nota": "Ley de identidad"
+        }
+       ]
+      },
+      {
+       "texto": "Correcta.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "marcador": true,
+   "enunciado": "Dados los conjuntos:\nA = {x ∈ ℕ | x es múltiplo de 2} y\nB = {x ∈ ℕ | x es múltiplo de 3},\nentonces se puede afirmar que:",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": "A = {2, 4, 6, 8, 10, 12, …}",
+       "color": "azul"
+      },
+      {
+       "der": "B = {3, 6, 9, 12, 15, …}",
+       "color": "azul"
+      },
+      {
+       "der": "A ∪ B = {2, 3, 4, 6, 8, 9, 10, 12, …}",
+       "color": "azul"
+      },
+      {
+       "der": "A ∩ B = {6, 12, 18, 24, 30, …}",
+       "color": "azul"
+      },
+      {
+       "der": "A − B = {2, 4, 8, 10, 14, 16, …}",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Un número es múltiplo de 2 y de 3 a la vez cuando es múltiplo de 6, así que A ∩ B es el conjunto de los múltiplos de 6.",
+     "color": "azul"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "A ∪ B = {múltiplos de 5}",
+     "bloques": [
+      {
+       "texto": "Falsa, porque 2 ∈ A ∪ B y 2 no es múltiplo de 5.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "A ∩ B = {múltiplos de 5}",
+     "bloques": [
+      {
+       "texto": "Falsa, porque 6 ∈ A ∩ B y 6 no es múltiplo de 5.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "A ∪ B = {múltiplos de 6}",
+     "bloques": [
+      {
+       "texto": "Falsa, porque 2 ∈ A ∪ B y 2 no es múltiplo de 6.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "A ∩ B = {6, 12, 18, 24}",
+     "bloques": [
+      {
+       "texto": "Falsa, porque A ∩ B es infinito. Por ejemplo, 30 ∈ A ∩ B (30 = 2 · 15 = 3 · 10) y 30 ∉ {6, 12, 18, 24}.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "A − B = {−1}",
+     "bloques": [
+      {
+       "texto": "Falsa, porque −1 ∉ ℕ, así que no puede estar en A. Además, A − B = {2, 4, 8, 10, …} tiene infinitos elementos.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "marcador": true,
+   "enunciado": "Si U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10} es el conjunto universal y\nA = {1, 4, 7, 10},\nB = {1, 2, 3, 4, 5},\nC = {2, 4, 6, 8},\ndefina por extensión los siguientes conjuntos:",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "A ∪ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∪ B",
+         "der": "{1, 4, 7, 10} ∪ {1, 2, 3, 4, 5}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 3, 4, 5, 7, 10}",
+         "nota": "Elementos de A o de B"
+        },
+        {
+         "seccion": true,
+         "der": "A ∪ B = {1, 2, 3, 4, 5, 7, 10}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "A − B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A − B",
+         "der": "{x ∈ U | x ∈ A ∧ x ∉ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 4, 7, 10} − {1, 2, 3, 4, 5}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "{7, 10}",
+         "nota": "Sacar 1 y 4, que están en B"
+        },
+        {
+         "seccion": true,
+         "der": "A − B = {7, 10}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Aᶜ",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Aᶜ",
+         "der": "{x ∈ U | x ∉ A}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 3, 5, 6, 8, 9}",
+         "nota": "Elementos de U que no están en A"
+        },
+        {
+         "seccion": true,
+         "der": "Aᶜ = {2, 3, 5, 6, 8, 9}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "Uᶜ",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Uᶜ",
+         "der": "{x ∈ U | x ∉ U}"
+        },
+        {
+         "rel": "=",
+         "der": "∅",
+         "nota": "Ningún elemento está y no está en U"
+        },
+        {
+         "seccion": true,
+         "der": "Uᶜ = ∅",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "B ∩ U",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "B ∩ U",
+         "der": "B"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 3, 4, 5}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "seccion": true,
+         "der": "B ∩ U = {1, 2, 3, 4, 5}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: B ∩ U = B es la ley de identidad, porque todos los elementos de B están en U.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "Uᶜ ∩ (C − A)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "C − A",
+         "der": "{2, 4, 6, 8} − {1, 4, 7, 10}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 6, 8}",
+         "nota": "Sacar 4, que está en A"
+        },
+        {
+         "seccion": true,
+         "izq": "Uᶜ ∩ (C − A)",
+         "der": [
+          {
+           "t": "∅",
+           "color": "producto"
+          },
+          " ∩ ",
+          {
+           "t": "{2, 6, 8}",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "∅",
+         "nota": "Ley de dominación"
+        },
+        {
+         "seccion": true,
+         "der": "Uᶜ ∩ (C − A) = ∅",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: Uᶜ = ∅ está calculado en el ítem 8.d.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "g",
+     "enunciado": "(A ∩ B)ᶜ ∪ C",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∩ B",
+         "der": "{1, 4, 7, 10} ∩ {1, 2, 3, 4, 5}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 4}",
+         "nota": "Elementos comunes"
+        },
+        {
+         "seccion": true,
+         "izq": "(A ∩ B)ᶜ",
+         "der": "{x ∈ U | x ∉ A ∩ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 3, 5, 6, 7, 8, 9, 10}",
+         "nota": "Sacar 1 y 4 de U"
+        },
+        {
+         "seccion": true,
+         "izq": "(A ∩ B)ᶜ ∪ C",
+         "der": "{2, 3, 5, 6, 7, 8, 9, 10} ∪ {2, 4, 6, 8}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 3, 4, 5, 6, 7, 8, 9, 10}",
+         "nota": "Agregar el 4"
+        },
+        {
+         "seccion": true,
+         "der": "(A ∩ B)ᶜ ∪ C = {2, 3, 4, 5, 6, 7, 8, 9, 10}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "h",
+     "enunciado": "B ∩ C",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "B ∩ C",
+         "der": "{1, 2, 3, 4, 5} ∩ {2, 4, 6, 8}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 4}",
+         "nota": "Elementos comunes"
+        },
+        {
+         "seccion": true,
+         "der": "B ∩ C = {2, 4}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "i",
+     "enunciado": "A ∪ ∅",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∪ ∅",
+         "der": "A"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 4, 7, 10}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "seccion": true,
+         "der": "A ∪ ∅ = {1, 4, 7, 10}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: A ∪ ∅ = A es la ley de identidad.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "j",
+     "enunciado": "A ∩ (B ∪ C)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "B ∪ C",
+         "der": "{1, 2, 3, 4, 5} ∪ {2, 4, 6, 8}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 3, 4, 5, 6, 8}",
+         "nota": "Elementos de B o de C"
+        },
+        {
+         "seccion": true,
+         "izq": "A ∩ (B ∪ C)",
+         "der": "{1, 4, 7, 10} ∩ {1, 2, 3, 4, 5, 6, 8}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 4}",
+         "nota": "Elementos comunes"
+        },
+        {
+         "seccion": true,
+         "der": "A ∩ (B ∪ C) = {1, 4}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "k",
+     "enunciado": "(A ∩ B) ∪ C",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "(A ∩ B) ∪ C",
+         "der": "{1, 4} ∪ {2, 4, 6, 8}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 4, 6, 8}",
+         "nota": "Elementos de uno o del otro"
+        },
+        {
+         "seccion": true,
+         "der": "(A ∩ B) ∪ C = {1, 2, 4, 6, 8}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: A ∩ B = {1, 4} está calculado en el ítem 8.g.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "l",
+     "enunciado": "(A ∩ B) − C",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "(A ∩ B) − C",
+         "der": "{1, 4} − {2, 4, 6, 8}"
+        },
+        {
+         "rel": "=",
+         "der": "{1}",
+         "nota": "Sacar 4, que está en C"
+        },
+        {
+         "seccion": true,
+         "der": "(A ∩ B) − C = {1}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "m",
+     "enunciado": "(A ∪ B) − (C − B)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "C − B",
+         "der": "{2, 4, 6, 8} − {1, 2, 3, 4, 5}"
+        },
+        {
+         "rel": "=",
+         "der": "{6, 8}",
+         "nota": "Sacar 2 y 4, que están en B"
+        },
+        {
+         "seccion": true,
+         "izq": "(A ∪ B) − (C − B)",
+         "der": "{1, 2, 3, 4, 5, 7, 10} − {6, 8}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 3, 4, 5, 7, 10}",
+         "nota": "6 y 8 no están en A ∪ B"
+        },
+        {
+         "seccion": true,
+         "der": "(A ∪ B) − (C − B) = {1, 2, 3, 4, 5, 7, 10}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: A ∪ B está calculado en el ítem 8.a.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "marcador": true,
+   "enunciado": "Sea U = {1, 2, 3, 4, 5, …, 12},\nA = {1, 3, 5, 7, 9, 11},\nB = {2, 3, 5, 7, 11},\nC = {2, 3, 6, 12} y\nD = {2, 4, 8}.\nDetermine los conjuntos",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "A ∪ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∪ B",
+         "der": "{1, 3, 5, 7, 9, 11} ∪ {2, 3, 5, 7, 11}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 3, 5, 7, 9, 11}",
+         "nota": "Elementos de A o de B"
+        },
+        {
+         "seccion": true,
+         "der": "A ∪ B = {1, 2, 3, 5, 7, 9, 11}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "A ∩ C",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∩ C",
+         "der": "{1, 3, 5, 7, 9, 11} ∩ {2, 3, 6, 12}"
+        },
+        {
+         "rel": "=",
+         "der": "{3}",
+         "nota": "Elementos comunes"
+        },
+        {
+         "seccion": true,
+         "der": "A ∩ C = {3}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "(A ∪ B) ∩ Cᶜ",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Cᶜ",
+         "der": "{x ∈ U | x ∉ C}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 4, 5, 7, 8, 9, 10, 11}",
+         "nota": "Sacar 2, 3, 6 y 12 de U"
+        },
+        {
+         "seccion": true,
+         "izq": "(A ∪ B) ∩ Cᶜ",
+         "der": "{1, 2, 3, 5, 7, 9, 11} ∩ {1, 4, 5, 7, 8, 9, 10, 11}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 5, 7, 9, 11}",
+         "nota": "Elementos comunes"
+        },
+        {
+         "seccion": true,
+         "der": "(A ∪ B) ∩ Cᶜ = {1, 5, 7, 9, 11}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: A ∪ B está calculado en el ítem 9.a.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "A − B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A − B",
+         "der": "{x ∈ U | x ∈ A ∧ x ∉ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 3, 5, 7, 9, 11} − {2, 3, 5, 7, 11}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 9}",
+         "nota": "Sacar 3, 5, 7 y 11, que están en B"
+        },
+        {
+         "seccion": true,
+         "der": "A − B = {1, 9}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "C − D",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "C − D",
+         "der": "{x ∈ U | x ∈ C ∧ x ∉ D}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 3, 6, 12} − {2, 4, 8}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 6, 12}",
+         "nota": "Sacar 2, que está en D"
+        },
+        {
+         "seccion": true,
+         "der": "C − D = {3, 6, 12}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "(B − D) ∪ (D − B)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "B − D",
+         "der": "{2, 3, 5, 7, 11} − {2, 4, 8}"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 5, 7, 11}",
+         "nota": "Sacar 2, que está en D"
+        },
+        {
+         "seccion": true,
+         "izq": "D − B",
+         "der": "{2, 4, 8} − {2, 3, 5, 7, 11}"
+        },
+        {
+         "rel": "=",
+         "der": "{4, 8}",
+         "nota": "Sacar 2, que está en B"
+        },
+        {
+         "seccion": true,
+         "izq": "(B − D) ∪ (D − B)",
+         "der": "{3, 5, 7, 11} ∪ {4, 8}"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 4, 5, 7, 8, 11}"
+        },
+        {
+         "seccion": true,
+         "der": "(B − D) ∪ (D − B) = {3, 4, 5, 7, 8, 11}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "marcador": true,
+   "enunciado": "De un total de 60 alumnos de un colegio:\n• 15 estudian francés solamente,\n• 11 estudian francés e inglés,\n• 12 estudian alemán solamente,\n• 8 estudian francés y alemán;\n• 10 estudian inglés solamente,\n• 5 estudian inglés y alemán, y\n• 3 los tres idiomas\nDetermina:",
+   "bloques": [
+    {
+     "texto": "Llamamos F, I y A a los conjuntos de alumnos que estudian francés, inglés y alemán. «11 estudian francés e inglés» cuenta a todos los que estudian esos dos idiomas, también a los 3 que estudian los tres. Lo mismo con francés y alemán, y con inglés y alemán.",
+     "color": "azul"
+    },
+    {
+     "texto": "Las zonas sin dato son x (francés e inglés, no alemán), y (francés y alemán, no inglés), z (inglés y alemán, no francés) y n (ningún idioma).",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "generador": "venn",
+     "op": {
+      "nombres": "F, I, A",
+      "filas": [
+       {
+        "texto": "U = 60",
+        "color": "#1971c2"
+       },
+       {
+        "texto": "solo F = 15",
+        "color": "#e03131"
+       },
+       {
+        "texto": "solo I = 10",
+        "color": "#2f9e44"
+       },
+       {
+        "texto": "solo A = 12",
+        "color": "#f08c00"
+       },
+       {
+        "texto": "|F ∩ I| = 11",
+        "color": "#9c36b5"
+       },
+       {
+        "texto": "|F ∩ A| = 8",
+        "color": "#0c8599"
+       },
+       {
+        "texto": "|I ∩ A| = 5",
+        "color": "#1971c2"
+       },
+       {
+        "texto": "los tres = 3",
+        "color": "#e03131"
+       },
+       {
+        "texto": "F ∩ I − A = x",
+        "color": "#2f9e44"
+       },
+       {
+        "texto": "F ∩ A − I = y",
+        "color": "#f08c00"
+       },
+       {
+        "texto": "I ∩ A − F = z",
+        "color": "#9c36b5"
+       },
+       {
+        "texto": "ninguno = n",
+        "color": "#0c8599"
+       }
+      ],
+      "variables": "x, y, z, n",
+      "mostrar": "planteo",
+      "tamano": "chico",
+      "tamTexto": "M",
+      "cardinales": "no",
+      "trazos": "distintos",
+      "colores": false,
+      "datos": false,
+      "referencias": false,
+      "ecuaciones": false,
+      "pasos": false,
+      "textos": "debajo",
+      "titulos": false
+     }
+    },
+    {
+     "texto": "Francés e inglés. |F ∩ I| es x más los 3 que estudian los tres idiomas.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "11",
+       "der": "x + 3"
+      },
+      {
+       "izq": [
+        "11 ",
+        {
+         "t": "− 3",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "x + 3 ",
+        {
+         "t": "− 3",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 3 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "8",
+       "der": "x"
+      }
+     ]
+    },
+    {
+     "texto": "Francés y alemán. |F ∩ A| es y más los 3 que estudian los tres idiomas.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "8",
+       "der": "y + 3"
+      },
+      {
+       "izq": [
+        "8 ",
+        {
+         "t": "− 3",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "y + 3 ",
+        {
+         "t": "− 3",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 3 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "5",
+       "der": "y"
+      }
+     ]
+    },
+    {
+     "texto": "Inglés y alemán. |I ∩ A| es z más los 3 que estudian los tres idiomas.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "5",
+       "der": "z + 3"
+      },
+      {
+       "izq": [
+        "5 ",
+        {
+         "t": "− 3",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "z + 3 ",
+        {
+         "t": "− 3",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 3 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "2",
+       "der": "z"
+      }
+     ]
+    },
+    {
+     "texto": "Ningún idioma. Es el total menos los que estudian algún idioma.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "n",
+       "der": "60 − (15 + 10 + 12 + x + y + z + 3)"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "60 − (15 + 10 + 12 + ",
+        {
+         "t": "8",
+         "color": "producto"
+        },
+        " + ",
+        {
+         "t": "5",
+         "color": "producto"
+        },
+        " + ",
+        {
+         "t": "2",
+         "color": "producto"
+        },
+        " + 3)"
+       ],
+       "nota": "Reemplazar x, y, z",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "60 − 55"
+      },
+      {
+       "rel": "=",
+       "der": "5"
+      }
+     ]
+    },
+    {
+     "texto": "El diagrama resuelto queda así:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "generador": "venn",
+     "op": {
+      "nombres": "F, I, A",
+      "filas": [
+       {
+        "texto": "U = 60",
+        "color": "#1971c2"
+       },
+       {
+        "texto": "solo F = 15",
+        "color": "#e03131"
+       },
+       {
+        "texto": "solo I = 10",
+        "color": "#2f9e44"
+       },
+       {
+        "texto": "solo A = 12",
+        "color": "#f08c00"
+       },
+       {
+        "texto": "|F ∩ I| = 11",
+        "color": "#9c36b5"
+       },
+       {
+        "texto": "|F ∩ A| = 8",
+        "color": "#0c8599"
+       },
+       {
+        "texto": "|I ∩ A| = 5",
+        "color": "#1971c2"
+       },
+       {
+        "texto": "los tres = 3",
+        "color": "#e03131"
+       },
+       {
+        "texto": "F ∩ I − A = x",
+        "color": "#2f9e44"
+       },
+       {
+        "texto": "F ∩ A − I = y",
+        "color": "#f08c00"
+       },
+       {
+        "texto": "I ∩ A − F = z",
+        "color": "#9c36b5"
+       },
+       {
+        "texto": "ninguno = n",
+        "color": "#0c8599"
+       }
+      ],
+      "variables": "x, y, z, n",
+      "mostrar": "resuelto",
+      "tamano": "chico",
+      "tamTexto": "M",
+      "cardinales": "no",
+      "trazos": "distintos",
+      "colores": false,
+      "datos": false,
+      "referencias": false,
+      "ecuaciones": false,
+      "pasos": false,
+      "variableYValor": true,
+      "textos": "debajo",
+      "titulos": false
+     }
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "¿Cuántos no estudian ningún idioma?",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "n = 5",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "5 alumnos no estudian ningún idioma.",
+       "color": "azul",
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "¿Cuántos estudian alemán?",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|A|",
+         "der": "solo A + y + z + los tres"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "12",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "3",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "22"
+        },
+        {
+         "seccion": true,
+         "der": "|A| = 22",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "22 alumnos estudian alemán.",
+       "color": "azul",
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "¿Cuántos estudian alemán e inglés solamente?",
+     "bloques": [
+      {
+       "texto": "Son los de la zona z, que estudian inglés y alemán pero no francés.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "z = 2",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "2 alumnos estudian alemán e inglés solamente.",
+       "color": "azul",
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "¿Cuántos estudian francés?",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|F|",
+         "der": "solo F + x + y + los tres"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "15",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "8",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "3",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "31"
+        },
+        {
+         "seccion": true,
+         "der": "|F| = 31",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "31 alumnos estudian francés.",
+       "color": "azul",
+       "alLado": "centro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "marcador": true,
+   "enunciado": "En una propuesta sobre preferencias de los canales T.V., 7, 9, 13 se obtuvo la siguiente información:\n55 Encuestados ven el canal 7\n15 solo ven el canal 7 y el canal 9\n33 Ven el canal 7 y el canal 13\n3 Solo ven el canal 13\n25 Ven los tres canales\n46 Ven el canal 9\n6 No ven T.V.\n2 Solo ven el canal 13 y el canal 9\nSeñale:",
+   "bloques": [
+    {
+     "texto": "Llamamos S, N y T a los conjuntos de personas que ven el canal 7 (siete), el 9 (nueve) y el 13 (trece). «33 ven el canal 7 y el canal 13» cuenta también a los 25 que ven los tres. En cambio, «solo ven el canal 7 y el canal 9» son los que ven esos dos y no el 13.",
+     "color": "azul"
+    },
+    {
+     "texto": "Las zonas sin dato son x (solo el 7), y (solo el 9) y z (el 7 y el 13, no el 9).",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "generador": "venn",
+     "op": {
+      "nombres": "S, N, T",
+      "filas": [
+       {
+        "texto": "|S| = 55",
+        "color": "#1971c2"
+       },
+       {
+        "texto": "|N| = 46",
+        "color": "#e03131"
+       },
+       {
+        "texto": "|S ∩ T| = 33",
+        "color": "#2f9e44"
+       },
+       {
+        "texto": "S ∩ N − T = 15",
+        "color": "#f08c00"
+       },
+       {
+        "texto": "N ∩ T − S = 2",
+        "color": "#9c36b5"
+       },
+       {
+        "texto": "solo T = 3",
+        "color": "#0c8599"
+       },
+       {
+        "texto": "los tres = 25",
+        "color": "#1971c2"
+       },
+       {
+        "texto": "ninguno = 6",
+        "color": "#e03131"
+       },
+       {
+        "texto": "solo S = x",
+        "color": "#2f9e44"
+       },
+       {
+        "texto": "solo N = y",
+        "color": "#f08c00"
+       },
+       {
+        "texto": "S ∩ T − N = z",
+        "color": "#9c36b5"
+       }
+      ],
+      "variables": "x, y, z",
+      "mostrar": "planteo",
+      "tamano": "chico",
+      "tamTexto": "M",
+      "cardinales": "no",
+      "trazos": "distintos",
+      "colores": false,
+      "datos": false,
+      "referencias": false,
+      "ecuaciones": false,
+      "pasos": false,
+      "textos": "debajo",
+      "titulos": false
+     }
+    },
+    {
+     "texto": "El canal 7 y el 13. |S ∩ T| es z más los 25 que ven los tres canales.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "33",
+       "der": "z + 25"
+      },
+      {
+       "izq": [
+        "33 ",
+        {
+         "t": "− 25",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "z + 25 ",
+        {
+         "t": "− 25",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 25 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "8",
+       "der": "z"
+      }
+     ]
+    },
+    {
+     "texto": "Solo el canal 7. |S| es la suma de todas las zonas de S.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "55",
+       "der": "x + 15 + z + 25"
+      },
+      {
+       "izq": "55",
+       "der": [
+        "x + 15 + ",
+        {
+         "t": "8",
+         "color": "producto"
+        },
+        " + 25"
+       ],
+       "nota": "Reemplazar z = 8",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "55",
+       "der": "x + 48"
+      },
+      {
+       "izq": [
+        "55 ",
+        {
+         "t": "− 48",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "x + 48 ",
+        {
+         "t": "− 48",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 48 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "7",
+       "der": "x"
+      }
+     ]
+    },
+    {
+     "texto": "Solo el canal 9. |N| es la suma de todas las zonas de N.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "46",
+       "der": "y + 15 + 2 + 25"
+      },
+      {
+       "izq": "46",
+       "der": "y + 42"
+      },
+      {
+       "izq": [
+        "46 ",
+        {
+         "t": "− 42",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "y + 42 ",
+        {
+         "t": "− 42",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 42 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "4",
+       "der": "y"
+      }
+     ]
+    },
+    {
+     "texto": "El diagrama resuelto queda así:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "generador": "venn",
+     "op": {
+      "nombres": "S, N, T",
+      "filas": [
+       {
+        "texto": "|S| = 55",
+        "color": "#1971c2"
+       },
+       {
+        "texto": "|N| = 46",
+        "color": "#e03131"
+       },
+       {
+        "texto": "|S ∩ T| = 33",
+        "color": "#2f9e44"
+       },
+       {
+        "texto": "S ∩ N − T = 15",
+        "color": "#f08c00"
+       },
+       {
+        "texto": "N ∩ T − S = 2",
+        "color": "#9c36b5"
+       },
+       {
+        "texto": "solo T = 3",
+        "color": "#0c8599"
+       },
+       {
+        "texto": "los tres = 25",
+        "color": "#1971c2"
+       },
+       {
+        "texto": "ninguno = 6",
+        "color": "#e03131"
+       },
+       {
+        "texto": "solo S = x",
+        "color": "#2f9e44"
+       },
+       {
+        "texto": "solo N = y",
+        "color": "#f08c00"
+       },
+       {
+        "texto": "S ∩ T − N = z",
+        "color": "#9c36b5"
+       }
+      ],
+      "variables": "x, y, z",
+      "mostrar": "resuelto",
+      "tamano": "chico",
+      "tamTexto": "M",
+      "cardinales": "no",
+      "trazos": "distintos",
+      "colores": false,
+      "datos": false,
+      "referencias": false,
+      "ecuaciones": false,
+      "pasos": false,
+      "variableYValor": true,
+      "textos": "debajo",
+      "titulos": false
+     }
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "La cantidad de personas encuestadas",
+     "bloques": [
+      {
+       "texto": "Se suman todas las zonas del diagrama, también la de los que no ven T.V.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|U|",
+         "der": "x + y + solo T + 15 + z + 2 + 25 + 6"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "7",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "4",
+           "color": "producto"
+          },
+          " + 3 + 15 + ",
+          {
+           "t": "8",
+           "color": "producto"
+          },
+          " + 2 + 25 + 6"
+         ],
+         "nota": "Reemplazar x, y, z",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "70"
+        },
+        {
+         "seccion": true,
+         "der": "|U| = 70",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Se encuestaron 70 personas.",
+       "color": "azul",
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "La cantidad de personas que ven solo el canal 9",
+     "bloques": [
+      {
+       "texto": "Son los de la zona y.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "y = 4",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "4 personas ven solo el canal 9.",
+       "color": "azul",
+       "alLado": "centro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "marcador": "Ejercicio 12: Encuesta a 250 empleados",
+   "enunciado": "El departamento de estadística de una empresa realiza una encuesta entre 250 empleados con el fin de adoptar un plan de pensiones diseñado por el departamento. Los resultados se recogen en la siguiente tabla (abajo).\nUtilizando las siguientes notaciones:\nS: conjunto de empleados que contestaron a favor\nN: conjunto de empleados que contestaron en contra\nC: conjunto de capataces\nD: conjunto de trabajadores eventuales\nT: conjunto de trabajadores supernumerarios\nF: conjunto de trabajadores fijos\nDeterminar el número de empleados de:",
+   "bloques": [
+    {
+     "texto": "Tabla de la consigna:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": {
+        "tabla": [
+         [
+          "Respuestas",
+          "Capataces",
+          "Eventuales",
+          "Supernumerarios",
+          "Fijos"
+         ],
+         [
+          "A favor",
+          "6",
+          "78",
+          "42",
+          "43"
+         ],
+         [
+          "En contra",
+          "3",
+          "32",
+          "28",
+          "10"
+         ],
+         [
+          "Sin opinión",
+          "1",
+          "0",
+          "5",
+          "2"
+         ]
+        ],
+        "lineas": true,
+        "alinear": [
+         "izq",
+         "centro",
+         "centro",
+         "centro",
+         "centro"
+        ]
+       }
+      }
+     ],
+     "tam": "S",
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: el número de elementos de un conjunto es su cardinal, y se escribe entre barras: |S| es la cantidad de empleados que contestaron a favor.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Cada empleado está en una sola celda de la tabla: tiene un solo tipo de trabajo y dio una sola respuesta. Por eso C, D, T y F no tienen elementos comunes, y S y N tampoco. Se suman las filas y las columnas:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "tabla": [
+         [
+          "Respuestas",
+          "Capataces (C)",
+          "Eventuales (D)",
+          "Supernum. (T)",
+          "Fijos (F)",
+          "Total"
+         ],
+         [
+          "A favor (S)",
+          "6",
+          "78",
+          "42",
+          "43",
+          "169"
+         ],
+         [
+          "En contra (N)",
+          "3",
+          "32",
+          "28",
+          "10",
+          "73"
+         ],
+         [
+          "Sin opinión",
+          "1",
+          "0",
+          "5",
+          "2",
+          "8"
+         ],
+         [
+          "Total",
+          "10",
+          "110",
+          "75",
+          "55",
+          "250"
+         ]
+        ],
+        "lineas": true,
+        "alinear": [
+         "izq",
+         "centro",
+         "centro",
+         "centro",
+         "centro",
+         "centro"
+        ]
+       }
+      }
+     ],
+     "tam": "S",
+     "entero": true
+    },
+    {
+     "texto": "El total da 250, la cantidad de encuestados.",
+     "color": "azul"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "S",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|S|",
+         "der": "6 + 78 + 42 + 43"
+        },
+        {
+         "rel": "=",
+         "der": "169"
+        },
+        {
+         "seccion": true,
+         "der": "|S| = 169",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "C",
+     "marcador": true,
+     "alLado": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|C|",
+         "der": "6 + 3 + 1"
+        },
+        {
+         "rel": "=",
+         "der": "10"
+        },
+        {
+         "seccion": true,
+         "der": "|C| = 10",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "D",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|D|",
+         "der": "78 + 32 + 0"
+        },
+        {
+         "rel": "=",
+         "der": "110"
+        },
+        {
+         "seccion": true,
+         "der": "|D| = 110",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "T",
+     "marcador": true,
+     "alLado": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|T|",
+         "der": "42 + 28 + 5"
+        },
+        {
+         "rel": "=",
+         "der": "75"
+        },
+        {
+         "seccion": true,
+         "der": "|T| = 75",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "C ∪ D",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|C ∪ D|",
+         "der": "|C| + |D| − |C ∩ D|"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "10",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "110",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Reemplazar: C ∩ D = ∅, porque",
+          "nadie es capataz y eventual"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "120"
+        },
+        {
+         "seccion": true,
+         "der": "|C ∪ D| = 120",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "S ∩ D",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Son los eventuales que contestaron a favor: la celda de la fila «A favor» y la columna «Eventuales».",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "seccion": true,
+         "der": "|S ∩ D| = 78",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "g",
+     "enunciado": "(D ∪ T) ∩ N",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "(D ∪ T) ∩ N",
+         "der": "(D ∩ N) ∪ (T ∩ N)"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: es la propiedad distributiva de la intersección con respecto a la unión.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "D ∩ N son los eventuales en contra y T ∩ N los supernumerarios en contra. No tienen elementos comunes, así que los cardinales se suman:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|(D ∪ T) ∩ N|",
+         "der": "|D ∩ N| + |T ∩ N|"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "32",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "28",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "60"
+        },
+        {
+         "seccion": true,
+         "der": "|(D ∪ T) ∩ N| = 60",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "h",
+     "enunciado": "N − (D ∪ T)",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Son los que contestaron en contra y no son eventuales ni supernumerarios: a los de N se les sacan los de (D ∪ T) ∩ N, que se contaron en el ítem g.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|N − (D ∪ T)|",
+         "der": "|N| − |(D ∪ T) ∩ N|"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "73",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "60",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "13"
+        },
+        {
+         "seccion": true,
+         "der": "|N − (D ∪ T)| = 13",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: son los capataces y los fijos que contestaron en contra, 3 + 10 = 13.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "marcador": true,
+   "enunciado": "Sea U = {1, 2, 3, 4, 5, …, 12} el conjunto universal. Consideremos los subconjuntos\nA = {1, 3, 5, 7, 9, 11},\nB = {2, 3, 5, 7, 11},\nD = {2, 4, 8} y\nC = {2, 3, 6, 12}.\nDetermina los conjuntos:",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "A ∪ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∪ B",
+         "der": "{1, 3, 5, 7, 9, 11} ∪ {2, 3, 5, 7, 11}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 3, 5, 7, 9, 11}",
+         "nota": "Elementos de A o de B"
+        },
+        {
+         "seccion": true,
+         "der": "A ∪ B = {1, 2, 3, 5, 7, 9, 11}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "A ∩ C",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∩ C",
+         "der": "{1, 3, 5, 7, 9, 11} ∩ {2, 3, 6, 12}"
+        },
+        {
+         "rel": "=",
+         "der": "{3}",
+         "nota": "Elementos comunes"
+        },
+        {
+         "seccion": true,
+         "der": "A ∩ C = {3}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "(A ∪ B) ∩ Cᶜ",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Cᶜ",
+         "der": "{x ∈ U | x ∉ C}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 4, 5, 7, 8, 9, 10, 11}",
+         "nota": "Sacar 2, 3, 6 y 12 de U"
+        },
+        {
+         "seccion": true,
+         "izq": "(A ∪ B) ∩ Cᶜ",
+         "der": "{1, 2, 3, 5, 7, 9, 11} ∩ {1, 4, 5, 7, 8, 9, 10, 11}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 5, 7, 9, 11}",
+         "nota": "Elementos comunes"
+        },
+        {
+         "seccion": true,
+         "der": "(A ∪ B) ∩ Cᶜ = {1, 5, 7, 9, 11}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: A ∪ B está calculado en el ítem 13.a.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "A − B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A − B",
+         "der": "{x ∈ U | x ∈ A ∧ x ∉ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 3, 5, 7, 9, 11} − {2, 3, 5, 7, 11}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 9}",
+         "nota": "Sacar 3, 5, 7 y 11, que están en B"
+        },
+        {
+         "seccion": true,
+         "der": "A − B = {1, 9}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "C − D",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "C − D",
+         "der": "{x ∈ U | x ∈ C ∧ x ∉ D}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 3, 6, 12} − {2, 4, 8}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 6, 12}",
+         "nota": "Sacar 2, que está en D"
+        },
+        {
+         "seccion": true,
+         "der": "C − D = {3, 6, 12}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "(B − D) ∪ (D − B)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "B − D",
+         "der": "{2, 3, 5, 7, 11} − {2, 4, 8}"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 5, 7, 11}",
+         "nota": "Sacar 2, que está en D"
+        },
+        {
+         "seccion": true,
+         "izq": "D − B",
+         "der": "{2, 4, 8} − {2, 3, 5, 7, 11}"
+        },
+        {
+         "rel": "=",
+         "der": "{4, 8}",
+         "nota": "Sacar 2, que está en B"
+        },
+        {
+         "seccion": true,
+         "izq": "(B − D) ∪ (D − B)",
+         "der": "{3, 5, 7, 11} ∪ {4, 8}"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 4, 5, 7, 8, 11}"
+        },
+        {
+         "seccion": true,
+         "der": "(B − D) ∪ (D − B) = {3, 4, 5, 7, 8, 11}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: son los mismos conjuntos y las mismas operaciones que en el ejercicio 9; solo cambia el orden en que se presentan C y D.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  }
+ ]
+}
