@@ -1,0 +1,1696 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Solucionario Matemática 1 — Supuestos teóricos: Lógica proposicional",
+ "tema": "Lógica proposicional",
+ "cabecera": "Matemática 1\nSupuestos teóricos - Lógica proposicional",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Supuestos teóricos de Lógica proposicional",
+  "fuente": "Supuestos teóricos de Lógica Proposicional (ASC y LSI), usados en el primer cuatrimestre de 2025",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Proposición compuesta",
+   "enunciado": "¿Cuándo una proposición es compuesta?",
+   "bloques": [
+    {
+     "texto": "Una proposición es compuesta cuando está formada por una o más proposiciones simples unidas o modificadas por conectivos lógicos: la negación (¬), la conjunción (∧), la disyunción (∨), la disyunción excluyente (⊻), el condicional (→) o el bicondicional (↔).",
+     "color": "azul"
+    },
+    {
+     "texto": "Su valor de verdad depende de los valores de verdad de las proposiciones simples que la forman y de los conectivos que las unen.",
+     "color": "azul"
+    },
+    {
+     "texto": "Por ejemplo, «El número 7 es primo y el 6 es compuesto» es compuesta: con p: «el número 7 es primo» y q: «el 6 es compuesto», se simboliza p ∧ q.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: una negación también es una proposición compuesta, aunque tenga una sola proposición simple. «No es cierto que llueve» es ¬p, con p: «llueve».",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Propiedades de la disyunción",
+   "enunciado": "¿Qué propiedades cumple la disyunción del algebra?",
+   "bloques": [
+    {
+     "texto": "La disyunción p ∨ q es verdadera cuando al menos una de las dos proposiciones es verdadera, y es falsa solo cuando las dos son falsas:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "p ∨ q",
+        "color": "#1971c2"
+       }
+      ],
+      "nVars": 2,
+      "nombres": "p, q",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "En el álgebra de proposiciones, la disyunción cumple estas leyes:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "texto": "•  Ley de idempotencia:  p ∨ p ≡ p",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Propiedad conmutativa:  p ∨ q ≡ q ∨ p",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Propiedad asociativa:  (p ∨ q) ∨ r ≡ p ∨ (q ∨ r)",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Propiedad distributiva respecto de ∧:  p ∨ (q ∧ r) ≡ (p ∨ q) ∧ (p ∨ r)",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Ley de identidad:  p ∨ F ≡ p",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Ley de dominación:  p ∨ V ≡ V",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Ley de complemento (tercero excluido):  p ∨ ¬p ≡ V",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Absorción total:  p ∨ (p ∧ q) ≡ p",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Absorción parcial:  p ∨ (¬p ∧ q) ≡ p ∨ q",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Ley de De Morgan:  ¬(p ∨ q) ≡ ¬p ∧ ¬q",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: cada una de estas leyes se puede comprobar con una tabla de verdad, como en los ejercicios 10 y 12.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Equivalencia lógica",
+   "enunciado": "¿qué es una equivalencia lógica?",
+   "bloques": [
+    {
+     "texto": "Dos proposiciones P y Q son lógicamente equivalentes (se escribe P ≡ Q) cuando tienen el mismo valor de verdad para cada asignación de valores de verdad de sus variables, es decir, cuando sus columnas en la tabla de verdad son iguales.",
+     "color": "azul"
+    },
+    {
+     "texto": "Dicho de otra forma, P ≡ Q cuando el bicondicional P ↔ Q es una tautología.",
+     "color": "azul"
+    },
+    {
+     "texto": "Por ejemplo, p → q ≡ ¬p ∨ q (ley del condicional):",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "p → q",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "¬p",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "¬p ∨ q",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "(p → q) ↔ (¬p ∨ q)",
+        "color": "#1971c2"
+       }
+      ],
+      "nVars": 2,
+      "nombres": "p, q",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "Las columnas de p → q y de ¬p ∨ q son iguales ",
+        {
+         "marca": "ok"
+        }
+       ]
+      },
+      {
+       "der": "Por lo tanto  p → q ≡ ¬p ∨ q",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Tipos de fórmulas",
+   "enunciado": "¿Cuáles son los tipos de formulas de la lógica proposicional?",
+   "bloques": [
+    {
+     "texto": "Según los valores de verdad de la columna final de su tabla de verdad, una fórmula de la lógica proposicional puede ser:",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Tautología: es verdadera para todas las asignaciones de valores de sus variables (en la columna final hay solo V). Por ejemplo, p ∨ ¬p.",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Contradicción: es falsa para todas las asignaciones (en la columna final hay solo F). Por ejemplo, p ∧ ¬p.",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Contingencia: es verdadera para algunas asignaciones y falsa para otras (en la columna final hay V y F). Por ejemplo, p → q.",
+     "color": "azul"
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "¬p",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "p ∨ ¬p",
+        "color": "#1971c2"
+       }
+      ],
+      "nVars": 1,
+      "nombres": "p",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "p ∨ ¬p: Tautología",
+     "color": "azul",
+     "alLado": true
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "¬p",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "p ∧ ¬p",
+        "color": "#1971c2"
+       }
+      ],
+      "nVars": 1,
+      "nombres": "p",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "p ∧ ¬p: Contradicción",
+     "color": "azul",
+     "alLado": true
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "p → q",
+        "color": "#1971c2"
+       }
+      ],
+      "nVars": 2,
+      "nombres": "p, q",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "p → q: Contingencia",
+     "color": "azul",
+     "alLado": true
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Cuantificadores",
+   "enunciado": "¿Qué son los cuantificadores lógicos?",
+   "bloques": [
+    {
+     "texto": "Una proposición abierta (o función proposicional) P(x) es un enunciado con una variable x, que no es proposición porque su valor de verdad depende de x. Por ejemplo, «x + 5 = 10».",
+     "color": "azul"
+    },
+    {
+     "texto": "Los cuantificadores son los símbolos que indican para cuántos elementos del universo se cumple P(x). Al cuantificar la variable, la proposición abierta se convierte en una proposición, que es verdadera o falsa.",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Cuantificador universal, ∀x: P(x), se lee «para todo x se cumple P(x)». Es verdadera si P(x) es verdadera para todos los elementos del universo.",
+     "color": "azul"
+    },
+    {
+     "texto": "•  Cuantificador existencial, ∃x / P(x), se lee «existe al menos un x tal que P(x)». Es verdadera si P(x) es verdadera para al menos un elemento del universo.",
+     "color": "azul"
+    },
+    {
+     "texto": "Por ejemplo:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "texto": "•  ∀x ∈ ℕ, x + 1 > x es verdadera, porque todo número natural es menor que su siguiente.",
+     "color": "azul"
+    },
+    {
+     "texto": "•  ∃x ∈ ℕ / x + 5 = 0 es falsa, porque la única solución de x + 5 = 0 es x = −5, que no es natural.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: Negación de un cuantificador",
+   "enunciado": "¿cómo se niega un cuantificador?",
+   "bloques": [
+    {
+     "texto": "Se cambia el cuantificador universal por el existencial (o al revés) y se niega la proposición abierta:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "¬[∀x: P(x)] ≡ ∃x / ¬P(x)",
+       "color": "azul"
+      },
+      {
+       "der": "¬[∃x / P(x)] ≡ ∀x: ¬P(x)",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Negar «todos cumplen P» es decir que «al menos uno no cumple P», y negar «existe uno que cumple P» es decir que «ninguno cumple P», o sea, «todos cumplen ¬P».",
+     "color": "azul"
+    },
+    {
+     "texto": "Por ejemplo:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "¬(∀x ∈ ℕ, x + 3 ≥ 7) ≡ ∃x ∈ ℕ / x + 3 < 7",
+       "color": "azul"
+      },
+      {
+       "der": "¬(∃x ∈ ℝ / x² − 9 = 0) ≡ ∀x ∈ ℝ, x² − 9 ≠ 0",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "marcador": "Ejercicio 7: Tautología, contingencia o contradicción",
+   "enunciado": "Establecer si las siguientes proposiciones son , tautologías, contingencia o contradicción",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: el enunciado usa ∼ para la negación; en la resolución se escribe ¬. Una fórmula es tautología si la última columna tiene solo V, contradicción si tiene solo F, y contingencia si tiene V y F.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "(p → q) ∧ (q → q)",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "q → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p → q) ∧ (q → q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(p → q) ∧ (q → q): Contingencia",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: q → q es siempre V, así que la fórmula tiene los mismos valores que p → q.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "[p ∧ (q ∨ r)] → [(p ∧ q) ∨ (p ∧ q)]",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: en la consigna el último corchete repite p ∧ q en los dos lados de la disyunción; se resuelve tal como está escrito.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "q ∨ r",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ∧ (q ∨ r)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ∧ q",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, q, r",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(La tabla continúa)",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Continuación de la tabla:",
+       "color": "gris",
+       "tam": "S",
+       "unir": true,
+       "continua": ""
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "(p ∧ q) ∨ (p ∧ q)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "[p ∧ (q ∨ r)] → [(p ∧ q) ∨ (p ∧ q)]",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, q, r",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[p ∧ (q ∨ r)] → [(p ∧ q) ∨ (p ∧ q)]: Contingencia",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "(p ∨∼ q) → q",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ∨ ¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p ∨ ¬q) → q",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(p ∨ ¬q) → q: Contingencia",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "p → (p ∨ q)",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ∨ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p → (p ∨ q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "p → (p ∨ q): Tautología",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "[(p → q) ∨ (r → s)] → [(p ∨ r) → (q ∨ s)]",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "r → s",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p → q) ∨ (r → s)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ∨ r",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "q ∨ s",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 4,
+        "nombres": "p, q, r, s",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(La tabla continúa)",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Continuación de la tabla:",
+       "color": "gris",
+       "tam": "S",
+       "unir": true,
+       "continua": ""
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "(p ∨ r) → (q ∨ s)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "[(p → q) ∨ (r → s)] → [(p ∨ r) → (q ∨ s)]",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 4,
+        "nombres": "p, q, r, s",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[(p → q) ∨ (r → s)] → [(p ∨ r) → (q ∨ s)]: Contingencia",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "marcador": "Ejercicio 8: Implicación lógica y condicional",
+   "enunciado": "Demostrar que ¨la proposición P implica lógicamente la proposición Q si y solo si la proposición condicional P→Q es una tautología",
+   "bloques": [
+    {
+     "texto": "Definición: P implica lógicamente Q (se escribe P ⇒ Q) cuando, en toda asignación de valores de verdad de las variables en la que P es verdadera, Q también es verdadera.",
+     "color": "azul"
+    },
+    {
+     "texto": "El condicional P → Q es falso solo cuando P es V y Q es F:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "P → Q",
+        "color": "#1971c2"
+       }
+      ],
+      "nVars": 2,
+      "nombres": "P, Q",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "Como es un «si y solo si», se demuestran las dos implicaciones.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Primera parte: si P ⇒ Q, entonces P → Q es tautología",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Hipótesis:  P ⇒ Q",
+         "color": "azul"
+        },
+        {
+         "der": "Tesis:  P → Q es una tautología",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Sea una asignación cualquiera de valores de verdad de las variables. Hay dos casos:",
+       "color": "azul"
+      },
+      {
+       "texto": "•  Si P es F, entonces P → Q es V, porque un condicional con antecedente falso es verdadero.",
+       "color": "azul"
+      },
+      {
+       "texto": "•  Si P es V, entonces Q es V por la hipótesis (P ⇒ Q), y P → Q es V → V, que es V.",
+       "color": "azul"
+      },
+      {
+       "texto": "En los dos casos P → Q es V, es decir, es verdadera en todas las asignaciones.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "P → Q es una tautología",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Segunda parte: si P → Q es tautología, entonces P ⇒ Q",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Hipótesis:  P → Q es una tautología",
+         "color": "azul"
+        },
+        {
+         "der": "Tesis:  P ⇒ Q",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Sea una asignación cualquiera en la que P es V. Por la hipótesis, P → Q es V en esa asignación.",
+       "color": "azul"
+      },
+      {
+       "texto": "Si Q fuera F, el condicional sería V → F, que es F, y eso contradice la hipótesis. Por lo tanto Q es V.",
+       "color": "azul"
+      },
+      {
+       "texto": "Entonces, en toda asignación en la que P es V, Q también es V.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "P ⇒ Q",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Quedan demostradas las dos implicaciones, por lo tanto:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "P ⇒ Q  si y solo si  P → Q es una tautología",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "marcador": "Ejercicio 9: Adición y simplificación",
+   "enunciado": "Demostrar la adición p → (p ∨ q), la simplificación (p ∧ q) → p",
+   "bloques": [
+    {
+     "texto": "Por el ejercicio 8, demostrar que p implica lógicamente p ∨ q (y que p ∧ q implica lógicamente p) es lo mismo que demostrar que el condicional es una tautología. Se simplifica cada condicional con las leyes del álgebra proposicional hasta llegar a V.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede demostrar con la tabla de verdad, con un razonamiento deductivo (analizando cuándo cada lado es V o F) o mostrando que el condicional es una tautología con las leyes del álgebra proposicional, que es el método que se usa acá.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "1",
+     "enunciado": "Adición: p → (p ∨ q)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "p → (p ∨ q)"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬p ∨",
+           "color": "producto"
+          },
+          " (p ∨ q)"
+         ],
+         "nota": [
+          "Ley del condicional:",
+          "a → b ≡ ¬a ∨ b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬p ∨ p ∨ q",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "quitar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(¬p ∨ p)",
+           "color": "producto"
+          },
+          " ∨ q"
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "agregar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ q"
+         ],
+         "nota": [
+          "Ley de complemento:",
+          "¬p ∨ p ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Ley de dominación:",
+          "V ∨ a ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "p → (p ∨ q) ≡ V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Es una tautología, por lo tanto p ⇒ p ∨ q (adición).",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "2",
+     "enunciado": "Simplificación: (p ∧ q) → p",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(p ∧ q) → p"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬(p ∧ q) ∨",
+           "color": "producto"
+          },
+          " p"
+         ],
+         "nota": [
+          "Ley del condicional:",
+          "a → b ≡ ¬a ∨ b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(¬p ∨ ¬q)",
+           "color": "producto"
+          },
+          " ∨ p"
+         ],
+         "nota": [
+          "Ley de De Morgan:",
+          "¬(a ∧ b) ≡ ¬a ∨ ¬b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬p ∨ ¬q ∨ p",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "quitar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬p ∨ ",
+          {
+           "t": "p ∨ ¬q",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(¬p ∨ p)",
+           "color": "producto"
+          },
+          " ∨ ¬q"
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "agregar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ ¬q"
+         ],
+         "nota": [
+          "Ley de complemento:",
+          "¬p ∨ p ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Ley de dominación:",
+          "V ∨ a ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "(p ∧ q) → p ≡ V",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Es una tautología, por lo tanto p ∧ q ⇒ p (simplificación).",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "marcador": "Ejercicio 10: Leyes de De Morgan",
+   "enunciado": "Demostrar las Leyes de De Morgan:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: estas equivalencias son leyes del álgebra proposicional, así que simplificar con ellas sería usar lo que se quiere demostrar. Por eso se usa la tabla de verdad: se muestra que el bicondicional es una tautología. También se puede con un razonamiento deductivo, analizando cuándo cada lado es V o F.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "~(p ∨ q) ↔∼ p ∧∼ q",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ∨ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(p ∨ q)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p ∧ ¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(p ∨ q) ↔ (¬p ∧ ¬q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "¬(p ∨ q) ↔ (¬p ∧ ¬q): Tautología",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "Las columnas de ¬(p ∨ q) y de ¬p ∧ ¬q son iguales ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "der": "Por lo tanto  ¬(p ∨ q) ≡ ¬p ∧ ¬q",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "~(p ∧ q) ↔ ~p ∨ ~q",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ∧ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(p ∧ q)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p ∨ ¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(p ∧ q) ↔ (¬p ∨ ¬q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "¬(p ∧ q) ↔ (¬p ∨ ¬q): Tautología",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "Las columnas de ¬(p ∧ q) y de ¬p ∨ ¬q son iguales ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "der": "Por lo tanto  ¬(p ∧ q) ≡ ¬p ∨ ¬q",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "marcador": "Ejercicio 11: Equivalencias por simplificación",
+   "enunciado": "Establecer las siguientes equivalencias simplificando las proposiciones del lado izquierdo:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: T representa una tautología (siempre V) y C una contradicción (siempre F).",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "[(p ∧ q) → p] ↔ T",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(p ∧ q) → p"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬(p ∧ q) ∨",
+           "color": "producto"
+          },
+          " p"
+         ],
+         "nota": [
+          "Ley del condicional:",
+          "a → b ≡ ¬a ∨ b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(¬p ∨ ¬q)",
+           "color": "producto"
+          },
+          " ∨ p"
+         ],
+         "nota": [
+          "Ley de De Morgan:",
+          "¬(a ∧ b) ≡ ¬a ∨ ¬b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬p ∨ ¬q ∨ p",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "quitar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬p ∨ ",
+          {
+           "t": "p ∨ ¬q",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(¬p ∨ p)",
+           "color": "producto"
+          },
+          " ∨ ¬q"
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "agregar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ ¬q"
+         ],
+         "nota": [
+          "Ley de complemento:",
+          "¬p ∨ p ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Ley de dominación:",
+          "V ∨ a ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "(p ∧ q) → p ≡ T",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "El lado izquierdo es siempre verdadero, por lo tanto es una tautología.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "~(~(p ∨ q) → ~p) ↔ C",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "¬(¬(p ∨ q) → ¬p)"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬(",
+          {
+           "t": "¬¬(p ∨ q) ∨ ¬p",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": [
+          "Ley del condicional:",
+          "a → b ≡ ¬a ∨ b"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬(",
+          {
+           "t": "(p ∨ q)",
+           "color": "producto"
+          },
+          " ∨ ¬p)"
+         ],
+         "nota": [
+          "Ley de involución:",
+          "¬¬a ≡ a"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬(",
+          {
+           "t": "p ∨ q ∨ ¬p",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "quitar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬(p ∨ ",
+          {
+           "t": "¬p ∨ q",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬(",
+          {
+           "t": "(p ∨ ¬p)",
+           "color": "producto"
+          },
+          " ∨ q)"
+         ],
+         "nota": [
+          "Propiedad asociativa:",
+          "agregar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬(",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ q)"
+         ],
+         "nota": [
+          "Ley de complemento:",
+          "p ∨ ¬p ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬",
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Ley de dominación:",
+          "V ∨ a ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "F",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Negación:",
+          "¬V ≡ F"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "¬(¬(p ∨ q) → ¬p) ≡ C",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "El lado izquierdo es siempre falso, por lo tanto es una contradicción.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "marcador": "Ejercicio 12: Propiedad distributiva",
+   "enunciado": "Pruebe que p ∧ (q ∨ r) ↔ (p ∧ q) ∨ (p ∧ r)",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: es la propiedad distributiva de ∧ respecto de ∨, así que no se puede usar para probarla. Se arma la tabla de verdad y se muestra que el bicondicional es una tautología.",
+     "color": "gris",
+     "tam": "S",
+     "unir": true
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "q ∨ r",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "p ∧ (q ∨ r)",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "p ∧ q",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "p ∧ r",
+        "color": "#1e1e1e"
+       }
+      ],
+      "nVars": 3,
+      "nombres": "p, q, r",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "(La tabla continúa)",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Continuación de la tabla:",
+     "color": "gris",
+     "tam": "S",
+     "unir": true,
+     "continua": ""
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "(p ∧ q) ∨ (p ∧ r)",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "p ∧ (q ∨ r) ↔ (p ∧ q) ∨ (p ∧ r)",
+        "color": "#1971c2"
+       }
+      ],
+      "nVars": 3,
+      "nombres": "p, q, r",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "p ∧ (q ∨ r) ↔ (p ∧ q) ∨ (p ∧ r): Tautología",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "Las columnas de p ∧ (q ∨ r) y de (p ∧ q) ∨ (p ∧ r) son iguales ",
+        {
+         "marca": "ok"
+        }
+       ]
+      },
+      {
+       "der": "Por lo tanto  p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r)",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

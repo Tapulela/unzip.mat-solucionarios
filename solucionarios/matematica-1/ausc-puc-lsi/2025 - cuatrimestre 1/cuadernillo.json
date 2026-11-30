@@ -46,7 +46,7 @@
    "titulo": "Solucionario de los trabajos prácticos",
    "subtitulo": "Año 2025 · Cuatrimestre 1",
    "lineas": [
-    "Trabajos prácticos resueltos paso a paso"
+    "Trabajos prácticos y supuestos teóricos, resueltos paso a paso"
    ],
    "pie": "AUSC - PUC - LSI"
   },
@@ -118,7 +118,7 @@
    "tipo": "texto",
    "titulo": "Introducción",
    "bloques": [
-    "Cada trabajo práctico empieza en una hoja nueva y lleva su propia cabecera. En cada ejercicio se copia primero la consigna y debajo va la respuesta, paso a paso.",
+    "Cada trabajo práctico empieza en una hoja nueva y lleva su propia cabecera. En cada ejercicio se copia primero la consigna y debajo va la respuesta, paso a paso. Después de los trabajos prácticos, en la sección «Supuestos teóricos», van resueltos los supuestos teóricos.",
     {
      "seccion": "Cómo leer las resoluciones",
      "bloques": [
@@ -212,6 +212,29 @@
   {
    "ruta": "../tps/numeros-complejos-b/solucion.json",
    "rotulo": "T.P. 11"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Supuestos teóricos",
+   "bloques": [
+    "Esta sección reúne las resoluciones de los supuestos teóricos de la materia. No llevan número: hay uno por tema y van en el mismo orden que los trabajos prácticos.",
+    "Cada supuesto teórico empieza en una hoja nueva y lleva su propia cabecera; se resuelven con los mismos criterios que los trabajos prácticos.",
+    {
+     "espacio": 1
+    },
+    {
+     "seccion": "Temas",
+     "bloques": [
+      "•  Lógica proposicional"
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "../tps/supuestos-teoricos-logica-proposicional/solucion.json",
+   "rotulo": "Supuestos teóricos",
+   "nivel": 2,
+   "marcador": "{tema}"
   }
  ]
 }
