@@ -225,13 +225,41 @@
     {
      "seccion": "Temas",
      "bloques": [
-      "•  Lógica proposicional"
+      "•  Lógica proposicional",
+      "•  Teoría de conjuntos",
+      "•  Relaciones binarias",
+      "•  Estructuras algebraicas",
+      "•  Números reales"
      ]
     }
    ]
   },
   {
    "ruta": "../tps/supuestos-teoricos-logica-proposicional/solucion.json",
+   "rotulo": "Supuestos teóricos",
+   "nivel": 2,
+   "marcador": "{tema}"
+  },
+  {
+   "ruta": "../tps/supuestos-teoricos-teoria-de-conjuntos/solucion.json",
+   "rotulo": "Supuestos teóricos",
+   "nivel": 2,
+   "marcador": "{tema}"
+  },
+  {
+   "ruta": "../tps/supuestos-teoricos-relaciones-binarias/solucion.json",
+   "rotulo": "Supuestos teóricos",
+   "nivel": 2,
+   "marcador": "{tema}"
+  },
+  {
+   "ruta": "../tps/supuestos-teoricos-estructuras-algebraicas/solucion.json",
+   "rotulo": "Supuestos teóricos",
+   "nivel": 2,
+   "marcador": "{tema}"
+  },
+  {
+   "ruta": "../tps/supuestos-teoricos-numeros-reales/solucion.json",
    "rotulo": "Supuestos teóricos",
    "nivel": 2,
    "marcador": "{tema}"
