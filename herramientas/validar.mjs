@@ -17,6 +17,67 @@ const COLORES = ["suma", "producto", "condicion", "caso", "a", "b", "c", "mal", 
   "naranja", "violeta", "celeste", "gris"];
 const ESTADOS = ["borrador", "revisado", "publicado"];
 
+// El estilo que llevan todas las resoluciones (REGLAS.md, B4)
+const ESTILO = {
+  fuente: "normal", tam: "M", notas: true, fuenteEnunciado: "codigo", tamEnunciado: 22,
+  numeracion: { ejercicio: "Ejercicio {n}:", item: "{n}.{i}" }, sangriaEnunciado: 24,
+  margenes: { sup: 10, inf: 10, ext: 10, lomo: 15 }, dobleFaz: true, continuacion: true,
+};
+
+// Los criterios de REGLAS.md que se pueden revisar sin mirar la hoja. Solo avisos:
+// la solución se importa igual.
+function reglas(sol, av) {
+  const R = (s) => ` (REGLAS.md, ${s})`;
+  // B4: estilo, cabecera, pie y marcadores
+  const est = sol.estilo || {};
+  for (const [k, v] of Object.entries(ESTILO)) {
+    if (JSON.stringify(est[k]) !== JSON.stringify(v)) av("estilo." + k, `tendría que ser ${JSON.stringify(v)}` + R("B4"));
+  }
+  for (const k of ["cabecera", "pie"]) if (sol[k] === undefined) av(k, "falta (puede ser vacía, pero va)" + R("B4"));
+  let sinMarca = 0, total = 0;
+  for (const ej of sol.ejercicios || []) {
+    total++; if (!ej.marcador) sinMarca++;
+    for (const it of ej.items || []) { total++; if (!it.marcador) sinMarca++; }
+  }
+  if (sinMarca) av("marcador", `${sinMarca} de ${total} ejercicios e ítems no tienen marcador del PDF` + R("B4"));
+
+  // los textos de la resolución (no los enunciados ni los marcadores, que copian la consigna)
+  const conjuntos = /conjuntos/i.test(`${sol.tema || ""} ${sol.titulo || ""} ${sol.meta?.tp || ""}`);
+  const textos = (x, r, out) => {
+    if (typeof x === "string") out.push([x, r]);
+    else if (Array.isArray(x)) x.forEach((y, i) => textos(y, `${r}[${i}]`, out));
+    else if (x && typeof x === "object") for (const [k, v] of Object.entries(x)) if (k !== "enunciado" && k !== "marcador" && k !== "op") textos(v, `${r}.${k}`, out);
+    return out;
+  };
+  const visitar = (x, r, f) => {
+    if (Array.isArray(x)) x.forEach((y, i) => visitar(y, `${r}[${i}]`, f));
+    else if (x && typeof x === "object") { f(x, r); for (const [k, v] of Object.entries(x)) if (k !== "enunciado" && k !== "op") visitar(v, `${r}.${k}`, f); }
+  };
+  const raiz = { bloques: sol.bloques, ejercicios: sol.ejercicios };
+  for (const [t, r] of textos(raiz, "", [])) {
+    const donde = r.replace(/^\./, "");
+    if (/irreflexiv/i.test(t)) av(donde, "se dice «arreflexiva», nunca «irreflexiva»" + R("D3"));
+    if (/absorci[óo]n(?! (total|parcial))/i.test(t)) av(donde, "la absorción lleva su tipo: «absorción total» o «absorción parcial»" + R("D1, D2"));
+    if (/(es|son) (una )?relaci(ón|ones) de orden(?! (amplio|estricto))|\bes de orden(?! (amplio|estricto))/.test(t))
+      av(donde, "toda relación de orden lleva su tipo: «de orden amplio» o «de orden estricto»" + R("D3"));
+    if (conjuntos && /\.nota(\[\d+\])?$/.test(donde) && /(?<![Ll]ey(es)? de )De Morgan/.test(t))
+      av(donde, "en la nota va «Ley de De Morgan», no «De Morgan» solo" + R("D2"));
+  }
+  visitar(raiz, "", (o, r) => {
+    const donde = r.replace(/^\./, "");
+    // B1: lo gris es una nota para el estudiante (salvo los avisos «(…)» y los rótulos cortos que terminan en «:»)
+    if (typeof o.texto === "string" && o.color === "gris" && !/^Nota para el estudiante:/.test(o.texto)
+      && !/^\(/.test(o.texto) && !/^[^.]{1,40}:$/.test(o.texto.trim()))
+      av(donde, `un texto gris empieza con «Nota para el estudiante:» (${JSON.stringify(o.texto).slice(0, 40)})` + R("B1"));
+    if (!o.generador) return;
+    const op = o.op || {};
+    if (o.generador === "recta" && op.estilo !== "lineas") av(donde + ".op.estilo", "las rectas van con \"lineas\" (se imprimen en blanco y negro)" + R("B9"));
+    if (["inecuaciones2", "racionales", "valorAbsoluto"].includes(o.generador) && op.estiloRecta !== "lineas")
+      av(donde + ".op.estiloRecta", "las rectas de cada caso van con \"lineas\"" + R("B9"));
+    if (o.generador === "funcion" && !["mini", "chico"].includes(op.tamano)) av(donde + ".op.tamano", "los gráficos de funciones van \"mini\" (o \"chico\")" + R("D8"));
+  });
+}
+
 // opc.parte: es una parte de texto de un cuadernillo (no se pide «meta» ni «ejercicios»)
 export function revisar(sol, opc = {}) {
   const errores = [], avisos = [];
@@ -228,6 +289,7 @@ export function revisar(sol, opc = {}) {
     });
     if (!ej.bloques && !ej.items) av(r, "no tiene ni bloques ni ítems");
   });
+  if (!opc.parte) reglas(sol, av);
   return { errores, avisos };
 }
 

@@ -16,9 +16,12 @@ los items, los colores y el estilo de los desarrollos. El ejemplo completo está
 `solucionarios/_ejemplo/tp-ejemplo/solucion.json`.
 
 Lee también `REGLAS.md` (en la raíz): son los criterios que pidieron los docentes al
-revisar resoluciones anteriores (consigna y respuesta, numeración, tablas de verdad,
-nombres de las leyes…) y valen para todas. Si el usuario pide un criterio nuevo que
-sirve para otras resoluciones, agrégalo ahí.
+revisar resoluciones anteriores y valen para todas. Está en partes: A (proceso y lista
+de control), B (reglas generales), C (recetas que se repiten en varios temas), D
+(reglas por tema: lee la del tema del TP) y E (lo que la pizarra hace sola). Si el
+usuario pide un criterio nuevo que sirve para otras resoluciones, agrégalo en la parte
+que corresponde, sin repetirlo en otra; si se puede chequear automáticamente, súmalo
+también a `herramientas/validar.mjs`.
 
 ## Pasos
 
@@ -26,7 +29,7 @@ sirve para otras resoluciones, agrégalo ahí.
    cuidado: exponentes, signos, fracciones. Si algo no se lee bien, pregúntalo; no lo
    adivines.
 2. **Buscarlo en el banco antes de resolverlo, siempre, aunque el usuario no lo
-   pida.** Sigue «Antes de resolver: buscar lo ya resuelto y reciclarlo» en
+   pida.** Sigue «A1. Antes de resolver: buscar lo ya resuelto y reciclarlo» en
    `REGLAS.md`. Cada TP está una sola vez, en
    `solucionarios/<materia>/<institucion>/tps/<tema>/solucion.json`, sin número ni
    cursada (ver «Banco de trabajos prácticos» en `FORMATO.md`). Compara el enunciado
@@ -68,8 +71,8 @@ sirve para otras resoluciones, agrégalo ahí.
    - Lo que no puedas verificar, avísalo al final.
 5. **Escribir `solucion.json`** con `meta.estado: "borrador"` y `meta.fuente`, que dice de
    dónde sale el enunciado. **Siempre con marcadores del PDF** (`marcador`) en cada
-   ejercicio, cada ítem y las secciones principales, como dice «Marcadores del PDF» en
-   `REGLAS.md`.
+   ejercicio, cada ítem y las secciones principales, como dice «B4» en `REGLAS.md`.
+   Antes de seguir, repasa la lista de control «A3».
 6. **Validar**: con la herramienta MCP `validar_solucion` (servidor `unzip-mat`) o con
    `node herramientas/validar.mjs ruta/a/solucion.json`. Corrige todos los errores y
    también los avisos de estilo (signo `−` y no `-`, `·` y no `*`, superíndices y no
@@ -111,5 +114,5 @@ sirve para otras resoluciones, agrégalo ahí.
   (tipos: primer o segundo parcial práctico, teórico o práctico teórico), con la foto o
   el archivo del examen como `consigna.png` (registro documental, siempre) y su
   `solucion.json`; después se suma al índice de `parciales/README.md` con «[Resuelto]».
-- **Git**: trabaja en una rama (`tp/<materia>-<tp>`). No hagas commit, push ni pull
-  request sin que el usuario lo pida.
+- **Git**: por ahora se trabaja directo en `main`, sin ramas ni pull requests. No hagas
+  commit ni push sin que el usuario lo pida.

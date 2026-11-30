@@ -199,7 +199,8 @@ Ejemplo, una recta real con un intervalo:
 
 ```json
 { "generador": "recta", "op": { "filas": [{ "texto": "(−1, 2)", "color": "#1971c2" }],
-  "mostrarUnion": false, "mostrarResultado": false, "titulos": false, "largo": "corta" } }
+  "mostrarUnion": false, "mostrarResultado": false, "titulos": false, "largo": "corta",
+  "estilo": "lineas" } }
 ```
 
 Un diagrama de Venn (2 a 4 conjuntos) que calcula las zonas sin dato. Cada fila es un
@@ -283,7 +284,7 @@ solucionarios/matematica-1/ausc-puc-lsi/
   Si cambia cualquier cosa (un número, un ítem, un ejercicio de más), es otra versión
   y va en otra carpeta. No se comparten ejercicios sueltos entre versiones (cada
   versión tiene su archivo completo), pero los ejercicios ya resueltos se copian a la
-  versión nueva en vez de resolverlos de nuevo: ver «Antes de resolver» en
+  versión nueva en vez de resolverlos de nuevo: ver «A1. Antes de resolver» en
   [REGLAS.md](REGLAS.md).
 - **Nombres de las carpetas:** el tema, sin fecha (los TP se van cargando de la cursada
   más nueva a la más vieja, así que no se sabe cuál fue la primera). Si hay más de una
