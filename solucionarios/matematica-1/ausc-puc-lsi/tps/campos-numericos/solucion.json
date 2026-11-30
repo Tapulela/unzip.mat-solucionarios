@@ -140,15 +140,16 @@
          "pasos": [
           {
            "rel": "",
-           "der": [
-            "5,222… = ",
-            {
-             "frac": [
-              "52 − 5",
-              "9"
-             ]
-            }
-           ],
+           "der": "5,222…"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             "52 − 5",
+             "9"
+            ]
+           },
            "nota": "Período de una cifra: un 9 en el denominador"
           },
           {
@@ -215,15 +216,16 @@
          "pasos": [
           {
            "rel": "",
-           "der": [
-            "35% = ",
-            {
-             "frac": [
-              "35",
-              "100"
-             ]
-            }
-           ],
+           "der": "35%"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             "35",
+             "100"
+            ]
+           },
            "nota": "Por ciento: dividido 100"
           },
           {
@@ -281,8 +283,13 @@
          "pasos": [
           {
            "rel": "",
-           "der": "√(−4) = √4 · √(−1)",
-           "nota": "Raíz de un producto"
+           "der": "√(−4) = √(4 · (−1))"
+          },
+          {
+           "rel": "=",
+           "der": "√4 · √(−1)",
+           "nota": "Raíz de un producto",
+           "notaColor": "producto"
           },
           {
            "rel": "=",
@@ -6084,7 +6091,6 @@
           },
           {
            "seccion": true,
-           "marcador": true,
            "der": "Forma factorizada: a(k − k₁)(k − k₂)"
           },
           {

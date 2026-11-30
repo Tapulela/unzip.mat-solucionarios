@@ -171,6 +171,39 @@
      "tam": "S"
     }
    ]
+  },
+  {
+   "ruta": "../tps/sistemas-numericos-n-y-z-b/solucion.json",
+   "rotulo": "T.P. 8"
+  },
+  {
+   "ruta": "../tps/numeros-reales/solucion.json",
+   "rotulo": "T.P. 9",
+   "titulo": "Solucionario Matemática 1 — T.P. 9 · Sección 1: Números reales",
+   "cabecera": "Matemática 1\nT.P. 9 - Números reales y sucesiones - Año 2025 - Cuatrimestre 1",
+   "marcador": "T.P. 9 · Sección 1: Números reales",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: este trabajo práctico tiene dos secciones, «Números reales» y «Sucesiones», y cada una numera sus ejercicios desde 1, como en el PDF de la cursada.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "ruta": "../tps/sucesiones/solucion.json",
+   "rotulo": "T.P. 9",
+   "impar": false,
+   "titulo": "Solucionario Matemática 1 — T.P. 9 · Sección 2: Sucesiones",
+   "cabecera": "Matemática 1\nT.P. 9 - Números reales y sucesiones - Año 2025 - Cuatrimestre 1",
+   "marcador": "T.P. 9 · Sección 2: Sucesiones",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en el PDF de la cursada el último ejercicio de esta sección no tiene número; acá figura como Ejercicio 13.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
   }
  ]
 }

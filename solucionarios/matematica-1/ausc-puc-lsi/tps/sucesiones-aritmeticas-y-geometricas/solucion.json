@@ -458,7 +458,7 @@
    "enunciado": "Completá con la fórmula general:",
    "bloques": [
     {
-     "texto": "Nota para el estudiante: fórmulas del término general. En una PA: aₙ = a₁ + (n − 1) · d. En una PG: aₙ = a₁ · rⁿ⁻¹. Se escribe la fórmula y en el renglón siguiente se reemplazan los datos.",
+     "texto": "Nota para el estudiante: fórmulas del término general, conociendo dos términos aₖ y aₙ. En una PA: aₙ = aₖ + (n − k) · d. En una PG: aₙ = aₖ · rⁿ⁻ᵏ. Se escribe la fórmula, en el renglón siguiente se reemplazan n y k, y después los datos.",
      "color": "gris",
      "tam": "S"
     }
@@ -475,7 +475,36 @@
        "pasos": [
         {
          "izq": "aₙ",
-         "der": "a₁ + (n − 1) · d"
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₁₀",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "10",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 10 y k = 1",
+         "notaColor": "producto"
         },
         {
          "izq": "a₁₀",
@@ -484,18 +513,13 @@
            "t": "4",
            "color": "producto"
           },
-          " + (",
-          {
-           "t": "10",
-           "color": "producto"
-          },
-          " − 1) · ",
+          " + (10 − 1) · ",
           {
            "t": "5",
            "color": "producto"
           }
          ],
-         "nota": "Reemplazar a₁ = 4, n = 10 y d = 5",
+         "nota": "Reemplazar a₁ = 4 y d = 5",
          "notaColor": "producto"
         },
         {
@@ -546,7 +570,35 @@
        "pasos": [
         {
          "izq": "aₙ",
-         "der": "a₁ · rⁿ⁻¹"
+         "der": "aₖ · rⁿ⁻ᵏ"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₆",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " · r",
+          {
+           "t": "⁶",
+           "color": "producto"
+          },
+          "⁻",
+          {
+           "t": "¹",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 6 y k = 1",
+         "notaColor": "producto"
         },
         {
          "izq": "a₆",
@@ -560,12 +612,9 @@
            "t": "3",
            "color": "producto"
           },
-          {
-           "t": "⁶⁻¹",
-           "color": "producto"
-          }
+          "⁶⁻¹"
          ],
-         "nota": "Reemplazar a₁ = 2, r = 3 y n = 6",
+         "nota": "Reemplazar a₁ = 2 y r = 3",
          "notaColor": "producto"
         },
         {
@@ -617,7 +666,35 @@
        "pasos": [
         {
          "izq": "aₙ",
-         "der": "a₁ · rⁿ⁻¹"
+         "der": "aₖ · rⁿ⁻ᵏ"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₄",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " · r",
+          {
+           "t": "⁴",
+           "color": "producto"
+          },
+          "⁻",
+          {
+           "t": "¹",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 4 y k = 1",
+         "notaColor": "producto"
         },
         {
          "izq": "a₄",
@@ -631,12 +708,9 @@
            "t": "0,5",
            "color": "producto"
           },
-          {
-           "t": "⁴⁻¹",
-           "color": "producto"
-          }
+          "⁴⁻¹"
          ],
-         "nota": "Reemplazar a₁ = 100, r = 0,5 y n = 4",
+         "nota": "Reemplazar a₁ = 100 y r = 0,5",
          "notaColor": "producto"
         },
         {
@@ -705,7 +779,25 @@
          "pasos": [
           {
            "izq": "aₙ",
-           "der": "a₁ + (n − 1) · d"
+           "der": "aₖ + (n − k) · d"
+          },
+          {
+           "izq": "aₙ",
+           "der": [
+            "a",
+            {
+             "t": "₁",
+             "color": "producto"
+            },
+            " + (n − ",
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            ") · d"
+           ],
+           "nota": "Reemplazar k = 1",
+           "notaColor": "producto"
           },
           {
            "izq": "aₙ",
@@ -762,6 +854,10 @@
         },
         {
          "pasos": [
+          {
+           "izq": "aₙ",
+           "der": "3n − 1"
+          },
           {
            "izq": "a₁₀",
            "der": [
@@ -888,7 +984,24 @@
          "pasos": [
           {
            "izq": "aₙ",
-           "der": "a₁ · rⁿ⁻¹"
+           "der": "aₖ · rⁿ⁻ᵏ"
+          },
+          {
+           "izq": "aₙ",
+           "der": [
+            "a",
+            {
+             "t": "₁",
+             "color": "producto"
+            },
+            " · rⁿ⁻",
+            {
+             "t": "¹",
+             "color": "producto"
+            }
+           ],
+           "nota": "Reemplazar k = 1",
+           "notaColor": "producto"
           },
           {
            "izq": "aₙ",
@@ -1051,8 +1164,36 @@
        "pasos": [
         {
          "izq": "aₙ",
-         "rel": "=",
-         "der": "a₁ + (n − 1) · d"
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₅",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 5 y k = 1",
+         "notaColor": "producto"
         },
         {
          "izq": [
@@ -1067,14 +1208,9 @@
            "t": "6",
            "color": "producto"
           },
-          " + (",
-          {
-           "t": "5",
-           "color": "producto"
-          },
-          " − 1) · d"
+          " + (5 − 1) · d"
          ],
-         "nota": "Reemplazar a₅ = 26, a₁ = 6 y n = 5",
+         "nota": "Reemplazar a₅ = 26 y a₁ = 6",
          "notaColor": "producto"
         },
         {
@@ -1319,7 +1455,35 @@
        "pasos": [
         {
          "izq": "aₙ",
-         "der": "a₁ · rⁿ⁻¹"
+         "der": "aₖ · rⁿ⁻ᵏ"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₅",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " · r",
+          {
+           "t": "⁵",
+           "color": "producto"
+          },
+          "⁻",
+          {
+           "t": "¹",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 5 y k = 1",
+         "notaColor": "producto"
         },
         {
          "izq": "a₅",
@@ -1333,12 +1497,9 @@
            "t": "3",
            "color": "producto"
           },
-          {
-           "t": "⁵⁻¹",
-           "color": "producto"
-          }
+          "⁵⁻¹"
          ],
-         "nota": "Reemplazar a₁ = 3, r = 3 y n = 5",
+         "nota": "Reemplazar a₁ = 3 y r = 3",
          "notaColor": "producto"
         },
         {
@@ -1517,7 +1678,36 @@
        "pasos": [
         {
          "izq": "aₙ",
-         "der": "a₁ + (n − 1) · d"
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₁₂",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "12",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 12 y k = 1",
+         "notaColor": "producto"
         },
         {
          "izq": "a₁₂",
@@ -1526,18 +1716,13 @@
            "t": "200",
            "color": "producto"
           },
-          " + (",
-          {
-           "t": "12",
-           "color": "producto"
-          },
-          " − 1) · ",
+          " + (12 − 1) · ",
           {
            "t": "50",
            "color": "producto"
           }
          ],
-         "nota": "Reemplazar a₁ = 200, n = 12 y d = 50",
+         "nota": "Reemplazar a₁ = 200 y d = 50",
          "notaColor": "producto"
         },
         {
@@ -1681,7 +1866,15 @@
      "texto": "Cada año el capital aumenta un 10 %: se multiplica por 1 + 0,10 = 1,1. Los capitales al final de cada año forman una PG con r = 1,1."
     },
     {
+     "texto": "Capital al final del año 1: el capital inicial multiplicado por r.",
+     "unir": true
+    },
+    {
      "pasos": [
+      {
+       "izq": "a₁",
+       "der": "1000 · r"
+      },
       {
        "izq": "a₁",
        "der": [
@@ -1691,7 +1884,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Capital al final del año 1",
+       "nota": "Reemplazar r = 1,1",
        "notaColor": "producto"
       },
       {
@@ -1699,7 +1892,9 @@
        "der": {
         "t": "1100",
         "color": "producto"
-       }
+       },
+       "nota": "Multiplicar",
+       "notaColor": "producto"
       }
      ]
     },
@@ -1707,7 +1902,35 @@
      "pasos": [
       {
        "izq": "aₙ",
-       "der": "a₁ · rⁿ⁻¹"
+       "der": "aₖ · rⁿ⁻ᵏ"
+      },
+      {
+       "izq": [
+        "a",
+        {
+         "t": "₅",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " · r",
+        {
+         "t": "⁵",
+         "color": "producto"
+        },
+        "⁻",
+        {
+         "t": "¹",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar n = 5 y k = 1",
+       "notaColor": "producto"
       },
       {
        "izq": "a₅",
@@ -1721,12 +1944,9 @@
          "t": "1,1",
          "color": "producto"
         },
-        {
-         "t": "⁵⁻¹",
-         "color": "producto"
-        }
+        "⁵⁻¹"
        ],
-       "nota": "Reemplazar a₁ = 1100, r = 1,1 y n = 5",
+       "nota": "Reemplazar a₁ = 1100 y r = 1,1",
        "notaColor": "producto"
       },
       {
@@ -1788,7 +2008,35 @@
      "pasos": [
       {
        "izq": "aₙ",
-       "der": "a₁ · rⁿ⁻¹"
+       "der": "aₖ · rⁿ⁻ᵏ"
+      },
+      {
+       "izq": [
+        "a",
+        {
+         "t": "₁₁",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " · r",
+        {
+         "t": "¹¹",
+         "color": "producto"
+        },
+        "⁻",
+        {
+         "t": "¹",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar n = 11 y k = 1",
+       "notaColor": "producto"
       },
       {
        "izq": "a₁₁",
@@ -1802,12 +2050,9 @@
          "t": "2",
          "color": "producto"
         },
-        {
-         "t": "¹¹⁻¹",
-         "color": "producto"
-        }
+        "¹¹⁻¹"
        ],
-       "nota": "Reemplazar a₁ = 1, r = 2 y n = 11",
+       "nota": "Reemplazar a₁ = 1 y r = 2",
        "notaColor": "producto"
       },
       {
@@ -1861,7 +2106,15 @@
      "texto": "En cada rebote la pelota sube el 80 % de la altura anterior: las alturas de los rebotes forman una PG con r = 0,8."
     },
     {
+     "texto": "Altura del primer rebote: la altura inicial multiplicada por r.",
+     "unir": true
+    },
+    {
      "pasos": [
+      {
+       "izq": "a₁",
+       "der": "10 · r"
+      },
       {
        "izq": "a₁",
        "der": [
@@ -1871,7 +2124,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Altura del primer rebote",
+       "nota": "Reemplazar r = 0,8",
        "notaColor": "producto"
       },
       {
@@ -1879,7 +2132,9 @@
        "der": {
         "t": "8",
         "color": "producto"
-       }
+       },
+       "nota": "Multiplicar",
+       "notaColor": "producto"
       }
      ]
     },
@@ -1887,7 +2142,35 @@
      "pasos": [
       {
        "izq": "aₙ",
-       "der": "a₁ · rⁿ⁻¹"
+       "der": "aₖ · rⁿ⁻ᵏ"
+      },
+      {
+       "izq": [
+        "a",
+        {
+         "t": "₄",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " · r",
+        {
+         "t": "⁴",
+         "color": "producto"
+        },
+        "⁻",
+        {
+         "t": "¹",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar n = 4 y k = 1",
+       "notaColor": "producto"
       },
       {
        "izq": "a₄",
@@ -1901,12 +2184,9 @@
          "t": "0,8",
          "color": "producto"
         },
-        {
-         "t": "⁴⁻¹",
-         "color": "producto"
-        }
+        "⁴⁻¹"
        ],
-       "nota": "Reemplazar a₁ = 8, r = 0,8 y n = 4",
+       "nota": "Reemplazar a₁ = 8 y r = 0,8",
        "notaColor": "producto"
       },
       {
@@ -1971,7 +2251,36 @@
        "pasos": [
         {
          "izq": "aₙ",
-         "der": "a₁ + (n − 1) · d"
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₁₅",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "15",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 15 y k = 1",
+         "notaColor": "producto"
         },
         {
          "izq": "a₁₅",
@@ -1980,18 +2289,13 @@
            "t": "20",
            "color": "producto"
           },
-          " + (",
-          {
-           "t": "15",
-           "color": "producto"
-          },
-          " − 1) · ",
+          " + (15 − 1) · ",
           {
            "t": "3",
            "color": "producto"
           }
          ],
-         "nota": "Reemplazar a₁ = 20, n = 15 y d = 3",
+         "nota": "Reemplazar a₁ = 20 y d = 3",
          "notaColor": "producto"
         },
         {

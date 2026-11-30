@@ -1200,7 +1200,10 @@
       {
        "pasos": [
         {
-         "der": "p ∧ q = V  ⇒  p = V  y  q = V",
+         "der": "p ∧ q = V"
+        },
+        {
+         "der": "⇒  p = V  y  q = V",
          "nota": [
           "∧ es V sólo si las dos",
           "son V"
@@ -1243,7 +1246,10 @@
       {
        "pasos": [
         {
-         "der": "p ∨ q = F  ⇒  p = F  y  q = F",
+         "der": "p ∨ q = F"
+        },
+        {
+         "der": "⇒  p = F  y  q = F",
          "nota": [
           "∨ es F sólo si las dos",
           "son F"
@@ -1303,7 +1309,10 @@
       {
        "pasos": [
         {
-         "der": "p → q = F  ⇒  p = V  y  q = F",
+         "der": "p → q = F"
+        },
+        {
+         "der": "⇒  p = V  y  q = F",
          "nota": "→ es F sólo si V → F"
         },
         {
@@ -1343,7 +1352,10 @@
       {
        "pasos": [
         {
-         "der": "p ↔ q = V  ⇒  p y q valen lo mismo",
+         "der": "p ↔ q = V"
+        },
+        {
+         "der": "⇒  p y q valen lo mismo",
          "nota": [
           "↔ es V si los dos",
           "valen igual"

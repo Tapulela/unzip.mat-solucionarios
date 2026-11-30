@@ -448,17 +448,17 @@
    "enunciado": "Hallar el complemento de\nA = {x ∈ ℕ : 1 ≤ x} y de\nB = {x ∈ ℝ : 1 ≤ x}\nconsiderando a ℕ como universo para A y ℝ como universo para B.",
    "bloques": [
     { "texto": "Nota para el estudiante: el complemento son los elementos del universo que no cumplen la condición del conjunto. Por eso se niega la condición. Tomamos ℕ = {1, 2, 3, …}.", "color": "gris", "tam": "S" },
-    { "texto": "Complemento de A, con universo ℕ.", "color": "azul" },
+    { "texto": "Complemento de A, con universo ℕ, por la definición de complemento:", "color": "azul" },
     { "pasos": [
-      { "izq": "Aᶜ", "der": "{x ∈ ℕ : x ∉ A}", "nota": "Definición de complemento" },
+      { "izq": "Aᶜ", "der": "{x ∈ ℕ : x ∉ A}" },
       { "rel": "=", "der": [ "{x ∈ ℕ : ", { "t": "¬(1 ≤ x)", "color": "producto" }, "}" ], "nota": "Negar la condición de A", "notaColor": "producto" },
       { "rel": "=", "der": [ "{x ∈ ℕ : ", { "t": "1 > x", "color": "producto" }, "}" ], "nota": "La negación de 1 ≤ x es 1 > x", "notaColor": "producto" },
       { "rel": "=", "der": "∅", "nota": "Ningún natural es menor que 1" },
       { "seccion": true, "der": "Aᶜ = ∅", "color": "azul", "caja": "azul" }
     ] },
-    { "texto": "Complemento de B, con universo ℝ.", "color": "azul" },
+    { "texto": "Complemento de B, con universo ℝ, por la definición de complemento:", "color": "azul" },
     { "pasos": [
-      { "izq": "Bᶜ", "der": "{x ∈ ℝ : x ∉ B}", "nota": "Definición de complemento" },
+      { "izq": "Bᶜ", "der": "{x ∈ ℝ : x ∉ B}" },
       { "rel": "=", "der": [ "{x ∈ ℝ : ", { "t": "¬(1 ≤ x)", "color": "producto" }, "}" ], "nota": "Negar la condición de B", "notaColor": "producto" },
       { "rel": "=", "der": [ "{x ∈ ℝ : ", { "t": "1 > x", "color": "producto" }, "}" ], "nota": "La negación de 1 ≤ x es 1 > x", "notaColor": "producto" },
       { "rel": "=", "der": "(−∞, 1)", "nota": "Escribir como intervalo" },
@@ -486,9 +486,10 @@
         "operacion": "interseccion", "estilo": "lineas", "mostrarUnion": false, "mostrarResultado": false, "titulos": false,
         "referencia": false, "largo": "corta", "tamExtremos": "M", "margenIzq": 20, "margenDer": 20 } },
       { "texto": "Nota para el estudiante: la línea de arriba es A y la de abajo es B.", "color": "gris", "tam": "S" },
+      { "texto": "Lo de A que no está en B, y lo de B que no está en A:", "unir": true },
       { "pasos": [
-        { "izq": "A − B", "der": "(3, +∞)", "nota": "Lo de A que no está en B" },
-        { "izq": "B − A", "der": "(−∞, 1)", "nota": "Lo de B que no está en A" },
+        { "izq": "A − B", "der": "(3, +∞)" },
+        { "izq": "B − A", "der": "(−∞, 1)" },
         { "seccion": true, "izq": "A Δ B", "der": "(A − B) ∪ (B − A)", "nota": "Definición de diferencia simétrica" },
         { "rel": "=", "der": [ { "t": "(3, +∞)", "color": "producto" }, " ∪ ", { "t": "(−∞, 1)", "color": "producto" } ], "nota": "Reemplazar A − B y B − A", "notaColor": "producto" },
         { "seccion": true, "der": "A Δ B = (−∞, 1) ∪ (3, +∞)", "color": "azul", "caja": "azul" }
@@ -521,9 +522,9 @@
    "numero": 14,
    "enunciado": "Si U = ℤ,\nA = {n ∈ ℤ / n es múltiplo de 3},\nB = {n ∈ ℤ / n es múltiplo de 4}\ncalcula (A ∪ B)ᶜ y (A ∩ B)ᶜ",
    "bloques": [
-    { "texto": "Complemento de la unión.", "color": "azul" },
+    { "texto": "Complemento de la unión, por la ley de De Morgan:", "color": "azul" },
     { "pasos": [
-      { "izq": "(A ∪ B)ᶜ", "der": "Aᶜ ∩ Bᶜ", "nota": "Ley de De Morgan" },
+      { "izq": "(A ∪ B)ᶜ", "der": "Aᶜ ∩ Bᶜ" },
       { "rel": "=", "der": "{n ∈ ℤ : n ∉ A y n ∉ B}", "nota": ["Definición de complemento", "y de intersección"] }
     ] },
     { "pasos": [
@@ -565,9 +566,9 @@
         { "der": "Hipótesis:  A ⊆ C  y  B ⊆ C", "color": "azul" },
         { "der": "Tesis:  A ∪ B ⊆ C", "color": "azul" }
       ] },
-      { "texto": "Demostración. Sea x ∈ A ∪ B. Hay que ver que x ∈ C.", "color": "azul" },
+      { "texto": "Demostración. Sea x ∈ A ∪ B. Hay que ver que x ∈ C. Por la definición de unión:", "color": "azul" },
       { "pasos": [
-        { "izq": "x ∈ A ∪ B", "rel": "⇒", "der": "x ∈ A  ∨  x ∈ B", "nota": "Definición de unión" },
+        { "izq": "x ∈ A ∪ B", "rel": "⇒", "der": "x ∈ A  ∨  x ∈ B" },
         { "rel": "⇒", "der": [ { "t": "x ∈ C", "color": "producto" }, "  ∨  ", { "t": "x ∈ C", "color": "producto" } ], "nota": ["Hipótesis: A ⊆ C y B ⊆ C"], "notaColor": "producto" },
         { "rel": "⇒", "der": "x ∈ C", "nota": "Idempotencia: p ∨ p ≡ p" }
       ] },
@@ -579,9 +580,9 @@
      "numero": "c",
      "enunciado": "(A ∩ B)ᶜ = Aᶜ ∪ Bᶜ",
      "bloques": [
-      { "texto": "Demostración. Probamos la igualdad elemento a elemento, viendo que x está en el primer conjunto si y solo si está en el segundo.", "color": "azul" },
+      { "texto": "Demostración. Probamos la igualdad elemento a elemento, viendo que x está en el primer conjunto si y solo si está en el segundo. Por la definición de complemento:", "color": "azul" },
       { "pasos": [
-        { "izq": "x ∈ (A ∩ B)ᶜ", "rel": "⇔", "der": "x ∉ A ∩ B", "nota": "Definición de complemento" },
+        { "izq": "x ∈ (A ∩ B)ᶜ", "rel": "⇔", "der": "x ∉ A ∩ B" },
         { "rel": "⇔", "der": "¬(x ∈ A  ∧  x ∈ B)", "nota": "Definición de intersección" },
         { "rel": "⇔", "der": "x ∉ A  ∨  x ∉ B", "nota": "De Morgan: ¬(p ∧ q) ≡ ¬p ∨ ¬q" },
         { "rel": "⇔", "der": "x ∈ Aᶜ  ∨  x ∈ Bᶜ", "nota": "Definición de complemento" },
@@ -619,31 +620,31 @@
         "variables": "v, x, y, n", "mostrar": "planteo", "tamano": "chico", "tamTexto": "M",
         "cardinales": "datos", "trazos": "distintos", "colores": false, "datos": false, "referencias": false,
         "ecuaciones": false, "pasos": false, "textos": "debajo", "titulos": false } },
-      { "texto": "Rojas.", "color": "azul" },
+      { "texto": "Rojas: sólo R, R y A, los tres y x.", "color": "azul" },
       { "pasos": [
-        { "izq": "         23", "der": "3 + 9 + 5 + x", "nota": "Sólo R, R y A, los tres y x" },
+        { "izq": "         23", "der": "3 + 9 + 5 + x" },
         { "izq": "         23", "der": [ { "t": "17", "color": "suma" }, " + x" ] },
         { "izq": "23 − 17", "der": [ "17 + x ", { "t": "− 17", "color": "suma" } ], "nota": "Restar 17 en los dos miembros", "notaColor": "suma" },
         { "izq": "           6", "der": "x" }
       ] },
-      { "texto": "Azules.", "color": "azul" },
+      { "texto": "Azules: sólo A, R y A, los tres e y.", "color": "azul" },
       { "pasos": [
-        { "izq": "         29", "der": "8 + 9 + 5 + y", "nota": "Sólo A, R y A, los tres e y" },
+        { "izq": "         29", "der": "8 + 9 + 5 + y" },
         { "izq": "         29", "der": [ { "t": "22", "color": "suma" }, " + y" ] },
         { "izq": "29 − 22", "der": [ "22 + y ", { "t": "− 22", "color": "suma" } ], "nota": "Restar 22 en los dos miembros", "notaColor": "suma" },
         { "izq": "           7", "der": "y" }
       ] },
-      { "texto": "Verdes.", "color": "azul" },
+      { "texto": "Verdes: sólo V, x, y, los tres.", "color": "azul" },
       { "pasos": [
-        { "izq": "         18", "der": "v + x + y + 5", "nota": "Sólo V, x, y, los tres" },
+        { "izq": "         18", "der": "v + x + y + 5" },
         { "izq": "         18", "der": [ "v + ", { "t": "6", "color": "producto" }, " + ", { "t": "7", "color": "producto" }, " + 5" ], "nota": "Reemplazar x = 6 e y = 7", "notaColor": "producto" },
         { "izq": "         18", "der": [ "v + ", { "t": "18", "color": "suma" } ] },
         { "izq": "18 − 18", "der": [ "v + 18 ", { "t": "− 18", "color": "suma" } ], "nota": "Restar 18 en los dos miembros", "notaColor": "suma" },
         { "izq": "           0", "der": "v" }
       ] },
-      { "texto": "Sin ningún color.", "color": "azul" },
+      { "texto": "Sin ningún color: el total menos las fichas con color.", "color": "azul" },
       { "pasos": [
-        { "izq": "      n", "der": "38 − (v + 3 + 8 + x + y + 9 + 5)", "nota": "Total menos las fichas con color" },
+        { "izq": "      n", "der": "38 − (v + 3 + 8 + x + y + 9 + 5)" },
         { "rel": "=", "der": [ "38 − (", { "t": "0", "color": "producto" }, " + 3 + 8 + ", { "t": "6", "color": "producto" }, " + ", { "t": "7", "color": "producto" }, " + 9 + 5)" ], "nota": "Reemplazar v, x e y", "notaColor": "producto" },
         { "rel": "=", "der": "38 − 38" },
         { "rel": "=", "der": "0" }
@@ -708,9 +709,9 @@
      "numero": "4",
      "enunciado": "De un total de 60 estudiantes de PUC, 15 estudian solamente programación; 11 estudian Programación e inglés; 12 estudian sólo portugués; 8 estudian programación y portugués; 10 estudian sólo inglés; 5 estudian inglés y portugués y 3 los tres idiomas.",
      "bloques": [
-      { "texto": "Llamamos Pr a programación, In a inglés y Po a portugués. «Programación e inglés» (11) cuenta también a los 3 que estudian los tres, y lo mismo pasa con 8 y con 5. Primero hallamos las zonas de dos idiomas solamente.", "color": "azul" },
+      { "texto": "Llamamos Pr a programación, In a inglés y Po a portugués. «Programación e inglés» (11) cuenta también a los 3 que estudian los tres, y lo mismo pasa con 8 y con 5. Primero hallamos las zonas de dos idiomas solamente: a cada una se le restan los que estudian los tres.", "color": "azul" },
       { "pasos": [
-        { "izq": " Sólo Pr e In", "der": [ "11 ", { "t": "− 3", "color": "suma" } ], "nota": "Restar los que estudian los tres", "notaColor": "suma" },
+        { "izq": " Sólo Pr e In", "der": [ "11 ", { "t": "− 3", "color": "suma" } ] },
         { "rel": "=", "der": "8" },
         { "izq": "Sólo Pr y Po", "der": [ "8 ", { "t": "− 3", "color": "suma" } ] },
         { "rel": "=", "der": "5" },
@@ -724,8 +725,9 @@
      "numero": "4.a",
      "enunciado": "¿Cuántos no estudian ningún idioma?",
      "bloques": [
+      { "texto": "Se suman todas las zonas:", "unir": true },
       { "pasos": [
-        { "izq": "Alguno", "der": "15 + 10 + 12 + 8 + 5 + 2 + 3", "nota": "Sumar todas las zonas" },
+        { "izq": "Alguno", "der": "15 + 10 + 12 + 8 + 5 + 2 + 3" },
         { "rel": "=", "der": "55" },
         { "seccion": true, "izq": "Ninguno", "der": "60 − 55", "nota": "Restar del total" },
         { "rel": "=", "der": "5" }
@@ -737,8 +739,9 @@
      "numero": "4.b",
      "enunciado": "¿Cuántos estudian portugués?",
      "bloques": [
+      { "texto": "Se suman las zonas dentro de Po:", "unir": true },
       { "pasos": [
-        { "izq": "|Po|", "der": "12 + 5 + 2 + 3", "nota": "Sumar las zonas dentro de Po" },
+        { "izq": "|Po|", "der": "12 + 5 + 2 + 3" },
         { "rel": "=", "der": "22" }
       ] },
       { "pasos": [ { "der": "22 estudian portugués.", "color": "azul", "caja": "azul" } ] }
@@ -756,8 +759,9 @@
      "numero": "4.d",
      "enunciado": "¿Cuántos estudian programación?",
      "bloques": [
+      { "texto": "Se suman las zonas dentro de Pr:", "unir": true },
       { "pasos": [
-        { "izq": "|Pr|", "der": "15 + 8 + 5 + 3", "nota": "Sumar las zonas dentro de Pr" },
+        { "izq": "|Pr|", "der": "15 + 8 + 5 + 3" },
         { "rel": "=", "der": "31" }
       ] },
       { "pasos": [ { "der": "31 estudian programación.", "color": "azul", "caja": "azul" } ] }

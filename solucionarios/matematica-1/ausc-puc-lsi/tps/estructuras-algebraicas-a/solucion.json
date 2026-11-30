@@ -1072,7 +1072,11 @@
          "pasos": [
           {
            "rel": "",
-           "der": "P ∩ A = P",
+           "der": "P ∩ A"
+          },
+          {
+           "rel": "=",
+           "der": "P",
            "nota": "P ⊆ A"
           }
          ],
@@ -10685,11 +10689,15 @@
        "color": "azul"
       },
       {
-       "texto": "Sin divisores de cero: supongamos (a, b) · (c, d) = (0, 0) con (a, b) ≠ (0, 0), o sea a² + b² ≠ 0.",
+       "texto": "Sin divisores de cero: supongamos un producto igual a (0, 0) con (a, b) ≠ (0, 0), o sea a² + b² ≠ 0.",
        "color": "azul"
       },
       {
        "pasos": [
+        {
+         "rel": "",
+         "der": "(a, b) · (c, d) = (0, 0)"
+        },
         {
          "rel": "",
          "der": {

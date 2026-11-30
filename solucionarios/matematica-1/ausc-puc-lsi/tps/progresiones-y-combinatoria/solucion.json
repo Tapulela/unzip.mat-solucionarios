@@ -42,14 +42,56 @@
       "enunciado": "El cuarto término de una progresión aritmética es 10, y el sexto es 16. Escribir la progresión.",
       "bloques": [
         {
-          "texto": "En una progresión aritmética cada término se obtiene sumando la diferencia d al anterior. De a₄ a a₆ hay dos pasos, así que se suma dos veces d:",
+          "texto": "Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
           "unir": true
         },
         {
           "pasos": [
             {
+              "izq": "aₙ",
+              "der": "aₖ + (n − k) · d"
+            },
+            {
+              "izq": [
+                "a",
+                {
+                  "t": "₆",
+                  "color": "producto"
+                }
+              ],
+              "der": [
+                "a",
+                {
+                  "t": "₄",
+                  "color": "producto"
+                },
+                " + (",
+                {
+                  "t": "6",
+                  "color": "producto"
+                },
+                " − ",
+                {
+                  "t": "4",
+                  "color": "producto"
+                },
+                ") · d"
+              ],
+              "nota": "Reemplazar n = 6 y k = 4",
+              "notaColor": "producto"
+            },
+            {
               "izq": "a₆",
-              "der": "a₄ + 2 · d"
+              "der": [
+                "a₄ + ",
+                {
+                  "t": "2",
+                  "color": "suma"
+                },
+                " · d"
+              ],
+              "nota": "Restar 6 − 4",
+              "notaColor": "suma"
             },
             {
               "izq": [
@@ -128,14 +170,56 @@
           ]
         },
         {
-          "texto": "Para hallar a₁ se retrocede tres pasos desde a₄:",
+          "texto": "Para hallar a₁ se usa la misma fórmula, con n = 4 y k = 1:",
           "unir": true
         },
         {
           "pasos": [
             {
+              "izq": "aₙ",
+              "der": "aₖ + (n − k) · d"
+            },
+            {
+              "izq": [
+                "a",
+                {
+                  "t": "₄",
+                  "color": "producto"
+                }
+              ],
+              "der": [
+                "a",
+                {
+                  "t": "₁",
+                  "color": "producto"
+                },
+                " + (",
+                {
+                  "t": "4",
+                  "color": "producto"
+                },
+                " − ",
+                {
+                  "t": "1",
+                  "color": "producto"
+                },
+                ") · d"
+              ],
+              "nota": "Reemplazar n = 4 y k = 1",
+              "notaColor": "producto"
+            },
+            {
               "izq": "a₄",
-              "der": "a₁ + 3 · d"
+              "der": [
+                "a₁ + ",
+                {
+                  "t": "3",
+                  "color": "suma"
+                },
+                " · d"
+              ],
+              "nota": "Restar 4 − 1",
+              "notaColor": "suma"
             },
             {
               "izq": [
@@ -188,14 +272,32 @@
           ]
         },
         {
-          "texto": "Término general (Término general de una progresión aritmética: aₙ = a₁ + (n − 1) · d):",
+          "texto": "Término general de la progresión, con k = 1:",
           "unir": true
         },
         {
           "pasos": [
             {
               "izq": "aₙ",
-              "der": "a₁ + (n − 1) · d"
+              "der": "aₖ + (n − k) · d"
+            },
+            {
+              "izq": "aₙ",
+              "der": [
+                "a",
+                {
+                  "t": "₁",
+                  "color": "producto"
+                },
+                " + (n − ",
+                {
+                  "t": "1",
+                  "color": "producto"
+                },
+                ") · d"
+              ],
+              "nota": "Reemplazar k = 1",
+              "notaColor": "producto"
             },
             {
               "rel": "=",
@@ -253,14 +355,56 @@
       "enunciado": "Escribir tres medios aritméticos entre 3 y 23.",
       "bloques": [
         {
-          "texto": "Interpolar tres medios entre 3 y 23 es armar una progresión aritmética de 5 términos con a₁ = 3 y a₅ = 23. Término general de una progresión aritmética: aₙ = a₁ + (n − 1) · d.",
+          "texto": "Interpolar tres medios entre 3 y 23 es armar una progresión aritmética de 5 términos con a₁ = 3 y a₅ = 23. Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
           "unir": true
         },
         {
           "pasos": [
             {
+              "izq": "aₙ",
+              "der": "aₖ + (n − k) · d"
+            },
+            {
+              "izq": [
+                "a",
+                {
+                  "t": "₅",
+                  "color": "producto"
+                }
+              ],
+              "der": [
+                "a",
+                {
+                  "t": "₁",
+                  "color": "producto"
+                },
+                " + (",
+                {
+                  "t": "5",
+                  "color": "producto"
+                },
+                " − ",
+                {
+                  "t": "1",
+                  "color": "producto"
+                },
+                ") · d"
+              ],
+              "nota": "Reemplazar n = 5 y k = 1",
+              "notaColor": "producto"
+            },
+            {
               "izq": "a₅",
-              "der": "a₁ + 4 · d"
+              "der": [
+                "a₁ + ",
+                {
+                  "t": "4",
+                  "color": "suma"
+                },
+                " · d"
+              ],
+              "nota": "Restar 5 − 1",
+              "notaColor": "suma"
             },
             {
               "izq": [
@@ -372,14 +516,56 @@
       "enunciado": "Interpolar tres medios aritméticos entre 8 y −12.",
       "bloques": [
         {
-          "texto": "Interpolar tres medios entre 8 y −12 es armar una progresión aritmética de 5 términos con a₁ = 8 y a₅ = −12. Término general de una progresión aritmética: aₙ = a₁ + (n − 1) · d.",
+          "texto": "Interpolar tres medios entre 8 y −12 es armar una progresión aritmética de 5 términos con a₁ = 8 y a₅ = −12. Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
           "unir": true
         },
         {
           "pasos": [
             {
+              "izq": "aₙ",
+              "der": "aₖ + (n − k) · d"
+            },
+            {
+              "izq": [
+                "a",
+                {
+                  "t": "₅",
+                  "color": "producto"
+                }
+              ],
+              "der": [
+                "a",
+                {
+                  "t": "₁",
+                  "color": "producto"
+                },
+                " + (",
+                {
+                  "t": "5",
+                  "color": "producto"
+                },
+                " − ",
+                {
+                  "t": "1",
+                  "color": "producto"
+                },
+                ") · d"
+              ],
+              "nota": "Reemplazar n = 5 y k = 1",
+              "notaColor": "producto"
+            },
+            {
               "izq": "a₅",
-              "der": "a₁ + 4 · d"
+              "der": [
+                "a₁ + ",
+                {
+                  "t": "4",
+                  "color": "suma"
+                },
+                " · d"
+              ],
+              "nota": "Restar 5 − 1",
+              "notaColor": "suma"
             },
             {
               "izq": [
@@ -494,14 +680,56 @@
           "seccion": "Diferencia",
           "bloques": [
             {
-              "texto": "Término general de una progresión aritmética: aₙ = a₁ + (n − 1) · d.",
+              "texto": "Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
               "unir": true
             },
             {
               "pasos": [
                 {
+                  "izq": "aₙ",
+                  "der": "aₖ + (n − k) · d"
+                },
+                {
+                  "izq": [
+                    "a",
+                    {
+                      "t": "₁₅",
+                      "color": "producto"
+                    }
+                  ],
+                  "der": [
+                    "a",
+                    {
+                      "t": "₁",
+                      "color": "producto"
+                    },
+                    " + (",
+                    {
+                      "t": "15",
+                      "color": "producto"
+                    },
+                    " − ",
+                    {
+                      "t": "1",
+                      "color": "producto"
+                    },
+                    ") · d"
+                  ],
+                  "nota": "Reemplazar n = 15 y k = 1",
+                  "notaColor": "producto"
+                },
+                {
                   "izq": "a₁₅",
-                  "der": "a₁ + 14 · d"
+                  "der": [
+                    "a₁ + ",
+                    {
+                      "t": "14",
+                      "color": "suma"
+                    },
+                    " · d"
+                  ],
+                  "nota": "Restar 15 − 1",
+                  "notaColor": "suma"
                 },
                 {
                   "izq": [
@@ -690,14 +918,56 @@
           "unir": true
         },
         {
-          "texto": "Término general de una progresión aritmética: aₙ = a₁ + (n − 1) · d.",
+          "texto": "Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
           "unir": true
         },
         {
           "pasos": [
             {
+              "izq": "aₙ",
+              "der": "aₖ + (n − k) · d"
+            },
+            {
+              "izq": [
+                "a",
+                {
+                  "t": "₁₅",
+                  "color": "producto"
+                }
+              ],
+              "der": [
+                "a",
+                {
+                  "t": "₁",
+                  "color": "producto"
+                },
+                " + (",
+                {
+                  "t": "15",
+                  "color": "producto"
+                },
+                " − ",
+                {
+                  "t": "1",
+                  "color": "producto"
+                },
+                ") · d"
+              ],
+              "nota": "Reemplazar n = 15 y k = 1",
+              "notaColor": "producto"
+            },
+            {
               "izq": "a₁₅",
-              "der": "a₁ + 14 · d"
+              "der": [
+                "a₁ + ",
+                {
+                  "t": "14",
+                  "color": "suma"
+                },
+                " · d"
+              ],
+              "nota": "Restar 15 − 1",
+              "notaColor": "suma"
             },
             {
               "rel": "=",
@@ -816,14 +1086,56 @@
           "unir": true
         },
         {
-          "texto": "Término general de una progresión aritmética: aₙ = a₁ + (n − 1) · d.",
+          "texto": "Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
           "unir": true
         },
         {
           "pasos": [
             {
+              "izq": "aₙ",
+              "der": "aₖ + (n − k) · d"
+            },
+            {
+              "izq": [
+                "a",
+                {
+                  "t": "₁₅",
+                  "color": "producto"
+                }
+              ],
+              "der": [
+                "a",
+                {
+                  "t": "₁",
+                  "color": "producto"
+                },
+                " + (",
+                {
+                  "t": "15",
+                  "color": "producto"
+                },
+                " − ",
+                {
+                  "t": "1",
+                  "color": "producto"
+                },
+                ") · d"
+              ],
+              "nota": "Reemplazar n = 15 y k = 1",
+              "notaColor": "producto"
+            },
+            {
               "izq": "a₁₅",
-              "der": "a₁ + 14 · d"
+              "der": [
+                "a₁ + ",
+                {
+                  "t": "14",
+                  "color": "suma"
+                },
+                " · d"
+              ],
+              "nota": "Restar 15 − 1",
+              "notaColor": "suma"
             },
             {
               "rel": "=",
@@ -942,14 +1254,56 @@
           "unir": true
         },
         {
-          "texto": "Término general de una progresión aritmética: aₙ = a₁ + (n − 1) · d.",
+          "texto": "Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
           "unir": true
         },
         {
           "pasos": [
             {
+              "izq": "aₙ",
+              "der": "aₖ + (n − k) · d"
+            },
+            {
+              "izq": [
+                "a",
+                {
+                  "t": "₁₅",
+                  "color": "producto"
+                }
+              ],
+              "der": [
+                "a",
+                {
+                  "t": "₁",
+                  "color": "producto"
+                },
+                " + (",
+                {
+                  "t": "15",
+                  "color": "producto"
+                },
+                " − ",
+                {
+                  "t": "1",
+                  "color": "producto"
+                },
+                ") · d"
+              ],
+              "nota": "Reemplazar n = 15 y k = 1",
+              "notaColor": "producto"
+            },
+            {
               "izq": "a₁₅",
-              "der": "a₁ + 14 · d"
+              "der": [
+                "a₁ + ",
+                {
+                  "t": "14",
+                  "color": "suma"
+                },
+                " · d"
+              ],
+              "nota": "Restar 15 − 1",
+              "notaColor": "suma"
             },
             {
               "rel": "=",
@@ -1595,14 +1949,54 @@
       "enunciado": "El 2º término de una progresión geométrica es 6, y el 5º es 48. Escribir la progresión.",
       "bloques": [
         {
-          "texto": "En una progresión geométrica cada término se obtiene multiplicando el anterior por la razón r. De a₂ a a₅ hay tres pasos, así que se multiplica tres veces por r:",
+          "texto": "Término general de una progresión geométrica, conociendo dos términos aₖ y aₙ:",
           "unir": true
         },
         {
           "pasos": [
             {
+              "izq": "aₙ",
+              "der": "aₖ · rⁿ⁻ᵏ"
+            },
+            {
+              "izq": [
+                "a",
+                {
+                  "t": "₅",
+                  "color": "producto"
+                }
+              ],
+              "der": [
+                "a",
+                {
+                  "t": "₂",
+                  "color": "producto"
+                },
+                " · r",
+                {
+                  "t": "⁵",
+                  "color": "producto"
+                },
+                "⁻",
+                {
+                  "t": "²",
+                  "color": "producto"
+                }
+              ],
+              "nota": "Reemplazar n = 5 y k = 2",
+              "notaColor": "producto"
+            },
+            {
               "izq": "a₅",
-              "der": "a₂ · r³"
+              "der": [
+                "a₂ · r",
+                {
+                  "t": "³",
+                  "color": "suma"
+                }
+              ],
+              "nota": "Restar 5 − 2",
+              "notaColor": "suma"
             },
             {
               "izq": [
@@ -1679,14 +2073,57 @@
           ]
         },
         {
-          "texto": "Para hallar a₁ se retrocede un paso desde a₂:",
+          "texto": "Para hallar a₁ se usa la misma fórmula, con n = 2 y k = 1:",
           "unir": true
         },
         {
           "pasos": [
             {
+              "izq": "aₙ",
+              "der": "aₖ · rⁿ⁻ᵏ"
+            },
+            {
+              "izq": [
+                "a",
+                {
+                  "t": "₂",
+                  "color": "producto"
+                }
+              ],
+              "der": [
+                "a",
+                {
+                  "t": "₁",
+                  "color": "producto"
+                },
+                " · r",
+                {
+                  "t": "²",
+                  "color": "producto"
+                },
+                "⁻",
+                {
+                  "t": "¹",
+                  "color": "producto"
+                }
+              ],
+              "nota": "Reemplazar n = 2 y k = 1",
+              "notaColor": "producto"
+            },
+            {
               "izq": "a₂",
-              "der": "a₁ · r"
+              "der": [
+                "a₁ · ",
+                {
+                  "t": "r",
+                  "color": "suma"
+                }
+              ],
+              "nota": [
+                "Restar 2 − 1",
+                "r¹ = r"
+              ],
+              "notaColor": "suma"
             },
             {
               "izq": [
@@ -1743,14 +2180,31 @@
           ]
         },
         {
-          "texto": "Término general de una progresión geométrica: aₙ = a₁ · rⁿ⁻¹:",
+          "texto": "Término general de la progresión, con k = 1:",
           "unir": true
         },
         {
           "pasos": [
             {
               "izq": "aₙ",
-              "der": "a₁ · rⁿ⁻¹"
+              "der": "aₖ · rⁿ⁻ᵏ"
+            },
+            {
+              "izq": "aₙ",
+              "der": [
+                "a",
+                {
+                  "t": "₁",
+                  "color": "producto"
+                },
+                " · rⁿ⁻",
+                {
+                  "t": "¹",
+                  "color": "producto"
+                }
+              ],
+              "nota": "Reemplazar k = 1",
+              "notaColor": "producto"
             },
             {
               "rel": "=",
@@ -1800,14 +2254,54 @@
           "seccion": "Razón",
           "bloques": [
             {
-              "texto": "Término general de una progresión geométrica: aₙ = a₁ · rⁿ⁻¹.",
+              "texto": "Término general de una progresión geométrica, conociendo dos términos aₖ y aₙ:",
               "unir": true
             },
             {
               "pasos": [
                 {
+                  "izq": "aₙ",
+                  "der": "aₖ · rⁿ⁻ᵏ"
+                },
+                {
+                  "izq": [
+                    "a",
+                    {
+                      "t": "₈",
+                      "color": "producto"
+                    }
+                  ],
+                  "der": [
+                    "a",
+                    {
+                      "t": "₁",
+                      "color": "producto"
+                    },
+                    " · r",
+                    {
+                      "t": "⁸",
+                      "color": "producto"
+                    },
+                    "⁻",
+                    {
+                      "t": "¹",
+                      "color": "producto"
+                    }
+                  ],
+                  "nota": "Reemplazar n = 8 y k = 1",
+                  "notaColor": "producto"
+                },
+                {
                   "izq": "a₈",
-                  "der": "a₁ · r⁷"
+                  "der": [
+                    "a₁ · r",
+                    {
+                      "t": "⁷",
+                      "color": "suma"
+                    }
+                  ],
+                  "nota": "Restar 8 − 1",
+                  "notaColor": "suma"
                 },
                 {
                   "izq": [
@@ -2091,14 +2585,54 @@
       "enunciado": "Interpolar tres medios geométricos entre 3 y 48.",
       "bloques": [
         {
-          "texto": "Interpolar tres medios entre 3 y 48 es armar una progresión geométrica de 5 términos con a₁ = 3 y a₅ = 48. Término general de una progresión geométrica: aₙ = a₁ · rⁿ⁻¹.",
+          "texto": "Interpolar tres medios entre 3 y 48 es armar una progresión geométrica de 5 términos con a₁ = 3 y a₅ = 48. Término general de una progresión geométrica, conociendo dos términos aₖ y aₙ:",
           "unir": true
         },
         {
           "pasos": [
             {
+              "izq": "aₙ",
+              "der": "aₖ · rⁿ⁻ᵏ"
+            },
+            {
+              "izq": [
+                "a",
+                {
+                  "t": "₅",
+                  "color": "producto"
+                }
+              ],
+              "der": [
+                "a",
+                {
+                  "t": "₁",
+                  "color": "producto"
+                },
+                " · r",
+                {
+                  "t": "⁵",
+                  "color": "producto"
+                },
+                "⁻",
+                {
+                  "t": "¹",
+                  "color": "producto"
+                }
+              ],
+              "nota": "Reemplazar n = 5 y k = 1",
+              "notaColor": "producto"
+            },
+            {
               "izq": "a₅",
-              "der": "a₁ · r⁴"
+              "der": [
+                "a₁ · r",
+                {
+                  "t": "⁴",
+                  "color": "suma"
+                }
+              ],
+              "nota": "Restar 5 − 1",
+              "notaColor": "suma"
             },
             {
               "izq": [

@@ -1237,7 +1237,7 @@
      "marcador": true,
      "bloques": [
       {
-       "texto": "Se lee el circuito de izquierda a derecha, compuerta por compuerta:",
+       "texto": "Se lee el circuito de izquierda a derecha, compuerta por compuerta. Primero, la compuerta AND de arriba (A y B):",
        "color": "azul",
        "unir": true
       },
@@ -1245,9 +1245,7 @@
        "pasos": [
         {
          "rel": "",
-         "der": "A·B",
-         "nota": "Compuerta AND de arriba (A y B)",
-         "notaColor": "producto"
+         "der": "A·B"
         },
         {
          "rel": "",
@@ -1450,7 +1448,7 @@
      "marcador": true,
      "bloques": [
       {
-       "texto": "Se lee el circuito de izquierda a derecha, compuerta por compuerta:",
+       "texto": "Se lee el circuito de izquierda a derecha, compuerta por compuerta. Primero, la compuerta OR (B y C):",
        "color": "azul",
        "unir": true
       },
@@ -1458,9 +1456,7 @@
        "pasos": [
         {
          "rel": "",
-         "der": "B + C",
-         "nota": "Compuerta OR (B y C)",
-         "notaColor": "producto"
+         "der": "B + C"
         },
         {
          "rel": "",
