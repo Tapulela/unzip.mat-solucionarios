@@ -204,6 +204,14 @@
      "tam": "S"
     }
    ]
+  },
+  {
+   "ruta": "../tps/combinatoria-b/solucion.json",
+   "rotulo": "T.P. 10"
+  },
+  {
+   "ruta": "../tps/numeros-complejos-b/solucion.json",
+   "rotulo": "T.P. 11"
   }
  ]
 }

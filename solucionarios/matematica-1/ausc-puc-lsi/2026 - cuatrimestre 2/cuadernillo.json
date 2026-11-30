@@ -174,7 +174,7 @@
    "rotulo": "T.P. 8"
   },
   {
-   "ruta": "../tps/combinatoria/solucion.json",
+   "ruta": "../tps/combinatoria-a/solucion.json",
    "rotulo": "T.P. 9"
   },
   {
@@ -182,7 +182,7 @@
    "rotulo": "T.P. 10"
   },
   {
-   "ruta": "../tps/numeros-complejos/solucion.json",
+   "ruta": "../tps/numeros-complejos-a/solucion.json",
    "rotulo": "T.P. 11"
   },
   {

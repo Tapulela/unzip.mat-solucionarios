@@ -1,0 +1,743 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Solucionario Matemática 1 — Combinatoria",
+ "tema": "Combinatoria",
+ "cabecera": "Matemática 1\nCombinatoria",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Combinatoria",
+  "fuente": "Trabajo Práctico 10: Combinatoria, Matemática I, Prof. Marta Rivero, FCEQyN-UNaM, primer cuatrimestre 2025",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: 6 estudiantes en una fila de seis asientos",
+   "enunciado": "¿De cuántas maneras se pueden asignar 6 estudiantes a una fila de seis asientos?",
+   "bloques": [
+    {
+     "texto": "Se ubican los 6 estudiantes en los 6 asientos y importa el orden (cada asiento es distinto): son permutaciones de 6 elementos, Pₙ = n!.",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "P₆",
+       "der": "6!"
+      },
+      {
+       "rel": "=",
+       "der": "6 · 5 · 4 · 3 · 2 · 1"
+      },
+      {
+       "rel": "=",
+       "der": "720"
+      },
+      {
+       "der": "P₆ = 720",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Se pueden asignar de 720 maneras.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Parejas lanzador-receptor",
+   "enunciado": "¿Cuántas parejas integradas por un lanzador y un receptor se pueden formar con un equipo de béisbol que incluye a cinco lanzadores y tres receptores?",
+   "bloques": [
+    {
+     "texto": "Se elige un lanzador (5 opciones) y, por cada uno, un receptor (3 opciones). Por el principio de multiplicación:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "N",
+       "der": "5 · 3"
+      },
+      {
+       "rel": "=",
+       "der": "15"
+      },
+      {
+       "der": "N = 15",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Se pueden formar 15 parejas.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Consejo vecinal con al menos tres titulares y un suplente",
+   "enunciado": "Una lista de un consejo vecinal se ha de elegir entre doce personas inscriptos como titulares y 8 suplentes ¿de cuántas maneras se puede hacer esto si en el consejo debe haber al menos tres titulares y un suplente?",
+   "bloques": [
+    {
+     "texto": "La consigna no dice cuántos integrantes tiene el consejo. Se cuentan entonces todas las listas posibles, de cualquier tamaño, con al menos tres titulares (de los 12) y al menos un suplente (de los 8).",
+     "color": "azul"
+    },
+    {
+     "texto": "Los titulares y los suplentes se eligen por separado y no importa el orden: son combinaciones. La cantidad de subconjuntos de un conjunto de m elementos es 2ᵐ (la suma de todas las combinaciones Cₘ,₀ + Cₘ,₁ + … + Cₘ,ₘ)."
+    },
+    {
+     "seccion": "Titulares: 3 o más de 12",
+     "bloques": [
+      {
+       "texto": "A todos los subconjuntos de los 12 titulares se les restan los de 0, 1 y 2 personas:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "T",
+         "der": "2¹² − C₁₂,₀ − C₁₂,₁ − C₁₂,₂"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "4096 − ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "12",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "66",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Reemplazar C₁₂,₀ = 1, C₁₂,₁ = 12",
+          "y C₁₂,₂ = (12 · 11) / 2 = 66"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "4017"
+        }
+       ]
+      }
+     ],
+     "marcador": "Titulares"
+    },
+    {
+     "seccion": "Suplentes: 1 o más de 8",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "S",
+         "der": "2⁸ − C₈,₀"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "256 − ",
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar C₈,₀ = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "255"
+        }
+       ]
+      }
+     ],
+     "marcador": "Suplentes"
+    },
+    {
+     "texto": "Por el principio de multiplicación:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "N",
+       "der": "T · S"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "4017",
+         "color": "producto"
+        },
+        " · ",
+        {
+         "t": "255",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "1 024 335"
+      },
+      {
+       "der": "N = 1 024 335",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "La lista se puede elegir de 1 024 335 maneras.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: si el consejo tuviera exactamente tres titulares y un suplente, serían C₁₂,₃ · C₈,₁ = 220 · 8 = 1760 maneras.",
+     "color": "gris",
+     "tam": "S",
+     "unir": false
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: 6 estudiantes en un banco, uno en un lateral",
+   "enunciado": "¿De cuántas maneras se pueden sentar 6 estudiantes en un banco? Si uno debe ir siempre en un lateral.",
+   "bloques": [
+    {
+     "texto": "El estudiante que va en un lateral tiene 2 lugares posibles (un extremo o el otro). Los otros 5 se sientan en los 5 lugares que quedan, en cualquier orden: P₅ = 5!. Por el principio de multiplicación:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "N",
+       "der": "2 · P₅"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2 · ",
+        {
+         "t": "5!",
+         "color": "producto"
+        }
+       ],
+       "nota": "Pₙ = n!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2 · ",
+        {
+         "t": "120",
+         "color": "producto"
+        }
+       ],
+       "nota": "5! = 5 · 4 · 3 · 2 · 1 = 120",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "240"
+      },
+      {
+       "der": "N = 240",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Se pueden sentar de 240 maneras.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Acomodar las letras de CASA",
+   "enunciado": "¿De cuántas maneras se pueden acomodar las cuatro letras de la palabra CASA, empleando cada letra una sola vez en cada acomodación?",
+   "bloques": [
+    {
+     "texto": "Se ordenan 4 letras, pero la A aparece 2 veces: intercambiar las dos A no da una palabra nueva. Son permutaciones con repetición: se dividen las 4! permutaciones por las 2! formas de ordenar las A.",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "N",
+       "der": [
+        {
+         "frac": [
+          "4!",
+          "2!"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "4 · 3 · 2 · 1",
+          "2 · 1"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "24",
+          "2"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": "12"
+      },
+      {
+       "der": "N = 12",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Se pueden acomodar de 12 maneras.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: son CASA, CAAS, CSAA, ACSA, ACAS, ASCA, ASAC, AACS, AASC, SCAA, SACA y SAAC.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: Elegir 3 de 12 juguetes",
+   "enunciado": "De un estante donde hay 12 juguetes distintos un niño puede elegir tres ¿De cuántas maneras puede hacerlo?",
+   "bloques": [
+    {
+     "texto": "Se eligen 3 juguetes de 12 y no importa el orden en que se eligen: son combinaciones de 12 elementos tomados de a 3, Cₘ,ₙ = m! / (n! · (m − n)!).",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "C₁₂,₃",
+       "der": [
+        {
+         "frac": [
+          "12!",
+          "3! · (12 − 3)!"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "12!",
+          "3! · 9!"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "12 · 11 · 10 · 9!",
+            "color": "producto"
+           }
+          ],
+          "3! · 9!"
+         ]
+        }
+       ],
+       "nota": "Escribir 12! = 12 · 11 · 10 · 9!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "12 · 11 · 10",
+          "3!"
+         ]
+        }
+       ],
+       "nota": "Simplificar 9!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "1320",
+          "6"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": "220"
+      },
+      {
+       "der": "C₁₂,₃ = 220",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Puede elegirlos de 220 maneras.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "marcador": "Ejercicio 7: 2 marcas de duraznos y 3 de maíz",
+   "enunciado": "Un supermercado ofrece 6 marcas de duraznos enlatados y 8 marcas de maíz enlatados. Una compradora desea probar 2 marcas diferentes de duraznos y 3 marcas distintas de maíz ¿De cuántas maneras puede escoger las 5 latas?",
+   "bloques": [
+    {
+     "texto": "En cada caso se eligen marcas sin que importe el orden: son combinaciones, Cₘ,ₙ = m! / (n! · (m − n)!)."
+    },
+    {
+     "seccion": "Duraznos: 2 de 6",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "C₆,₂",
+         "der": [
+          {
+           "frac": [
+            "6!",
+            "2! · (6 − 2)!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "6!",
+            "2! · 4!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             {
+              "t": "6 · 5 · 4!",
+              "color": "producto"
+             }
+            ],
+            "2! · 4!"
+           ]
+          }
+         ],
+         "nota": "Escribir 6! = 6 · 5 · 4!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "6 · 5",
+            "2!"
+           ]
+          }
+         ],
+         "nota": "Simplificar 4!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "30",
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "15"
+        }
+       ],
+       "notas": "arriba"
+      }
+     ],
+     "marcador": "Duraznos"
+    },
+    {
+     "seccion": "Maíz: 3 de 8",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "C₈,₃",
+         "der": [
+          {
+           "frac": [
+            "8!",
+            "3! · (8 − 3)!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "8!",
+            "3! · 5!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             {
+              "t": "8 · 7 · 6 · 5!",
+              "color": "producto"
+             }
+            ],
+            "3! · 5!"
+           ]
+          }
+         ],
+         "nota": "Escribir 8! = 8 · 7 · 6 · 5!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "8 · 7 · 6",
+            "3!"
+           ]
+          }
+         ],
+         "nota": "Simplificar 5!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "336",
+            "6"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "56"
+        }
+       ],
+       "notas": "arriba"
+      }
+     ],
+     "marcador": "Maíz",
+     "alLado": true
+    },
+    {
+     "texto": "Por el principio de multiplicación:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "N",
+       "der": "C₆,₂ · C₈,₃"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "15",
+         "color": "producto"
+        },
+        " · ",
+        {
+         "t": "56",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "840"
+      },
+      {
+       "der": "N = 840",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Puede escoger las 5 latas de 840 maneras.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "marcador": "Ejercicio 8: Aderezos del helado",
+   "enunciado": "En una heladería, se anuncia que es posible elegir uno de cinco aderezos para el helado, pero también es posible que no le pongan ningún aderezo, además, se le pueden poner uno, dos, tres, cuatro o los cinco aderezos juntos ¿Cuántas posibilidades tiene el cliente en total?",
+   "bloques": [
+    {
+     "texto": "Para cada cantidad k de aderezos (de 0 a 5) se eligen k de los 5 sin que importe el orden: C₅,ₖ. El total es la suma de todos los casos:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "N",
+       "der": "C₅,₀ + C₅,₁ + C₅,₂ + C₅,₃ + C₅,₄ + C₅,₅"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " + ",
+        {
+         "t": "5",
+         "color": "producto"
+        },
+        " + ",
+        {
+         "t": "10",
+         "color": "producto"
+        },
+        " + ",
+        {
+         "t": "10",
+         "color": "producto"
+        },
+        " + ",
+        {
+         "t": "5",
+         "color": "producto"
+        },
+        " + ",
+        {
+         "t": "1",
+         "color": "producto"
+        }
+       ],
+       "nota": "Calcular cada combinación",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "32"
+      },
+      {
+       "der": "N = 32",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "El cliente tiene 32 posibilidades en total.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: también sale como 2⁵ = 32, porque cada aderezo se pone o no se pone.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  }
+ ]
+}
