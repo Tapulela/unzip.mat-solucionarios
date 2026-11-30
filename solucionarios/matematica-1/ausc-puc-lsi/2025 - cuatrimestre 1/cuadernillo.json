@@ -160,6 +160,17 @@
   {
    "ruta": "../tps/estructuras-algebraicas-b/solucion.json",
    "rotulo": "T.P. 6"
+  },
+  {
+   "ruta": "../tps/algebra-de-boole-c/solucion.json",
+   "rotulo": "T.P. 7",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en el PDF de la cursada este trabajo práctico figura como «TP 6».",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
   }
  ]
 }

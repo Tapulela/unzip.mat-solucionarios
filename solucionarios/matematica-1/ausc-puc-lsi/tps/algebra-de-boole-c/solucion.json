@@ -1,0 +1,5005 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Solucionario Matemática 1 — Álgebra de Boole",
+ "tema": "Álgebra de Boole",
+ "cabecera": "Matemática 1\nÁlgebra de Boole",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Álgebra de Boole",
+  "fuente": "TP 6: Álgebra de Boole, Matemática I ASC-PUC-LSI, primer cuatrimestre 2025",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Teoremas básicos",
+   "enunciado": "Demostrar los siguientes teoremas básicos del álgebra Booleana. Considerar los dos valores posibles de A, 0 y 1:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en todo el trabajo práctico el complemento de A se escribe A' (en la consigna está con una barra arriba), el producto con un punto (A·B) y la suma con +.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Nota para el estudiante: cada teorema se demuestra con una tabla: se calculan los dos miembros para A = 0 y para A = 1 y se comparan. Hay que leer la igualdad tal como está escrita: aunque la consigna diga que es un teorema, si para algún valor los miembros no coinciden, la igualdad no se cumple.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: A + 1 = 1",
+     "enunciado": "A + 1 = 1",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "A",
+            "A + 1",
+            "1"
+           ],
+           [
+            "0",
+            "1",
+            "1"
+           ],
+           [
+            "1",
+            "1",
+            "1"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para A = 0 y para A = 1 las columnas de A + 1 y de 1 coinciden.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A + 1 = 1 se cumple",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: A·0 = 0",
+     "enunciado": "A·0 = 0",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "A",
+            "A·0",
+            "0"
+           ],
+           [
+            "0",
+            "0",
+            "0"
+           ],
+           [
+            "1",
+            "0",
+            "0"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para A = 0 y para A = 1 las columnas de A·0 y de 0 coinciden.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A·0 = 0 se cumple",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "1.c: A + A = A",
+     "enunciado": "A + A = A",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "A",
+            "A + A",
+            "A"
+           ],
+           [
+            "0",
+            "0",
+            "0"
+           ],
+           [
+            "1",
+            "1",
+            "1"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para A = 0 y para A = 1 las columnas de A + A y de A coinciden.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A + A = A se cumple",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "marcador": "1.d: A = A",
+     "enunciado": "A = A",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "A",
+            "A",
+            "A"
+           ],
+           [
+            "0",
+            "0",
+            "0"
+           ],
+           [
+            "1",
+            "1",
+            "1"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para A = 0 y para A = 1 los dos miembros valen lo mismo: es la propiedad reflexiva de la igualdad.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A = A se cumple",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "marcador": "1.e: A·A = 0",
+     "enunciado": "A·A = 0",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "A",
+            "A·A",
+            "0"
+           ],
+           [
+            "0",
+            "0",
+            "0"
+           ],
+           [
+            "1",
+            "1",
+            "0"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Tal como está escrita, la igualdad no se cumple. Lo mostramos con un contraejemplo: para A = 1 el miembro izquierdo vale 1 y el derecho vale 0.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A·A",
+         "rel": "=",
+         "der": "1·1"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1",
+          "  ≠  0  ",
+          {
+           "marca": "mal"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A·A = 0 no se cumple",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: B = {0, 1} es un álgebra de Boole",
+   "enunciado": "Demuestre que el conjunto B = {0, 1} junto con las operaciones definidas en las siguientes tablas es un álgebra booleana",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": {
+        "tabla": [
+         [
+          "+",
+          "0",
+          "1"
+         ],
+         [
+          "0",
+          "0",
+          "1"
+         ],
+         [
+          "1",
+          "1",
+          "1"
+         ]
+        ],
+        "lineas": true,
+        "alinear": "centro"
+       }
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": {
+        "tabla": [
+         [
+          "·",
+          "0",
+          "1"
+         ],
+         [
+          "0",
+          "0",
+          "0"
+         ],
+         [
+          "1",
+          "0",
+          "1"
+         ]
+        ],
+        "lineas": true,
+        "alinear": "centro"
+       }
+      }
+     ],
+     "entero": true,
+     "alLado": true
+    },
+    {
+     "texto": "(B, +, ·) es un álgebra de Boole si (B, +) y (B, ·) son semigrupos conmutativos con unidad, todo elemento tiene complemento y cada operación es distributiva con respecto a la otra. Se analiza cada propiedad.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: como B tiene solo dos elementos, cada propiedad se puede comprobar en todos los casos posibles, con las tablas de las operaciones o con una tabla de valores.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Análisis de la ley de composición interna",
+     "marcador": true,
+     "bloques": [
+      "Definición general: ∀a, b: a ∈ A ∧ b ∈ A → a ∗ b ∈ A",
+      "Definición aplicada: ∀a, b: a ∈ B ∧ b ∈ B → a + b ∈ B y a·b ∈ B",
+      "En las dos tablas todos los resultados son 0 o 1, que pertenecen a B. Se cumple para + y para ·."
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad asociativa",
+     "marcador": true,
+     "bloques": [
+      "Definición general: ∀a, b, c ∈ A: (a ∗ b) ∗ c = a ∗ (b ∗ c)",
+      "Definición aplicada: ∀a, b, c ∈ B: (a + b) + c = a + (b + c) y (a·b)·c = a·(b·c)",
+      {
+       "texto": "Se calculan los dos miembros en los ocho casos posibles. Para la suma:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "a",
+            "b",
+            "c",
+            "a + b",
+            {
+             "t": "(a + b) + c",
+             "color": "azul"
+            },
+            "b + c",
+            {
+             "t": "a + (b + c)",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "0",
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "0",
+            "1",
+            "0",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "1",
+            "0",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "1",
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "0",
+            "0",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "0",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "0",
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "1",
+            "0",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "1",
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 3
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para el producto:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "a",
+            "b",
+            "c",
+            "a·b",
+            {
+             "t": "(a·b)·c",
+             "color": "azul"
+            },
+            "b·c",
+            {
+             "t": "a·(b·c)",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "0",
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "0",
+            "1",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "1",
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "1",
+            "1",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "1",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "0",
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "0",
+            "1",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "1",
+            "0",
+            "1",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "1",
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 3
+         }
+        }
+       ],
+       "entero": true
+      },
+      "En las dos tablas las columnas de los dos miembros coinciden en todas las filas. Se cumple para + y para ·."
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad conmutativa",
+     "marcador": true,
+     "bloques": [
+      "Definición general: ∀a, b ∈ A: a ∗ b = b ∗ a",
+      "Definición aplicada: ∀a, b ∈ B: a + b = b + a y a·b = b·a",
+      "Si a = b los dos miembros son iguales. El único caso con a ≠ b es a = 0 y b = 1:",
+      {
+       "pasos": [
+        {
+         "izq": "0 + 1",
+         "rel": "=",
+         "der": "1"
+        },
+        {
+         "izq": "1 + 0",
+         "rel": "=",
+         "der": [
+          "1   ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "izq": "0·1",
+         "rel": "=",
+         "der": "0",
+         "seccion": true
+        },
+        {
+         "izq": "1·0",
+         "rel": "=",
+         "der": [
+          "0   ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ]
+      },
+      "Las dos tablas son simétricas con respecto a la diagonal. Se cumple para + y para ·."
+     ]
+    },
+    {
+     "seccion": "Análisis de la existencia de elemento neutro",
+     "marcador": true,
+     "bloques": [
+      "Definición general: ∃e ∈ A / ∀a ∈ A: a ∗ e = a",
+      "Para la suma, el neutro es 0, porque en la tabla de + la columna del 0 repite los valores de a:",
+      {
+       "pasos": [
+        {
+         "izq": "0 + 0",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": "1 + 0",
+         "rel": "=",
+         "der": [
+          "1   ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ]
+      },
+      "Para el producto, el neutro es 1, porque en la tabla de · la columna del 1 repite los valores de a:",
+      {
+       "pasos": [
+        {
+         "izq": "0·1",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": "1·1",
+         "rel": "=",
+         "der": [
+          "1   ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ]
+      },
+      "Como las dos operaciones son conmutativas, no hace falta analizar el neutro por izquierda. Se cumple: el cero del álgebra es 0 y el uno es 1."
+     ]
+    },
+    {
+     "seccion": "Análisis de la existencia de complemento",
+     "marcador": true,
+     "bloques": [
+      "Definición general: ∀a ∈ A, ∃a' ∈ A / a + a' = 1 y a·a' = 0",
+      "Se toma 0' = 1 y 1' = 0:",
+      {
+       "pasos": [
+        {
+         "izq": "0 + 0'",
+         "rel": "=",
+         "der": "0 + 1"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1   ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "izq": "0·0'",
+         "rel": "=",
+         "der": "0·1",
+         "seccion": true
+        },
+        {
+         "rel": "=",
+         "der": [
+          "0   ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "1 + 1'",
+         "rel": "=",
+         "der": "1 + 0"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1   ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "izq": "1·1'",
+         "rel": "=",
+         "der": "1·0",
+         "seccion": true
+        },
+        {
+         "rel": "=",
+         "der": [
+          "0   ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ],
+       "alLado": true
+      },
+      "Todo elemento de B tiene complemento. Se cumple."
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad distributiva",
+     "marcador": true,
+     "bloques": [
+      "Definición general: ∀a, b, c ∈ A: a·(b + c) = a·b + a·c y a + b·c = (a + b)·(a + c)",
+      {
+       "texto": "Producto con respecto a la suma:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "a",
+            "b",
+            "c",
+            "b + c",
+            {
+             "t": "a·(b + c)",
+             "color": "azul"
+            },
+            "a·b",
+            "a·c",
+            {
+             "t": "a·b + a·c",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "0",
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "0",
+            "1",
+            "1",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "1",
+            "0",
+            "1",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "1",
+            "1",
+            "1",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "0",
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "0",
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "0",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "1",
+            "0",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            "0",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "1",
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 3
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Suma con respecto al producto:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "a",
+            "b",
+            "c",
+            "b·c",
+            {
+             "t": "a + b·c",
+             "color": "azul"
+            },
+            "a + b",
+            "a + c",
+            {
+             "t": "(a + b)·(a + c)",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "0",
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "0",
+            "1",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "0",
+            "1",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "1",
+            "0",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            "1",
+            "0",
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "1",
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "0",
+            "0",
+            "0",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "0",
+            "1",
+            "0",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "1",
+            "0",
+            "0",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "1",
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 3
+         }
+        }
+       ],
+       "entero": true
+      },
+      "En las dos tablas las columnas de los dos miembros coinciden en todas las filas. Como las operaciones son conmutativas, también valen por derecha. Se cumple."
+     ]
+    },
+    {
+     "seccion": "Resumen",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          "  Ley de composición interna (+ y ·)"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          "  Propiedad asociativa (+ y ·)"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          "  Propiedad conmutativa (+ y ·)"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          "  Elemento neutro: 0 para +, 1 para ·"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          "  Complemento: 0' = 1 y 1' = 0"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          "  Propiedad distributiva (cada una con la otra)"
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "(B, +, ·) es un álgebra de Boole",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: B = {1, 0} con otras tablas",
+   "enunciado": "Sea B el conjunto de dos elementos [0,1], con operaciones + y ∗ definidas por las tablas. Los complementos se definen por 1' = 0 y 0' = 1:",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": {
+        "tabla": [
+         [
+          "+",
+          "1",
+          "0"
+         ],
+         [
+          "1",
+          "1",
+          "1"
+         ],
+         [
+          "0",
+          "0",
+          "1"
+         ]
+        ],
+        "lineas": true,
+        "alinear": "centro"
+       }
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": {
+        "tabla": [
+         [
+          "∗",
+          "1",
+          "0"
+         ],
+         [
+          "1",
+          "0",
+          "1"
+         ],
+         [
+          "0",
+          "1",
+          "0"
+         ]
+        ],
+        "lineas": true,
+        "alinear": "centro"
+       }
+      }
+     ],
+     "entero": true,
+     "alLado": true
+    },
+    {
+     "texto": "Nota para el estudiante: en cada tabla, el primer elemento es el de la fila y el segundo el de la columna. Por ejemplo, 0 + 1 se lee en la fila del 0 y la columna del 1.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "3.a: ¿Es un álgebra de Boole?",
+     "enunciado": "Decir si es un álgebra de Boole.",
+     "bloques": [
+      {
+       "seccion": "Análisis de la propiedad conmutativa de +",
+       "bloques": [
+        "Definición general: ∀a, b ∈ A: a + b = b + a",
+        "Definición aplicada: ∀a, b ∈ B: a + b = b + a",
+        "La propiedad no se cumple. Se desarrollan los dos miembros para a = 1 y b = 0:",
+        {
+         "seccion": "Miembro izquierdo",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "1 + 0",
+             "rel": "=",
+             "der": "1"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "seccion": "Miembro derecho",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "0 + 1",
+             "rel": "=",
+             "der": "0"
+            }
+           ]
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "1  ≠  0  ",
+            {
+             "marca": "mal"
+            }
+           ]
+          }
+         ]
+        },
+        "Los dos miembros son distintos: 1 + 0 ≠ 0 + 1, por lo tanto + no es conmutativa."
+       ]
+      },
+      {
+       "texto": "En un álgebra de Boole (B, +) tiene que ser un semigrupo conmutativo con unidad. Como + no es conmutativa, no se cumple una de las propiedades.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "(B, +, ∗) no es un álgebra de Boole",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: alcanza con que falle una propiedad para que no sea un álgebra de Boole. Además, en la tabla de + ningún elemento es neutro por izquierda (1 + 0 = 1 y 0 + 0 = 1).",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "3.b: a = 10110 y b = 01101",
+     "enunciado": "Si a = 10110, b = 01101, halle a + b, a ∗ b, y los complementos de a y b.",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: las operaciones se hacen posición por posición, con las tablas de + y de ∗ de la consigna (no con las usuales). El complemento cambia cada 1 por 0 y cada 0 por 1.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "a + b, con la tabla de +:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "a",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+           ],
+           [
+            "b",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1"
+           ],
+           [
+            {
+             "t": "a + b",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a + b = 10110",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "a ∗ b, con la tabla de ∗:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "a",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+           ],
+           [
+            "b",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1"
+           ],
+           [
+            {
+             "t": "a ∗ b",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a ∗ b = 11011",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Los complementos:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "a",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+           ],
+           [
+            {
+             "t": "a'",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "b",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1"
+           ],
+           [
+            {
+             "t": "b'",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a' = 01001",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "b' = 10010",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "alLado": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Divisores de 70 con MCM y mcd",
+   "enunciado": "Sean D₇₀ = [1, 2, 5, 7, 10, 14, 35, 70], los divisores de 70, definidas las operaciones +, ∗ y ' por\na + b = MCM(a, b) (mínimo común múltiplo de a y b),\na ∗ b = mcd(a, b) (máximo común divisor de a y b) y\na' = 70/a:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: 70 = 2·5·7, sin primos repetidos. Cada divisor de 70 es el producto de algunos de los primos 2, 5 y 7 (el 1, de ninguno). El MCM de dos divisores junta los primos de los dos, y el mcd deja solo los que tienen en común.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: ¿Es un álgebra de Boole? Cero y uno",
+     "enunciado": "Decir si es álgebra de Boole, cuál sería el elemento cero y el uno.",
+     "bloques": [
+      {
+       "seccion": "Análisis de la ley de composición interna",
+       "bloques": [
+        "Definición aplicada: ∀a, b: a ∈ D₇₀ ∧ b ∈ D₇₀ → MCM(a, b) ∈ D₇₀ y mcd(a, b) ∈ D₇₀",
+        "→ mcd(a, b) divide a a, y a divide a 70, por lo tanto mcd(a, b) divide a 70.",
+        "→ 70 es múltiplo de a y de b, y el MCM divide a todo múltiplo común, por lo tanto MCM(a, b) divide a 70.",
+        "Los dos resultados son divisores de 70. Se cumple."
+       ]
+      },
+      {
+       "seccion": "Análisis de la propiedad asociativa",
+       "bloques": [
+        "Definición aplicada: ∀a, b, c ∈ D₇₀: MCM(MCM(a, b), c) = MCM(a, MCM(b, c)) y mcd(mcd(a, b), c) = mcd(a, mcd(b, c))",
+        "Los dos miembros de la primera igualdad son el MCM de los tres números (juntan los primos de a, b y c), y los de la segunda, el mcd de los tres (dejan los primos comunes a los tres). Se cumple."
+       ]
+      },
+      {
+       "seccion": "Análisis de la propiedad conmutativa",
+       "bloques": [
+        "Definición aplicada: ∀a, b ∈ D₇₀: MCM(a, b) = MCM(b, a) y mcd(a, b) = mcd(b, a)",
+        "El MCM y el mcd no dependen del orden de los números. Se cumple."
+       ]
+      },
+      {
+       "seccion": "Análisis de la existencia de elemento neutro",
+       "bloques": [
+        "Para +, el neutro es 1, porque 1 divide a todo número:",
+        {
+         "pasos": [
+          {
+           "izq": "a + 1",
+           "rel": "=",
+           "der": "MCM(a, 1)"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "a   ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ]
+        },
+        "Para ∗, el neutro es 70, porque todo a de D₇₀ divide a 70:",
+        {
+         "pasos": [
+          {
+           "izq": "a ∗ 70",
+           "rel": "=",
+           "der": "mcd(a, 70)"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "a   ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ]
+        },
+        "Como las operaciones son conmutativas, no hace falta analizar el neutro por izquierda. Se cumple."
+       ]
+      },
+      {
+       "seccion": "Análisis de la existencia de complemento",
+       "bloques": [
+        "Definición aplicada: ∀a ∈ D₇₀: MCM(a, a') = 70 y mcd(a, a') = 1",
+        {
+         "texto": "Se calcula a' = 70/a para cada divisor:",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": {
+            "tabla": [
+             [
+              "a",
+              "1",
+              "2",
+              "5",
+              "7",
+              "10",
+              "14",
+              "35",
+              "70"
+             ],
+             [
+              {
+               "t": "a'",
+               "color": "azul"
+              },
+              {
+               "t": "70",
+               "color": "azul"
+              },
+              {
+               "t": "35",
+               "color": "azul"
+              },
+              {
+               "t": "14",
+               "color": "azul"
+              },
+              {
+               "t": "10",
+               "color": "azul"
+              },
+              {
+               "t": "7",
+               "color": "azul"
+              },
+              {
+               "t": "5",
+               "color": "azul"
+              },
+              {
+               "t": "2",
+               "color": "azul"
+              },
+              {
+               "t": "1",
+               "color": "azul"
+              }
+             ],
+             [
+              "MCM(a, a')",
+              "70",
+              "70",
+              "70",
+              "70",
+              "70",
+              "70",
+              "70",
+              "70"
+             ],
+             [
+              "mcd(a, a')",
+              "1",
+              "1",
+              "1",
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+             ]
+            ],
+            "lineas": true,
+            "alinear": "centro",
+            "columnasFijas": 1
+           }
+          }
+         ],
+         "entero": true
+        },
+        "a y a' no tienen primos en común (70 no tiene primos repetidos): el mcd es 1 y el MCM es 70. Todo elemento tiene complemento. Se cumple."
+       ]
+      },
+      {
+       "seccion": "Análisis de la propiedad distributiva",
+       "bloques": [
+        "Definición aplicada: ∀a, b, c ∈ D₇₀: mcd(a, MCM(b, c)) = MCM(mcd(a, b), mcd(a, c)) y MCM(a, mcd(b, c)) = mcd(MCM(a, b), MCM(a, c))",
+        "Un primo p (2, 5 o 7) está en mcd(a, MCM(b, c)) si está en a y en b o c. En el miembro derecho está si está en a y b, o en a y c: es lo mismo. Con la segunda igualdad pasa igual. Se cumple, por izquierda y, por la conmutativa, también por derecha.",
+        {
+         "texto": "Nota para el estudiante: el MCM y el mcd se comportan como la unión y la intersección de los conjuntos de primos de cada divisor, y la unión y la intersección son distributivas una con respecto a la otra.",
+         "color": "gris",
+         "tam": "S"
+        }
+       ]
+      },
+      {
+       "seccion": "Resumen",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "marca": "ok"
+            },
+            "  Ley de composición interna (+ y ∗)"
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "marca": "ok"
+            },
+            "  Propiedad asociativa (+ y ∗)"
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "marca": "ok"
+            },
+            "  Propiedad conmutativa (+ y ∗)"
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "marca": "ok"
+            },
+            "  Elemento neutro: 1 para +, 70 para ∗"
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "marca": "ok"
+            },
+            "  Complemento: a' = 70/a"
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "marca": "ok"
+            },
+            "  Propiedad distributiva (cada una con la otra)"
+           ]
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "(D₇₀, +, ∗) es un álgebra de Boole",
+           "caja": "azul",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "Elemento cero = 1",
+           "caja": "azul",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "Elemento uno = 70",
+           "caja": "azul",
+           "color": "azul"
+          }
+         ],
+         "alLado": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: A = 35 ∗ (2 + 7') y B = (35 ∗ 10) + 14",
+     "enunciado": "Encuentre el valor de A = 35 ∗ (2 + 7'), B = (35 ∗ 10) + 14.",
+     "bloques": [
+      {
+       "seccion": "Cálculo de A",
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "A",
+           "rel": "=",
+           "der": [
+            "35 ∗ (2 + ",
+            {
+             "t": "7'",
+             "color": "producto"
+            },
+            ")"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "35 ∗ (2 + ",
+            {
+             "frac": [
+              {
+               "t": "70",
+               "color": "producto"
+              },
+              {
+               "t": "7",
+               "color": "producto"
+              }
+             ]
+            },
+            ")"
+           ],
+           "nota": "Complemento: a' es 70 dividido a",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "35 ∗ (",
+            {
+             "t": "2 + 10",
+             "color": "producto"
+            },
+            ")"
+           ],
+           "nota": "Dividir",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "35 ∗ ",
+            {
+             "t": "MCM(2, 10)",
+             "color": "producto"
+            }
+           ],
+           "nota": "Definición de +: a + b = MCM(a, b)",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "35 ∗ 10",
+             "color": "producto"
+            }
+           ],
+           "nota": "10 es múltiplo de 2",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "mcd(35, 10)",
+             "color": "producto"
+            }
+           ],
+           "nota": "Definición de ∗: a ∗ b = mcd(a, b)",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "5",
+             "color": "producto"
+            }
+           ],
+           "nota": "Divisores comunes de 35 y 10: 1 y 5",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "",
+           "der": "A = 5",
+           "caja": "azul",
+           "color": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Cálculo de B",
+       "alLado": true,
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "B",
+           "rel": "=",
+           "der": [
+            {
+             "t": "(35 ∗ 10)",
+             "color": "producto"
+            },
+            " + 14"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "mcd(35, 10)",
+             "color": "producto"
+            },
+            " + 14"
+           ],
+           "nota": "Definición de ∗: a ∗ b = mcd(a, b)",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "5",
+             "color": "producto"
+            },
+            " + 14"
+           ],
+           "nota": "Divisores comunes de 35 y 10: 1 y 5",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "MCM(5, 14)",
+             "color": "producto"
+            }
+           ],
+           "nota": "Definición de +: a + b = MCM(a, b)",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "70",
+             "color": "producto"
+            }
+           ],
+           "nota": "5 y 14 no tienen primos en común: 5·14",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "",
+           "der": "B = 70",
+           "caja": "azul",
+           "color": "azul"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "4.c: Orden de los elementos de D₇₀",
+     "enunciado": "¿Cómo están ordenados los elementos de D₇₀?",
+     "bloques": [
+      {
+       "texto": "En un álgebra de Boole, a ≤ b si a + b = b (o, lo que es lo mismo, a ∗ b = a). En D₇₀ eso es MCM(a, b) = b, o sea, a divide a b:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a ≤ b  ⇔  a divide a b",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Es una relación de orden amplio (reflexiva, antisimétrica y transitiva) y parcial: hay elementos que no se pueden comparar, como 2 y 5 (ninguno divide al otro). Los elementos quedan en cuatro niveles, según cuántos primos tienen:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "Nivel",
+            "Elementos"
+           ],
+           [
+            "3 primos",
+            {
+             "t": "70",
+             "color": "azul"
+            }
+           ],
+           [
+            "2 primos",
+            {
+             "t": "10    14    35",
+             "color": "azul"
+            }
+           ],
+           [
+            "1 primo",
+            {
+             "t": "2    5    7",
+             "color": "azul"
+            }
+           ],
+           [
+            "ninguno",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": [
+           "izq",
+           "centro"
+          ]
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "El menor es 1 (el elemento cero) y el mayor es 70 (el elemento uno). Cada elemento está por debajo de los del nivel de arriba que son múltiplos suyos: 2 ≤ 10 y 2 ≤ 14, pero 2 y 35 no se comparan.",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: con los primos 2, 5 y 7, los divisores se ordenan igual que los subconjuntos de {2, 5, 7} con la inclusión. Su diagrama de Hasse es un cubo.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: a + a'·b = a + b",
+   "enunciado": "Demuestre que en toda álgebra booleana a + a'·b = a + b, para todo par de elementos a y b.",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": [
+        "a + a'·b"
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "(a + a')·(a + b)",
+         "color": "producto"
+        }
+       ],
+       "nota": [
+        "Distributividad:",
+        "X + Y·Z = (X + Y)·(X + Z)"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        "·(a + b)"
+       ],
+       "nota": "Complemento: a + a' = 1",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "a + b",
+         "color": "producto"
+        }
+       ],
+       "nota": "Identidad: 1·X = X",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "",
+       "der": "a + a'·b = a + b",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: esta igualdad es la ley de absorción parcial.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: a·b + b·c + c·a = (a + b)·(b + c)·(c + a)",
+   "enunciado": "Demuestre que en un álgebra booleana, cualesquiera tres elementos a, b y c satisfacen la siguiente identidad:\na·b + b·c + c·a = (a + b)·(b + c)·(c + a)",
+   "bloques": [
+    {
+     "seccion": "Miembro izquierdo",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "a·b + b·c + ",
+          {
+           "t": "c·a",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a·b + b·c + ",
+          {
+           "t": "a·c",
+           "color": "producto"
+          }
+         ],
+         "nota": "Conmutatividad: c·a = a·c",
+         "notaColor": "producto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Miembro derecho",
+     "bloques": [
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "(a + b)",
+           "color": "producto"
+          },
+          "·(b + c)·(c + a)"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(b + a)",
+           "color": "producto"
+          },
+          "·(b + c)·(c + a)"
+         ],
+         "nota": "Conmutatividad: a + b = b + a",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(b + a·c)",
+           "color": "producto"
+          },
+          "·(c + a)"
+         ],
+         "nota": "Distributividad: (X + Y)·(X + Z) = X + Y·Z",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(b + a·c)·",
+          {
+           "t": "(a + c)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Conmutatividad: c + a = a + c",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(b + a·c)·a + (b + a·c)·c",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distributividad: X·(Y + Z) = X·Y + X·Z",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "b·a + a·c·a",
+           "color": "producto"
+          },
+          " + (b + a·c)·c"
+         ],
+         "nota": "Distributividad: (Y + Z)·X = Y·X + Z·X",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "b·a + a·c·a + ",
+          {
+           "t": "b·c + a·c·c",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distributividad: (Y + Z)·X = Y·X + Z·X",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a·b + a·a·c",
+           "color": "producto"
+          },
+          " + b·c + a·c·c"
+         ],
+         "nota": "Conmutatividad: b·a = a·b, c·a = a·c",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a·b + a·c",
+           "color": "producto"
+          },
+          " + b·c + ",
+          {
+           "t": "a·c",
+           "color": "producto"
+          }
+         ],
+         "nota": "Idempotencia: X·X = X",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a·b + ",
+          {
+           "t": "b·c + a·c",
+           "color": "producto"
+          },
+          " + a·c"
+         ],
+         "nota": "Conmutatividad: a·c + b·c = b·c + a·c",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a·b + b·c + ",
+          {
+           "t": "a·c",
+           "color": "producto"
+          }
+         ],
+         "nota": "Idempotencia: X + X = X",
+         "notaColor": "producto"
+        }
+       ]
+      }
+     ],
+     "alLado": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": [
+        "a·b + b·c + a·c  =  a·b + b·c + a·c  ",
+        {
+         "marca": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Los dos miembros son iguales, por lo tanto la identidad se cumple.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "a·b + b·c + c·a = (a + b)·(b + c)·(c + a)",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "marcador": "Ejercicio 7: Si a ≤ b, a + b·c = b·(a + c)",
+   "enunciado": "Demuestre que si a y b son elementos de un álgebra Booleana y si a ∈ b entonces:\na + b·c = b·(a + c)",
+   "bloques": [
+    {
+     "texto": "La consigna está mal escrita: el símbolo ∈ relaciona un elemento con un conjunto, y en «a ∈ b» los dos, a y b, son elementos del álgebra, no conjuntos. Así escrita, la expresión no tiene sentido.",
+     "color": "azul"
+    },
+    {
+     "texto": "Se interpreta como a ≤ b, la relación de orden del álgebra de Boole, que se define así:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "a ≤ b  ⇔  a·b = a",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: a ≤ b también se puede definir como a + b = b. Las dos definiciones son equivalentes.",
+     "color": "gris",
+     "tam": "S"
+    },
+    "Hipótesis: a ≤ b, es decir, a·b = a",
+    "Tesis: a + b·c = b·(a + c)",
+    {
+     "seccion": "Miembro izquierdo",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a + b·c"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Miembro derecho",
+     "alLado": true,
+     "bloques": [
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "b·(a + c)"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "b·a + b·c",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distributividad: X·(Y + Z) = X·Y + X·Z",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a·b",
+           "color": "producto"
+          },
+          " + b·c"
+         ],
+         "nota": "Conmutatividad: b·a = a·b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a",
+           "color": "producto"
+          },
+          " + b·c"
+         ],
+         "nota": "Hipótesis: a·b = a",
+         "notaColor": "producto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": [
+        "a + b·c  =  a + b·c  ",
+        {
+         "marca": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Los dos miembros son iguales, por lo tanto, si a ≤ b, se cumple la igualdad.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "a ≤ b  ⇒  a + b·c = b·(a + c)",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "marcador": "Ejercicio 8: a = b ⇔ a·b' + a'·b = 0",
+   "enunciado": "Demuestre que en un álgebra booleana a = b si y sólo si (a·b') + (a'·b) = 0.",
+   "bloques": [
+    {
+     "texto": "Es un «si y sólo si»: hay que demostrar las dos implicaciones.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Primera parte: si a = b, entonces a·b' + a'·b = 0",
+     "marcador": true,
+     "bloques": [
+      "Hipótesis: a = b",
+      "Tesis: a·b' + a'·b = 0",
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "a·",
+          {
+           "t": "b'",
+           "color": "producto"
+          },
+          " + a'·",
+          {
+           "t": "b",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a·",
+          {
+           "t": "a'",
+           "color": "producto"
+          },
+          " + a'·",
+          {
+           "t": "a",
+           "color": "producto"
+          }
+         ],
+         "nota": "Hipótesis: b = a",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " + a'·a"
+         ],
+         "nota": "Complemento: a·a' = 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "0 + ",
+          {
+           "t": "a·a'",
+           "color": "producto"
+          }
+         ],
+         "nota": "Conmutatividad: a'·a = a·a'",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "0 + ",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "Complemento: a·a' = 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "Identidad: X + 0 = X",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Por lo tanto, si a = b, entonces a·b' + a'·b = 0.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Segunda parte: si a·b' + a'·b = 0, entonces a = b",
+     "marcador": true,
+     "bloques": [
+      "Hipótesis: a·b' + a'·b = 0",
+      "Tesis: a = b",
+      {
+       "texto": "Primero se prueba que cada sumando vale 0. Para a·b':",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "a·b'"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a·b'·(a·b' + a'·b)",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Absorción total:",
+          "X = X·(X + Y)"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a·b'·",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "Hipótesis: a·b' + a'·b = 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "Elementos dominantes: X·0 = 0",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Así, a·b' = 0, y de la misma forma (con X = a'·b) se obtiene a'·b = 0.",
+       "color": "azul"
+      },
+      {
+       "texto": "Ahora se escriben a y b en función de a·b:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "a"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a·",
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "nota": "Identidad: X·1 = X",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a·",
+          {
+           "t": "(b + b')",
+           "color": "producto"
+          }
+         ],
+         "nota": "Complemento: b + b' = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a·b + a·b'",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distributividad",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a·b + ",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "a·b' = 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a·b",
+           "color": "producto"
+          }
+         ],
+         "nota": "Identidad: X + 0 = X",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "b"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          "·b"
+         ],
+         "nota": "Identidad: 1·X = X",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(a + a')",
+           "color": "producto"
+          },
+          "·b"
+         ],
+         "nota": "Complemento: a + a' = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a·b + a'·b",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distributividad",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a·b + ",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "a'·b = 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a·b",
+           "color": "producto"
+          }
+         ],
+         "nota": "Identidad: X + 0 = X",
+         "notaColor": "producto"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "texto": "Como a = a·b y b = a·b, entonces a = b.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Se demostraron las dos implicaciones.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "a = b  ⇔  a·b' + a'·b = 0",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "marcador": "Ejercicio 9: Demostrar y enunciar el dual",
+   "enunciado": "En un álgebra de Boole demuestre y exprese el enunciado dual correspondiente:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: el enunciado dual se obtiene cambiando cada + por ·, cada · por +, cada 0 por 1 y cada 1 por 0. Los complementos (') quedan igual. Si un enunciado vale en toda álgebra de Boole, su dual también vale (principio de dualidad).",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "9.a: A + b + 1 = 1",
+     "enunciado": "A + b + 1 = 1",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "A + ",
+          {
+           "t": "b + 1",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "A + ",
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "nota": "Elementos dominantes: X + 1 = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "nota": "Elementos dominantes: X + 1 = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "A + b + 1 = 1",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Enunciado dual:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A·b·0 = 0",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "9.b: A·b·0 = 0",
+     "enunciado": "A·b·0 = 0",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "A·",
+          {
+           "t": "b·0",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "A·",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "Elementos dominantes: X·0 = 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "Elementos dominantes: X·0 = 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "A·b·0 = 0",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Enunciado dual:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A + b + 1 = 1",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "9.c: (b + c)·(c' + b) = b",
+     "enunciado": "(b + c)·(c' + b) = b",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "(b + c)·",
+          {
+           "t": "(c' + b)",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(b + c)·",
+          {
+           "t": "(b + c')",
+           "color": "producto"
+          }
+         ],
+         "nota": "Conmutatividad: c' + b = b + c'",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "b + c·c'",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distributividad: (X + Y)·(X + Z) = X + Y·Z",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "b + ",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "Complemento: c·c' = 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "b",
+           "color": "producto"
+          }
+         ],
+         "nota": "Identidad: X + 0 = X",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "(b + c)·(c' + b) = b",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Enunciado dual:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "b·c + c'·b = b",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "marcador": "9.d: (a + b)·a'·b' = 0",
+     "enunciado": "(a + b)·a'·b' = 0",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "(a + b)·",
+          {
+           "t": "a'·b'",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(a + b)·",
+          {
+           "t": "(a + b)'",
+           "color": "producto"
+          }
+         ],
+         "nota": "Ley de De Morgan: a'·b' = (a + b)'",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "Complemento: X·X' = 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "(a + b)·a'·b' = 0",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Enunciado dual:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a·b + a' + b' = 1",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "marcador": "9.e: (a + b·a)' + 1 = 1",
+     "enunciado": "(a + (b·a))' + 1 = 1",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "(a + b·a)' + 1",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Elementos dominantes: X + 1 = 1,",
+          "con X = (a + b·a)'"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "(a + (b·a))' + 1 = 1",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Enunciado dual:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "(a·(b + a))'·0 = 0",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "marcador": "Ejercicio 10: Secuencias A = 011001 y B = 110100",
+   "enunciado": "Dadas las secuencias\nA = 011001\nB = 110100\ncalcular:",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: las operaciones se hacen bit a bit, en cada posición: la suma da 1 si alguno de los dos bits es 1; el producto da 1 solo si los dos son 1; el complemento cambia cada 0 por 1 y cada 1 por 0.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "1",
+     "marcador": "10.1: (A + B)' y A'·B'",
+     "enunciado": "(A + B)' y A'·B'",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "Bit",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+           ],
+           [
+            "A",
+            "0",
+            "1",
+            "1",
+            "0",
+            "0",
+            "1"
+           ],
+           [
+            "B",
+            "1",
+            "1",
+            "0",
+            "1",
+            "0",
+            "0"
+           ],
+           [
+            "A + B",
+            "1",
+            "1",
+            "1",
+            "1",
+            "0",
+            "1"
+           ],
+           [
+            {
+             "t": "(A + B)'",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ],
+           [
+            "A'",
+            "1",
+            "0",
+            "0",
+            "1",
+            "1",
+            "0"
+           ],
+           [
+            "B'",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1",
+            "1"
+           ],
+           [
+            {
+             "t": "A'·B'",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "(A + B)' = 000010",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A'·B' = 000010",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "alLado": true
+      }
+     ]
+    },
+    {
+     "numero": "2",
+     "marcador": "10.2: (A·B)' y A' + B'",
+     "enunciado": "(A·B)' y A' + B'",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "Bit",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+           ],
+           [
+            "A",
+            "0",
+            "1",
+            "1",
+            "0",
+            "0",
+            "1"
+           ],
+           [
+            "B",
+            "1",
+            "1",
+            "0",
+            "1",
+            "0",
+            "0"
+           ],
+           [
+            "A·B",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+           ],
+           [
+            {
+             "t": "(A·B)'",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "A'",
+            "1",
+            "0",
+            "0",
+            "1",
+            "1",
+            "0"
+           ],
+           [
+            "B'",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1",
+            "1"
+           ],
+           [
+            {
+             "t": "A' + B'",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "0",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            },
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "(A·B)' = 101111",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "A' + B' = 101111",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "alLado": true
+      }
+     ]
+    },
+    {
+     "numero": "3",
+     "marcador": "10.3: Qué se deduce",
+     "enunciado": "¿Qué se puede deducir de los resultados?",
+     "bloques": [
+      {
+       "texto": "En cada ítem las dos expresiones dan la misma secuencia. Los resultados coinciden con las leyes de De Morgan:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "(A + B)' = A'·B'",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "(A·B)' = A' + B'",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "texto": "Nota para el estudiante: con dos secuencias particulares se comprueba que las leyes valen en este caso, no se demuestran. Las leyes de De Morgan valen siempre en un álgebra de Boole.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "marcador": "Ejercicio 11: Salida de compuertas y circuitos",
+   "enunciado": "¿Cuál es la salida de los siguientes componentes y circuitos en términos del álgebra Booleana?",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "11.a: Compuertas (1) y (2)",
+     "enunciado": "Componentes (1) y (2) (compuertas de cuatro entradas A, B, C y D)",
+     "bloques": [
+      {
+       "seccion": "Componente (1)",
+       "bloques": [
+        {
+         "generador": "boole",
+         "op": {
+          "filas": [
+           {
+            "nombre": "Salida",
+            "texto": "ABCD",
+            "color": "#1e1e1e"
+           }
+          ],
+          "nVars": 4,
+          "nombres": "A, B, C, D",
+          "tabla": false,
+          "minterminos": false,
+          "maxiterminos": false,
+          "karnaugh": false,
+          "simplificar": false,
+          "circuito": true,
+          "soloNand": false,
+          "soloNor": false,
+          "circuitoDe": "escrita",
+          "compuertas": "altas",
+          "negacion": "prima",
+          "producto": "punto",
+          "tamTexto": "M",
+          "fuente": "normal",
+          "titulos": false
+         }
+        },
+        {
+         "texto": "Es una compuerta AND de cuatro entradas: la salida vale 1 solo si las cuatro entradas valen 1. Es el producto de las entradas.",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "Salida = A·B·C·D",
+           "caja": "azul",
+           "color": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Componente (2)",
+       "bloques": [
+        {
+         "generador": "boole",
+         "op": {
+          "filas": [
+           {
+            "nombre": "Salida",
+            "texto": "A + B + C + D",
+            "color": "#1e1e1e"
+           }
+          ],
+          "nVars": 4,
+          "nombres": "A, B, C, D",
+          "tabla": false,
+          "minterminos": false,
+          "maxiterminos": false,
+          "karnaugh": false,
+          "simplificar": false,
+          "circuito": true,
+          "soloNand": false,
+          "soloNor": false,
+          "circuitoDe": "escrita",
+          "compuertas": "altas",
+          "negacion": "prima",
+          "producto": "punto",
+          "tamTexto": "M",
+          "fuente": "normal",
+          "titulos": false
+         }
+        },
+        {
+         "texto": "Es una compuerta OR de cuatro entradas: la salida vale 1 si alguna de las entradas vale 1. Es la suma de las entradas.",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "Salida = A + B + C + D",
+           "caja": "azul",
+           "color": "azul"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "11.b: Circuito (3)",
+     "enunciado": "Circuito (3)",
+     "bloques": [
+      {
+       "generador": "boole",
+       "op": {
+        "filas": [
+         {
+          "nombre": "Salida",
+          "texto": "AB + CD",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 4,
+        "nombres": "A, B, C, D",
+        "tabla": false,
+        "minterminos": false,
+        "maxiterminos": false,
+        "karnaugh": false,
+        "simplificar": false,
+        "circuito": true,
+        "soloNand": false,
+        "soloNor": false,
+        "circuitoDe": "escrita",
+        "compuertas": "altas",
+        "negacion": "prima",
+        "producto": "punto",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "titulos": false
+       }
+      },
+      {
+       "texto": "Se lee el circuito de izquierda a derecha, compuerta por compuerta:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "La compuerta AND de arriba (entradas A y B) da A·B.",
+       "color": "azul"
+      },
+      {
+       "texto": "La compuerta AND de abajo (entradas C y D) da C·D.",
+       "color": "azul"
+      },
+      {
+       "texto": "La compuerta OR (salida) suma las dos: A·B + C·D.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "Salida = A·B + C·D",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "marcador": "Ejercicio 12: Circuito de (A·B)·(C + D)",
+   "enunciado": "Dibuje un circuito que represente la expresión booleana (A·B)·(C + D).",
+   "bloques": [
+    {
+     "texto": "Cada operación de la expresión es una compuerta:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "texto": "Una compuerta AND con entradas A y B da A·B.",
+     "color": "azul"
+    },
+    {
+     "texto": "Una compuerta OR con entradas C y D da C + D.",
+     "color": "azul"
+    },
+    {
+     "texto": "Una compuerta AND con esas dos salidas da (A·B)·(C + D).",
+     "color": "azul"
+    },
+    {
+     "generador": "boole",
+     "op": {
+      "filas": [
+       {
+        "nombre": "Salida",
+        "texto": "(AB)(C + D)",
+        "color": "#1e1e1e"
+       }
+      ],
+      "nVars": 4,
+      "nombres": "A, B, C, D",
+      "tabla": false,
+      "minterminos": false,
+      "maxiterminos": false,
+      "karnaugh": false,
+      "simplificar": false,
+      "circuito": true,
+      "soloNand": false,
+      "soloNor": false,
+      "circuitoDe": "escrita",
+      "compuertas": "altas",
+      "negacion": "prima",
+      "producto": "punto",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "titulos": false
+     }
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "marcador": "Ejercicio 13: Tres interruptores en serie",
+   "enunciado": "Forme la tabla binaria correspondiente a tres interruptores en serie.",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: cada interruptor vale 1 si está cerrado (deja pasar la corriente) y 0 si está abierto. En serie, la corriente pasa solo si los tres están cerrados: es el producto A·B·C.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "A ∧ B ∧ C",
+        "color": "#1e1e1e"
+       }
+      ],
+      "nVars": 3,
+      "nombres": "A, B, C",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "colorResultado": true,
+      "clasificar": false,
+      "mostrarTabla": false,
+      "simplificar": false,
+      "interruptores": true,
+      "diseno": "abierto",
+      "circuitoDe": "original",
+      "titulos": false
+     }
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "Salida = A·B·C",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": {
+        "tabla": [
+         [
+          "A",
+          "B",
+          "C",
+          "A·B",
+          {
+           "t": "Salida",
+           "color": "azul"
+          }
+         ],
+         [
+          "0",
+          "0",
+          "0",
+          "0",
+          {
+           "t": "0",
+           "color": "azul"
+          }
+         ],
+         [
+          "0",
+          "0",
+          "1",
+          "0",
+          {
+           "t": "0",
+           "color": "azul"
+          }
+         ],
+         [
+          "0",
+          "1",
+          "0",
+          "0",
+          {
+           "t": "0",
+           "color": "azul"
+          }
+         ],
+         [
+          "0",
+          "1",
+          "1",
+          "0",
+          {
+           "t": "0",
+           "color": "azul"
+          }
+         ],
+         [
+          "1",
+          "0",
+          "0",
+          "0",
+          {
+           "t": "0",
+           "color": "azul"
+          }
+         ],
+         [
+          "1",
+          "0",
+          "1",
+          "0",
+          {
+           "t": "0",
+           "color": "azul"
+          }
+         ],
+         [
+          "1",
+          "1",
+          "0",
+          "1",
+          {
+           "t": "0",
+           "color": "azul"
+          }
+         ],
+         [
+          "1",
+          "1",
+          "1",
+          "1",
+          {
+           "t": "1",
+           "color": "azul"
+          }
+         ]
+        ],
+        "lineas": true,
+        "alinear": "centro",
+        "columnasFijas": 3
+       }
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "La salida vale 1 solo cuando los tres interruptores están cerrados (A = B = C = 1).",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "marcador": "Ejercicio 14: Tres interruptores en paralelo",
+   "enunciado": "Forme la tabla binaria correspondiente a tres interruptores en paralelo.",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en paralelo, la corriente pasa si al menos uno de los interruptores está cerrado: es la suma A + B + C.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "A ∨ B ∨ C",
+        "color": "#1e1e1e"
+       }
+      ],
+      "nVars": 3,
+      "nombres": "A, B, C",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "colorResultado": true,
+      "clasificar": false,
+      "mostrarTabla": false,
+      "simplificar": false,
+      "interruptores": true,
+      "diseno": "abierto",
+      "circuitoDe": "original",
+      "titulos": false
+     }
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "Salida = A + B + C",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": {
+        "tabla": [
+         [
+          "A",
+          "B",
+          "C",
+          "A + B",
+          {
+           "t": "Salida",
+           "color": "azul"
+          }
+         ],
+         [
+          "0",
+          "0",
+          "0",
+          "0",
+          {
+           "t": "0",
+           "color": "azul"
+          }
+         ],
+         [
+          "0",
+          "0",
+          "1",
+          "0",
+          {
+           "t": "1",
+           "color": "azul"
+          }
+         ],
+         [
+          "0",
+          "1",
+          "0",
+          "1",
+          {
+           "t": "1",
+           "color": "azul"
+          }
+         ],
+         [
+          "0",
+          "1",
+          "1",
+          "1",
+          {
+           "t": "1",
+           "color": "azul"
+          }
+         ],
+         [
+          "1",
+          "0",
+          "0",
+          "1",
+          {
+           "t": "1",
+           "color": "azul"
+          }
+         ],
+         [
+          "1",
+          "0",
+          "1",
+          "1",
+          {
+           "t": "1",
+           "color": "azul"
+          }
+         ],
+         [
+          "1",
+          "1",
+          "0",
+          "1",
+          {
+           "t": "1",
+           "color": "azul"
+          }
+         ],
+         [
+          "1",
+          "1",
+          "1",
+          "1",
+          {
+           "t": "1",
+           "color": "azul"
+          }
+         ]
+        ],
+        "lineas": true,
+        "alinear": "centro",
+        "columnasFijas": 3
+       }
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "La salida vale 0 solo cuando los tres interruptores están abiertos (A = B = C = 0).",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "marcador": "Ejercicio 15: Valor de expresiones",
+   "enunciado": "Calcule el valor de cada una de las expresiones Booleanas siguientes:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "15.a: 1 + 0 + 0·1",
+     "enunciado": "1 + 0 + 0·1",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "1 + 0 + ",
+          {
+           "t": "0·1",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 + 0 + ",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Primero el producto:",
+          "0·1 = 0"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Elementos dominantes:",
+          "1 + X = 1"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "1 + 0 + 0·1 = 1",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "notas": "arriba"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "15.b: 1·1·1",
+     "enunciado": "1·1·1",
+     "alLado": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "1·1",
+           "color": "producto"
+          },
+          "·1"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          "·1"
+         ],
+         "nota": [
+          "Identidad:",
+          "1·X = X"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Identidad:",
+          "1·X = X"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "1·1·1 = 1",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "notas": "arriba"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "15.c: 1 + (1·0·1)",
+     "enunciado": "1 + (1·0·1)",
+     "alLado": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "1 + (",
+          {
+           "t": "1·0·1",
+           "color": "producto"
+          },
+          ")"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 + ",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Elementos dominantes:",
+          "X·0 = 0"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Identidad:",
+          "X + 0 = X"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "1 + (1·0·1) = 1",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "notas": "arriba"
+      }
+     ]
+    }
+   ],
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en el trabajo práctico este ejercicio también tiene el número 14. Acá se numera 15 y los que siguen corren un número (el 15 del trabajo práctico es el 16, y así).",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "marcador": "Ejercicio 16: a + b + 1 = 1",
+   "enunciado": "Demostrar que\na + b + 1 = 1",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "16.a: Por tablas de valores",
+     "enunciado": "Por tablas de valores.",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "a",
+            "b",
+            "a + b",
+            {
+             "t": "a + b + 1",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "0",
+            "0",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "0",
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "0",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ],
+           [
+            "1",
+            "1",
+            "1",
+            {
+             "t": "1",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 2
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "La columna de a + b + 1 vale 1 en las cuatro filas, para todos los valores de a y b.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a + b + 1 = 1",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "16.b: Por axiomas y teoremas",
+     "enunciado": "Por axiomas y teoremas.",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "a + ",
+          {
+           "t": "b + 1",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a + ",
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Elementos dominantes:",
+          "X + 1 = 1"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Elementos dominantes:",
+          "X + 1 = 1"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "a + b + 1 = 1",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "notas": "arriba"
+      },
+      {
+       "texto": "Nota para el estudiante: la suma es asociativa, así que a + b + 1 = a + (b + 1) y se puede empezar por b + 1.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "marcador": "Ejercicio 17: Simplificar a' + (a' + b)·(a' + b + c)",
+   "enunciado": "Simplifique a' + (a' + b)·(a' + b + c)",
+   "bloques": [
+    {
+     "notas": "arriba",
+     "pasos": [
+      {
+       "rel": "",
+       "der": [
+        "a' + (a' + b)·",
+        {
+         "t": "(a' + b + c)",
+         "color": "producto"
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        "a' + (a' + b)·",
+        {
+         "t": "((a' + b) + c)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Propiedad asociativa: agregar paréntesis",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "a' + ",
+        {
+         "t": "(a' + b)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Absorción total: X·(X + Y) = X, con X = a' + b",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "a' + a' + b",
+         "color": "producto"
+        }
+       ],
+       "nota": "Propiedad asociativa: quitar paréntesis",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "a'",
+         "color": "producto"
+        },
+        " + b"
+       ],
+       "nota": "Idempotencia: X + X = X",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "",
+       "der": "a' + (a' + b)·(a' + b + c) = a' + b",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "marcador": "Ejercicio 18: Simplificar a·(a' + b + c) + a·b'·c",
+   "enunciado": "Simplifique a·(a' + b + c) + a·b'·c",
+   "bloques": [
+    {
+     "notas": "arriba",
+     "pasos": [
+      {
+       "rel": "",
+       "der": [
+        {
+         "t": "a·(a' + b + c)",
+         "color": "producto"
+        },
+        " + a·b'·c"
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "a·a' + a·b + a·c",
+         "color": "producto"
+        },
+        " + a·b'·c"
+       ],
+       "nota": "Distributividad: X·(Y + Z + W) = X·Y + X·Z + X·W",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "0",
+         "color": "producto"
+        },
+        " + a·b + a·c + a·b'·c"
+       ],
+       "nota": "Complemento: a·a' = 0",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "a·b + a·c + a·b'·c",
+         "color": "producto"
+        }
+       ],
+       "nota": "Identidad: 0 + X = X",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "a·b + a·c + ",
+        {
+         "t": "a·c·b'",
+         "color": "producto"
+        }
+       ],
+       "nota": "Conmutatividad: a·b'·c = a·c·b'",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "a·b + ",
+        {
+         "t": "a·c",
+         "color": "producto"
+        }
+       ],
+       "nota": "Absorción total: X + X·Y = X, con X = a·c",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "a·(b + c)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Inversa distributiva: X·Y + X·Z = X·(Y + Z)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "",
+       "der": "a·(a' + b + c) + a·b'·c = a·(b + c)",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "marcador": "Ejercicio 19: Complemento de x'·z + x·z'·x·y + x'·y + x'·y'",
+   "enunciado": "Encuentre el complemento de las siguiente función:\nx'·z + x·z'·x·y + x'·y + x'·y'",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en el trabajo práctico entre z' y x·y no hay signo +, así que, tal como está escrito, x·z'·x·y es un solo producto.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Se llama F a la función. Primero se simplifica F:",
+     "unir": true
+    },
+    {
+     "notas": "arriba",
+     "pasos": [
+      {
+       "izq": "F",
+       "rel": "=",
+       "der": [
+        "x'·z + ",
+        {
+         "t": "x·z'·x·y",
+         "color": "producto"
+        },
+        " + x'·y + x'·y'"
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        "x'·z + ",
+        {
+         "t": "x·x·y·z'",
+         "color": "producto"
+        },
+        " + x'·y + x'·y'"
+       ],
+       "nota": "Conmutatividad: x·z'·x·y = x·x·y·z'",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "x'·z + ",
+        {
+         "t": "x·y·z'",
+         "color": "producto"
+        },
+        " + x'·y + x'·y'"
+       ],
+       "nota": "Idempotencia: X·X = X",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "x'·z + x·y·z' + ",
+        {
+         "t": "x'·(y + y')",
+         "color": "producto"
+        }
+       ],
+       "nota": "Inversa distributiva: X·Y + X·Z = X·(Y + Z)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "x'·z + x·y·z' + x'·",
+        {
+         "t": "1",
+         "color": "producto"
+        }
+       ],
+       "nota": "Complemento: y + y' = 1",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "x'·z + x·y·z' + ",
+        {
+         "t": "x'",
+         "color": "producto"
+        }
+       ],
+       "nota": "Identidad: X·1 = X",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "x' + x'·z",
+         "color": "producto"
+        },
+        " + x·y·z'"
+       ],
+       "nota": "Conmutatividad: reordenar los sumandos",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "x'",
+         "color": "producto"
+        },
+        " + x·y·z'"
+       ],
+       "nota": "Absorción total: X + X·Y = X, con X = x'",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "x' + y·z'",
+         "color": "producto"
+        }
+       ],
+       "nota": "Absorción parcial: X' + X·Y = X' + Y, con X = x",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "texto": "Ahora se calcula el complemento:",
+     "unir": true
+    },
+    {
+     "notas": "arriba",
+     "pasos": [
+      {
+       "izq": "F'",
+       "rel": "=",
+       "der": [
+        {
+         "t": "(x' + y·z')'",
+         "color": "producto"
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "x''·(y·z')'",
+         "color": "producto"
+        }
+       ],
+       "nota": "Ley de De Morgan: (X + Y)' = X'·Y'",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "x",
+         "color": "producto"
+        },
+        "·(y·z')'"
+       ],
+       "nota": "Involución: X'' = X",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "x·",
+        {
+         "t": "(y' + z'')",
+         "color": "producto"
+        }
+       ],
+       "nota": "Ley de De Morgan: (X·Y)' = X' + Y'",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "x·(y' + ",
+        {
+         "t": "z",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Involución: X'' = X",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "x·y' + x·z",
+         "color": "producto"
+        }
+       ],
+       "nota": "Distributividad: X·(Y + Z) = X·Y + X·Z",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "",
+       "der": "F' = x·y' + x·z",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
