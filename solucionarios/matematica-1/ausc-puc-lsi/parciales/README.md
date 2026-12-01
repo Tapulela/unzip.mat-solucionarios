@@ -19,6 +19,9 @@ parcial se toma después de la fecha del examen, nunca antes.
 - **Primer parcial teórico** — `primer-parcial-teorico/`
 - **Primer parcial práctico teórico** — `primer-parcial-practico-teorico/`
 - **Segundo parcial práctico** — `segundo-parcial-practico/`
+  - [Resuelto] [2026 - Cuatrimestre 2 - Parcial 2 PRÁCTICO - Fila 1](segundo-parcial-practico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20practico%20-%20fila%201/)
+    - [Consigna](segundo-parcial-practico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20practico%20-%20fila%201/consigna.png)
+    - [Resolución](segundo-parcial-practico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20practico%20-%20fila%201/solucion.json)
 - **Segundo parcial teórico** — `segundo-parcial-teorico/`
   - [Resuelto] [2026 - Cuatrimestre 2 - Parcial 2 TEÓRICO](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/) — tomado el 25/11/2026
     - [Consigna](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/consigna.png)

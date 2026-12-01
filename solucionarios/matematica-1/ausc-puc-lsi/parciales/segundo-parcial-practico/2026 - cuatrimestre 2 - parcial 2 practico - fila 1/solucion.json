@@ -1,0 +1,1952 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Segundo parcial práctico",
+ "subtitulo": "Resolución · Año 2026 · Cuatrimestre 2 · Fila 1",
+ "tema": "Segundo parcial práctico",
+ "cabecera": "Matemática 1\nSegundo parcial práctico - Fila 1 - Año 2026 - Cuatrimestre 2",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Segundo parcial práctico",
+  "fuente": "Foto del examen, Fila 1 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "enunciado": "Estudie la estructura algebraica dada por (ℤ, ∗) considerando a ∗ b = a + b − 6.",
+   "bloques": [
+    {
+     "seccion": "Análisis de la ley de composición interna",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y: x ∈ A ∧ y ∈ A → x ∗ y ∈ A",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a ∈ ℤ ∧ b ∈ ℤ → a ∗ b ∈ ℤ",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a ∈ ℤ ∧ b ∈ ℤ → a + b − 6 ∈ ℤ",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "Hipótesis:  a ∈ ℤ  y  b ∈ ℤ",
+           "color": "azul"
+          },
+          {
+           "der": "Tesis:  a + b − 6 ∈ ℤ",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a ∗ b"
+          },
+          {
+           "rel": "=",
+           "der": "a + b − 6",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "der": "→ a y b son enteros, por hipótesis.",
+           "color": "azul"
+          },
+          {
+           "der": "→ a + b va a ser entero, dado que la suma de enteros es entera.",
+           "color": "azul"
+          },
+          {
+           "der": "→ 6 es entero.",
+           "color": "azul"
+          },
+          {
+           "der": "→ a + b − 6 también será entero, porque la resta de enteros es entera.",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "Por lo tanto a ∗ b ∈ ℤ. Queda demostrado que ∗ es ley de composición interna en ℤ. Se cumple.",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad asociativa",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y, z ∈ A: x ∗ (y ∗ z) = (x ∗ y) ∗ z",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b, c ∈ ℤ: a ∗ (b ∗ c) = (a ∗ b) ∗ c",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a ∗ (b ∗ c)"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "a ∗ ",
+            {
+             "t": "(b + c − 6)",
+             "color": "producto"
+            }
+           ],
+           "nota": "Definición de ∗ en b ∗ c",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "a + (b + c − 6)",
+            {
+             "t": " − 6",
+             "color": "producto"
+            }
+           ],
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "a + b + c − 6 − 6",
+           "nota": "Quitar el paréntesis"
+          },
+          {
+           "rel": "=",
+           "der": "a + b + c − 12"
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "(a ∗ b) ∗ c"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "(a + b − 6)",
+             "color": "producto"
+            },
+            " ∗ c"
+           ],
+           "nota": "Definición de ∗ en a ∗ b",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "(a + b − 6) + c",
+            {
+             "t": " − 6",
+             "color": "producto"
+            }
+           ],
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "a + b − 6 + c − 6",
+           "nota": "Quitar el paréntesis"
+          },
+          {
+           "rel": "=",
+           "der": "a + b + c − 12"
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a + b + c − 12 = a + b + c − 12"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los dos miembros son iguales, por lo tanto ∗ es asociativa.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad conmutativa",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ A: x ∗ y = y ∗ x",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b ∈ ℤ: a ∗ b = b ∗ a",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a ∗ b"
+          },
+          {
+           "rel": "=",
+           "der": "a + b − 6",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "b ∗ a"
+          },
+          {
+           "rel": "=",
+           "der": "b + a − 6",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "a + b − 6",
+           "nota": "Conmutatividad de la suma"
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a + b − 6 = a + b − 6"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los dos miembros son iguales, por lo tanto ∗ es conmutativa.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la existencia de elemento neutro",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∃e ∈ A / ∀x ∈ A: x ∗ e = e ∗ x = x",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∃e ∈ ℤ / ∀a ∈ ℤ: a ∗ e = e ∗ a = a",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "seccion": "Elemento neutro por derecha",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "a ∗ e",
+           "rel": "=",
+           "der": "a"
+          },
+          {
+           "izq": "a + e − 6",
+           "rel": "=",
+           "der": "a",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            "a + e − 6",
+            {
+             "t": " − a + 6",
+             "color": "suma"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            "a",
+            {
+             "t": " − a + 6",
+             "color": "suma"
+            }
+           ],
+           "nota": "Restar a y sumar 6 en los dos miembros",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "e",
+           "rel": "=",
+           "der": "6"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "texto": "Elemento neutro por izquierda: como ∗ es conmutativa, por esa propiedad no hace falta analizarlo por izquierda.",
+       "color": "azul"
+      },
+      {
+       "texto": "El neutro es e = 6 ∈ ℤ. Se cumple.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la existencia de elemento inverso",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x ∈ A, ∃x' ∈ A / x ∗ x' = x' ∗ x = e",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a ∈ ℤ, ∃a' ∈ ℤ / a ∗ a' = a' ∗ a = 6",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "seccion": "Elemento inverso por derecha",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "a ∗ a'",
+           "rel": "=",
+           "der": "6"
+          },
+          {
+           "izq": "a + a' − 6",
+           "rel": "=",
+           "der": "6",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            "a + a' − 6",
+            {
+             "t": " − a + 6",
+             "color": "suma"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            "6",
+            {
+             "t": " − a + 6",
+             "color": "suma"
+            }
+           ],
+           "nota": "Restar a y sumar 6 en los dos miembros",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "a'",
+           "rel": "=",
+           "der": "12 − a"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "texto": "Elemento inverso por izquierda: como ∗ es asociativa, por esa propiedad no hace falta analizarlo por izquierda.",
+       "color": "azul"
+      },
+      {
+       "texto": "Todo a ∈ ℤ tiene inverso 12 − a ∈ ℤ. Se cumple.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Resumen de propiedades:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "ok"
+        },
+        " Ley de composición interna"
+       ]
+      },
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "ok"
+        },
+        " Asociativa"
+       ]
+      },
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "ok"
+        },
+        " Conmutativa"
+       ]
+      },
+      {
+       "izq": [
+        {
+         "marca": "ok"
+        },
+        " Existencia de elemento neutro (e"
+       ],
+       "rel": "=",
+       "der": "6)"
+      },
+      {
+       "izq": [
+        {
+         "marca": "ok"
+        },
+        " Existencia de elemento inverso (a'"
+       ],
+       "rel": "=",
+       "der": "12 − a)"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "(ℤ, ∗) es un grupo abeliano",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: es un grupo abeliano porque es grupo (L.C.I., asociativa, con neutro y con inverso para todo elemento) y además ∗ es conmutativa.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "marcador": "Ejercicio 1: Estructura (ℤ, ∗) con a ∗ b = a + b − 6"
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Inecuaciones",
+   "enunciado": "Resuelva las siguientes inecuaciones:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "2.a: 4/(3 − x) < 0",
+     "enunciado": [
+      [
+       {
+        "frac": [
+         "4",
+         "3 − x"
+        ]
+       },
+       " < 0"
+      ]
+     ],
+     "bloques": [
+      {
+       "generador": "racionales",
+       "op": {
+        "filas": [
+         {
+          "texto": "4/(3 − x) < 0",
+          "color": "#1971c2"
+         }
+        ],
+        "notas": false,
+        "recta": true,
+        "estiloRecta": "lineas",
+        "colorLineas": true,
+        "tamTexto": "S",
+        "fuente": "normal"
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "S = (3, ∞)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "(3, ∞)",
+          "color": "#1971c2"
+         }
+        ],
+        "operacion": "union",
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       },
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "2.b: x² + x − 12 > 0",
+     "enunciado": "x² + x − 12 > 0",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: x² + x − 12 no es un trinomio cuadrado perfecto y no se puede descomponer con el caso 1 (1 ≠ 1 + (−12) y 1 ≠ −(1 + (−12))), por eso se factoriza con la fórmula cuadrática.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
+      },
+      {
+       "generador": "inecuaciones2",
+       "op": {
+        "filas": [
+         {
+          "texto": "x² + x − 12 > 0",
+          "color": "#1971c2"
+         }
+        ],
+        "notas": false,
+        "recta": true,
+        "estiloRecta": "lineas",
+        "colorLineas": true,
+        "tamTexto": "S",
+        "fuente": "normal"
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "S = (−∞, −4) ∪ (3, ∞)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "(−∞, −4) ∪ (3, ∞)",
+          "color": "#1971c2"
+         }
+        ],
+        "operacion": "union",
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: MCD, MCM y Bézout de 84 y 35",
+   "enunciado": "Halle el MCD y MCM de 84 y 35. Luego aplique la identidad de Bézout.",
+   "bloques": [
+    {
+     "seccion": "Máximo común divisor y mínimo común múltiplo",
+     "marcador": true,
+     "bloques": [
+      {
+       "generador": "mcm",
+       "op": {
+        "filas": [
+         {
+          "texto": "84, 35",
+          "color": "#1971c2"
+         }
+        ],
+        "mcm": true,
+        "mcd": true,
+        "tablas": true,
+        "regla": true,
+        "notacion": "mayus",
+        "producto": "punto",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "titulos": false,
+        "colorResultado": true,
+        "recuadro": true
+       }
+      }
+     ]
+    },
+    {
+     "seccion": "Identidad de Bézout",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: la identidad de Bézout escribe el MCD como 84 · x + 35 · y, con x e y enteros. Para hallarlos se usa el algoritmo de Euclides: se divide el mayor por el menor, después el divisor por el resto, y así hasta que el resto sea 0. El último resto distinto de 0 es el MCD.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Algoritmo de Euclides:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "84",
+         "rel": "=",
+         "der": "35 · 2 + 14"
+        },
+        {
+         "izq": "35",
+         "rel": "=",
+         "der": "14 · 2 + 7"
+        },
+        {
+         "izq": "14",
+         "rel": "=",
+         "der": "7 · 2 + 0"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "El último resto distinto de 0 es 7, que es el MCD."
+      },
+      {
+       "texto": "Se despeja el resto de cada división, de arriba hacia abajo:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "14",
+         "rel": "=",
+         "der": "84 − 35 · 2"
+        },
+        {
+         "izq": "7",
+         "rel": "=",
+         "der": "35 − 14 · 2"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Se parte del MCD y se reemplazan los restos, de abajo hacia arriba:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "7 = 35 − 14 · 2"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "35 − ",
+          {
+           "t": "(84 − 35 · 2)",
+           "color": "producto"
+          },
+          " · 2"
+         ],
+         "nota": "Reemplazar 14",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "35 − ",
+          {
+           "t": "(84 · 2 − 35 · 4)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "35 ",
+          {
+           "t": "− 84 · 2 + 35 · 4",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distribuir el signo −",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "35 ",
+          {
+           "t": "+ 35 · 4",
+           "color": "producto"
+          },
+          " − 84 · 2"
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "35 · (1 + 4)",
+           "color": "producto"
+          },
+          " − 84 · 2"
+         ],
+         "nota": "Factor común 35",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "35 · ",
+          {
+           "t": "5",
+           "color": "suma"
+          },
+          " − 84 · 2"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "84 · (−2)",
+           "color": "producto"
+          },
+          " + 35 · 5"
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "7 = 84 · (−2) + 35 · 5",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Verificación: 84 · (−2) + 35 · 5 = −168 + 175 = 7."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Equipos de proyecto",
+   "enunciado": "En una empresa de tecnología hay 15 empleados: 9 programadores y 6 diseñadores. Se necesita formar un equipo de proyecto de 3 personas.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: Equipos totales",
+     "enunciado": "¿Cuántos equipos totales se pueden formar?",
+     "bloques": [
+      {
+       "seccion": "Análisis: ¿qué herramienta se usa?",
+       "bloques": [
+        {
+         "texto": "¿Importa el orden? No, porque en un equipo de proyecto todos tienen el mismo lugar. El equipo de Ana, Luis y Sol es el mismo que el de Sol, Ana y Luis.",
+         "color": "azul"
+        },
+        {
+         "texto": "¿Hay elementos repetidos? No, porque una persona no puede estar dos veces en el mismo equipo.",
+         "color": "azul"
+        },
+        {
+         "texto": "¿Se usan todos los elementos? No, se eligen 3 de los 15 empleados.",
+         "color": "azul"
+        },
+        {
+         "texto": "Herramienta: combinación sin repetición de 15 elementos tomados de a 3 (C₁₅,₃), porque no importa el orden, no hay repetidos y se elige una parte de los elementos.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "C₁₅,₃",
+         "der": {
+          "frac": [
+           "15!",
+           [
+            "3! · (",
+            {
+             "t": "15 − 3",
+             "color": "suma"
+            },
+            ")!"
+           ]
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "15!",
+           [
+            "3! · ",
+            {
+             "t": "12!",
+             "color": "suma"
+            }
+           ]
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           {
+            "t": "15 · 14 · 13 · 12!",
+            "color": "producto"
+           },
+           "3! · 12!"
+          ]
+         },
+         "nota": "Desarrollar 15! hasta 12!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "15 · 14 · 13",
+           {
+            "t": "3!",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "Simplificar 12!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "15 · 14 · 13",
+           {
+            "t": "3 · 2 · 1",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "Desarrollar 3!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           {
+            "t": "2.730",
+            "color": "producto"
+           },
+           {
+            "t": "6",
+            "color": "producto"
+           }
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "455",
+          "color": "producto"
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "C₁₅,₃ = 455",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Se pueden formar 455 equipos.",
+       "color": "azul",
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: 2 programadores y 1 diseñador",
+     "enunciado": "¿Cuántos equipos tienen 2 programadores y 1 diseñador?",
+     "bloques": [
+      {
+       "seccion": "Análisis: ¿qué herramienta se usa?",
+       "bloques": [
+        {
+         "texto": "¿Importa el orden? No, porque en un equipo de proyecto todos tienen el mismo lugar. El equipo de Ana, Luis y Sol es el mismo que el de Sol, Ana y Luis.",
+         "color": "azul"
+        },
+        {
+         "texto": "¿Hay elementos repetidos? No, porque una persona no puede estar dos veces en el mismo equipo.",
+         "color": "azul"
+        },
+        {
+         "texto": "¿Se usan todos los elementos? No, se eligen 2 de los 9 programadores y 1 de los 6 diseñadores.",
+         "color": "azul"
+        },
+        {
+         "texto": "Herramienta: combinación sin repetición dos veces, C₉,₂ para los programadores y C₆,₁ para los diseñadores. Como cada elección de programadores se junta con cada elección de diseñador, los resultados se multiplican (principio de multiplicación).",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Formas de elegir 2 programadores de los 9:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "C₉,₂",
+         "der": {
+          "frac": [
+           "9!",
+           [
+            "2! · (",
+            {
+             "t": "9 − 2",
+             "color": "suma"
+            },
+            ")!"
+           ]
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "9!",
+           [
+            "2! · ",
+            {
+             "t": "7!",
+             "color": "suma"
+            }
+           ]
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           {
+            "t": "9 · 8 · 7!",
+            "color": "producto"
+           },
+           "2! · 7!"
+          ]
+         },
+         "nota": "Desarrollar 9! hasta 7!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "9 · 8",
+           {
+            "t": "2!",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "Simplificar 7!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "9 · 8",
+           {
+            "t": "2 · 1",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "Desarrollar 2!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           {
+            "t": "72",
+            "color": "producto"
+           },
+           {
+            "t": "2",
+            "color": "producto"
+           }
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "36",
+          "color": "producto"
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "C₉,₂ = 36",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Formas de elegir 1 diseñador de los 6:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "C₆,₁",
+         "der": {
+          "frac": [
+           "6!",
+           [
+            "1! · (",
+            {
+             "t": "6 − 1",
+             "color": "suma"
+            },
+            ")!"
+           ]
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "6!",
+           [
+            "1! · ",
+            {
+             "t": "5!",
+             "color": "suma"
+            }
+           ]
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           {
+            "t": "6 · 5!",
+            "color": "producto"
+           },
+           "1! · 5!"
+          ]
+         },
+         "nota": "Desarrollar 6! hasta 5!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "6",
+           {
+            "t": "1!",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "Simplificar 5!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "6",
+           {
+            "t": "1",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "1! = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "6",
+          "color": "producto"
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "C₆,₁ = 6",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Por el principio de multiplicación:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "C₉,₂ · C₆,₁"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "36",
+           "color": "producto"
+          },
+          " · ",
+          {
+           "t": "6",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar los valores calculados",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "216",
+          "color": "producto"
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "C₉,₂ · C₆,₁ = 216",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Hay 216 equipos con 2 programadores y 1 diseñador.",
+       "color": "azul",
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "4.c: Al menos 1 diseñador",
+     "enunciado": "¿Cuántos equipos tienen al menos 1 diseñador?",
+     "bloques": [
+      {
+       "seccion": "Análisis: ¿qué herramienta se usa?",
+       "bloques": [
+        {
+         "texto": "¿Importa el orden? No, porque en un equipo de proyecto todos tienen el mismo lugar. El equipo de Ana, Luis y Sol es el mismo que el de Sol, Ana y Luis.",
+         "color": "azul"
+        },
+        {
+         "texto": "¿Hay elementos repetidos? No, porque una persona no puede estar dos veces en el mismo equipo.",
+         "color": "azul"
+        },
+        {
+         "texto": "¿Se usan todos los elementos? No, se eligen 3 de los 15 empleados.",
+         "color": "azul"
+        },
+        {
+         "texto": "Herramienta: combinación sin repetición. «Al menos 1 diseñador» es lo contrario de «ningún diseñador», o sea, de un equipo de 3 programadores. Entonces a los equipos totales (C₁₅,₃) se les restan los equipos formados solo por programadores (C₉,₃).",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Equipos de 3 programadores (se eligen 3 de los 9):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "C₉,₃",
+         "der": {
+          "frac": [
+           "9!",
+           [
+            "3! · (",
+            {
+             "t": "9 − 3",
+             "color": "suma"
+            },
+            ")!"
+           ]
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "9!",
+           [
+            "3! · ",
+            {
+             "t": "6!",
+             "color": "suma"
+            }
+           ]
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           {
+            "t": "9 · 8 · 7 · 6!",
+            "color": "producto"
+           },
+           "3! · 6!"
+          ]
+         },
+         "nota": "Desarrollar 9! hasta 6!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "9 · 8 · 7",
+           {
+            "t": "3!",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "Simplificar 6!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "9 · 8 · 7",
+           {
+            "t": "3 · 2 · 1",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "Desarrollar 3!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           {
+            "t": "504",
+            "color": "producto"
+           },
+           {
+            "t": "6",
+            "color": "producto"
+           }
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "84",
+          "color": "producto"
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "C₉,₃ = 84",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Equipos con al menos 1 diseñador:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "C₁₅,₃ − C₉,₃"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "455",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "84",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar los valores calculados",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "371",
+          "color": "suma"
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "C₁₅,₃ − C₉,₃ = 371",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Hay 371 equipos con al menos 1 diseñador.",
+       "color": "azul",
+       "alLado": "centro"
+      },
+      {
+       "texto": "Nota para el estudiante: también se puede sumar caso por caso. Con 1 diseñador hay 216 equipos, con 2 diseñadores hay C₆,₂ · C₉,₁ = 15 · 9 = 135 y con 3 diseñadores hay C₆,₃ = 20. La suma 216 + 135 + 20 da 371, lo mismo que antes.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: 3, x, 75 en progresión",
+   "enunciado": "Halle x para que 3, x, 75 sean:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: Progresión geométrica",
+     "enunciado": "Una progresión geométrica",
+     "bloques": [
+      {
+       "texto": "En una progresión geométrica el cociente entre términos consecutivos es el mismo (la razón r). Como x está en un denominador, x ≠ 0:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": [
+          {
+           "frac": [
+            "x",
+            "3"
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "75",
+            "x"
+           ]
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "x",
+            "3"
+           ]
+          },
+          {
+           "t": " · 3",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "75",
+            "x"
+           ]
+          },
+          {
+           "t": " · 3",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar por 3 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "x",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "75 · 3",
+             "color": "producto"
+            },
+            "x"
+           ]
+          }
+         ],
+         "nota": "Simplificar el 3",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "225",
+             "color": "producto"
+            },
+            "x"
+           ]
+          }
+         ]
+        },
+        {
+         "izq": [
+          "x",
+          {
+           "t": " · x",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "225",
+            "x"
+           ]
+          },
+          {
+           "t": " · x",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar por x en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "x²",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "225",
+           "color": "producto"
+          }
+         ],
+         "nota": "Simplificar la x",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|x|",
+         "rel": "=",
+         "der": [
+          {
+           "t": "√225",
+           "color": "producto"
+          }
+         ],
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|x|",
+         "rel": "=",
+         "der": [
+          {
+           "t": "15",
+           "color": "producto"
+          }
+         ],
+         "llave": true
+        },
+        {
+         "der": "15",
+         "nota": "Dos valores con valor absoluto 15",
+         "rama": "x₁"
+        },
+        {
+         "der": "−15",
+         "rama": "x₂"
+        },
+        {
+         "der": "x = 15  o  x = −15",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Verificación: 3, 15, 75 es una progresión geométrica con r = 5, y 3, −15, 75 es una progresión geométrica con r = −5."
+      },
+      {
+       "texto": "Nota para el estudiante: al sacar la raíz cuadrada de x² aparece |x|, por eso hay dos soluciones. Las dos sirven: en una progresión geométrica la razón puede ser negativa (los signos se alternan).",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: Progresión aritmética",
+     "enunciado": "Una progresión aritmética",
+     "bloques": [
+      {
+       "texto": "En una progresión aritmética la diferencia entre términos consecutivos es la misma (la diferencia d):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "x − 3",
+         "rel": "=",
+         "der": "75 − x"
+        },
+        {
+         "izq": [
+          "x − 3 ",
+          {
+           "t": "+ x",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "75 − x ",
+          {
+           "t": "+ x",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar x en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "2x",
+           "color": "suma"
+          },
+          " − 3"
+         ],
+         "rel": "=",
+         "der": "75"
+        },
+        {
+         "izq": [
+          "2x − 3 ",
+          {
+           "t": "+ 3",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "75 ",
+          {
+           "t": "+ 3",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar 3 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2x",
+         "rel": "=",
+         "der": [
+          {
+           "t": "78",
+           "color": "suma"
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "2x",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "78",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 2 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": [
+          {
+           "t": "39",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "der": "x = 39",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Verificación: en 3, 39, 75 la diferencia es d = 36, porque 39 − 3 = 36 y 75 − 39 = 36."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
