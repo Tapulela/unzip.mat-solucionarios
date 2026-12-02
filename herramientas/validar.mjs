@@ -326,10 +326,76 @@ export function aplicarCursada(sol, p, plantillas = {}) {
   return { sol: out, marcador: texto("marcador") };
 }
 
+// ---------------------------------------------------------- solo consignas
+// Cuántos renglones ocupa, más o menos, la resolución de un ejercicio o un ítem
+// (sin las notas para el estudiante, que no se escriben a mano).
+function renglonesResolucion(bloques) {
+  let n = 0;
+  const largo = (v) => typeof v === "string" ? v.length : Array.isArray(v) ? v.reduce((s, x) => s + largo(x), 0)
+    : v && typeof v === "object" ? (v.t ?? "").length + largo(v.frac) + largo(v.raiz) + largo(v.der) : 0;
+  const conFraccion = (v) => JSON.stringify(v ?? "").includes('"frac"');
+  for (const b of bloques || []) {
+    if (typeof b === "string") { n += Math.ceil(b.length / 90); continue; }
+    if (!b || typeof b !== "object") continue;
+    if (b.texto !== undefined) {
+      if (b.color === "gris" || /^Nota para el estudiante/.test(b.texto)) continue;
+      n += Math.ceil(String(b.texto).length / 90);
+    } else if (Array.isArray(b.pasos)) {
+      for (const r of b.pasos) n += (conFraccion(r.izq) || conFraccion(r.der)) ? 1.6 : 1;
+    } else if (b.generador) {
+      // lo que ocupa a mano: una tabla de verdad, una fila por valuación; un gráfico, un cuarto de hoja
+      const op = b.op || {};
+      n += b.generador === "tabla" ? 2 ** (Number(op.nVars) || 2) + 2
+        : b.generador === "recta" ? 4
+        : ["funcion", "complejos", "venn", "raicesC"].includes(b.generador) ? 12 : 9;
+    }
+    else if (b.triangulos) n += 5;
+    else if (b.espacio) n += b.espacio;
+    else if (b.seccion !== undefined) n += 1 + renglonesResolucion(b.bloques);
+  }
+  return n;
+}
+
+// La versión «solo consignas» de una solución: la misma cabecera y el mismo estilo,
+// los enunciados de cada ejercicio e ítem y, en vez de la resolución, nada
+// (espacio = false: para imprimir el examen) o un lugar en blanco para resolverlo
+// a mano, de tantos renglones como la resolución por «factor», entre «min» y «max».
+export function soloConsignas(sol, espacio = false) {
+  const c = structuredClone(sol);
+  if (typeof c.subtitulo === "string") c.subtitulo = c.subtitulo.replace(/^Resolución(?=\s|$)/, "Consignas");
+  const { factor = 1, min = 4, max = 20 } = espacio || {};
+  // un renglón vacío y después el espacio: un enunciado no queda solo al pie de la
+  // hoja, y si lo que le sigue es solo un «espacio», la pizarra une el ítem con el
+  // siguiente y el ejercicio entero se sale de la hoja
+  const lugar = (bloques) => {
+    if (!espacio) return [];
+    const n = Math.round(Math.min(max, Math.max(min, renglonesResolucion(bloques) * factor)));
+    return [{ texto: " " }, { espacio: n - 1 }];
+  };
+  c.ejercicios = (sol.ejercicios || []).map((ej) => {
+    const e = { numero: ej.numero };
+    if (ej.marcador !== undefined) e.marcador = ej.marcador;
+    e.enunciado = ej.enunciado;
+    if (Array.isArray(ej.items) && ej.items.length) {
+      e.items = ej.items.map((it) => {
+        const i = { numero: it.numero };
+        if (it.marcador !== undefined) i.marcador = it.marcador;
+        i.enunciado = it.enunciado;
+        i.bloques = lugar(it.bloques);
+        return i;
+      });
+    } else e.bloques = lugar(ej.bloques);
+    return e;
+  });
+  return c;
+}
+
 // el cuadernillo con cada «ruta» reemplazada por su solución, ya con los textos
-// de la cursada (lo que lee la pizarra)
+// de la cursada (lo que lee la pizarra). Con «soloConsignas», cada solución queda
+// solo con sus consignas y un lugar para resolverlas (ver soloConsignas).
 export function completarCuadernillo(c, carpeta) {
-  const { plantillas, ...resto } = c;
+  const { plantillas, soloConsignas: consignas, ...resto } = c;
+  const espacio = consignas && (typeof consignas === "object" ? consignas : {});
   return { ...resto, partes: (c.partes || []).map((p) => {
     if (!p || typeof p !== "object" || !(p.solucion || p.ruta)) return p;
     let sol = p.solucion;
@@ -342,7 +408,7 @@ export function completarCuadernillo(c, carpeta) {
     const parte = Object.fromEntries(Object.entries(p).filter(([k]) => k !== "ruta" && !CAMPOS_PARTE_SOLUCION.includes(k)));
     if (p.rotulo !== undefined) delete parte.cabecera; // ya está en la solución
     if (cursada.marcador !== undefined) parte.marcador = cursada.marcador;
-    return { tipo: "solucion", ...parte, solucion: cursada.sol };
+    return { tipo: "solucion", ...parte, solucion: espacio ? soloConsignas(cursada.sol, espacio) : cursada.sol };
   }) };
 }
 
@@ -435,7 +501,7 @@ export function buscar(dir) {
   for (const d of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, d.name);
     if (d.isDirectory()) out.push(...buscar(p));
-    else if (d.name === "solucion.json" || d.name === "cuadernillo.json") out.push(p);
+    else if (d.name === "solucion.json" || /^cuadernillo(-[\w-]+)?\.json$/.test(d.name)) out.push(p);
   }
   return out;
 }

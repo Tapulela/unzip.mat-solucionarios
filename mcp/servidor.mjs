@@ -26,8 +26,8 @@ const error = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 // ruta relativa a solucionarios/ → ruta absoluta del solucion.json (sin salirse de la carpeta)
 function rutaSolucion(rel) {
   let r = String(rel || "").replace(/\\/g, "/").replace(/^\/+/, "").replace(/^solucionarios\//, "");
-  // un cuadernillo se pide por su archivo (…/cuadernillo.json)
-  if (!r.endsWith("solucion.json") && !r.endsWith("cuadernillo.json")) r = r.replace(/\/+$/, "") + "/solucion.json";
+  // un cuadernillo se pide por su archivo (…/cuadernillo.json o …/cuadernillo-consignas.json)
+  if (!r.endsWith("solucion.json") && !/(^|\/)cuadernillo(-[\w-]+)?\.json$/.test(r)) r = r.replace(/\/+$/, "") + "/solucion.json";
   const abs = path.resolve(CARPETA, r);
   if (!abs.startsWith(CARPETA + path.sep)) throw new Error(`La ruta «${rel}» se sale de solucionarios/`);
   return abs;

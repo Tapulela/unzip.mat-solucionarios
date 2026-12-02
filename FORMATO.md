@@ -351,6 +351,7 @@ enunciado, y si un TP del banco no tiene `tema`.
 | `partes[].sinCabecera` | `true`: las hojas de la parte no llevan cabecera, pie ni número (por ejemplo, la hoja de enlaces del reverso de la carátula). |
 | `partes[].impar` | `false`: la parte sigue en la hoja que toque aunque haya `partesEnImpar` (así la hoja de enlaces queda en el reverso de la carátula). |
 | `partes[].compacto` | Solo en el índice: `true` junta más los renglones, para que entre en una hoja menos. |
+| `soloConsignas` | En la raíz: cada trabajo práctico queda con sus consignas y, debajo de cada ejercicio sin ítems o de cada ítem, un lugar en blanco para resolverlo a mano, en vez de la resolución (las notas de cada ejercicio también se sacan). El lugar sale del largo de la resolución: sus renglones (sin las notas para el estudiante; una tabla de verdad, una fila por valuación; un gráfico, unos 12 renglones) por `factor`, entre `min` y `max` renglones. `true` o `{ "factor": 0.8, "min": 4, "max": 16 }` (por defecto 1, 4 y 20). Así se arma `cuadernillo-consignas.json`, al lado del `cuadernillo.json` de la cursada, con las mismas rutas. |
 
 **Armarlo.** La pizarra no lee archivos del disco, así que los trabajos prácticos se
 copian adentro antes de importarlo:
