@@ -335,7 +335,7 @@
   },
   {
    "numero": 10,
-   "enunciado": "Tomando los conjuntos:\n\nA = {1, 3, {4, 5, 6}, {7}}\n\nB = {3, 4, 5, b, c}\n\nC = {0, b, {c}, 2, 3, 4}\n\nD = {{1}, {2}, {7}, b, c}\n\nHallar:",
+   "enunciado": "Tomando los conjuntos:\nA = {1, 3, {4, 5, 6}, {7}}\nB = {3, 4, 5, b, c}\nC = {0, b, {c}, 2, 3, 4}\nD = {{1}, {2}, {7}, b, c}\nHallar:",
    "bloques": [
     { "texto": "Nota para el estudiante: {4, 5, 6}, {7}, {c}, {1} y {2} son elementos que a su vez son conjuntos, y son distintos de 4, 5, 6, 7, c, 1 y 2.", "color": "gris", "tam": "S" }
    ],
@@ -387,7 +387,7 @@
   },
   {
    "numero": 11,
-   "enunciado": "Sean:\n\nA = {1, 2, 3}\n\nB = {3, 4, 1, b}\n\nC = {0, b, 2, 3}\n\nHallar:\n\nNota: De ser necesario, considerar para este ejercicio como universo al conjunto U = A ∪ B ∪ C.",
+   "enunciado": "Sean:\nA = {1, 2, 3}\nB = {3, 4, 1, b}\nC = {0, b, 2, 3}\nHallar:\n\nNota: De ser necesario, considerar para este ejercicio como universo al conjunto U = A ∪ B ∪ C.",
    "bloques": [
     { "texto": "Nota para el estudiante: X − Y son los elementos de X que no están en Y.", "color": "gris", "tam": "S" }
    ],
