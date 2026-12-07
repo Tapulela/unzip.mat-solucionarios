@@ -2,18 +2,18 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 4. Ejercicios: 20. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 5. Ejercicios: 25. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 4 |
-| [Números naturales y enteros](#tema-naturales-y-enteros) | 4 |
-| [Inducción](#tema-induccion) | 1 |
+| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 5 |
+| [Números naturales y enteros](#tema-naturales-y-enteros) | 5 |
+| [Inducción](#tema-induccion) | 2 |
 | [Números racionales y reales](#tema-racionales-y-reales) | 1 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 3 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 4 |
-| [Combinatoria](#tema-combinatoria) | 4 |
-| [Números complejos](#tema-numeros-complejos) | 1 |
+| [Combinatoria](#tema-combinatoria) | 5 |
+| [Números complejos](#tema-numeros-complejos) | 2 |
 
 Todavía sin ejercicios: Lógica proposicional, Teoría de conjuntos, Relaciones binarias, Álgebra de Boole, Funciones.
 
@@ -30,6 +30,12 @@ Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos ele
 - **5.c** ¿La suma es cerrada en ℚ?
 
 También: Números naturales y enteros, Números racionales y reales. [Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/solucion.json)
+
+### Recuperatorio del segundo parcial teórico · Año 2026 · Cuatrimestre 2 · Recuperatorio · Ejercicio 5
+
+Sea ∗ ley de composición interna en E tal que ∗ es asociativa y con elemento neutro e tal que a; b ∈ E tienen elemento inverso a′; b′, entonces demuestre para la ley ∗ se cumple (a ⊗ b)‾ = b‾ ⊗ a‾
+
+[Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
 
 ### Recuperatorio del segundo parcial práctico · Año 2026 · Cuatrimestre 2 · Recuperatorio · Ejercicio 6
 
@@ -62,6 +68,15 @@ Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos ele
 
 También: Estructuras algebraicas. [Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/solucion.json)
 
+### Recuperatorio del segundo parcial teórico · Año 2026 · Cuatrimestre 2 · Recuperatorio · Ejercicio 4
+
+Responder:
+
+- **4.a** ¿Cuál es el teorema fundamental de la aritmética? Ejemplifique.
+- **4.b** ¿Cuál es el MCD de dos primos distintos? ¿Cómo se denominan?
+
+[Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
+
 ### Recuperatorio del segundo parcial práctico · Año 2026 · Cuatrimestre 2 · Recuperatorio · Ejercicio 8
 
 Halle el MCD y MCM de 70 y 50. Luego aplique la identidad de Bézout.
@@ -89,6 +104,12 @@ Halle el MCD y MCM de 84 y 35. Luego aplique la identidad de Bézout.
 Demostrar por inducción que para todo n ≥ 1 es 1 · 1! + 2 · 2! + ⋯ + n · n! = (n − 1)! − 1
 
 [Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/solucion.json)
+
+### Recuperatorio del segundo parcial teórico · Año 2026 · Cuatrimestre 2 · Recuperatorio · Ejercicio 3
+
+Demostrar para todo n ≥ 1 que 4ⁿ − 1 es divisible por 3
+
+[Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
 
 <a id="tema-racionales-y-reales"></a>
 
@@ -182,6 +203,12 @@ Demostrar que V₃⁴ + 3V₂⁴ = V₃⁵. Generalice para k.
 
 [Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/solucion.json)
 
+### Recuperatorio del segundo parcial teórico · Año 2026 · Cuatrimestre 2 · Recuperatorio · Ejercicio 2
+
+Demostrar algebraicamente Cₖⁿ = Cₖ₋₁ⁿ⁻¹ + Cₖⁿ⁻¹
+
+[Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
+
 ### Recuperatorio del segundo parcial práctico · Año 2026 · Cuatrimestre 2 · Recuperatorio · Ejercicio 9
 
 COMBINATORIA:
@@ -220,3 +247,12 @@ En una empresa de tecnología hay 15 empleados: 9 programadores y 6 diseñadores
 Demuestre z · z̄ = \|z\|² y ejemplifique. ¿El resultado es ℂ? Explique.
 
 [Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/solucion.json)
+
+### Recuperatorio del segundo parcial teórico · Año 2026 · Cuatrimestre 2 · Recuperatorio · Ejercicio 1
+
+Determinar k para que el cociente z = (−2 + ki)/(k − i) sea: a) un número real puro. ¿Qué número resulta? b) un número imaginario puro. ¿Qué número es?
+
+- **1.a** Un número real puro. ¿Qué número resulta?
+- **1.b** Un número imaginario puro. ¿Qué número es?
+
+[Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)

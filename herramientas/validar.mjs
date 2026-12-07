@@ -24,6 +24,15 @@ const ESTILO = {
   margenes: { sup: 10, inf: 10, ext: 10, lomo: 15 }, dobleFaz: true, continuacion: true,
 };
 
+// el enunciado de un ejercicio ya trae el de su ítem («a) …» o el mismo texto)
+const plano = (x) => typeof x === "string" ? x : Array.isArray(x) ? x.map(plano).join(" ")
+  : x && typeof x === "object" ? (x.t ?? (x.frac ? x.frac.map(plano).join("/") : x.raiz ? plano(x.raiz) : "")) : "";
+const norm = (s) => s.replace(/\s+/g, " ").trim().toLowerCase();
+function incluyeItem(enunciado, it) {
+  const en = norm(plano(enunciado)), n = String(it.numero ?? ""), txt = norm(plano(it.enunciado)).slice(0, 20);
+  return Boolean((n && en.includes(norm(n) + ")")) || (txt && en.includes(txt)));
+}
+
 // Los criterios de REGLAS.md que se pueden revisar sin mirar la hoja. Solo avisos:
 // la solución se importa igual.
 function reglas(sol, av) {
@@ -40,6 +49,13 @@ function reglas(sol, av) {
     for (const it of ej.items || []) { total++; if (!it.marcador) sinMarca++; }
   }
   if (sinMarca) av("marcador", `${sinMarca} de ${total} ejercicios e ítems no tienen marcador del PDF` + R("B4"));
+
+  // B1: con bloques antes de los ítems, la consigna del ejercicio va completa (con cada ítem)
+  (sol.ejercicios || []).forEach((ej, i) => {
+    if (!(ej.items || []).length || !(ej.bloques || []).length) return;
+    const falta = ej.items.filter((it) => !incluyeItem(ej.enunciado, it));
+    if (falta.length) av(`ejercicios[${i}].enunciado`, `tiene bloques antes de los ítems: la consigna va completa al principio, también con ${falta.map((it) => `«${it.numero ?? "?"}»`).join(", ")}` + R("B1"));
+  });
 
   // los textos de la resolución (no los enunciados ni los marcadores, que copian la consigna)
   const conjuntos = /conjuntos/i.test(`${sol.tema || ""} ${sol.titulo || ""} ${sol.meta?.tp || ""}`);
@@ -376,6 +392,13 @@ export function soloConsignas(sol, espacio = false) {
     const e = { numero: ej.numero };
     if (ej.marcador !== undefined) e.marcador = ej.marcador;
     e.enunciado = ej.enunciado;
+    // la consigna completa (B1) trae los ítems («a) …»): en las consignas solas cada
+    // ítem va con su lugar para resolver, así que esos renglones no se repiten arriba
+    if (Array.isArray(ej.enunciado) && (ej.items || []).length) {
+      const rot = new Set(ej.items.filter((it) => incluyeItem(ej.enunciado, it)).map((it) => norm(String(it.numero ?? "")) + ")"));
+      const resto = ej.enunciado.filter((r) => !(typeof r === "string" && [...rot].some((x) => norm(r).startsWith(x))));
+      if (resto.length && resto.length < ej.enunciado.length) e.enunciado = resto;
+    }
     if (Array.isArray(ej.items) && ej.items.length) {
       e.items = ej.items.map((it) => {
         const i = { numero: it.numero };

@@ -1,0 +1,108 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Recuperatorio del segundo parcial teórico",
+ "subtitulo": "Consignas · Año 2026 · Cuatrimestre 2 · Recuperatorio",
+ "tema": "Recuperatorio del segundo parcial teórico",
+ "cabecera": "Matemática 1\nRecuperatorio del segundo parcial teórico - Año 2026 - Cuatrimestre 2",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Recuperatorio del segundo parcial teórico",
+  "fuente": "Foto del examen, recuperatorio del segundo parcial teórico (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: z = (−2 + ki)/(k − i) real puro o imaginario puro",
+   "enunciado": [
+    [
+     "Determinar k para que el cociente z = ",
+     {
+      "frac": [
+       "−2 + ki",
+       "k − i"
+      ]
+     },
+     " sea:"
+    ]
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: z real puro",
+     "enunciado": "Un número real puro. ¿Qué número resulta?",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: z imaginario puro",
+     "enunciado": "Un número imaginario puro. ¿Qué número es?",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Cₖⁿ = Cₖ₋₁ⁿ⁻¹ + Cₖⁿ⁻¹",
+   "enunciado": "Demostrar algebraicamente Cₖⁿ = Cₖ₋₁ⁿ⁻¹ + Cₖⁿ⁻¹",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Inducción 4ⁿ − 1 divisible por 3",
+   "enunciado": "Demostrar para todo n ≥ 1 que 4ⁿ − 1 es divisible por 3",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Teorema fundamental de la aritmética y MCD de primos",
+   "enunciado": "Responder:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: Teorema fundamental de la aritmética",
+     "enunciado": "¿Cuál es el teorema fundamental de la aritmética? Ejemplifique.",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: MCD de dos primos distintos",
+     "enunciado": "¿Cuál es el MCD de dos primos distintos? ¿Cómo se denominan?",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Inverso de a ∗ b",
+   "enunciado": "Sea ∗ ley de composición interna en E tal que ∗ es asociativa y con elemento neutro e tal que a; b ∈ E tienen elemento inverso a′; b′, entonces demuestre para la ley ∗ se cumple (a ⊗ b)‾ = b‾ ⊗ a‾",
+   "bloques": []
+  }
+ ]
+}

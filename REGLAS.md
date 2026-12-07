@@ -84,6 +84,14 @@ Antes de entregar, cada resolución cumple:
 
 - **Siempre se escribe la consigna**: el enunciado de cada ejercicio y el de cada ítem,
   y debajo, la respuesta. Nunca la respuesta sola.
+- **Primero la consigna completa, después la resolución.** La consigna de un ejercicio
+  se escribe entera al principio, con todos sus incisos, antes de cualquier nota o
+  desarrollo: nunca una nota para el estudiante o un desarrollo en el medio de la
+  consigna (por ejemplo, el enunciado general, un cálculo común y recién después los
+  incisos). Si al resolver hace falta, cada inciso se vuelve a escribir donde se
+  resuelve. **En el JSON:** si el ejercicio tiene `bloques` antes de sus `items`, el
+  `enunciado` del ejercicio incluye también el texto de cada ítem («a) …», «b) …»), y
+  cada ítem repite el suyo. *(validador)*
 - El texto de la consigna se copia del trabajo práctico tal cual (es material del
   docente que pide el solucionario), salvo que sea muy largo.
 - **La consigna se escribe expandida, como en el trabajo práctico**: las fracciones

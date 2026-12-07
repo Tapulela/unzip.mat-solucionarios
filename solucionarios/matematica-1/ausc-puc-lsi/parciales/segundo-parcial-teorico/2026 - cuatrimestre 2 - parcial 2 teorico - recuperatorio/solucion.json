@@ -1,0 +1,1893 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Recuperatorio del segundo parcial teórico",
+ "subtitulo": "Resolución · Año 2026 · Cuatrimestre 2 · Recuperatorio",
+ "tema": "Recuperatorio del segundo parcial teórico",
+ "cabecera": "Matemática 1\nRecuperatorio del segundo parcial teórico - Año 2026 - Cuatrimestre 2",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Recuperatorio del segundo parcial teórico",
+  "fuente": "Foto del examen, recuperatorio del segundo parcial teórico (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 1: z = (−2 + ki)/(k − i) real puro o imaginario puro",
+   "enunciado": [
+    [
+     "Determinar k para que el cociente z = ",
+     {
+      "frac": [
+       "−2 + ki",
+       "k − i"
+      ]
+     },
+     " sea:"
+    ],
+    "a) un número real puro. ¿Qué número resulta?",
+    "b) un número imaginario puro. ¿Qué número es?"
+   ],
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la consigna no dice en qué conjunto está k. Se asume k ∈ ℝ: así, k es la parte real del denominador y la parte imaginaria del numerador.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Primero se escribe z en forma binómica, separando la parte real y la parte imaginaria:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "z",
+       "der": {
+        "frac": [
+         "−2 + ki",
+         "k − i"
+        ]
+       }
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "−2 + ki",
+          "k − i"
+         ]
+        },
+        " · ",
+        {
+         "frac": [
+          {
+           "t": "k + i",
+           "color": "producto"
+          },
+          {
+           "t": "k + i",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "nota": [
+        "Multiplicar arriba y abajo por",
+        "el conjugado del denominador"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": {
+        "frac": [
+         "−2k − 2i + k²i + ki²",
+         "k² + (−1)²"
+        ]
+       },
+       "nota": [
+        "Arriba: distributiva",
+        "Abajo: (c + di)(c − di) = c² + d²"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": {
+        "frac": [
+         [
+          "−2k − 2i + k²i ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " ",
+          {
+           "t": "k",
+           "color": "producto"
+          }
+         ],
+         [
+          "k² + ",
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ]
+        ]
+       },
+       "nota": [
+        "Reemplazar i² = −1",
+        "y resolver (−1)² = 1"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": {
+        "frac": [
+         [
+          {
+           "t": "(−2k − k)",
+           "color": "suma"
+          },
+          " + ",
+          {
+           "t": "(k² − 2)i",
+           "color": "suma"
+          }
+         ],
+         "k² + 1"
+        ]
+       },
+       "nota": [
+        "Agrupar parte real",
+        "e imaginaria"
+       ],
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": {
+        "frac": [
+         [
+          {
+           "t": "−3k",
+           "color": "suma"
+          },
+          " + (k² − 2)i"
+         ],
+         "k² + 1"
+        ]
+       },
+       "nota": "Resolver −2k − k",
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "−3k",
+          "k² + 1"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          "k² − 2",
+          "k² + 1"
+         ]
+        },
+        "i"
+       ],
+       "nota": [
+        "Separar parte real",
+        "e imaginaria"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "der": [
+        "z = ",
+        {
+         "frac": [
+          "−3k",
+          "k² + 1"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          "k² − 2",
+          "k² + 1"
+         ]
+        },
+        "i"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Entonces:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "Re(z)",
+       "der": {
+        "frac": [
+         "−3k",
+         "k² + 1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "izq": "Im(z)",
+       "der": {
+        "frac": [
+         "k² − 2",
+         "k² + 1"
+        ]
+       }
+      }
+     ],
+     "alLado": true
+    },
+    {
+     "texto": "El denominador k² + 1 nunca es 0, porque k² ≥ 0 y entonces k² + 1 ≥ 1.",
+     "color": "azul"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: z real puro",
+     "enunciado": "Un número real puro. ¿Qué número resulta?",
+     "bloques": [
+      {
+       "texto": "z es real puro cuando su parte imaginaria es 0:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": {
+          "frac": [
+           "k² − 2",
+           "k² + 1"
+          ]
+         },
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "k² − 2",
+            {
+             "t": "k² + 1",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          },
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          {
+           "t": "(k² + 1)",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "0",
+          {
+           "t": " · (k² + 1)",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Multiplicar ambos miembros por",
+          "k² + 1 (no es 0)"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "k² − 2",
+         "rel": "=",
+         "der": {
+          "t": "0",
+          "color": "producto"
+         },
+         "nota": "Simplificar k² + 1",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "k² − 2",
+          {
+           "t": " + 2",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "0",
+          {
+           "t": " + 2",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar 2 en ambos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "k²",
+         "rel": "=",
+         "der": {
+          "t": "2",
+          "color": "suma"
+         },
+         "nota": "Resolver",
+         "notaColor": "suma"
+        },
+        {
+         "izq": {
+          "t": "√(k²)",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": {
+          "t": "√2",
+          "color": "producto"
+         },
+         "nota": "Raíz cuadrada en ambos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": {
+          "t": "|k|",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": "√2",
+         "nota": "√(k²) = |k|",
+         "notaColor": "producto",
+         "llave": true
+        },
+        {
+         "rama": "k₁",
+         "der": "√2"
+        },
+        {
+         "rama": "k₂",
+         "der": "−√2"
+        }
+       ]
+      },
+      {
+       "texto": "Como la parte imaginaria es 0, z es igual a su parte real:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "seccion": "Con k = √2",
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "z",
+           "der": {
+            "frac": [
+             "−3k",
+             "k² + 1"
+            ]
+           }
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              "−3",
+              {
+               "t": "√2",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "(√2)²",
+               "color": "producto"
+              },
+              " + 1"
+             ]
+            ]
+           },
+           "nota": "Reemplazar k = √2",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             "−3√2",
+             [
+              {
+               "t": "2",
+               "color": "producto"
+              },
+              " + 1"
+             ]
+            ]
+           },
+           "nota": "(√2)² = 2",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              "−",
+              {
+               "t": "3",
+               "color": "producto",
+               "tachar": true
+              },
+              "√2"
+             ],
+             {
+              "t": "3",
+              "color": "suma",
+              "tachar": true
+             }
+            ]
+           },
+           "nota": "Resolver la suma",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "t": "−√2",
+            "color": "producto"
+           },
+           "nota": "Simplificar 3",
+           "notaColor": "producto"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Con k = −√2",
+       "alLado": true,
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "z",
+           "der": {
+            "frac": [
+             "−3k",
+             "k² + 1"
+            ]
+           }
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              "−3 · ",
+              {
+               "t": "(−√2)",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "(−√2)²",
+               "color": "producto"
+              },
+              " + 1"
+             ]
+            ]
+           },
+           "nota": "Reemplazar k = −√2",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             {
+              "t": "3√2",
+              "color": "producto"
+             },
+             [
+              {
+               "t": "2",
+               "color": "producto"
+              },
+              " + 1"
+             ]
+            ]
+           },
+           "nota": "(−3) · (−√2) = 3√2 y (−√2)² = 2",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              {
+               "t": "3",
+               "color": "producto",
+               "tachar": true
+              },
+              "√2"
+             ],
+             {
+              "t": "3",
+              "color": "suma",
+              "tachar": true
+             }
+            ]
+           },
+           "nota": "Resolver la suma",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "t": "√2",
+            "color": "producto"
+           },
+           "nota": "Simplificar 3",
+           "notaColor": "producto"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "Con k = √2, z = −√2",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "Con k = −√2, z = √2",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": true
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: z imaginario puro",
+     "enunciado": "Un número imaginario puro. ¿Qué número es?",
+     "bloques": [
+      {
+       "texto": "z es imaginario puro cuando su parte real es 0 (y su parte imaginaria no):",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": {
+          "frac": [
+           "−3k",
+           "k² + 1"
+          ]
+         },
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "−3k",
+            {
+             "t": "k² + 1",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          },
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          {
+           "t": "(k² + 1)",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "0",
+          {
+           "t": " · (k² + 1)",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Multiplicar ambos miembros por",
+          "k² + 1 (no es 0)"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "−3k",
+         "rel": "=",
+         "der": {
+          "t": "0",
+          "color": "producto"
+         },
+         "nota": "Simplificar k² + 1",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(−",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          },
+          {
+           "t": ") · ",
+           "color": "producto"
+          },
+          {
+           "t": "(−3)",
+           "color": "producto",
+           "tachar": true
+          },
+          "k"
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "(−",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          },
+          {
+           "t": ") · ",
+           "color": "producto"
+          },
+          "0"
+         ],
+         "nota": [
+          "Multiplicar ambos miembros",
+          "por −1/3"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "k",
+         "rel": "=",
+         "der": {
+          "t": "0",
+          "color": "producto"
+         },
+         "nota": "Simplificar −3",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Con k = 0 la parte imaginaria no es 0, así que z es imaginario puro:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "Im(z)",
+         "der": {
+          "frac": [
+           "k² − 2",
+           "k² + 1"
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           [
+            {
+             "t": "0",
+             "color": "producto"
+            },
+            "² − 2"
+           ],
+           [
+            {
+             "t": "0",
+             "color": "producto"
+            },
+            "² + 1"
+           ]
+          ]
+         },
+         "nota": "Reemplazar k = 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           [
+            "0",
+            {
+             "t": " − 2",
+             "color": "suma"
+            }
+           ],
+           [
+            "0",
+            {
+             "t": " + 1",
+             "color": "suma"
+            }
+           ]
+          ]
+         },
+         "nota": "0² = 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           {
+            "t": "−2",
+            "color": "suma"
+           },
+           {
+            "t": "1",
+            "color": "suma"
+           }
+          ]
+         },
+         "nota": "Resolver",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "−2",
+           "color": "producto"
+          },
+          " ≠ 0"
+         ],
+         "nota": "Resolver la división",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Como Re(z) = 0, z = Im(z) · i:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "Con k = 0, z = −2i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: se puede verificar reemplazando en la consigna. Con k = 0, z = −2/(−i) = 2/i, y multiplicando arriba y abajo por −i queda −2i/1 = −2i.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "combinatoria"
+   ],
+   "marcador": "Ejercicio 2: Cₖⁿ = Cₖ₋₁ⁿ⁻¹ + Cₖⁿ⁻¹",
+   "enunciado": "Demostrar algebraicamente Cₖⁿ = Cₖ₋₁ⁿ⁻¹ + Cₖⁿ⁻¹",
+   "bloques": [
+    {
+     "texto": "Cₖⁿ son las combinaciones de n elementos tomados de a k (con 0 ≤ k ≤ n):",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "Cₖⁿ",
+       "der": {
+        "frac": [
+         "n!",
+         "k! · (n − k)!"
+        ]
+       }
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Para que Cₖ₋₁ⁿ⁻¹ y Cₖⁿ⁻¹ estén definidos hace falta 0 ≤ k − 1 y k ≤ n − 1. Hipótesis: n, k ∈ ℕ con 1 ≤ k ≤ n − 1.",
+     "color": "azul"
+    },
+    {
+     "texto": "Tesis: Cₖⁿ = Cₖ₋₁ⁿ⁻¹ + Cₖⁿ⁻¹",
+     "color": "azul"
+    },
+    {
+     "seccion": "Demostración",
+     "marcador": true,
+     "bloques": [
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "Cₖⁿ",
+           "der": {
+            "frac": [
+             "n!",
+             "k! · (n − k)!"
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "Cₖ₋₁ⁿ⁻¹ + Cₖⁿ⁻¹",
+           "der": [
+            {
+             "frac": [
+              "(n − 1)!",
+              "(k − 1)! · (n − 1 − (k − 1))!"
+             ]
+            },
+            " + ",
+            {
+             "frac": [
+              "(n − 1)!",
+              "k! · (n − 1 − k)!"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "(n − 1)!",
+              [
+               "(k − 1)! · ",
+               {
+                "t": "(n − k)!",
+                "color": "suma"
+               }
+              ]
+             ]
+            },
+            " + ",
+            {
+             "frac": [
+              "(n − 1)!",
+              [
+               "k! · ",
+               {
+                "t": "(n − k − 1)!",
+                "color": "suma"
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Resolver los paréntesis",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               {
+                "t": "k · ",
+                "color": "producto"
+               },
+               "(n − 1)!"
+              ],
+              [
+               {
+                "t": "k · ",
+                "color": "producto"
+               },
+               "(k − 1)! · (n − k)!"
+              ]
+             ]
+            },
+            " + ",
+            {
+             "frac": [
+              [
+               {
+                "t": "(n − k) · ",
+                "color": "producto"
+               },
+               "(n − 1)!"
+              ],
+              [
+               "k! · ",
+               {
+                "t": "(n − k) · ",
+                "color": "producto"
+               },
+               "(n − k − 1)!"
+              ]
+             ]
+            }
+           ],
+           "nota": "Multiplicar la primera fracción por k/k y la segunda por (n − k)/(n − k)",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "k · (n − 1)!",
+              [
+               {
+                "t": "k!",
+                "color": "producto"
+               },
+               " · (n − k)!"
+              ]
+             ]
+            },
+            " + ",
+            {
+             "frac": [
+              "(n − k) · (n − 1)!",
+              [
+               "k! · ",
+               {
+                "t": "(n − k)!",
+                "color": "producto"
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "k · (k − 1)! = k! y (n − k) · (n − k − 1)! = (n − k)! (definición de factorial)",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              "k · (n − 1)! ",
+              {
+               "t": "+",
+               "color": "suma"
+              },
+              " (n − k) · (n − 1)!"
+             ],
+             "k! · (n − k)!"
+            ]
+           },
+           "nota": "Sumar las fracciones, que tienen el mismo denominador",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              {
+               "t": "(n − 1)! · [",
+               "color": "producto"
+              },
+              "k ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " (n − k)",
+              {
+               "t": "]",
+               "color": "producto"
+              }
+             ],
+             "k! · (n − k)!"
+            ]
+           },
+           "nota": "Sacar factor común (n − 1)!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              "(n − 1)! · [k ",
+              {
+               "t": "+ n − k",
+               "color": "suma"
+              },
+              "]"
+             ],
+             "k! · (n − k)!"
+            ]
+           },
+           "nota": "Quitar el paréntesis",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              "(n − 1)! · ",
+              {
+               "t": "n",
+               "color": "suma"
+              }
+             ],
+             "k! · (n − k)!"
+            ]
+           },
+           "nota": "Resolver el corchete: k − k = 0",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             {
+              "t": "n!",
+              "color": "producto"
+             },
+             "k! · (n − k)!"
+            ]
+           },
+           "nota": "n · (n − 1)! = n! (definición de factorial)",
+           "notaColor": "producto"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": {
+          "frac": [
+           "n!",
+           "k! · (n − k)!"
+          ]
+         },
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "n!",
+            "k! · (n − k)!"
+           ]
+          },
+          " ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "texto": "Los dos miembros son iguales:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "Cₖⁿ = Cₖ₋₁ⁿ⁻¹ + Cₖⁿ⁻¹ para todo n, k ∈ ℕ con 1 ≤ k ≤ n − 1",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: es la fórmula de Stifel (o regla de Pascal). En el triángulo de Pascal, cada número es la suma de los dos que tiene arriba. Por ejemplo, con n = 5 y k = 2: C₂⁵ = 10 y C₁⁴ + C₂⁴ = 4 + 6 = 10.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "induccion"
+   ],
+   "marcador": "Ejercicio 3: Inducción 4ⁿ − 1 divisible por 3",
+   "enunciado": "Demostrar para todo n ≥ 1 que 4ⁿ − 1 es divisible por 3",
+   "bloques": [
+    {
+     "texto": "Un entero a es divisible por 3 si existe q ∈ ℤ tal que a = 3 · q. Se demuestra por inducción.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 1: Probar para n = 1",
+        "color": "azul"
+       }
+      },
+      {
+       "der": [
+        "4",
+        {
+         "t": "¹",
+         "color": "producto"
+        },
+        " − 1"
+       ],
+       "nota": "Reemplazar n = 1",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "4",
+         "color": "producto"
+        },
+        " − 1"
+       ],
+       "nota": "4¹ = 4",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": {
+        "t": "3",
+        "color": "suma"
+       },
+       "nota": "Resolver la resta",
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "3 · 1",
+         "color": "producto"
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Escribir 3 = 3 · 1, con 1 ∈ ℤ",
+       "notaColor": "producto"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "4¹ − 1 = 3 · 1 con 1 ∈ ℤ, por lo tanto 4¹ − 1 es divisible por 3.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 2: Plantear para n = k (hipótesis de inducción)",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": "4ᵏ − 1 = 3 · q, con q ∈ ℤ",
+       "caja": "#e8590c"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 3: Probar para n = k + 1",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": "Tesis: 4ᵏ⁺¹ − 1 = 3 · q′, con q′ ∈ ℤ"
+      }
+     ],
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "4ᵏ⁺¹ − 1"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "4 · 4ᵏ",
+         "color": "producto"
+        },
+        " − 1"
+       ],
+       "nota": [
+        "Producto de potencias de igual base:",
+        "4ᵏ⁺¹ = 4 · 4ᵏ"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "4 · 4ᵏ",
+        {
+         "t": " − 4 + 4",
+         "color": "suma"
+        },
+        " − 1"
+       ],
+       "nota": "Restar y sumar 4",
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "4 · (",
+         "color": "producto"
+        },
+        "4ᵏ ",
+        {
+         "t": "−",
+         "color": "producto"
+        },
+        " 1",
+        {
+         "t": ")",
+         "color": "producto"
+        },
+        " + 4 − 1"
+       ],
+       "nota": "Sacar factor común 4",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "4 · ",
+        "(4ᵏ − 1)",
+        " + ",
+        {
+         "t": "3",
+         "color": "suma"
+        }
+       ],
+       "nota": "Resolver la resta",
+       "notaColor": "suma",
+       "marcar": {
+        "de": 1,
+        "a": 1,
+        "texto": [
+         "Aplicar hipótesis de inducción"
+        ],
+        "color": "#e8590c"
+       }
+      },
+      {
+       "rel": "=",
+       "der": [
+        "4 · ",
+        {
+         "t": "3 · q",
+         "color": "#e8590c"
+        },
+        " + 3"
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "12q",
+         "color": "producto"
+        },
+        " + 3"
+       ],
+       "nota": "Resolver el producto",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "3 · (",
+         "color": "producto"
+        },
+        "4q ",
+        {
+         "t": "+",
+         "color": "producto"
+        },
+        " 1",
+        {
+         "t": ")",
+         "color": "producto"
+        }
+       ],
+       "nota": "Sacar factor común 3",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "texto": "q es entero, por hipótesis. 4q es entero, porque el producto de enteros es entero. 4q + 1 es entero, porque la suma de enteros es entera. Con q′ = 4q + 1 ∈ ℤ:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "4ᵏ⁺¹ − 1 = 3 · (4q + 1), con 4q + 1 ∈ ℤ",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Vale para n = k + 1. Por inducción:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "4ⁿ − 1 es divisible por 3 para todo n ≥ 1",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede ver sin inducción, con la factorización 4ⁿ − 1 = (4 − 1)(4ⁿ⁻¹ + 4ⁿ⁻² + ⋯ + 4 + 1), donde el primer factor es 3.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "naturales-y-enteros"
+   ],
+   "marcador": "Ejercicio 4: Teorema fundamental de la aritmética y MCD de primos",
+   "enunciado": "Responder:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: Teorema fundamental de la aritmética",
+     "enunciado": "¿Cuál es el teorema fundamental de la aritmética? Ejemplifique.",
+     "bloques": [
+      {
+       "texto": "Teorema fundamental de la aritmética: todo número natural mayor que 1 es primo o se puede escribir como un producto de números primos, y esa descomposición es única, salvo el orden de los factores.",
+       "color": "azul"
+      },
+      {
+       "texto": "Ejemplo: la descomposición de 60 en factores primos.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "60",
+         "der": "2 · 30"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2 · ",
+          {
+           "t": "2 · 15",
+           "color": "producto"
+          }
+         ],
+         "nota": "30 = 2 · 15",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2 · 2 · ",
+          {
+           "t": "3 · 5",
+           "color": "producto"
+          }
+         ],
+         "nota": "15 = 3 · 5",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "2²",
+           "color": "producto"
+          },
+          " · 3 · 5"
+         ],
+         "nota": "Escribir 2 · 2 como potencia",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "60 = 2² · 3 · 5",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "2, 3 y 5 son primos. Si se empieza por 60 = 6 · 10, con 6 = 2 · 3 y 10 = 2 · 5, se llega a los mismos primos, cada uno la misma cantidad de veces: la descomposición es única.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: MCD de dos primos distintos",
+     "enunciado": "¿Cuál es el MCD de dos primos distintos? ¿Cómo se denominan?",
+     "bloques": [
+      {
+       "texto": "Sean p y q dos números primos distintos. Los divisores positivos de p son 1 y p, y los de q son 1 y q. Como p ≠ q, el único divisor positivo común es 1:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "MCD(p, q) = 1",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Ejemplo: los divisores positivos de 5 son 1 y 5, y los de 7 son 1 y 7, así que MCD(5, 7) = 1.",
+       "color": "azul"
+      },
+      {
+       "texto": "Dos números cuyo MCD es 1 se denominan coprimos, o primos entre sí:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "p y q son coprimos (primos entre sí)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "estructuras-algebraicas"
+   ],
+   "marcador": "Ejercicio 5: Inverso de a ∗ b",
+   "enunciado": "Sea ∗ ley de composición interna en E tal que ∗ es asociativa y con elemento neutro e tal que a; b ∈ E tienen elemento inverso a′; b′, entonces demuestre para la ley ∗ se cumple (a ⊗ b)‾ = b‾ ⊗ a‾",
+   "bloques": [
+    {
+     "texto": "La consigna está mal escrita: a la ley la llama ∗ y a los inversos de a y b los llama a′ y b′, pero en la igualdad usa ⊗ para la ley y una barra arriba de a ⊗ b, de b y de a para los inversos. Se interpreta ⊗ como ∗ y la barra como el inverso, así que hay que demostrar:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "(a ∗ b)′ = b′ ∗ a′",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Hipótesis: ∗ es ley de composición interna en E y es asociativa. e es el elemento neutro: x ∗ e = e ∗ x = x para todo x ∈ E. a, b ∈ E tienen inversos a′ y b′: a ∗ a′ = a′ ∗ a = e y b ∗ b′ = b′ ∗ b = e.",
+     "color": "azul"
+    },
+    {
+     "texto": "Tesis: (a ∗ b)′ = b′ ∗ a′, es decir, b′ ∗ a′ es el inverso de a ∗ b.",
+     "color": "azul"
+    },
+    {
+     "texto": "a ∗ b y b′ ∗ a′ están en E porque ∗ es ley de composición interna. Por definición de elemento inverso, hay que probar que (a ∗ b) ∗ (b′ ∗ a′) = e y que (b′ ∗ a′) ∗ (a ∗ b) = e.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Inverso por derecha",
+     "marcador": true,
+     "bloques": [
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "der": "(a ∗ b) ∗ (b′ ∗ a′)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a ∗ ",
+          {
+           "t": "[",
+           "color": "producto"
+          },
+          "b ∗ (b′ ∗ a′)",
+          {
+           "t": "]",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad asociativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a ∗ [",
+          {
+           "t": "(b ∗ b′)",
+           "color": "producto"
+          },
+          " ∗ a′]"
+         ],
+         "nota": "Propiedad asociativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a ∗ [",
+          {
+           "t": "e",
+           "color": "producto"
+          },
+          " ∗ a′]"
+         ],
+         "nota": "b ∗ b′ = e (b′ es el inverso de b)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a ∗ ",
+          {
+           "t": "a′",
+           "color": "producto"
+          }
+         ],
+         "nota": "e ∗ a′ = a′ (e es el neutro)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "e",
+          "color": "producto"
+         },
+         "nota": "a ∗ a′ = e (a′ es el inverso de a)",
+         "notaColor": "producto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Inverso por izquierda",
+     "marcador": true,
+     "alLado": true,
+     "bloques": [
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "der": "(b′ ∗ a′) ∗ (a ∗ b)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "b′ ∗ ",
+          {
+           "t": "[",
+           "color": "producto"
+          },
+          "a′ ∗ (a ∗ b)",
+          {
+           "t": "]",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad asociativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "b′ ∗ [",
+          {
+           "t": "(a′ ∗ a)",
+           "color": "producto"
+          },
+          " ∗ b]"
+         ],
+         "nota": "Propiedad asociativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "b′ ∗ [",
+          {
+           "t": "e",
+           "color": "producto"
+          },
+          " ∗ b]"
+         ],
+         "nota": "a′ ∗ a = e (a′ es el inverso de a)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "b′ ∗ ",
+          {
+           "t": "b",
+           "color": "producto"
+          }
+         ],
+         "nota": "e ∗ b = b (e es el neutro)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "e",
+          "color": "producto"
+         },
+         "nota": "b′ ∗ b = e (b′ es el inverso de b)",
+         "notaColor": "producto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "b′ ∗ a′ es inverso de a ∗ b por derecha y por izquierda.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Unicidad del inverso",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Como ∗ es asociativa, cada elemento tiene un solo inverso. Si x e y son inversos de c ∈ E:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "x"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "x ∗ ",
+          {
+           "t": "e",
+           "color": "producto"
+          }
+         ],
+         "nota": "e es el neutro",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "x ∗ ",
+          {
+           "t": "(c ∗ y)",
+           "color": "producto"
+          }
+         ],
+         "nota": "e = c ∗ y (y es inverso de c)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(x ∗ c)",
+           "color": "producto"
+          },
+          " ∗ y"
+         ],
+         "nota": "Propiedad asociativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "e",
+           "color": "producto"
+          },
+          " ∗ y"
+         ],
+         "nota": "x ∗ c = e (x es inverso de c)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "y",
+          "color": "producto"
+         },
+         "nota": "e es el neutro",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Entonces x = y: el inverso es único.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Como b′ ∗ a′ es inverso de a ∗ b y el inverso es único:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "(a ∗ b)′ = b′ ∗ a′",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: el orden se invierte. Como ∗ no tiene por qué ser conmutativa, en general (a ∗ b)′ no es a′ ∗ b′. Es como ponerse las medias y después los zapatos: para deshacerlo, primero se sacan los zapatos y después las medias.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  }
+ ]
+}

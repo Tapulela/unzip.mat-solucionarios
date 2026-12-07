@@ -41,6 +41,10 @@ Los ejercicios por tema están en el [banco de preguntas](../banco/parciales.md)
     - [Resolución](segundo-parcial-practico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20practico%20-%20fila%202/solucion.json)
     - [Solo consignas](segundo-parcial-practico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20practico%20-%20fila%202/consignas.json)
 - **Segundo parcial teórico** — `segundo-parcial-teorico/`
+  - [Resuelto] [2026 - Cuatrimestre 2 - Parcial 2 TEÓRICO - Recuperatorio](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico%20-%20recuperatorio/)
+    - [Consigna](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico%20-%20recuperatorio/consigna.png)
+    - [Resolución](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
+    - [Solo consignas](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico%20-%20recuperatorio/consignas.json)
   - [Resuelto] [2026 - Cuatrimestre 2 - Parcial 2 TEÓRICO](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/) — tomado el 25/11/2026
     - [Consigna](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/consigna.png)
     - [Resolución](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/solucion.json)
