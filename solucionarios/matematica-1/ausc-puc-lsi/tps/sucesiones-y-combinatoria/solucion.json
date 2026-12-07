@@ -1,0 +1,4242 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Solucionario Matemática 1 — Sucesiones y combinatoria",
+ "tema": "Sucesiones y combinatoria",
+ "cabecera": "Matemática 1\nSucesiones y combinatoria",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Sucesiones y combinatoria",
+  "fuente": "Trabajo Práctico: Sucesiones y combinatoria, Matemática I LSI-PUC-ASC, segunda cursada 2025",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "enunciado": "Hallar el 15º término de la progresión aritmética 4, 7, …",
+   "marcador": "Ejercicio 1: a₁₅ de 4, 7, …",
+   "bloques": [
+    {
+     "texto": "Es una progresión aritmética con a₁ = 4. La diferencia es la resta entre un término y el anterior:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "d",
+       "der": "7 − 4"
+      },
+      {
+       "rel": "=",
+       "der": "3"
+      }
+     ]
+    },
+    {
+     "texto": "Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "aₙ",
+       "der": "aₖ + (n − k) · d"
+      },
+      {
+       "izq": [
+        "a",
+        {
+         "t": "₁₅",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " + (",
+        {
+         "t": "15",
+         "color": "producto"
+        },
+        " − ",
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        ") · d"
+       ],
+       "nota": "Reemplazar n = 15 y k = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a₁₅",
+       "der": [
+        "a₁ + ",
+        {
+         "t": "14",
+         "color": "suma"
+        },
+        " · d"
+       ],
+       "nota": "Restar 15 − 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "a₁₅",
+       "der": [
+        {
+         "t": "4",
+         "color": "producto"
+        },
+        " + 14 · ",
+        {
+         "t": "3",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar a₁ = 4 y d = 3",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "4 + ",
+        {
+         "t": "42",
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar 14 · 3",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "46",
+       "nota": "Sumar",
+       "notaColor": "suma"
+      },
+      {
+       "der": "a₁₅ = 46",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "enunciado": "Hallar el primer término de una progresión aritmética sabiendo que el 11º término es 12 y la razón ½.",
+   "marcador": "Ejercicio 2: a₁ con a₁₁ = 12 y d = 1/2",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en una progresión aritmética la «razón» es la diferencia d entre dos términos seguidos: d = 1/2.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "aₙ",
+       "der": "aₖ + (n − k) · d"
+      },
+      {
+       "izq": [
+        "a",
+        {
+         "t": "₁₁",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " + (",
+        {
+         "t": "11",
+         "color": "producto"
+        },
+        " − ",
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        ") · d"
+       ],
+       "nota": "Reemplazar n = 11 y k = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a₁₁",
+       "der": [
+        "a₁ + ",
+        {
+         "t": "10",
+         "color": "suma"
+        },
+        " · d"
+       ],
+       "nota": "Restar 11 − 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": {
+        "t": "12",
+        "color": "producto"
+       },
+       "der": [
+        "a₁ + 10 · ",
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "2",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "nota": "Reemplazar a₁₁ = 12 y d = 1/2",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "12",
+       "der": [
+        "a₁ + ",
+        {
+         "t": "5",
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar 10 · 1/2",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "12 ",
+        {
+         "t": "− 5",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "a₁ + 5 ",
+        {
+         "t": "− 5",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 5 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "7",
+       "der": "a₁"
+      },
+      {
+       "der": "a₁ = 7",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Verificación: a₁₁ = 7 + 10 · 1/2 = 7 + 5 = 12"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "enunciado": [
+    [
+     "¿Cuántos términos tiene la progresión 2, 1",
+     {
+      "frac": [
+       "2",
+       "3"
+      ]
+     },
+     ", …, −4",
+     {
+      "frac": [
+       "1",
+       "3"
+      ]
+     },
+     "?"
+    ]
+   ],
+   "marcador": "Ejercicio 3: Cantidad de términos",
+   "bloques": [
+    {
+     "texto": "Primero se escriben los números mixtos como fracciones:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": [
+        "1",
+        {
+         "frac": [
+          "2",
+          "3"
+         ]
+        }
+       ],
+       "der": [
+        "1 + ",
+        {
+         "frac": [
+          "2",
+          "3"
+         ]
+        },
+        " = ",
+        {
+         "frac": [
+          "5",
+          "3"
+         ]
+        }
+       ]
+      },
+      {
+       "izq": [
+        "−4",
+        {
+         "frac": [
+          "1",
+          "3"
+         ]
+        }
+       ],
+       "der": [
+        "−(4 + ",
+        {
+         "frac": [
+          "1",
+          "3"
+         ]
+        },
+        ") = −",
+        {
+         "frac": [
+          "13",
+          "3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Es una progresión aritmética con a₁ = 2. La diferencia es la resta entre un término y el anterior:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "d",
+       "der": [
+        {
+         "frac": [
+          "5",
+          "3"
+         ]
+        },
+        " − 2"
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "5",
+          "3"
+         ]
+        },
+        " − ",
+        {
+         "frac": [
+          {
+           "t": "6",
+           "color": "producto"
+          },
+          {
+           "t": "3",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "nota": "Denominador común 3",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "−",
+        {
+         "frac": [
+          "1",
+          "3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Hay que buscar en qué lugar n está el último término, aₙ = −13/3. Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "aₙ",
+       "der": "aₖ + (n − k) · d"
+      },
+      {
+       "izq": "aₙ",
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " + (n − ",
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        ") · d"
+       ],
+       "nota": "Reemplazar k = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "−",
+        {
+         "frac": [
+          {
+           "t": "13",
+           "color": "producto"
+          },
+          {
+           "t": "3",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "der": [
+        {
+         "t": "2",
+         "color": "producto"
+        },
+        " + (n − 1) · (",
+        {
+         "t": "−",
+         "color": "producto"
+        },
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "3",
+           "color": "producto"
+          }
+         ]
+        },
+        ")"
+       ],
+       "nota": "Reemplazar aₙ = −13/3, a₁ = 2 y d = −1/3",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "−",
+        {
+         "frac": [
+          "13",
+          "3"
+         ]
+        },
+        " ",
+        {
+         "t": "− 2",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "2 + (n − 1) · (−",
+        {
+         "frac": [
+          "1",
+          "3"
+         ]
+        },
+        ") ",
+        {
+         "t": "− 2",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 2 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        "−",
+        {
+         "frac": [
+          "13",
+          "3"
+         ]
+        },
+        " − ",
+        {
+         "frac": [
+          {
+           "t": "6",
+           "color": "producto"
+          },
+          {
+           "t": "3",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "der": [
+        "(n − 1) · (−",
+        {
+         "frac": [
+          "1",
+          "3"
+         ]
+        },
+        ")"
+       ],
+       "nota": "Denominador común 3",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "−",
+        {
+         "frac": [
+          "19",
+          "3"
+         ]
+        }
+       ],
+       "der": [
+        "(n − 1) · (−",
+        {
+         "frac": [
+          "1",
+          "3"
+         ]
+        },
+        ")"
+       ]
+      },
+      {
+       "izq": [
+        "−",
+        {
+         "frac": [
+          "19",
+          "3"
+         ]
+        },
+        " · ",
+        {
+         "t": "(−3)",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "(n − 1) · (−",
+        {
+         "frac": [
+          "1",
+          "3"
+         ]
+        },
+        ") · ",
+        {
+         "t": "(−3)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar por −3 los dos miembros",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "19",
+       "der": "n − 1"
+      },
+      {
+       "izq": [
+        "19 ",
+        {
+         "t": "+ 1",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "n − 1 ",
+        {
+         "t": "+ 1",
+         "color": "suma"
+        }
+       ],
+       "nota": "Sumar 1 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "20",
+       "der": "n"
+      },
+      {
+       "der": "La progresión tiene 20 términos",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Verificación: a₂₀ = 2 + 19 · (−1/3) = 6/3 − 19/3 = −13/3"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "enunciado": "Hallar la suma de los 12 primeros términos de 7, 13, 19, …",
+   "marcador": "Ejercicio 4: S₁₂ de 7, 13, 19, …",
+   "bloques": [
+    {
+     "texto": "Es una progresión aritmética con a₁ = 7 y d = 13 − 7 = 6. Para la suma hace falta a₁₂. Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "aₙ",
+       "der": "aₖ + (n − k) · d"
+      },
+      {
+       "izq": [
+        "a",
+        {
+         "t": "₁₂",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " + (",
+        {
+         "t": "12",
+         "color": "producto"
+        },
+        " − ",
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        ") · d"
+       ],
+       "nota": "Reemplazar n = 12 y k = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a₁₂",
+       "der": [
+        "a₁ + ",
+        {
+         "t": "11",
+         "color": "suma"
+        },
+        " · d"
+       ],
+       "nota": "Restar 12 − 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "a₁₂",
+       "der": [
+        {
+         "t": "7",
+         "color": "producto"
+        },
+        " + 11 · ",
+        {
+         "t": "6",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar a₁ = 7 y d = 6",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "7 + ",
+        {
+         "t": "66",
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar 11 · 6",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "73",
+       "nota": "Sumar",
+       "notaColor": "suma"
+      }
+     ]
+    },
+    {
+     "texto": "Suma de los n primeros términos de una progresión aritmética:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "Sₙ",
+       "der": [
+        {
+         "frac": [
+          "(a₁ + aₙ) · n",
+          "2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "izq": "S₁₂",
+       "der": [
+        {
+         "frac": [
+          "(a₁ + a₁₂) · 12",
+          "2"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "(",
+           {
+            "t": "7",
+            "color": "producto"
+           },
+           " + ",
+           {
+            "t": "73",
+            "color": "producto"
+           },
+           ") · 12"
+          ],
+          "2"
+         ]
+        }
+       ],
+       "nota": "Reemplazar a₁ = 7 y a₁₂ = 73",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "80 · 12",
+          "2"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "960",
+          "2"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": "480"
+      },
+      {
+       "der": "S₁₂ = 480",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "enunciado": "Interpolar 4 medios aritméticos entre 1 y 3.",
+   "marcador": "Ejercicio 5: Cuatro medios aritméticos entre 1 y 3",
+   "bloques": [
+    {
+     "texto": "Interpolar cuatro medios entre 1 y 3 es armar una progresión aritmética de 6 términos con a₁ = 1 y a₆ = 3. Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "aₙ",
+       "der": "aₖ + (n − k) · d"
+      },
+      {
+       "izq": [
+        "a",
+        {
+         "t": "₆",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " + (",
+        {
+         "t": "6",
+         "color": "producto"
+        },
+        " − ",
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        ") · d"
+       ],
+       "nota": "Reemplazar n = 6 y k = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a₆",
+       "der": [
+        "a₁ + ",
+        {
+         "t": "5",
+         "color": "suma"
+        },
+        " · d"
+       ],
+       "nota": "Restar 6 − 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": {
+        "t": "3",
+        "color": "producto"
+       },
+       "der": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " + 5 · d"
+       ],
+       "nota": "Reemplazar a₆ = 3 y a₁ = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "3 ",
+        {
+         "t": "− 1",
+         "color": "suma"
+        }
+       ],
+       "der": [
+        "1 + 5 · d ",
+        {
+         "t": "− 1",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 1 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "2",
+       "der": "5 · d"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "2",
+          {
+           "t": "5",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "der": [
+        {
+         "frac": [
+          "5 · d",
+          {
+           "t": "5",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "nota": "Dividir por 5 en los dos miembros",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "2",
+          "5"
+         ]
+        }
+       ],
+       "der": "d"
+      },
+      {
+       "der": [
+        "d = ",
+        {
+         "frac": [
+          "2",
+          "5"
+         ]
+        }
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Sumando d = 2/5 a cada término desde a₁ = 1 = 5/5:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "1, ",
+        {
+         "frac": [
+          "7",
+          "5"
+         ]
+        },
+        ", ",
+        {
+         "frac": [
+          "9",
+          "5"
+         ]
+        },
+        ", ",
+        {
+         "frac": [
+          "11",
+          "5"
+         ]
+        },
+        ", ",
+        {
+         "frac": [
+          "13",
+          "5"
+         ]
+        },
+        ", 3"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Los cuatro medios aritméticos son:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        {
+         "frac": [
+          "7",
+          "5"
+         ]
+        },
+        ", ",
+        {
+         "frac": [
+          "9",
+          "5"
+         ]
+        },
+        ", ",
+        {
+         "frac": [
+          "11",
+          "5"
+         ]
+        },
+        " y ",
+        {
+         "frac": [
+          "13",
+          "5"
+         ]
+        }
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "enunciado": "Hallar el 9º término de 2, 6, 18 en una progresión geométrica.",
+   "marcador": "Ejercicio 6: a₉ de 2, 6, 18, …",
+   "bloques": [
+    {
+     "texto": "Es una progresión geométrica con a₁ = 2. La razón es el cociente entre un término y el anterior:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "r",
+       "der": [
+        {
+         "frac": [
+          "6",
+          "2"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": "3"
+      }
+     ]
+    },
+    {
+     "texto": "Término general de una progresión geométrica, conociendo dos términos aₖ y aₙ:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "aₙ",
+       "der": "aₖ · rⁿ⁻ᵏ"
+      },
+      {
+       "izq": [
+        "a",
+        {
+         "t": "₉",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " · r",
+        {
+         "t": "⁹",
+         "color": "producto"
+        },
+        "⁻",
+        {
+         "t": "¹",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar n = 9 y k = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a₉",
+       "der": [
+        "a₁ · r",
+        {
+         "t": "⁸",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 9 − 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "a₉",
+       "der": [
+        {
+         "t": "2",
+         "color": "producto"
+        },
+        " · ",
+        {
+         "t": "3",
+         "color": "producto"
+        },
+        "⁸"
+       ],
+       "nota": "Reemplazar a₁ = 2 y r = 3",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2 · ",
+        {
+         "t": "6561",
+         "color": "producto"
+        }
+       ],
+       "nota": "Calcular la potencia 3⁸",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "13 122",
+       "nota": "Multiplicar",
+       "notaColor": "producto"
+      },
+      {
+       "der": "a₉ = 13 122",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "enunciado": [
+    [
+     "El 5º término de una progresión geométrica es ",
+     {
+      "frac": [
+       "1",
+       "16"
+      ]
+     },
+     " y la razón ½. Hallar el primer término."
+    ]
+   ],
+   "marcador": "Ejercicio 7: a₁ con a₅ = 1/16 y r = 1/2",
+   "bloques": [
+    {
+     "texto": "Término general de una progresión geométrica, conociendo dos términos aₖ y aₙ:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "aₙ",
+       "der": "aₖ · rⁿ⁻ᵏ"
+      },
+      {
+       "izq": [
+        "a",
+        {
+         "t": "₅",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " · r",
+        {
+         "t": "⁵",
+         "color": "producto"
+        },
+        "⁻",
+        {
+         "t": "¹",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar n = 5 y k = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a₅",
+       "der": [
+        "a₁ · r",
+        {
+         "t": "⁴",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 5 − 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": {
+        "frac": [
+         {
+          "t": "1",
+          "color": "producto"
+         },
+         {
+          "t": "16",
+          "color": "producto"
+         }
+        ]
+       },
+       "der": [
+        "a₁ · (",
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "2",
+           "color": "producto"
+          }
+         ]
+        },
+        ")⁴"
+       ],
+       "nota": "Reemplazar a₅ = 1/16 y r = 1/2",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "1",
+          "16"
+         ]
+        }
+       ],
+       "der": [
+        "a₁ · ",
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "16",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "nota": "Calcular la potencia (1/2)⁴",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "1",
+          "16"
+         ]
+        },
+        " · ",
+        {
+         "t": "16",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "a₁ · ",
+        {
+         "frac": [
+          "1",
+          "16"
+         ]
+        },
+        " · ",
+        {
+         "t": "16",
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar por 16 los dos miembros",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "1",
+       "der": "a₁"
+      },
+      {
+       "der": "a₁ = 1",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Verificación: 1, 1/2, 1/4, 1/8, 1/16: el quinto término es 1/16."
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "enunciado": "Hallar la suma de los diez primeros términos de 4, 2, 1 en una progresión geométrica.",
+   "marcador": "Ejercicio 8: S₁₀ de 4, 2, 1, …",
+   "bloques": [
+    {
+     "texto": "Es una progresión geométrica con a₁ = 4. La razón es el cociente entre un término y el anterior:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "r",
+       "der": [
+        {
+         "frac": [
+          "2",
+          "4"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "1",
+          "2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Suma de los n primeros términos de una progresión geométrica:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "S₁₀",
+       "der": [
+        "a₁ · ",
+        {
+         "frac": [
+          "r¹⁰ − 1",
+          "r − 1"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "4",
+         "color": "producto"
+        },
+        " · ",
+        {
+         "frac": [
+          [
+           "(",
+           {
+            "frac": [
+             {
+              "t": "1",
+              "color": "producto"
+             },
+             {
+              "t": "2",
+              "color": "producto"
+             }
+            ]
+           },
+           ")¹⁰ − 1"
+          ],
+          [
+           {
+            "frac": [
+             {
+              "t": "1",
+              "color": "producto"
+             },
+             {
+              "t": "2",
+              "color": "producto"
+             }
+            ]
+           },
+           " − 1"
+          ]
+         ]
+        }
+       ],
+       "nota": "Reemplazar a₁ = 4 y r = 1/2",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "4 · ",
+        {
+         "frac": [
+          [
+           {
+            "frac": [
+             {
+              "t": "1",
+              "color": "producto"
+             },
+             {
+              "t": "1024",
+              "color": "producto"
+             }
+            ]
+           },
+           " − 1"
+          ],
+          [
+           {
+            "frac": [
+             "1",
+             "2"
+            ]
+           },
+           " − 1"
+          ]
+         ]
+        }
+       ],
+       "nota": "Calcular la potencia (1/2)¹⁰",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "4 · ",
+        {
+         "frac": [
+          [
+           "−",
+           {
+            "frac": [
+             {
+              "t": "1023",
+              "color": "suma"
+             },
+             {
+              "t": "1024",
+              "color": "suma"
+             }
+            ]
+           }
+          ],
+          [
+           "−",
+           {
+            "frac": [
+             {
+              "t": "1",
+              "color": "suma"
+             },
+             {
+              "t": "2",
+              "color": "suma"
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       "nota": "Restar",
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "4 · ",
+        {
+         "frac": [
+          "1023",
+          "1024"
+         ]
+        },
+        " · ",
+        {
+         "t": "2",
+         "color": "producto"
+        }
+       ],
+       "nota": [
+        "Dividir por −1/2 es",
+        "multiplicar por −2"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "8184",
+          "1024"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "1023",
+          "128"
+         ]
+        }
+       ],
+       "nota": "Simplificar por 8",
+       "notaColor": "producto"
+      },
+      {
+       "der": [
+        "S₁₀ = ",
+        {
+         "frac": [
+          "1023",
+          "128"
+         ]
+        },
+        " ≈ 7,99"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "enunciado": "Interpolar 5 medios geométricos entre 96 y 3.",
+   "marcador": "Ejercicio 9: Cinco medios geométricos entre 96 y 3",
+   "bloques": [
+    {
+     "texto": "Interpolar cinco medios entre 96 y 3 es armar una progresión geométrica de 7 términos con a₁ = 96 y a₇ = 3. Término general de una progresión geométrica, conociendo dos términos aₖ y aₙ:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "aₙ",
+       "der": "aₖ · rⁿ⁻ᵏ"
+      },
+      {
+       "izq": [
+        "a",
+        {
+         "t": "₇",
+         "color": "producto"
+        }
+       ],
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " · r",
+        {
+         "t": "⁷",
+         "color": "producto"
+        },
+        "⁻",
+        {
+         "t": "¹",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar n = 7 y k = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a₇",
+       "der": [
+        "a₁ · r",
+        {
+         "t": "⁶",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 7 − 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": {
+        "t": "3",
+        "color": "producto"
+       },
+       "der": [
+        {
+         "t": "96",
+         "color": "producto"
+        },
+        " · r⁶"
+       ],
+       "nota": "Reemplazar a₇ = 3 y a₁ = 96",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "3",
+          {
+           "t": "96",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "der": [
+        {
+         "frac": [
+          "96 · r⁶",
+          {
+           "t": "96",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "nota": "Dividir por 96 en los dos miembros",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "1",
+          "32"
+         ]
+        }
+       ],
+       "der": "r⁶",
+       "nota": "Simplificar por 3",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "raiz": {
+          "frac": [
+           "1",
+           "32"
+          ]
+         },
+         "indice": "6"
+        }
+       ],
+       "der": [
+        {
+         "raiz": "r⁶",
+         "indice": "6"
+        }
+       ],
+       "nota": "Raíz sexta en los dos miembros",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "1",
+          {
+           "raiz": "32",
+           "indice": "6"
+          }
+         ]
+        }
+       ],
+       "der": "|r|",
+       "nota": [
+        "Índice par: la raíz de r⁶",
+        "es |r|"
+       ],
+       "llave": true
+      },
+      {
+       "der": [
+        {
+         "frac": [
+          "1",
+          {
+           "raiz": "32",
+           "indice": "6"
+          }
+         ]
+        },
+        " ≈ 0,5612"
+       ],
+       "rama": "r₁"
+      },
+      {
+       "der": [
+        "−",
+        {
+         "frac": [
+          "1",
+          {
+           "raiz": "32",
+           "indice": "6"
+          }
+         ]
+        },
+        " ≈ −0,5612"
+       ],
+       "rama": "r₂"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: 32 = 2⁵ no es una potencia sexta, así que la razón es irracional y los medios se escriben aproximados. Si la consigna fuera «4 medios», quedaría a₆ = 3, r⁵ = 1/32 y r = 1/2: 96, 48, 24, 12, 6, 3. Conviene preguntar cuál quiso la cátedra.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Multiplicando por r cada término desde a₁ = 96 (redondeado a dos decimales):",
+     "unir": true
+    },
+    {
+     "seccion": "Con r = 1/⁶√32",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "96; 53,88; 30,24; 16,97; 9,52; 5,35; 3",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "seccion": "Con r = −1/⁶√32",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "96; −53,88; 30,24; −16,97; 9,52; −5,35; 3",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "enunciado": [
+    "El alquiler de una bicicleta cuesta 5 $ la primera hora y 2 $ más cada nueva hora.",
+    "a) ¿Cuál es el precio total de alquiler de 7 horas?",
+    "b) Halla una fórmula que nos dé el precio total de alquiler de n horas."
+   ],
+   "marcador": "Ejercicio 10: Alquiler de una bicicleta",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: se interpreta que el precio total de n horas es aₙ: 5 $ por la primera hora y 2 $ por cada hora más. Así los precios totales forman una progresión aritmética con a₁ = 5 y d = 2.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "¿Cuál es el precio total de alquiler de 7 horas?",
+     "marcador": "10.a: Precio de 7 horas",
+     "bloques": [
+      {
+       "texto": "Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₇",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "7",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 7 y k = 1",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₇",
+         "der": [
+          "a₁ + ",
+          {
+           "t": "6",
+           "color": "suma"
+          },
+          " · d"
+         ],
+         "nota": "Restar 7 − 1",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "a₇",
+         "der": [
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " + 6 · ",
+          {
+           "t": "2",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar a₁ = 5 y d = 2",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "5 + ",
+          {
+           "t": "12",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar 6 · 2",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "17",
+         "nota": "Sumar",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "Alquilar 7 horas cuesta 17 $",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Halla una fórmula que nos dé el precio total de alquiler de n horas.",
+     "marcador": "10.b: Fórmula para n horas",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": "aₙ",
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " + (n − ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar k = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " + (n − 1) · ",
+          {
+           "t": "2",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar a₁ = 5 y d = 2",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "5 + ",
+          {
+           "t": "2n − 2",
+           "color": "producto"
+          }
+         ],
+         "nota": "Aplicar la distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "2n + 3",
+         "nota": "Restar 5 − 2",
+         "notaColor": "suma"
+        },
+        {
+         "der": "aₙ = 2n + 3 (en $, para n horas)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Verificación: a₇ = 2 · 7 + 3 = 17"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "enunciado": "En una progresión geométrica, a₁ = 3 y a₄ = 24. Calcula la razón y la suma de los ocho primeros términos.",
+   "marcador": "Ejercicio 11: a₁ = 3 y a₄ = 24",
+   "bloques": [
+    {
+     "seccion": "Razón",
+     "bloques": [
+      {
+       "texto": "Término general de una progresión geométrica, conociendo dos términos aₖ y aₙ:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ · rⁿ⁻ᵏ"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₄",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " · r",
+          {
+           "t": "⁴",
+           "color": "producto"
+          },
+          "⁻",
+          {
+           "t": "¹",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 4 y k = 1",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₄",
+         "der": [
+          "a₁ · r",
+          {
+           "t": "³",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 4 − 1",
+         "notaColor": "suma"
+        },
+        {
+         "izq": {
+          "t": "24",
+          "color": "producto"
+         },
+         "der": [
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          " · r³"
+         ],
+         "nota": "Reemplazar a₄ = 24 y a₁ = 3",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "24",
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            "3 · r³",
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 3 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "8",
+         "der": "r³"
+        },
+        {
+         "izq": [
+          {
+           "raiz": "8",
+           "indice": "3"
+          }
+         ],
+         "der": [
+          {
+           "raiz": "r³",
+           "indice": "3"
+          }
+         ],
+         "nota": "Raíz cúbica en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "2",
+         "der": "r",
+         "nota": "Índice impar: la raíz de r³ es r",
+         "notaColor": "producto"
+        },
+        {
+         "der": "r = 2",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": "Razón"
+    },
+    {
+     "seccion": "Suma de los ocho primeros términos",
+     "bloques": [
+      {
+       "texto": "Suma de los n primeros términos de una progresión geométrica:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "S₈",
+         "der": [
+          "a₁ · ",
+          {
+           "frac": [
+            "r⁸ − 1",
+            "r − 1"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          " · ",
+          {
+           "frac": [
+            [
+             {
+              "t": "2",
+              "color": "producto"
+             },
+             "⁸ − 1"
+            ],
+            [
+             {
+              "t": "2",
+              "color": "producto"
+             },
+             " − 1"
+            ]
+           ]
+          }
+         ],
+         "nota": "Reemplazar a₁ = 3 y r = 2",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "3 · ",
+          {
+           "frac": [
+            "256 − 1",
+            "1"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "3 · 255"
+        },
+        {
+         "rel": "=",
+         "der": "765"
+        },
+        {
+         "der": "S₈ = 765",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": "Suma"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "enunciado": "El tercer término de una progresión geométrica vale 80, y la razón es 4. Calcula la suma de los cinco primeros términos.",
+   "marcador": "Ejercicio 12: a₃ = 80 y r = 4",
+   "bloques": [
+    {
+     "seccion": "Primer término",
+     "bloques": [
+      {
+       "texto": "Término general de una progresión geométrica, conociendo dos términos aₖ y aₙ:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ · rⁿ⁻ᵏ"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₃",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " · r",
+          {
+           "t": "³",
+           "color": "producto"
+          },
+          "⁻",
+          {
+           "t": "¹",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 3 y k = 1",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₃",
+         "der": [
+          "a₁ · r",
+          {
+           "t": "²",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 3 − 1",
+         "notaColor": "suma"
+        },
+        {
+         "izq": {
+          "t": "80",
+          "color": "producto"
+         },
+         "der": [
+          "a₁ · ",
+          {
+           "t": "4",
+           "color": "producto"
+          },
+          "²"
+         ],
+         "nota": "Reemplazar a₃ = 80 y r = 4",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "80",
+         "der": [
+          "a₁ · ",
+          {
+           "t": "16",
+           "color": "producto"
+          }
+         ],
+         "nota": "Calcular la potencia 4²",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "80",
+            {
+             "t": "16",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            "a₁ · 16",
+            {
+             "t": "16",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 16 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "5",
+         "der": "a₁"
+        },
+        {
+         "der": "a₁ = 5",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": "Primer término"
+    },
+    {
+     "seccion": "Suma de los cinco primeros términos",
+     "bloques": [
+      {
+       "texto": "Suma de los n primeros términos de una progresión geométrica:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "S₅",
+         "der": [
+          "a₁ · ",
+          {
+           "frac": [
+            "r⁵ − 1",
+            "r − 1"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " · ",
+          {
+           "frac": [
+            [
+             {
+              "t": "4",
+              "color": "producto"
+             },
+             "⁵ − 1"
+            ],
+            [
+             {
+              "t": "4",
+              "color": "producto"
+             },
+             " − 1"
+            ]
+           ]
+          }
+         ],
+         "nota": "Reemplazar a₁ = 5 y r = 4",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "5 · ",
+          {
+           "frac": [
+            "1024 − 1",
+            "3"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "5 · ",
+          {
+           "frac": [
+            "1023",
+            "3"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "5 · 341"
+        },
+        {
+         "rel": "=",
+         "der": "1705"
+        },
+        {
+         "der": "S₅ = 1705",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Verificación: 5 + 20 + 80 + 320 + 1280 = 1705"
+      }
+     ],
+     "marcador": "Suma"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "enunciado": "La razón de una progresión geométrica es 3, y el tercer término vale 45. Halla la suma de los ocho primeros términos.",
+   "marcador": "Ejercicio 13: r = 3 y a₃ = 45",
+   "bloques": [
+    {
+     "seccion": "Primer término",
+     "bloques": [
+      {
+       "texto": "Término general de una progresión geométrica, conociendo dos términos aₖ y aₙ:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ · rⁿ⁻ᵏ"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₃",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " · r",
+          {
+           "t": "³",
+           "color": "producto"
+          },
+          "⁻",
+          {
+           "t": "¹",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 3 y k = 1",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₃",
+         "der": [
+          "a₁ · r",
+          {
+           "t": "²",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 3 − 1",
+         "notaColor": "suma"
+        },
+        {
+         "izq": {
+          "t": "45",
+          "color": "producto"
+         },
+         "der": [
+          "a₁ · ",
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          "²"
+         ],
+         "nota": "Reemplazar a₃ = 45 y r = 3",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "45",
+         "der": [
+          "a₁ · ",
+          {
+           "t": "9",
+           "color": "producto"
+          }
+         ],
+         "nota": "Calcular la potencia 3²",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "45",
+            {
+             "t": "9",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            "a₁ · 9",
+            {
+             "t": "9",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 9 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "5",
+         "der": "a₁"
+        },
+        {
+         "der": "a₁ = 5",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": "Primer término"
+    },
+    {
+     "seccion": "Suma de los ocho primeros términos",
+     "bloques": [
+      {
+       "texto": "Suma de los n primeros términos de una progresión geométrica:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "S₈",
+         "der": [
+          "a₁ · ",
+          {
+           "frac": [
+            "r⁸ − 1",
+            "r − 1"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " · ",
+          {
+           "frac": [
+            [
+             {
+              "t": "3",
+              "color": "producto"
+             },
+             "⁸ − 1"
+            ],
+            [
+             {
+              "t": "3",
+              "color": "producto"
+             },
+             " − 1"
+            ]
+           ]
+          }
+         ],
+         "nota": "Reemplazar a₁ = 5 y r = 3",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "5 · ",
+          {
+           "frac": [
+            "6561 − 1",
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "5 · ",
+          {
+           "frac": [
+            "6560",
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "5 · 3280"
+        },
+        {
+         "rel": "=",
+         "der": "16 400"
+        },
+        {
+         "der": "S₈ = 16 400",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": "Suma"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "enunciado": "¿De cuántas maneras pueden sentarse 12 personas en un barco si hay 4 sitios disponibles?",
+   "marcador": "Ejercicio 14: 12 personas en 4 sitios",
+   "bloques": [
+    {
+     "texto": "Se eligen 4 de las 12 personas para los 4 sitios, y importa en qué sitio se sienta cada una: son variaciones de 12 elementos tomados de a 4, Vₘ,ₙ = m! / (m − n)!.",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "V₁₂,₄",
+       "der": [
+        {
+         "frac": [
+          "12!",
+          "(12 − 4)!"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "12!",
+          "8!"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          {
+           "t": "12 · 11 · 10 · 9 · 8!",
+           "color": "producto"
+          },
+          "8!"
+         ]
+        }
+       ],
+       "nota": "Escribir 12! = 12 · 11 · 10 · 9 · 8!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "12 · 11 · 10 · 9",
+       "nota": "Simplificar 8!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "11 880"
+      },
+      {
+       "der": "V₁₂ ₄ = 11 880",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Pueden sentarse de 11 880 maneras.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "enunciado": [
+    "Una PC costó inicialmente 104.8000 $. Al cabo de unos años se vendió a la mitad de su precio. Pasados unos años, volvió a venderse por la mitad, y así sucesivamente.",
+    "a) ¿Cuánto le costó la máquina al quinto propietario?",
+    "b) Si el total de propietarios ha sido 7, ¿cuál es la suma total pagada por esa máquina?"
+   ],
+   "marcador": "Ejercicio 15: Precio de una PC",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: el precio «104.8000 $» está mal escrito; se toma 1 048 000 $ (las mismas cifras sin el punto de más).",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Lo que paga cada propietario es la mitad de lo que pagó el anterior: los precios forman una progresión geométrica con a₁ = 1 048 000 y r = 1/2.",
+     "unir": true
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "¿Cuánto le costó la máquina al quinto propietario?",
+     "marcador": "15.a: Quinto propietario",
+     "bloques": [
+      {
+       "texto": "Término general de una progresión geométrica, conociendo dos términos aₖ y aₙ:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ · rⁿ⁻ᵏ"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₅",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " · r",
+          {
+           "t": "⁵",
+           "color": "producto"
+          },
+          "⁻",
+          {
+           "t": "¹",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 5 y k = 1",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₅",
+         "der": [
+          "a₁ · r",
+          {
+           "t": "⁴",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 5 − 1",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "a₅",
+         "der": [
+          {
+           "t": "1 048 000",
+           "color": "producto"
+          },
+          " · (",
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          },
+          ")⁴"
+         ],
+         "nota": "Reemplazar a₁ = 1 048 000 y r = 1/2",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 048 000 · ",
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "16",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Calcular la potencia (1/2)⁴",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "65 500",
+         "nota": "Dividir 1 048 000 : 16",
+         "notaColor": "producto"
+        },
+        {
+         "der": "Al quinto propietario le costó 65 500 $",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Si el total de propietarios ha sido 7, ¿cuál es la suma total pagada por esa máquina?",
+     "marcador": "15.b: Suma pagada por 7 propietarios",
+     "bloques": [
+      {
+       "texto": "Suma de los n primeros términos de una progresión geométrica:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "S₇",
+         "der": [
+          "a₁ · ",
+          {
+           "frac": [
+            "r⁷ − 1",
+            "r − 1"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "1 048 000",
+           "color": "producto"
+          },
+          " · ",
+          {
+           "frac": [
+            [
+             "(",
+             {
+              "frac": [
+               {
+                "t": "1",
+                "color": "producto"
+               },
+               {
+                "t": "2",
+                "color": "producto"
+               }
+              ]
+             },
+             ")⁷ − 1"
+            ],
+            [
+             {
+              "frac": [
+               {
+                "t": "1",
+                "color": "producto"
+               },
+               {
+                "t": "2",
+                "color": "producto"
+               }
+              ]
+             },
+             " − 1"
+            ]
+           ]
+          }
+         ],
+         "nota": "Reemplazar a₁ y r = 1/2",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 048 000 · ",
+          {
+           "frac": [
+            [
+             {
+              "frac": [
+               {
+                "t": "1",
+                "color": "producto"
+               },
+               {
+                "t": "128",
+                "color": "producto"
+               }
+              ]
+             },
+             " − 1"
+            ],
+            [
+             {
+              "frac": [
+               "1",
+               "2"
+              ]
+             },
+             " − 1"
+            ]
+           ]
+          }
+         ],
+         "nota": "Calcular la potencia (1/2)⁷",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 048 000 · ",
+          {
+           "frac": [
+            [
+             "−",
+             {
+              "frac": [
+               {
+                "t": "127",
+                "color": "suma"
+               },
+               {
+                "t": "128",
+                "color": "suma"
+               }
+              ]
+             }
+            ],
+            [
+             "−",
+             {
+              "frac": [
+               {
+                "t": "1",
+                "color": "suma"
+               },
+               {
+                "t": "2",
+                "color": "suma"
+               }
+              ]
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Restar",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 048 000 · ",
+          {
+           "frac": [
+            "127",
+            "128"
+           ]
+          },
+          " · ",
+          {
+           "t": "2",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Dividir por −1/2 es",
+          "multiplicar por −2"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "2 079 625"
+        },
+        {
+         "der": "S₇ = 2 079 625 $",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Verificación: 1 048 000 + 524 000 + 262 000 + 131 000 + 65 500 + 32 750 + 16 375 = 2 079 625"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "enunciado": [
+    "¿Cuánto dinero tendremos al cabo de 3 años colocando 30.000 $ al 6% de interés anual compuesto?",
+    "b) ¿Y al cabo de 5 años?"
+   ],
+   "marcador": "Ejercicio 16: Interés compuesto",
+   "bloques": [
+    {
+     "texto": "Con interés compuesto, cada año el capital se multiplica por 1 + 6/100 = 1,06. Los capitales forman una progresión geométrica con C₀ = 30 000 y r = 1,06: al cabo de n años, Cₙ = C₀ · 1,06ⁿ.",
+     "unir": true
+    },
+    {
+     "texto": "Nota para el estudiante: se cuenta desde C₀ (el capital del principio): Cₙ es el término n + 1 de la progresión, por eso el exponente es n.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Al cabo de 3 años",
+     "marcador": "16.a: A los 3 años",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Cₙ",
+         "der": "C₀ · 1,06ⁿ"
+        },
+        {
+         "izq": "C₃",
+         "der": [
+          {
+           "t": "30 000",
+           "color": "producto"
+          },
+          " · 1,06",
+          {
+           "t": "³",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar C₀ = 30 000 y n = 3",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "30 000 · ",
+          {
+           "t": "1,191016",
+           "color": "producto"
+          }
+         ],
+         "nota": "Calcular la potencia 1,06³",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "35 730,48",
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "C₃ = 35 730,48 $",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "¿Y al cabo de 5 años?",
+     "marcador": "16.b: A los 5 años",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Cₙ",
+         "der": "C₀ · 1,06ⁿ"
+        },
+        {
+         "izq": "C₅",
+         "der": [
+          {
+           "t": "30 000",
+           "color": "producto"
+          },
+          " · 1,06",
+          {
+           "t": "⁵",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar C₀ = 30 000 y n = 5",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "30 000 · ",
+          {
+           "t": "1,3382255776",
+           "color": "producto"
+          }
+         ],
+         "nota": "Calcular la potencia 1,06⁵",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "40 146,77",
+         "nota": "Multiplicar y redondear",
+         "notaColor": "producto"
+        },
+        {
+         "der": "C₅ ≈ 40 146,77 $",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "enunciado": "Ocho ciclistas van por el carril bici en fila. ¿De cuántas formas pueden ir ordenados?",
+   "marcador": "Ejercicio 17: Ocho ciclistas en fila",
+   "bloques": [
+    {
+     "texto": "Se ordenan los 8 ciclistas en los 8 lugares de la fila: son permutaciones de 8 elementos, Pₙ = n!.",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "P₈",
+       "der": "8!"
+      },
+      {
+       "rel": "=",
+       "der": "8 · 7 · 6 · 5 · 4 · 3 · 2 · 1"
+      },
+      {
+       "rel": "=",
+       "der": "40 320"
+      },
+      {
+       "der": "P₈ = 40 320",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Pueden ir ordenados de 40 320 formas.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "enunciado": [
+    "En una clase de 12 alumnos van a distribuirse 3 premios. Averiguar de cuántos modos puede hacerse si:",
+    "a) Los premios son diferentes",
+    "b) Los premios son iguales."
+   ],
+   "marcador": "Ejercicio 18: Tres premios entre 12 alumnos",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: se supone que cada alumno recibe a lo sumo un premio.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Los premios son diferentes",
+     "marcador": "18.a: Premios diferentes",
+     "bloques": [
+      {
+       "texto": "Se eligen 3 alumnos y, como los premios son distintos, importa cuál recibe cada uno: son variaciones de 12 elementos tomados de a 3, Vₘ,ₙ = m! / (m − n)!.",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "V₁₂,₃",
+         "der": [
+          {
+           "frac": [
+            "12!",
+            "(12 − 3)!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "12!",
+            "9!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "12 · 11 · 10 · 9!",
+             "color": "producto"
+            },
+            "9!"
+           ]
+          }
+         ],
+         "nota": "Escribir 12! = 12 · 11 · 10 · 9!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "12 · 11 · 10",
+         "nota": "Simplificar 9!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "1 320"
+        },
+        {
+         "der": "V₁₂ ₃ = 1 320",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Se puede hacer de 1320 modos.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Los premios son iguales",
+     "marcador": "18.b: Premios iguales",
+     "bloques": [
+      {
+       "texto": "Se eligen 3 alumnos y, como los premios son iguales, no importa el orden: son combinaciones de 12 elementos tomados de a 3, Cₘ,ₙ = m! / (n! · (m − n)!).",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "C₁₂,₃",
+         "der": [
+          {
+           "frac": [
+            "12!",
+            "3! · (12 − 3)!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "12!",
+            "3! · 9!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "12 · 11 · 10 · 9!",
+             "color": "producto"
+            },
+            "3! · 9!"
+           ]
+          }
+         ],
+         "nota": "Escribir 12! = 12 · 11 · 10 · 9!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "12 · 11 · 10",
+            "3!"
+           ]
+          }
+         ],
+         "nota": "Simplificar 9!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1320",
+            "6"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "220"
+        },
+        {
+         "der": "C₁₂,₃ = 220",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Se puede hacer de 220 modos.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "enunciado": "Hay que colocar a 5 hombres y 4 mujeres en una fila de modo que las mujeres ocupen los lugares pares. ¿De cuántas maneras puede hacerse?",
+   "marcador": "Ejercicio 19: Mujeres en los lugares pares",
+   "bloques": [
+    {
+     "texto": "La fila tiene 9 lugares: los pares (2, 4, 6 y 8) son 4, para las 4 mujeres, y los impares (1, 3, 5, 7 y 9) son 5, para los 5 hombres. Las mujeres se ordenan entre sí (P₄) y los hombres entre sí (P₅); por el principio de multiplicación:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "N",
+       "der": "P₄ · P₅"
+      },
+      {
+       "rel": "=",
+       "der": "4! · 5!"
+      },
+      {
+       "rel": "=",
+       "der": "24 · 120"
+      },
+      {
+       "rel": "=",
+       "der": "2880"
+      },
+      {
+       "der": "N = 2880",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Puede hacerse de 2880 maneras.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "enunciado": "Un alumno tiene que elegir 6 de las 10 preguntas de un examen. ¿De cuántas maneras puede elegirlas? ¿Y si las 4 primeras son obligatorias?",
+   "marcador": "Ejercicio 20: Preguntas de un examen",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "¿De cuántas maneras puede elegirlas?",
+     "marcador": "20.a: 6 de 10 preguntas",
+     "bloques": [
+      {
+       "texto": "Elige 6 preguntas de 10 y no importa el orden: son combinaciones de 10 elementos tomados de a 6, Cₘ,ₙ = m! / (n! · (m − n)!).",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "C₁₀,₆",
+         "der": [
+          {
+           "frac": [
+            "10!",
+            "6! · (10 − 6)!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "10!",
+            "6! · 4!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "10 · 9 · 8 · 7 · 6 · 5 · 4!",
+             "color": "producto"
+            },
+            "6! · 4!"
+           ]
+          }
+         ],
+         "nota": "Escribir 10! = 10 · 9 · 8 · 7 · 6 · 5 · 4!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "10 · 9 · 8 · 7 · 6 · 5",
+            "6!"
+           ]
+          }
+         ],
+         "nota": "Simplificar 4!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "151200",
+            "720"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "210"
+        },
+        {
+         "der": "C₁₀,₆ = 210",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Puede elegirlas de 210 maneras.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "¿Y si las 4 primeras son obligatorias?",
+     "marcador": "20.b: Con 4 obligatorias",
+     "bloques": [
+      {
+       "texto": "Las 4 primeras ya están elegidas: le faltan 2 preguntas, que elige entre las 6 restantes. Son combinaciones de 6 elementos tomados de a 2, cₘ,ₙ = m! / (n! · (m − n)!).",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "C₆,₂",
+         "der": [
+          {
+           "frac": [
+            "6!",
+            "2! · (6 − 2)!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "6!",
+            "2! · 4!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "6 · 5 · 4!",
+             "color": "producto"
+            },
+            "2! · 4!"
+           ]
+          }
+         ],
+         "nota": "Escribir 6! = 6 · 5 · 4!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "6 · 5",
+            "2!"
+           ]
+          }
+         ],
+         "nota": "Simplificar 4!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "30",
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "15"
+        },
+        {
+         "der": "C₆,₂ = 15",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Con las 4 primeras obligatorias, puede elegirlas de 15 maneras.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "enunciado": "Una línea de ferrocarril tiene 25 estaciones. ¿Cuántos billetes diferentes habrá que imprimir si cada billete lleva impresas las estaciones de origen y destino?",
+   "marcador": "Ejercicio 21: Billetes de tren",
+   "bloques": [
+    {
+     "texto": "Cada billete es un par (origen, destino) de dos estaciones distintas, y el orden importa (de A a B no es lo mismo que de B a A): son variaciones de 25 elementos tomados de a 2, Vₘ,ₙ = m! / (m − n)!.",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "V₂₅,₂",
+       "der": [
+        {
+         "frac": [
+          "25!",
+          "(25 − 2)!"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "25!",
+          "23!"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          {
+           "t": "25 · 24 · 23!",
+           "color": "producto"
+          },
+          "23!"
+         ]
+        }
+       ],
+       "nota": "Escribir 25! = 25 · 24 · 23!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "25 · 24",
+       "nota": "Simplificar 23!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "600"
+      },
+      {
+       "der": "V₂₅ ₂ = 600",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Habrá que imprimir 600 billetes diferentes.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "enunciado": "Tres atletas toman parte de una competencia. ¿De cuántas maneras podrán llegar a la meta? (pueden llegar juntos)",
+   "marcador": "Ejercicio 22: Tres atletas, pueden empatar",
+   "bloques": [
+    {
+     "texto": "Como pueden llegar juntos, se cuentan los resultados según cuántos atletas empatan:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "Llegan los tres separados",
+       "rel": "→",
+       "der": "P₃ = 3! = 6"
+      },
+      {
+       "izq": "Dos llegan juntos y uno solo",
+       "rel": "→",
+       "der": "3 · 2 = 6"
+      },
+      {
+       "izq": "Llegan los tres juntos",
+       "rel": "→",
+       "der": "1"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "texto": "Nota para el estudiante: con dos juntos: se elige quién llega solo (3 opciones) y si llega antes o después de la pareja (2 opciones).",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "N",
+       "der": "6 + 6 + 1"
+      },
+      {
+       "rel": "=",
+       "der": "13"
+      },
+      {
+       "der": "N = 13",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Pueden llegar a la meta de 13 maneras.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: algunos libros resuelven este ejercicio con variaciones con repetición (VR₃,₃ = 3³ = 27), asignando a cada atleta un puesto 1.º, 2.º o 3.º; esa cuenta incluye resultados imposibles, como que los tres lleguen 2.º, o que dos lleguen 1.º y uno 3.º sin nadie 2.º.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "enunciado": "Si en la F1 participan 20 coches, y supuesto que todos acaban la carrera, ¿de cuántas formas distintas puede estar formado el podio?",
+   "marcador": "Ejercicio 23: Podio de F1",
+   "bloques": [
+    {
+     "texto": "El podio son los 3 primeros puestos, y el orden importa: son variaciones de 20 elementos tomados de a 3, Vₘ,ₙ = m! / (m − n)!.",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "V₂₀,₃",
+       "der": [
+        {
+         "frac": [
+          "20!",
+          "(20 − 3)!"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "20!",
+          "17!"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          {
+           "t": "20 · 19 · 18 · 17!",
+           "color": "producto"
+          },
+          "17!"
+         ]
+        }
+       ],
+       "nota": "Escribir 20! = 20 · 19 · 18 · 17!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "20 · 19 · 18",
+       "nota": "Simplificar 17!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "6 840"
+      },
+      {
+       "der": "V₂₀ ₃ = 6 840",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "El podio puede estar formado de 6840 formas.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "enunciado": "¿Cuántos números de tres cifras se pueden formar con las nueve cifras significativas del sistema decimal?",
+   "marcador": "Ejercicio 24: Números de tres cifras",
+   "bloques": [
+    {
+     "texto": "Las cifras significativas son 1, 2, …, 9. La consigna no prohíbe repetir cifras, así que cada una de las tres cifras puede ser cualquiera de las 9: son variaciones con repetición de 9 elementos tomados de a 3, VRₘ,ₙ = mⁿ.",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "VR₉,₃",
+       "der": "9³"
+      },
+      {
+       "rel": "=",
+       "der": "729"
+      },
+      {
+       "der": "VR₉,₃ = 729",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Se pueden formar 729 números.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: si no se pudieran repetir cifras, serían V₉,₃ = 9 · 8 · 7 = 504.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "enunciado": [
+    "Con los dígitos impares 1, 3, 5, 7, 9:",
+    "a) ¿Cuántos números diferentes mayores a 20000 se pueden formar?",
+    "b) ¿Cuántos mayores a 40000?",
+    "c) Mayores a 1000 y menores a 10000",
+    "d) Mayores a 100 y menores a 1000",
+    "e) Mayores a 10 y menores a 100",
+    "f) Sin restricciones"
+   ],
+   "marcador": "Ejercicio 25: Números con dígitos impares",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: se interpreta que cada dígito se usa una sola vez en cada número (si se pudieran repetir, en a), b) y f) habría infinitos números). Así, los números tienen a lo sumo 5 cifras.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Mayores a 20000",
+     "marcador": "25.a: Mayores a 20000",
+     "bloques": [
+      {
+       "texto": "Tienen que tener 5 cifras (con 4 cifras no pasan de 9999) y la primera no puede ser 1. Primera cifra: 3, 5, 7 o 9 (4 opciones); las otras 4 cifras se ordenan en los 4 lugares que quedan (P₄):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "N",
+         "der": "4 · P₄"
+        },
+        {
+         "rel": "=",
+         "der": "4 · 4!"
+        },
+        {
+         "rel": "=",
+         "der": "4 · 24"
+        },
+        {
+         "rel": "=",
+         "der": "96"
+        },
+        {
+         "der": "N = 96",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Mayores a 40000",
+     "marcador": "25.b: Mayores a 40000",
+     "bloques": [
+      {
+       "texto": "Cinco cifras y la primera tiene que ser 5, 7 o 9 (3 opciones); las otras 4 se ordenan en los 4 lugares que quedan (P₄):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "N",
+         "der": "3 · P₄"
+        },
+        {
+         "rel": "=",
+         "der": "3 · 4!"
+        },
+        {
+         "rel": "=",
+         "der": "3 · 24"
+        },
+        {
+         "rel": "=",
+         "der": "72"
+        },
+        {
+         "der": "N = 72",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Mayores a 1000 y menores a 10000",
+     "marcador": "25.c: De cuatro cifras",
+     "bloques": [
+      {
+       "texto": "Son los números de 4 cifras: se eligen 4 de los 5 dígitos y el orden importa. Son variaciones de 5 elementos tomados de a 4, vₘ,ₙ = m! / (m − n)!.",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "V₅,₄",
+         "der": [
+          {
+           "frac": [
+            "5!",
+            "(5 − 4)!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "5!",
+            "1!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "5 · 4 · 3 · 2 · 1!",
+             "color": "producto"
+            },
+            "1!"
+           ]
+          }
+         ],
+         "nota": "Escribir 5! = 5 · 4 · 3 · 2 · 1!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "5 · 4 · 3 · 2",
+         "nota": "Simplificar 1!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "120"
+        },
+        {
+         "der": "V₅ ₄ = 120",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "Mayores a 100 y menores a 1000",
+     "marcador": "25.d: De tres cifras",
+     "bloques": [
+      {
+       "texto": "Son los números de 3 cifras. Son variaciones de 5 elementos tomados de a 3, vₘ,ₙ = m! / (m − n)!.",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "V₅,₃",
+         "der": [
+          {
+           "frac": [
+            "5!",
+            "(5 − 3)!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "5!",
+            "2!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "5 · 4 · 3 · 2!",
+             "color": "producto"
+            },
+            "2!"
+           ]
+          }
+         ],
+         "nota": "Escribir 5! = 5 · 4 · 3 · 2!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "5 · 4 · 3",
+         "nota": "Simplificar 2!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "60"
+        },
+        {
+         "der": "V₅ ₃ = 60",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "Mayores a 10 y menores a 100",
+     "marcador": "25.e: De dos cifras",
+     "bloques": [
+      {
+       "texto": "Son los números de 2 cifras. Son variaciones de 5 elementos tomados de a 2, vₘ,ₙ = m! / (m − n)!.",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "V₅,₂",
+         "der": [
+          {
+           "frac": [
+            "5!",
+            "(5 − 2)!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "5!",
+            "3!"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "5 · 4 · 3!",
+             "color": "producto"
+            },
+            "3!"
+           ]
+          }
+         ],
+         "nota": "Escribir 5! = 5 · 4 · 3!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "5 · 4",
+         "nota": "Simplificar 3!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "20"
+        },
+        {
+         "der": "V₅ ₂ = 20",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "Sin restricciones",
+     "marcador": "25.f: Sin restricciones",
+     "bloques": [
+      {
+       "texto": "Se suman los números de 1, 2, 3, 4 y 5 cifras:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "N",
+         "der": "V₅,₁ + V₅,₂ + V₅,₃ + V₅,₄ + P₅"
+        },
+        {
+         "rel": "=",
+         "der": "5 + 20 + 60 + 120 + 120"
+        },
+        {
+         "rel": "=",
+         "der": "325"
+        },
+        {
+         "der": "N = 325",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: con 5 cifras se usan todos los dígitos: V₅,₅ = P₅ = 5! = 120.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

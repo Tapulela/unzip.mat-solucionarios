@@ -1,0 +1,4575 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Solucionario Matemática 1 — Números complejos",
+ "tema": "Números complejos",
+ "cabecera": "Matemática 1\nNúmeros complejos",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Números complejos",
+  "fuente": "Trabajo Práctico: Números complejos, Matemática I LSI-PUC-ASC, segunda cursada 2025",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "enunciado": [
+    "Determina para cada uno de los siguientes números complejos sus partes real e imaginaria.",
+    "z = −2 − 4i,  z = 1 + 3i,  z = 1/3 + 5i,  z = √2 − 6i,  z = −3i,  z = 1000"
+   ],
+   "marcador": "Ejercicio 1: Parte real e imaginaria",
+   "bloques": [
+    {
+     "texto": "En z = a + bi, la parte real es Re(z) = a y la parte imaginaria es Im(z) = b (el número que multiplica a i, sin la i)."
+    },
+    {
+     "texto": "Nota para el estudiante: en la consigna el cuarto número dice «z = z = √2 − 6i»: sobra un «z =». Los números sin nombre se numeran 1.1, 1.2, …",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "1",
+     "enunciado": "z = −2 − 4i",
+     "marcador": "1.1: z = −2 − 4i",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Re(z)",
+         "rel": "=",
+         "der": "−2"
+        },
+        {
+         "izq": "Im(z)",
+         "rel": "=",
+         "der": "−4"
+        }
+       ],
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "2",
+     "enunciado": "z = 1 + 3i",
+     "marcador": "1.2: z = 1 + 3i",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Re(z)",
+         "rel": "=",
+         "der": "1"
+        },
+        {
+         "izq": "Im(z)",
+         "rel": "=",
+         "der": "3"
+        }
+       ],
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "3",
+     "enunciado": "z = 1/3 + 5i",
+     "marcador": "1.3: z = 1/3 + 5i",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Re(z)",
+         "rel": "=",
+         "der": "1/3"
+        },
+        {
+         "izq": "Im(z)",
+         "rel": "=",
+         "der": "5"
+        }
+       ],
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "4",
+     "enunciado": "z = √2 − 6i",
+     "marcador": "1.4: z = √2 − 6i",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Re(z)",
+         "rel": "=",
+         "der": "√2"
+        },
+        {
+         "izq": "Im(z)",
+         "rel": "=",
+         "der": "−6"
+        }
+       ],
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "5",
+     "enunciado": "z = −3i",
+     "marcador": "1.5: z = −3i",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Re(z)",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": "Im(z)",
+         "rel": "=",
+         "der": "−3"
+        }
+       ],
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "6",
+     "enunciado": "z = 1000",
+     "marcador": "1.6: z = 1000",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Re(z)",
+         "rel": "=",
+         "der": "1000"
+        },
+        {
+         "izq": "Im(z)",
+         "rel": "=",
+         "der": "0"
+        }
+       ],
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "enunciado": "Determina los valores de: i⁷, i¹⁰⁰⁰, i²⁶, i³²⁵",
+   "marcador": "Ejercicio 2: Potencias de i",
+   "bloques": [
+    {
+     "texto": "Las potencias de i se repiten cada 4: i⁰ = 1, i¹ = i, i² = −1, i³ = −i, i⁴ = 1. Se divide el exponente por 4 y vale la potencia del resto."
+    },
+    {
+     "texto": "Nota para el estudiante: en la consigna falta la coma entre i²⁶ e i³²⁵; se toman como dos potencias separadas.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "i⁷",
+     "marcador": "2.a: i⁷",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "i⁷"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "i",
+          {
+           "t": "⁴·¹⁺³",
+           "color": "producto"
+          }
+         ],
+         "nota": "7 = 4 · 1 + 3",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(i⁴)¹ · i³",
+         "nota": "Propiedades de la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "1 · i³",
+         "nota": "i⁴ = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "−i"
+        },
+        {
+         "der": "i⁷ = −i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "i¹⁰⁰⁰",
+     "marcador": "2.b: i¹⁰⁰⁰",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "i¹⁰⁰⁰"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "i",
+          {
+           "t": "⁴·²⁵⁰⁺⁰",
+           "color": "producto"
+          }
+         ],
+         "nota": "1000 = 4 · 250 + 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(i⁴)²⁵⁰ · i⁰",
+         "nota": "Propiedades de la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "1 · i⁰",
+         "nota": "i⁴ = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "1"
+        },
+        {
+         "der": "i¹⁰⁰⁰ = 1",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "i²⁶",
+     "marcador": "2.c: i²⁶",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "i²⁶"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "i",
+          {
+           "t": "⁴·⁶⁺²",
+           "color": "producto"
+          }
+         ],
+         "nota": "26 = 4 · 6 + 2",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(i⁴)⁶ · i²",
+         "nota": "Propiedades de la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "1 · i²",
+         "nota": "i⁴ = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "−1"
+        },
+        {
+         "der": "i²⁶ = −1",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "i³²⁵",
+     "marcador": "2.d: i³²⁵",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "i³²⁵"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "i",
+          {
+           "t": "⁴·⁸¹⁺¹",
+           "color": "producto"
+          }
+         ],
+         "nota": "325 = 4 · 81 + 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(i⁴)⁸¹ · i¹",
+         "nota": "Propiedades de la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "1 · i¹",
+         "nota": "i⁴ = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "i"
+        },
+        {
+         "der": "i³²⁵ = i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "enunciado": [
+    "Determina el valor de x en cada caso:",
+    "a) x² = −16   b) 3x² = −12   c) x² = −0,25",
+    [
+     "d) 0,2 + 2,8x² = 0   e) −x² = ",
+     {
+      "frac": [
+       "4",
+       "25"
+      ]
+     },
+     "   f) 2 + ",
+     {
+      "frac": [
+       "1",
+       "5"
+      ]
+     },
+     "x² = 0"
+    ]
+   ],
+   "marcador": "Ejercicio 3: Ecuaciones x² = negativo",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: un número negativo no tiene raíz cuadrada real, pero sí en ℂ: √(−k) = √k · i (k > 0). Cada ecuación tiene dos soluciones opuestas.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "x² = −16",
+     "marcador": "3.a: x² = −16",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "x²",
+         "rel": "=",
+         "der": "−16"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": "±√(−16)",
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": "±√16 · √(−1)",
+         "nota": "√(−16) = √16 · √(−1)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": "±4i",
+         "nota": "√(−1) = i",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "x₁ = 4i;  x₂ = −4i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "3x² = −12",
+     "marcador": "3.b: 3x² = −12",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "3x²",
+         "rel": "=",
+         "der": "−12"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "3x²",
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−12",
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir los dos miembros por 3",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x²",
+         "rel": "=",
+         "der": "−4"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": "±√4 · √(−1)",
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": "±2i",
+         "nota": "√(−1) = i",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "x₁ = 2i;  x₂ = −2i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "x² = −0,25",
+     "marcador": "3.c: x² = −0,25",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "x²",
+         "rel": "=",
+         "der": "−0,25"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": "±√0,25 · √(−1)",
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": "±0,5i",
+         "nota": "√(−1) = i",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "x₁ = 0,5i;  x₂ = −0,5i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "0,2 + 2,8x² = 0",
+     "marcador": "3.d: 0,2 + 2,8x² = 0",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "0,2 + 2,8x²",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          "0,2 + 2,8x² ",
+          {
+           "t": "− 0,2",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "0 ",
+          {
+           "t": "− 0,2",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 0,2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2,8x²",
+         "rel": "=",
+         "der": "−0,2"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "2,8x²",
+            {
+             "t": "2,8",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−0,2",
+            {
+             "t": "2,8",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir los dos miembros por 2,8",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x²",
+         "rel": "=",
+         "der": [
+          "−",
+          {
+           "frac": [
+            "1",
+            "14"
+           ]
+          }
+         ],
+         "nota": "0,2/2,8 = 2/28 = 1/14",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": [
+          "±",
+          {
+           "frac": [
+            "1",
+            "√14"
+           ]
+          },
+          " i"
+         ],
+         "nota": [
+          "Raíz cuadrada en los dos miembros",
+          "y √(−1) = i"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": [
+          "±",
+          {
+           "frac": [
+            "√14",
+            "14"
+           ]
+          },
+          " i"
+         ],
+         "nota": "Racionalizar",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "x₁ = ",
+          {
+           "frac": [
+            "√14",
+            "14"
+           ]
+          },
+          "i;  x₂ = −",
+          {
+           "frac": [
+            "√14",
+            "14"
+           ]
+          },
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": [
+      [
+       "−x² = ",
+       {
+        "frac": [
+         "4",
+         "25"
+        ]
+       }
+      ]
+     ],
+     "marcador": "3.e: −x² = 4/25",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "−x²",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "4",
+            "25"
+           ]
+          }
+         ]
+        },
+        {
+         "izq": "x²",
+         "rel": "=",
+         "der": [
+          "−",
+          {
+           "frac": [
+            "4",
+            "25"
+           ]
+          }
+         ],
+         "nota": "Multiplicar por −1 los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": [
+          "±",
+          {
+           "frac": [
+            "2",
+            "5"
+           ]
+          },
+          " i"
+         ],
+         "nota": [
+          "Raíz cuadrada en los dos miembros",
+          "y √(−1) = i"
+         ],
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "x₁ = ",
+          {
+           "frac": [
+            "2",
+            "5"
+           ]
+          },
+          "i;  x₂ = −",
+          {
+           "frac": [
+            "2",
+            "5"
+           ]
+          },
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": [
+      [
+       "2 + ",
+       {
+        "frac": [
+         "1",
+         "5"
+        ]
+       },
+       "x² = 0"
+      ]
+     ],
+     "marcador": "3.f: 2 + 1/5 x² = 0",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": [
+          "2 + ",
+          {
+           "frac": [
+            "1",
+            "5"
+           ]
+          },
+          "x²"
+         ],
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          "2 + ",
+          {
+           "frac": [
+            "1",
+            "5"
+           ]
+          },
+          "x² ",
+          {
+           "t": "− 2",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "0 ",
+          {
+           "t": "− 2",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "5"
+           ]
+          },
+          "x²"
+         ],
+         "rel": "=",
+         "der": "−2"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "5"
+           ]
+          },
+          "x² · ",
+          {
+           "t": "5",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "−2 · ",
+          {
+           "t": "5",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar por 5 los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x²",
+         "rel": "=",
+         "der": "−10"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": "±√10 i",
+         "nota": [
+          "Raíz cuadrada en los dos miembros",
+          "y √(−1) = i"
+         ],
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "x₁ = √10 i;  x₂ = −√10 i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "enunciado": [
+    "Dados los complejos:",
+    "z₁ = 3 − 2i   z₂ = −6 + 5i   z₃ = 1 + 9i",
+    "Calcular: a) z₁ + z₃, b) z₁ − z₂, c) z₁ + z₂ − z₃, d) z₁ · z₃"
+   ],
+   "marcador": "Ejercicio 4: Suma, resta y producto",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "z₁ + z₃",
+     "marcador": "4.a: z₁ + z₃",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ + z₃",
+         "rel": "=",
+         "der": "(3 − 2i) + (1 + 9i)"
+        },
+        {
+         "rel": "=",
+         "der": "(3 + 1) + (−2 + 9)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "4",
+          " + ",
+          "7",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ + z₃ = ",
+          "4",
+          " + ",
+          "7",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "z₁ − z₂",
+     "marcador": "4.b: z₁ − z₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ − z₂",
+         "rel": "=",
+         "der": "(3 − 2i) − (−6 + 5i)"
+        },
+        {
+         "rel": "=",
+         "der": "(3 + 6) + (−2 − 5)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "9",
+          " − ",
+          "7",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ − z₂ = ",
+          "9",
+          " − ",
+          "7",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "z₁ + z₂ − z₃",
+     "marcador": "4.c: z₁ + z₂ − z₃",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ + z₂ − z₃",
+         "rel": "=",
+         "der": "(3 − 2i) + (−6 + 5i) − (1 + 9i)"
+        },
+        {
+         "rel": "=",
+         "der": "(3 − 6 − 1) + (−2 + 5 − 9)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−4",
+          " − ",
+          "6",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ + z₂ − z₃ = ",
+          "−4",
+          " − ",
+          "6",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "z₁ · z₃",
+     "marcador": "4.d: z₁ · z₃",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ · z₃",
+         "rel": "=",
+         "der": "(3 − 2i) · (1 + 9i)"
+        },
+        {
+         "rel": "=",
+         "der": "3 + 27i − 2i − 18i²",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "3 + 27i − 2i + 18",
+         "nota": "Reemplazar i² = −1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(3 + 18) + (27 − 2)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "21",
+          " + ",
+          "25",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ · z₃ = ",
+          "21",
+          " + ",
+          "25",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "enunciado": [
+    "Operaciones",
+    "i) Dados los números complejos z₁ = −2 + 3i,  z₂ = 3 − 5i,  z₃ = −√3 + 7i,  z₄ = 6i,  z₅ = −5, realiza las operaciones indicadas.",
+    "a) z₁ + z₂   b) z₁ + z̄₁   c) z₁ − z₂   d) z̄₂   e) −z̄₃   f) z₁ · z₂",
+    "g) z₁ : z₂   h) z̄₅ + z₄   i) z₅ : z₆   j) z₃ + z₁ + z₄   k) z₁ · z₄   l) −z₃ − z₁",
+    [
+     "ii) Determina para qué valores de a y b los complejos z₁ = a + 3i y z₂ = ",
+     {
+      "frac": [
+       "3",
+       "4"
+      ]
+     },
+     " − bi son iguales."
+    ]
+   ],
+   "marcador": "Ejercicio 5: Operaciones",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: z̄ es el conjugado de z: si z = a + bi, z̄ = a − bi (se cambia el signo de la parte imaginaria).",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "z₁ + z₂",
+     "marcador": "5.i.a: z₁ + z₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ + z₂",
+         "rel": "=",
+         "der": "(−2 + 3i) + (3 − 5i)"
+        },
+        {
+         "rel": "=",
+         "der": "(−2 + 3) + (3 − 5)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1",
+          " − ",
+          "2",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ + z₂ = ",
+          "1",
+          " − ",
+          "2",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "z₁ + z̄₁",
+     "marcador": "5.i.b: z₁ + z̄₁",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁",
+         "rel": "=",
+         "der": "−2 + 3i"
+        },
+        {
+         "izq": "z̄₁",
+         "rel": "=",
+         "der": "−2 − 3i",
+         "nota": "Cambiar el signo de la parte imaginaria",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "z₁ + z̄₁",
+         "rel": "=",
+         "der": "(−2 + 3i) + (−2 − 3i)"
+        },
+        {
+         "rel": "=",
+         "der": "(−2 − 2) + (3 − 3)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−4"
+         ]
+        },
+        {
+         "der": [
+          "z₁ + z̄₁ = ",
+          "−4"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "z₁ − z₂",
+     "marcador": "5.i.c: z₁ − z₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ − z₂",
+         "rel": "=",
+         "der": "(−2 + 3i) − (3 − 5i)"
+        },
+        {
+         "rel": "=",
+         "der": "(−2 − 3) + (3 + 5)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−5",
+          " + ",
+          "8",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ − z₂ = ",
+          "−5",
+          " + ",
+          "8",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "z̄₂",
+     "marcador": "5.i.d: conjugado de z₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₂",
+         "rel": "=",
+         "der": "3 − 5i"
+        },
+        {
+         "izq": "z̄₂",
+         "rel": "=",
+         "der": "3 + 5i",
+         "nota": "Cambiar el signo de la parte imaginaria",
+         "notaColor": "producto"
+        },
+        {
+         "der": "z̄₂ = 3 + 5i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "−z̄₃",
+     "marcador": "5.i.e: opuesto del conjugado de z₃",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₃",
+         "rel": "=",
+         "der": "−√3 + 7i"
+        },
+        {
+         "izq": "z̄₃",
+         "rel": "=",
+         "der": "−√3 − 7i",
+         "nota": "Cambiar el signo de la parte imaginaria",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "−z̄₃",
+         "rel": "=",
+         "der": "−(−√3 − 7i)"
+        },
+        {
+         "rel": "=",
+         "der": "√3 + 7i",
+         "nota": "Distribuir el signo −",
+         "notaColor": "producto"
+        },
+        {
+         "der": "−z̄₃ = √3 + 7i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "z₁ · z₂",
+     "marcador": "5.i.f: z₁ · z₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ · z₂",
+         "rel": "=",
+         "der": "(−2 + 3i) · (3 − 5i)"
+        },
+        {
+         "rel": "=",
+         "der": "−6 + 10i + 9i − 15i²",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "−6 + 10i + 9i + 15",
+         "nota": "Reemplazar i² = −1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(−6 + 15) + (10 + 9)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "9",
+          " + ",
+          "19",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ · z₂ = ",
+          "9",
+          " + ",
+          "19",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "g",
+     "enunciado": "z₁ : z₂",
+     "marcador": "5.i.g: z₁ : z₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ : z₂",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−2 + 3i",
+            "3 − 5i"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−2 + 3i",
+            "3 − 5i"
+           ]
+          },
+          " · ",
+          {
+           "frac": [
+            {
+             "t": "3 + 5i",
+             "color": "producto"
+            },
+            {
+             "t": "3 + 5i",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−6 − 10i + 9i + 15i²",
+            {
+             "t": "3² − (5i)²",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Numerador: distributiva",
+          "Denominador: diferencia de cuadrados,",
+          "(c + di)(c − di) = c² − (di)²"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−6 − 10i + 9i + 15i²",
+            {
+             "t": "3² − 5² · i²",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Denominador: distribuir la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−6 − 10i + 9i − 15",
+            {
+             "t": "3² − 5² · (−1)",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Reemplazar i² = (−1)",
+          "en el numerador y en el denominador"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−6 − 10i + 9i − 15",
+            {
+             "t": "34",
+             "color": "suma"
+            }
+           ]
+          }
+         ],
+         "nota": "Resolver el denominador",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−21 − i",
+            "34"
+           ]
+          }
+         ],
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−",
+          {
+           "frac": [
+            "21",
+            "34"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "1",
+            "34"
+           ]
+          },
+          "i"
+         ],
+         "nota": [
+          "Separar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": [
+          "z₁ : z₂ = ",
+          "−",
+          {
+           "frac": [
+            "21",
+            "34"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "1",
+            "34"
+           ]
+          },
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "h",
+     "enunciado": "z̄₅ + z₄",
+     "marcador": "5.i.h: z̄₅ + z₄",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₅",
+         "rel": "=",
+         "der": "−5"
+        },
+        {
+         "izq": "z̄₅",
+         "rel": "=",
+         "der": "−5",
+         "nota": "−5 es real: su conjugado es él mismo",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "z̄₅ + z₄",
+         "rel": "=",
+         "der": "−5 + 6i"
+        },
+        {
+         "der": "z̄₅ + z₄ = −5 + 6i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "i",
+     "enunciado": "z₅ : z₆",
+     "marcador": "5.i.i: z₅ : z₆",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: la consigna no define z₆ (hay z₁ a z₅). Se interpreta z₅ : z₄.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "z₅ : z₄",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−5",
+            "6i"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−5",
+            "6i"
+           ]
+          },
+          " · ",
+          {
+           "frac": [
+            {
+             "t": "−6i",
+             "color": "producto"
+            },
+            {
+             "t": "−6i",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "30i",
+            {
+             "t": "6i · (−6i)",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Numerador: (−5) · (−6i) = 30i",
+          "Denominador: multiplicar"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "30i",
+            {
+             "t": "−36i²",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Resolver el producto",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "30i",
+            {
+             "t": "−36 · (−1)",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Reemplazar i² = (−1)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "30i",
+            {
+             "t": "36",
+             "color": "suma"
+            }
+           ]
+          }
+         ],
+         "nota": "Resolver el denominador",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "5",
+            "6"
+           ]
+          },
+          "i"
+         ],
+         "nota": "Simplificar por 6",
+         "notaColor": "producto"
+        },
+        {
+         "der": [
+          "z₅ : z₄ = ",
+          {
+           "frac": [
+            "5",
+            "6"
+           ]
+          },
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "j",
+     "enunciado": "z₃ + z₁ + z₄",
+     "marcador": "5.i.j: z₃ + z₁ + z₄",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₃ + z₁ + z₄",
+         "rel": "=",
+         "der": "(−√3 + 7i) + (−2 + 3i) + 6i"
+        },
+        {
+         "rel": "=",
+         "der": "(−√3 − 2) + (7 + 3 + 6)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": "(−√3 − 2) + 16i"
+        },
+        {
+         "der": "z₃ + z₁ + z₄ = (−√3 − 2) + 16i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "k",
+     "enunciado": "z₁ · z₄",
+     "marcador": "5.i.k: z₁ · z₄",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ · z₄",
+         "rel": "=",
+         "der": "(−2 + 3i) · (6i)"
+        },
+        {
+         "rel": "=",
+         "der": "0 − 12i + 0i + 18i²",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "0 − 12i + 0i − 18",
+         "nota": "Reemplazar i² = −1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(0 − 18) + (−12 + 0)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−18",
+          " − ",
+          "12",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ · z₄ = ",
+          "−18",
+          " − ",
+          "12",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "l",
+     "enunciado": "−z₃ − z₁",
+     "marcador": "5.i.l: −z₃ − z₁",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "−z₃ − z₁",
+         "rel": "=",
+         "der": "−(−√3 + 7i) − (−2 + 3i)"
+        },
+        {
+         "rel": "=",
+         "der": "√3 − 7i + 2 − 3i",
+         "nota": "Distribuir los signos −",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(√3 + 2) + (−7 − 3)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": "(√3 + 2) − 10i"
+        },
+        {
+         "der": "−z₃ − z₁ = (√3 + 2) − 10i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "ii",
+     "enunciado": [
+      "Valores de a y b para que z₁ = a + 3i y z₂ = ",
+      {
+       "frac": [
+        "3",
+        "4"
+       ]
+      },
+      " − bi sean iguales"
+     ],
+     "marcador": "5.ii: Igualdad de complejos",
+     "bloques": [
+      {
+       "texto": "Dos complejos son iguales si tienen la misma parte real y la misma parte imaginaria:"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "a + 3i",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          },
+          " − bi"
+         ]
+        }
+       ]
+      },
+      {
+       "texto": "Partes reales: a = 3/4. Partes imaginarias: 3 = −b, entonces b = −3."
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "a = ",
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          },
+          ";  b = −3"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "enunciado": [
+    "Realiza las operaciones establecidas para los números complejos indicados.",
+    "z₁ = (3, −2),  z₂ = (−3, 5),  z₃ = (−√3, 6),  z₄ = (0, 5),  z₅ = (−6, 0)",
+    "a) z₁ + z₂   b) z₁ + z̄₂   c) z₁ − z̄₂   d) z̄₁   e) z₁²   f) z₁ · z₂   g) z₁ : z₂   h) z̄₅   i) z̄₄ + z₅"
+   ],
+   "marcador": "Ejercicio 6: Operaciones con pares ordenados",
+   "bloques": [
+    {
+     "texto": "El par (a, b) es el complejo a + bi. En forma binómica: z₁ = 3 − 2i, z₂ = −3 + 5i, z₃ = −√3 + 6i, z₄ = 5i, z₅ = −6."
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "z₁ + z₂",
+     "marcador": "6.a: z₁ + z₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ + z₂",
+         "rel": "=",
+         "der": "(3 − 2i) + (−3 + 5i)"
+        },
+        {
+         "rel": "=",
+         "der": "(3 − 3) + (−2 + 5)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "3",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ + z₂ = ",
+          "3",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "En par ordenado: (0, 3)."
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "z₁ + z̄₂",
+     "marcador": "6.b: z₁ + z̄₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₂",
+         "rel": "=",
+         "der": "−3 + 5i"
+        },
+        {
+         "izq": "z̄₂",
+         "rel": "=",
+         "der": "−3 − 5i",
+         "nota": "Cambiar el signo de la parte imaginaria",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "z₁ + z̄₂",
+         "rel": "=",
+         "der": "(3 − 2i) + (−3 − 5i)"
+        },
+        {
+         "rel": "=",
+         "der": "(3 − 3) + (−2 − 5)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−",
+          "7",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ + z̄₂ = ",
+          "−",
+          "7",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "En par ordenado: (0, −7)."
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "z₁ − z̄₂",
+     "marcador": "6.c: z₁ − z̄₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ − z̄₂",
+         "rel": "=",
+         "der": "(3 − 2i) − (−3 − 5i)"
+        },
+        {
+         "rel": "=",
+         "der": "(3 + 3) + (−2 + 5)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "6",
+          " + ",
+          "3",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ − z̄₂ = ",
+          "6",
+          " + ",
+          "3",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "En par ordenado: (6, 3)."
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "z̄₁",
+     "marcador": "6.d: conjugado de z₁",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁",
+         "rel": "=",
+         "der": "3 − 2i"
+        },
+        {
+         "izq": "z̄₁",
+         "rel": "=",
+         "der": "3 + 2i",
+         "nota": "Cambiar el signo de la parte imaginaria",
+         "notaColor": "producto"
+        },
+        {
+         "der": "z̄₁ = 3 + 2i = (3, 2)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "z₁²",
+     "marcador": "6.e: z₁²",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁²",
+         "rel": "=",
+         "der": "(3 − 2i) · (3 − 2i)"
+        },
+        {
+         "rel": "=",
+         "der": "9 − 6i − 6i + 4i²",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "9 − 6i − 6i − 4",
+         "nota": "Reemplazar i² = −1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(9 − 4) + (−6 − 6)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "5",
+          " − ",
+          "12",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁² = ",
+          "5",
+          " − ",
+          "12",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "En par ordenado: (5, −12)."
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "z₁ · z₂",
+     "marcador": "6.f: z₁ · z₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ · z₂",
+         "rel": "=",
+         "der": "(3 − 2i) · (−3 + 5i)"
+        },
+        {
+         "rel": "=",
+         "der": "−9 + 15i + 6i − 10i²",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "−9 + 15i + 6i + 10",
+         "nota": "Reemplazar i² = −1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(−9 + 10) + (15 + 6)i",
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1",
+          " + ",
+          "21",
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₁ · z₂ = ",
+          "1",
+          " + ",
+          "21",
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "En par ordenado: (1, 21)."
+      }
+     ]
+    },
+    {
+     "numero": "g",
+     "enunciado": "z₁ : z₂",
+     "marcador": "6.g: z₁ : z₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁ : z₂",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "3 − 2i",
+            "−3 + 5i"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "3 − 2i",
+            "−3 + 5i"
+           ]
+          },
+          " · ",
+          {
+           "frac": [
+            {
+             "t": "−3 − 5i",
+             "color": "producto"
+            },
+            {
+             "t": "−3 − 5i",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−9 − 15i + 6i + 10i²",
+            {
+             "t": "(−3)² − (5i)²",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Numerador: distributiva",
+          "Denominador: diferencia de cuadrados,",
+          "(c + di)(c − di) = c² − (di)²"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−9 − 15i + 6i + 10i²",
+            {
+             "t": "(−3)² − 5² · i²",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Denominador: distribuir la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−9 − 15i + 6i − 10",
+            {
+             "t": "(−3)² − 5² · (−1)",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Reemplazar i² = (−1)",
+          "en el numerador y en el denominador"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−9 − 15i + 6i − 10",
+            {
+             "t": "34",
+             "color": "suma"
+            }
+           ]
+          }
+         ],
+         "nota": "Resolver el denominador",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−19 − 9i",
+            "34"
+           ]
+          }
+         ],
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−",
+          {
+           "frac": [
+            "19",
+            "34"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "9",
+            "34"
+           ]
+          },
+          "i"
+         ],
+         "nota": [
+          "Separar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": [
+          "z₁ : z₂ = ",
+          "−",
+          {
+           "frac": [
+            "19",
+            "34"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "9",
+            "34"
+           ]
+          },
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "En par ordenado: (−19/34, −9/34)."
+      }
+     ]
+    },
+    {
+     "numero": "h",
+     "enunciado": "z̄₅",
+     "marcador": "6.h: conjugado de z₅",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₅",
+         "rel": "=",
+         "der": "−6"
+        },
+        {
+         "izq": "z̄₅",
+         "rel": "=",
+         "der": "−6",
+         "nota": "−6 es real: su conjugado es él mismo",
+         "notaColor": "producto"
+        },
+        {
+         "der": "z̄₅ = −6 = (−6, 0)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "i",
+     "enunciado": "z̄₄ + z₅",
+     "marcador": "6.i: z̄₄ + z₅",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₄",
+         "rel": "=",
+         "der": "5i"
+        },
+        {
+         "izq": "z̄₄",
+         "rel": "=",
+         "der": "−5i",
+         "nota": "Cambiar el signo de la parte imaginaria",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "z̄₄ + z₅",
+         "rel": "=",
+         "der": "−5i + (−6)"
+        },
+        {
+         "rel": "=",
+         "der": "−6 − 5i"
+        },
+        {
+         "der": "z̄₄ + z₅ = −6 − 5i = (−6, −5)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "enunciado": [
+    "Representa gráficamente los siguientes números complejos indicando a qué cuadrante o eje pertenecen.",
+    [
+     "z₁ = −2 + 3i,  z₂ = 3 + 1i,  z₃ = −√2 − √2i,  z₄ = 6i,  z₅ = −2,  z₆ = ",
+     {
+      "frac": [
+       "1",
+       "2"
+      ]
+     },
+     " − i"
+    ]
+   ],
+   "marcador": "Ejercicio 7: Representación y cuadrantes",
+   "bloques": [
+    {
+     "texto": "El complejo a + bi es el punto (a, b) del plano: a en el eje real (horizontal) y b en el eje imaginario (vertical)."
+    },
+    {
+     "generador": "complejos",
+     "op": {
+      "filas": [
+       {
+        "nombre": "z₁",
+        "texto": "−2 + 3i",
+        "color": "#1971c2"
+       },
+       {
+        "nombre": "z₂",
+        "texto": "3 + i",
+        "color": "#2f9e44"
+       },
+       {
+        "nombre": "z₃",
+        "texto": "−√2 − √2i",
+        "color": "#e03131"
+       },
+       {
+        "nombre": "z₄",
+        "texto": "6i",
+        "color": "#9c36b5"
+       },
+       {
+        "nombre": "z₅",
+        "texto": "−2",
+        "color": "#f08c00"
+       },
+       {
+        "nombre": "z₆",
+        "texto": "1/2 − i",
+        "color": "#0c8599"
+       }
+      ],
+      "fBinomica": true,
+      "fPar": false,
+      "fPolar": false,
+      "fTrig": false,
+      "grafico": true,
+      "soloGrafico": true,
+      "angulosC": false,
+      "paralelogramo": false,
+      "cuadriculaC": true,
+      "tamGrafico": "medio",
+      "posGrafico": "derecha",
+      "titulos": false
+     }
+    },
+    {
+     "pasos": [
+      {
+       "izq": "z₁ = −2 + 3i",
+       "rel": "→",
+       "der": "segundo cuadrante (a < 0, b > 0)"
+      },
+      {
+       "izq": "z₂ = 3 + i",
+       "rel": "→",
+       "der": "primer cuadrante (a > 0, b > 0)"
+      },
+      {
+       "izq": "z₃ = −√2 − √2i",
+       "rel": "→",
+       "der": "tercer cuadrante (a < 0, b < 0)"
+      },
+      {
+       "izq": "z₄ = 6i",
+       "rel": "→",
+       "der": "eje imaginario (a = 0)"
+      },
+      {
+       "izq": "z₅ = −2",
+       "rel": "→",
+       "der": "eje real (b = 0)"
+      },
+      {
+       "izq": "z₆ = 1/2 − i",
+       "rel": "→",
+       "der": "cuarto cuadrante (a > 0, b < 0)"
+      }
+     ],
+     "tam": "S",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "enunciado": [
+    "Dados los números complejos",
+    "z₁ = 1 + i,  z₂ = 3 − 3i,  z₃ = −1 + √3i,  z₄ = −1 − √3i",
+    "exprésalos en forma polar y realiza las operaciones establecidas.",
+    "a) z₁ · z₂   b) z₃ · z₄   c) z₂ : z₁   d) z₁ · z₃   e) z₄ : z₃   f) z₁ · z₃ · z₄"
+   ],
+   "marcador": "Ejercicio 8: Forma polar y operaciones",
+   "bloques": [
+    {
+     "seccion": "Forma polar",
+     "bloques": [
+      {
+       "texto": "z₁: a = 1 y b = 1. Primer cuadrante: φ = α."
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|z₁|",
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "a² + b²"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "1² + 1²"
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "√2"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "α",
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "|b|",
+            "|a|"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "1",
+            "1"
+           ]
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "45°"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "z₁ = [√2; 45°]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "z₂: a = 3 y b = −3. Cuarto cuadrante: φ = 360° − α."
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|z₂|",
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "a² + b²"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "3² + (−3)²"
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "√18 = 3√2"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "α",
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "|b|",
+            "|a|"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "3",
+            "3"
+           ]
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "45°"
+        },
+        {
+         "izq": "φ",
+         "rel": "=",
+         "der": "360° − 45° = 315°"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "z₂ = [3√2; 315°]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "z₃: a = −1 y b = √3. Segundo cuadrante: φ = 180° − α."
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|z₃|",
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "a² + b²"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "(−1)² + (√3)²"
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "√4 = 2"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "α",
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "|b|",
+            "|a|"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "√3",
+            "1"
+           ]
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "60°"
+        },
+        {
+         "izq": "φ",
+         "rel": "=",
+         "der": "180° − 60° = 120°"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "z₃ = [2; 120°]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "z₄: a = −1 y b = −√3. Tercer cuadrante: φ = 180° + α."
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|z₄|",
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "a² + b²"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "(−1)² + (−√3)²"
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "√4 = 2"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "α",
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "|b|",
+            "|a|"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "√3",
+            "1"
+           ]
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "60°"
+        },
+        {
+         "izq": "φ",
+         "rel": "=",
+         "der": "180° + 60° = 240°"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "z₄ = [2; 240°]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": "Forma polar"
+    },
+    {
+     "texto": "Nota para el estudiante: en forma polar [ρ; φ]: para multiplicar se multiplican los módulos y se suman los argumentos; para dividir, se dividen los módulos y se restan los argumentos. Si el argumento pasa de 360°, se le resta 360°.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "z₁ · z₂",
+     "marcador": "8.a: z₁ · z₂",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₁ · z₂"
+        },
+        {
+         "rel": "=",
+         "der": "[√2; 45°] · [3√2; 315°]"
+        },
+        {
+         "rel": "=",
+         "der": "[√2 · 3√2; 45° + 315°]",
+         "nota": [
+          "Multiplicar los módulos",
+          "y sumar los argumentos"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "[6; 360°] = [6; 0°]"
+        },
+        {
+         "rel": "=",
+         "der": "6",
+         "nota": "cos 0° = 1, sen 0° = 0",
+         "notaColor": "producto"
+        },
+        {
+         "der": "z₁ · z₂ = [6; 0°] = 6",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "z₃ · z₄",
+     "marcador": "8.b: z₃ · z₄",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₃ · z₄"
+        },
+        {
+         "rel": "=",
+         "der": "[2; 120°] · [2; 240°]"
+        },
+        {
+         "rel": "=",
+         "der": "[2 · 2; 120° + 240°]",
+         "nota": [
+          "Multiplicar los módulos",
+          "y sumar los argumentos"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "[4; 360°] = [4; 0°]"
+        },
+        {
+         "rel": "=",
+         "der": "4"
+        },
+        {
+         "der": "z₃ · z₄ = [4; 0°] = 4",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "z₂ : z₁",
+     "marcador": "8.c: z₂ : z₁",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₂ : z₁"
+        },
+        {
+         "rel": "=",
+         "der": "[3√2; 315°] : [√2; 45°]"
+        },
+        {
+         "rel": "=",
+         "der": "[3√2 : √2; 315° − 45°]",
+         "nota": [
+          "Dividir los módulos",
+          "y restar los argumentos"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "[3; 270°]"
+        },
+        {
+         "rel": "=",
+         "der": "3 · (cos 270° + i sen 270°)"
+        },
+        {
+         "rel": "=",
+         "der": "3 · (0 + i · (−1)) = −3i"
+        },
+        {
+         "der": "z₂ : z₁ = [3; 270°] = −3i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "z₁ · z₃",
+     "marcador": "8.d: z₁ · z₃",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₁ · z₃"
+        },
+        {
+         "rel": "=",
+         "der": "[√2; 45°] · [2; 120°]"
+        },
+        {
+         "rel": "=",
+         "der": "[√2 · 2; 45° + 120°]",
+         "nota": [
+          "Multiplicar los módulos",
+          "y sumar los argumentos"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "[2√2; 165°]"
+        },
+        {
+         "rel": "=",
+         "der": "2√2 · (cos 165° + i sen 165°)"
+        },
+        {
+         "rel": "=",
+         "der": "(−1 − √3) + (√3 − 1)i ≈ −2,73 + 0,73i"
+        },
+        {
+         "der": "z₁ · z₃ = [2√2; 165°] = (−1 − √3) + (√3 − 1)i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: cos 165° = −(√6 + √2)/4 y sen 165° = (√6 − √2)/4; también sale directo en binómica: (1 + i)(−1 + √3i) = (−1 − √3) + (√3 − 1)i.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "z₄ : z₃",
+     "marcador": "8.e: z₄ : z₃",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₄ : z₃"
+        },
+        {
+         "rel": "=",
+         "der": "[2; 240°] : [2; 120°]"
+        },
+        {
+         "rel": "=",
+         "der": "[2 : 2; 240° − 120°]",
+         "nota": [
+          "Dividir los módulos",
+          "y restar los argumentos"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "[1; 120°]"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "cos 120° + i sen 120° = −",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " + ",
+          {
+           "frac": [
+            "√3",
+            "2"
+           ]
+          },
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₄ : z₃ = [1; 120°] = −",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " + ",
+          {
+           "frac": [
+            "√3",
+            "2"
+           ]
+          },
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "z₁ · z₃ · z₄",
+     "marcador": "8.f: z₁ · z₃ · z₄",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₁ · z₃ · z₄"
+        },
+        {
+         "rel": "=",
+         "der": "[√2; 45°] · [2; 120°] · [2; 240°]"
+        },
+        {
+         "rel": "=",
+         "der": "[√2 · 2 · 2; 45° + 120° + 240°]",
+         "nota": [
+          "Multiplicar los módulos",
+          "y sumar los argumentos"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "[4√2; 405°] = [4√2; 45°]",
+         "nota": "405° − 360° = 45°",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "4√2 · (",
+          {
+           "frac": [
+            "√2",
+            "2"
+           ]
+          },
+          " + ",
+          {
+           "frac": [
+            "√2",
+            "2"
+           ]
+          },
+          "i)"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "4 + 4i",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "der": "z₁ · z₃ · z₄ = [4√2; 45°] = 4 + 4i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": "8 bis",
+   "enunciado": [
+    "Realiza las operaciones indicadas",
+    [
+     "z₁ = 5₀,  z₂ = 2",
+     "₇π/₆",
+     ",  z₃ = 4",
+     "₃π/₂",
+     ",  z₄ = 2",
+     "₅π/₃",
+     ",  z₅ = 1",
+     "π/₆",
+     ",  z₆ = √2",
+     "₄π/₃"
+    ],
+    "a) z₁³   b) z₂⁴   c) z₃²   d) z₄²   e) z₅⁸   f) z₆⁴"
+   ],
+   "marcador": "Ejercicio «7» (bis): Potencias con De Moivre",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en la consigna este ejercicio también tiene el número 7 (está después del 8); acá queda como «8 bis» para no cambiar los números de los ejercicios que siguen. ρ_φ es el complejo de módulo ρ y argumento φ: [ρ; φ]. Fórmula de De Moivre: [ρ; φ]ⁿ = [ρⁿ; n · φ].",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "z₁³",
+     "marcador": "«7».a: z₁³",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₁³"
+        },
+        {
+         "rel": "=",
+         "der": "[5; 0]³"
+        },
+        {
+         "rel": "=",
+         "der": "[5³; 3 · 0]",
+         "nota": [
+          "De Moivre: elevar el módulo",
+          "y multiplicar el argumento"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "[125; 0]"
+        },
+        {
+         "rel": "=",
+         "der": "125"
+        },
+        {
+         "der": "z₁³ = 125",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "z₂⁴",
+     "marcador": "«7».b: z₂⁴",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₂⁴"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[2; ",
+          {
+           "frac": [
+            "7π",
+            "6"
+           ]
+          },
+          "]⁴"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[2⁴; 4 · ",
+          {
+           "frac": [
+            "7π",
+            "6"
+           ]
+          },
+          "]"
+         ],
+         "nota": [
+          "De Moivre: elevar el módulo",
+          "y multiplicar el argumento"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[16; ",
+          {
+           "frac": [
+            "14π",
+            "3"
+           ]
+          },
+          "]"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[16; ",
+          {
+           "frac": [
+            "2π",
+            "3"
+           ]
+          },
+          "]"
+         ],
+         "nota": "14π/3 − 4π = 2π/3 (dos vueltas)",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "16 · (−",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " + ",
+          {
+           "frac": [
+            "√3",
+            "2"
+           ]
+          },
+          "i)"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "−8 + 8√3i",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "der": [
+          "z₂⁴ = [16; ",
+          {
+           "frac": [
+            "2π",
+            "3"
+           ]
+          },
+          "] = −8 + 8√3i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "z₃²",
+     "marcador": "«7».c: z₃²",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₃²"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[4; ",
+          {
+           "frac": [
+            "3π",
+            "2"
+           ]
+          },
+          "]²"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[4²; 2 · ",
+          {
+           "frac": [
+            "3π",
+            "2"
+           ]
+          },
+          "]"
+         ],
+         "nota": [
+          "De Moivre: elevar el módulo",
+          "y multiplicar el argumento"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "[16; 3π]"
+        },
+        {
+         "rel": "=",
+         "der": "[16; π]",
+         "nota": "3π − 2π = π (una vuelta)",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": "16 · (−1 + 0i) = −16"
+        },
+        {
+         "der": "z₃² = [16; π] = −16",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "z₄²",
+     "marcador": "«7».d: z₄²",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₄²"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[2; ",
+          {
+           "frac": [
+            "5π",
+            "3"
+           ]
+          },
+          "]²"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[2²; 2 · ",
+          {
+           "frac": [
+            "5π",
+            "3"
+           ]
+          },
+          "]"
+         ],
+         "nota": [
+          "De Moivre: elevar el módulo",
+          "y multiplicar el argumento"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[4; ",
+          {
+           "frac": [
+            "10π",
+            "3"
+           ]
+          },
+          "]"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[4; ",
+          {
+           "frac": [
+            "4π",
+            "3"
+           ]
+          },
+          "]"
+         ],
+         "nota": "10π/3 − 2π = 4π/3",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "4 · (−",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "√3",
+            "2"
+           ]
+          },
+          "i)"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "−2 − 2√3i",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "der": [
+          "z₄² = [4; ",
+          {
+           "frac": [
+            "4π",
+            "3"
+           ]
+          },
+          "] = −2 − 2√3i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "z₅⁸",
+     "marcador": "«7».e: z₅⁸",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₅⁸"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[1; ",
+          {
+           "frac": [
+            "π",
+            "6"
+           ]
+          },
+          "]⁸"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[1⁸; 8 · ",
+          {
+           "frac": [
+            "π",
+            "6"
+           ]
+          },
+          "]"
+         ],
+         "nota": [
+          "De Moivre: elevar el módulo",
+          "y multiplicar el argumento"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[1; ",
+          {
+           "frac": [
+            "4π",
+            "3"
+           ]
+          },
+          "]"
+         ],
+         "nota": "8π/6 = 4π/3",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "√3",
+            "2"
+           ]
+          },
+          "i"
+         ]
+        },
+        {
+         "der": [
+          "z₅⁸ = [1; ",
+          {
+           "frac": [
+            "4π",
+            "3"
+           ]
+          },
+          "] = −",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "√3",
+            "2"
+           ]
+          },
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "z₆⁴",
+     "marcador": "«7».f: z₆⁴",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "z₆⁴"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[√2; ",
+          {
+           "frac": [
+            "4π",
+            "3"
+           ]
+          },
+          "]⁴"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[(√2)⁴; 4 · ",
+          {
+           "frac": [
+            "4π",
+            "3"
+           ]
+          },
+          "]"
+         ],
+         "nota": [
+          "De Moivre: elevar el módulo",
+          "y multiplicar el argumento"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[4; ",
+          {
+           "frac": [
+            "16π",
+            "3"
+           ]
+          },
+          "]"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[4; ",
+          {
+           "frac": [
+            "4π",
+            "3"
+           ]
+          },
+          "]"
+         ],
+         "nota": "16π/3 − 4π = 4π/3 (dos vueltas)",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "4 · (−",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "√3",
+            "2"
+           ]
+          },
+          "i)"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "−2 − 2√3i",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "der": [
+          "z₆⁴ = [4; ",
+          {
+           "frac": [
+            "4π",
+            "3"
+           ]
+          },
+          "] = −2 − 2√3i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "enunciado": [
+    "Para los siguientes números",
+    [
+     "i) Calcula: a) ",
+     {
+      "raiz": "−i",
+      "indice": "3"
+     },
+     "   b) ",
+     {
+      "raiz": "i"
+     },
+     "   c) ",
+     {
+      "raiz": "1 + i",
+      "indice": "4"
+     },
+     "   d) ",
+     {
+      "raiz": "1 − i",
+      "indice": "3"
+     }
+    ],
+    "ii) Encuentra el conjunto solución: x⁵ + 1 = 0"
+   ],
+   "marcador": "Ejercicio 9: Raíces",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": [
+      [
+       {
+        "raiz": "−i",
+        "indice": "3"
+       }
+      ]
+     ],
+     "bloques": [
+      {
+       "generador": "raicesC",
+       "partir": true,
+       "op": {
+        "columnas": 2,
+        "filas": [
+         {
+          "nombre": "w",
+          "texto": "-i",
+          "n": "3",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": true,
+        "fTrig": false,
+        "grafico": true,
+        "angulosC": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "abajo",
+        "unidad": "grados",
+        "rango": "360",
+        "decimales": 2,
+        "notacionPolar": "corchetes",
+        "titulos": true,
+        "tamTexto": "M"
+       }
+      }
+     ],
+     "marcador": "9.i.a: raíz cúbica de −i"
+    },
+    {
+     "numero": "b",
+     "enunciado": [
+      [
+       {
+        "raiz": "i"
+       }
+      ]
+     ],
+     "bloques": [
+      {
+       "generador": "raicesC",
+       "partir": true,
+       "op": {
+        "columnas": 2,
+        "filas": [
+         {
+          "nombre": "w",
+          "texto": "i",
+          "n": "2",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": true,
+        "fTrig": false,
+        "grafico": true,
+        "angulosC": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "abajo",
+        "unidad": "grados",
+        "rango": "360",
+        "decimales": 2,
+        "notacionPolar": "corchetes",
+        "titulos": true,
+        "tamTexto": "M"
+       }
+      }
+     ],
+     "marcador": "9.i.b: raíz cuadrada de i"
+    },
+    {
+     "numero": "c",
+     "enunciado": [
+      [
+       {
+        "raiz": "1 + i",
+        "indice": "4"
+       }
+      ]
+     ],
+     "bloques": [
+      {
+       "generador": "raicesC",
+       "partir": true,
+       "op": {
+        "columnas": 2,
+        "filas": [
+         {
+          "nombre": "w",
+          "texto": "1 + i",
+          "n": "4",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": false,
+        "fTrig": false,
+        "grafico": true,
+        "angulosC": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "abajo",
+        "unidad": "grados",
+        "rango": "360",
+        "decimales": 2,
+        "notacionPolar": "corchetes",
+        "titulos": true,
+        "tamTexto": "M"
+       }
+      }
+     ],
+     "marcador": "9.i.c: raíz cuarta de 1 + i"
+    },
+    {
+     "numero": "d",
+     "enunciado": [
+      [
+       {
+        "raiz": "1 − i",
+        "indice": "3"
+       }
+      ]
+     ],
+     "bloques": [
+      {
+       "generador": "raicesC",
+       "partir": true,
+       "op": {
+        "columnas": 2,
+        "filas": [
+         {
+          "nombre": "w",
+          "texto": "1 - i",
+          "n": "3",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": false,
+        "fTrig": false,
+        "grafico": true,
+        "angulosC": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "abajo",
+        "unidad": "grados",
+        "rango": "360",
+        "decimales": 2,
+        "notacionPolar": "corchetes",
+        "titulos": true,
+        "tamTexto": "M"
+       }
+      }
+     ],
+     "marcador": "9.i.d: raíz cúbica de 1 − i"
+    },
+    {
+     "numero": "ii",
+     "enunciado": "x⁵ + 1 = 0",
+     "marcador": "9.ii: x⁵ + 1 = 0",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "x⁵ + 1",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          "x⁵ + 1 ",
+          {
+           "t": "− 1",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "0 ",
+          {
+           "t": "− 1",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 1 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x⁵",
+         "rel": "=",
+         "der": "−1"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "−1",
+           "indice": "5"
+          }
+         ],
+         "nota": "Las soluciones son las 5 raíces quintas de −1",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "generador": "raicesC",
+       "partir": true,
+       "op": {
+        "columnas": 2,
+        "filas": [
+         {
+          "nombre": "w",
+          "texto": "-1",
+          "n": "5",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": true,
+        "fTrig": false,
+        "grafico": true,
+        "angulosC": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "abajo",
+        "unidad": "grados",
+        "rango": "360",
+        "decimales": 2,
+        "notacionPolar": "corchetes",
+        "titulos": true,
+        "tamTexto": "M"
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "S = {[1; 36°], [1; 108°], [1; 180°], [1; 252°], [1; 324°]}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "tam": "S"
+      },
+      {
+       "texto": "Nota para el estudiante: la raíz [1; 180°] es x = −1, la única real.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "enunciado": [
+    "Representar gráficamente en el plano complejo los siguientes números",
+    "a) Z = 2(cos 60° + i sen 60°)",
+    "b) Z = 1/5(cos 45° + i sen 45°)",
+    "c) Z = 16(cos 120° + i sen 120°)",
+    "d) Z = 7(cos 100° + i sen 100°)",
+    "e) Z = 4(cos 400° + i sen 400°)"
+   ],
+   "marcador": "Ejercicio 10: Forma trigonométrica en el plano",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Z = 2(cos 60° + i sen 60°)",
+     "marcador": "10.a: [2; 60°]",
+     "bloques": [
+      {
+       "texto": "El módulo es ρ = 2 y el argumento φ = 60°: se marca el ángulo desde el eje real positivo y, sobre esa dirección, la distancia ρ al origen."
+      },
+      {
+       "generador": "complejos",
+       "op": {
+        "filas": [
+         {
+          "nombre": "Z",
+          "texto": "[2; 60°]",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": true,
+        "fPar": false,
+        "fPolar": false,
+        "fTrig": false,
+        "grafico": true,
+        "soloGrafico": true,
+        "angulosC": true,
+        "paralelogramo": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "derecha",
+        "titulos": false
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "Z = [2; 60°]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Z = 1/5(cos 45° + i sen 45°)",
+     "marcador": "10.b: [1/5; 45°]",
+     "bloques": [
+      {
+       "texto": "El módulo es ρ = 1/5 y el argumento φ = 45°: se marca el ángulo desde el eje real positivo y, sobre esa dirección, la distancia ρ al origen."
+      },
+      {
+       "generador": "complejos",
+       "op": {
+        "filas": [
+         {
+          "nombre": "Z",
+          "texto": "[1/5; 45°]",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": true,
+        "fPar": false,
+        "fPolar": false,
+        "fTrig": false,
+        "grafico": true,
+        "soloGrafico": true,
+        "angulosC": true,
+        "paralelogramo": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "derecha",
+        "titulos": false
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "Z = [1/5; 45°]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Z = 16(cos 120° + i sen 120°)",
+     "marcador": "10.c: [16; 120°]",
+     "bloques": [
+      {
+       "texto": "El módulo es ρ = 16 y el argumento φ = 120°: se marca el ángulo desde el eje real positivo y, sobre esa dirección, la distancia ρ al origen."
+      },
+      {
+       "generador": "complejos",
+       "op": {
+        "filas": [
+         {
+          "nombre": "Z",
+          "texto": "[16; 120°]",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": true,
+        "fPar": false,
+        "fPolar": false,
+        "fTrig": false,
+        "grafico": true,
+        "soloGrafico": true,
+        "angulosC": true,
+        "paralelogramo": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "derecha",
+        "titulos": false
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "Z = [16; 120°]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "Z = 7(cos 100° + i sen 100°)",
+     "marcador": "10.d: [7; 100°]",
+     "bloques": [
+      {
+       "texto": "El módulo es ρ = 7 y el argumento φ = 100°: se marca el ángulo desde el eje real positivo y, sobre esa dirección, la distancia ρ al origen."
+      },
+      {
+       "generador": "complejos",
+       "op": {
+        "filas": [
+         {
+          "nombre": "Z",
+          "texto": "[7; 100°]",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": true,
+        "fPar": false,
+        "fPolar": false,
+        "fTrig": false,
+        "grafico": true,
+        "soloGrafico": true,
+        "angulosC": true,
+        "paralelogramo": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "derecha",
+        "titulos": false
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "Z = [7; 100°]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "Z = 4(cos 400° + i sen 400°)",
+     "marcador": "10.e: [4; 40°]",
+     "bloques": [
+      {
+       "texto": "400° es más de una vuelta: 400° − 360° = 40°, así que Z = [4; 40°]. Se marca el ángulo de 40° y, sobre esa dirección, la distancia 4 al origen."
+      },
+      {
+       "generador": "complejos",
+       "op": {
+        "filas": [
+         {
+          "nombre": "Z",
+          "texto": "[4; 40°]",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": true,
+        "fPar": false,
+        "fPolar": false,
+        "fTrig": false,
+        "grafico": true,
+        "soloGrafico": true,
+        "angulosC": true,
+        "paralelogramo": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "derecha",
+        "titulos": false
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "Z = [4; 40°]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "enunciado": [
+    "Calcular las raíces cúbicas de los siguientes números complejos",
+    "a) Z = 1 − i",
+    "b) Z = −1 − i",
+    "c) Z = √3 + i"
+   ],
+   "marcador": "Ejercicio 11: Raíces cúbicas",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Z = 1 − i",
+     "bloques": [
+      {
+       "generador": "raicesC",
+       "partir": true,
+       "op": {
+        "columnas": 2,
+        "filas": [
+         {
+          "nombre": "w",
+          "texto": "1 - i",
+          "n": "3",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": false,
+        "fTrig": false,
+        "grafico": true,
+        "angulosC": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "abajo",
+        "unidad": "grados",
+        "rango": "360",
+        "decimales": 2,
+        "notacionPolar": "corchetes",
+        "titulos": true,
+        "tamTexto": "M"
+       }
+      }
+     ],
+     "marcador": "11.a: raíces cúbicas de 1 − i"
+    },
+    {
+     "numero": "b",
+     "enunciado": "Z = −1 − i",
+     "marcador": "11.b: raíces cúbicas de −1 − i",
+     "bloques": [
+      {
+       "generador": "raicesC",
+       "partir": true,
+       "op": {
+        "columnas": 2,
+        "filas": [
+         {
+          "nombre": "w",
+          "texto": "-1 - i",
+          "n": "3",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": false,
+        "fTrig": false,
+        "grafico": true,
+        "angulosC": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "abajo",
+        "unidad": "grados",
+        "rango": "360",
+        "decimales": 2,
+        "notacionPolar": "corchetes",
+        "titulos": true,
+        "tamTexto": "M"
+       }
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Z = √3 + i",
+     "marcador": "11.c: raíces cúbicas de √3 + i",
+     "bloques": [
+      {
+       "generador": "raicesC",
+       "partir": true,
+       "op": {
+        "columnas": 2,
+        "filas": [
+         {
+          "nombre": "w",
+          "texto": "√3 + i",
+          "n": "3",
+          "color": "#1971c2"
+         }
+        ],
+        "fBinomica": false,
+        "fTrig": false,
+        "grafico": true,
+        "angulosC": false,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "abajo",
+        "unidad": "grados",
+        "rango": "360",
+        "decimales": 2,
+        "notacionPolar": "corchetes",
+        "titulos": true,
+        "tamTexto": "M"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

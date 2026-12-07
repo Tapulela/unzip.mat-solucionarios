@@ -1,0 +1,1566 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Solucionario Matemática 1 — Lógica proposicional",
+ "tema": "Lógica proposicional",
+ "cabecera": "Matemática 1\nLógica proposicional",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Lógica proposicional",
+  "fuente": "Trabajo Práctico N.º 1: Lógica simbólica, Matemática I LSI-PUC-ASC, segunda cursada 2025",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "enunciado": "Determine cuáles de las siguientes oraciones son proposiciones:",
+   "marcador": "Ejercicio 1: ¿Son proposiciones?",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "4x + 1 es un entero positivo.",
+     "marcador": "1.a: 4x + 1 es un entero positivo",
+     "bloques": [
+      {
+       "texto": "No es proposición por ser una proposición abierta: su valor de verdad depende de x.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "¡Si todas las tardes fueran tan soleadas y despejadas como ésta!",
+     "marcador": "1.b: ¡Si todas las tardes fueran…!",
+     "bloques": [
+      {
+       "texto": "No es proposición: es una oración exclamativa (expresa un deseo), no se le puede asignar un valor de verdad.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Trece es un número par.",
+     "marcador": "1.c: Trece es un número par",
+     "bloques": [
+      {
+       "texto": "Es proposición (simple). Su valor de verdad es F, porque 13 es impar.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "¿Qué hora es?",
+     "marcador": "1.d: ¿Qué hora es?",
+     "bloques": [
+      {
+       "texto": "No es proposición: es una pregunta, no se le puede asignar un valor de verdad.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "Si María tarda en llegar a la fiesta, su hermano podría enojarse.",
+     "marcador": "1.e: Si María tarda en llegar…",
+     "bloques": [
+      {
+       "texto": "Es proposición (compuesta): es un condicional entre «María tarda en llegar a la fiesta» y «su hermano podría enojarse».",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "enunciado": "Las siguientes son oraciones compuestas o pueden interpretarse como tales. Encuentre sus componentes simples.",
+   "marcador": "Ejercicio 2: Componentes simples",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Está lloviendo o el tiempo está muy húmedo.",
+     "marcador": "2.a: Está lloviendo o…",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    Está lloviendo.",
+         "color": "azul"
+        },
+        {
+         "der": "    El tiempo está muy húmedo.",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Hace frío y me gustaría tomar un café.",
+     "marcador": "2.b: Hace frío y…",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    Hace frío.",
+         "color": "azul"
+        },
+        {
+         "der": "    Me gustaría tomar un café.",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "González no tuvo tiempo de ir, pero Ramírez fue en su lugar.",
+     "marcador": "2.c: González no tuvo tiempo de ir, pero…",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    González tuvo tiempo de ir.",
+         "color": "azul"
+        },
+        {
+         "der": "    Ramírez fue en su lugar.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: «González no tuvo tiempo de ir» es la negación de la proposición simple «González tuvo tiempo de ir».",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "Si Pedro estudia, entonces tiene posibilidad de aprobar el examen.",
+     "marcador": "2.d: Si Pedro estudia…",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    Pedro estudia.",
+         "color": "azul"
+        },
+        {
+         "der": "    Pedro tiene posibilidad de aprobar el examen.",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "enunciado": "En el ejercicio 2 asigne letras a las componentes y escriba las proposiciones en forma simbólica.",
+   "marcador": "Ejercicio 3: Forma simbólica del ejercicio 2",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Está lloviendo o el tiempo está muy húmedo.",
+     "marcador": "3.a: p ∨ q",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: está lloviendo",
+         "color": "azul"
+        },
+        {
+         "der": "    q: el tiempo está muy húmedo",
+         "color": "azul"
+        },
+        {
+         "der": [
+          "Proposición compuesta:  ",
+          "p ∨ q"
+         ],
+         "nota": "«o» se traduce como ∨",
+         "color": "azul",
+         "caja": "azul",
+         "seccion": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Hace frío y me gustaría tomar un café.",
+     "marcador": "3.b: p ∧ q",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: hace frío",
+         "color": "azul"
+        },
+        {
+         "der": "    q: me gustaría tomar un café",
+         "color": "azul"
+        },
+        {
+         "der": [
+          "Proposición compuesta:  ",
+          "p ∧ q"
+         ],
+         "nota": "«y» se traduce como ∧",
+         "color": "azul",
+         "caja": "azul",
+         "seccion": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "González no tuvo tiempo de ir, pero Ramírez fue en su lugar.",
+     "marcador": "3.c: ¬p ∧ q",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: González tuvo tiempo de ir",
+         "color": "azul"
+        },
+        {
+         "der": "    q: Ramírez fue en su lugar",
+         "color": "azul"
+        },
+        {
+         "der": [
+          "Proposición compuesta:  ",
+          "¬p ∧ q"
+         ],
+         "nota": [
+          "«no» es ¬",
+          "y «pero» se traduce como ∧"
+         ],
+         "color": "azul",
+         "caja": "azul",
+         "seccion": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "Si Pedro estudia, entonces tiene posibilidad de aprobar el examen.",
+     "marcador": "3.d: p → q",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "Proposiciones simples:",
+         "color": "azul"
+        },
+        {
+         "der": "    p: Pedro estudia",
+         "color": "azul"
+        },
+        {
+         "der": "    q: Pedro tiene posibilidad de aprobar el examen",
+         "color": "azul"
+        },
+        {
+         "der": [
+          "Proposición compuesta:  ",
+          "p → q"
+         ],
+         "nota": "«si… entonces…» es →",
+         "color": "azul",
+         "caja": "azul",
+         "seccion": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "enunciado": "Sean p, q, r, s las siguientes proposiciones:\np: Termino de resolver el práctico antes de la comida.\nq: Jugaré voley en la tarde.\nr: El sol está brillando.\ns: La humedad es baja.\nEscriba lo siguiente en forma simbólica:",
+   "marcador": "Ejercicio 4: Forma simbólica",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Si el sol está brillando, jugaré voley esta tarde.",
+     "marcador": "4.a: r → q",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "r → q",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: «Si r, q»: el antecedente es lo que sigue al «si».",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Jugaré al voley esta tarde si termino de resolver mi práctico antes de la comida.",
+     "marcador": "4.b: p → q",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "p → q",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: «q si p» es lo mismo que «si p, q»: el antecedente es lo que sigue al «si», aunque esté escrito al final.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Si la humedad es baja y el sol está brillante, jugaré al voley esta tarde.",
+     "marcador": "4.c: (s ∧ r) → q",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(s ∧ r) → q",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "Termino de resolver el práctico antes de la comida o no jugaré al voley en la tarde.",
+     "marcador": "4.d: p ∨ ¬q",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "p ∨ ¬q",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "enunciado": "Sean p, q, r las siguientes proposiciones acerca de un triángulo ABC particular.\np: El triángulo ABC es isósceles.\nq: El triángulo ABC es equilátero.\nr: El triángulo ABC es equiangular.\nTraduzca cada una de las siguientes proposiciones:",
+   "marcador": "Ejercicio 5: Traducir (triángulo ABC)",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "p ⇒ q",
+     "marcador": "5.a: p ⇒ q",
+     "bloques": [
+      {
+       "texto": "Si el triángulo ABC es isósceles, entonces es equilátero.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "p ∧ ∼q",
+     "marcador": "5.b: p ∧ ∼q",
+     "bloques": [
+      {
+       "texto": "El triángulo ABC es isósceles y no es equilátero.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "∼p ⇒ ∼q",
+     "marcador": "5.c: ∼p ⇒ ∼q",
+     "bloques": [
+      {
+       "texto": "Si el triángulo ABC no es isósceles, entonces no es equilátero.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "r ⇒ p",
+     "marcador": "5.d: r ⇒ p",
+     "bloques": [
+      {
+       "texto": "Si el triángulo ABC es equiangular, entonces es isósceles.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "q ⇔ r",
+     "marcador": "5.e: q ⇔ r",
+     "bloques": [
+      {
+       "texto": "El triángulo ABC es equilátero si y solo si es equiangular.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "enunciado": "Sea la proposición p: «las acciones tiene un precio elevado» y q: «el precio de las acciones está subiendo». Traduzca verbalmente cada una de las siguientes proposiciones:",
+   "marcador": "Ejercicio 6: Traducir (acciones)",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "p ∨ q",
+     "marcador": "6.a: p ∨ q",
+     "bloques": [
+      {
+       "texto": "Las acciones tienen un precio elevado o el precio de las acciones está subiendo.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "p ∧ q",
+     "marcador": "6.b: p ∧ q",
+     "bloques": [
+      {
+       "texto": "Las acciones tienen un precio elevado y el precio de las acciones está subiendo.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "∼p ∨ ∼q",
+     "marcador": "6.c: ∼p ∨ ∼q",
+     "bloques": [
+      {
+       "texto": "Las acciones no tienen un precio elevado o el precio de las acciones no está subiendo.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "∼(p ∧ q)",
+     "marcador": "6.d: ∼(p ∧ q)",
+     "bloques": [
+      {
+       "texto": "No es cierto que las acciones tengan un precio elevado y que su precio esté subiendo.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "enunciado": "Construya una tabla de verdad para cada una de las siguientes proposiciones compuestas y clasifíquelas en tautología, contingencia o contradicción.",
+   "marcador": "Ejercicio 7: Tablas de verdad",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "∼(p ∨ ∼q) ⇒ ∼p",
+     "marcador": "7.a: ∼(p ∨ ∼q) ⇒ ∼p",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: en las tablas, ⇒ se escribe →, ⇔ se escribe ↔ y ∼ se escribe ¬: son los mismos conectivos.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ∨ ¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(p ∨ ¬q)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(p ∨ ¬q) → ¬p",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "∼(p ∨ ∼q) ⇒ ∼p: Tautología",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: Es tautología porque todos los valores de la última columna son V.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "(p ∧ q) ⇒ (p ∨ q)",
+     "marcador": "7.b: (p ∧ q) ⇒ (p ∨ q)",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ∧ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ∨ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p ∧ q) → (p ∨ q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(p ∧ q) ⇒ (p ∨ q): Tautología",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: Es tautología porque todos los valores de la última columna son V.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "(p ⇒ q) ∨ (q ⇒ p)",
+     "marcador": "7.c: (p ⇒ q) ∨ (q ⇒ p)",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "q → p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p → q) ∨ (q → p)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(p ⇒ q) ∨ (q ⇒ p): Tautología",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: Es tautología porque todos los valores de la última columna son V.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "p ⇔ (∼p ∨ ∼q)",
+     "marcador": "7.d: p ⇔ (∼p ∨ ∼q)",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p ∨ ¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ↔ (¬p ∨ ¬q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "p ⇔ (∼p ∨ ∼q): Contingencia",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: Es contingencia porque la última columna tiene valores V y F.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "(p ∧ ∼q) ⇒ p",
+     "marcador": "7.e: (p ∧ ∼q) ⇒ p",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ∧ ¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p ∧ ¬q) → p",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(p ∧ ∼q) ⇒ p: Tautología",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: Es tautología porque todos los valores de la última columna son V.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "f",
+     "enunciado": "(p ∧ (p ⇒ q)) ⇒ q",
+     "marcador": "7.f: (p ∧ (p ⇒ q)) ⇒ q",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p → q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ∧ (p → q)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p ∧ (p → q)) → q",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(p ∧ (p ⇒ q)) ⇒ q: Tautología",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: Es tautología porque todos los valores de la última columna son V.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "enunciado": "Sean p y q proposiciones simples para las que la implicación p ⇒ q es falsa. Determine los valores de verdad de:\na) p ∧ q\nb) ∼p ∨ q\nc) q ⇒ p\nd) ∼q ⇒ ∼p",
+   "marcador": "Ejercicio 8: Valores con p ⇒ q falsa",
+   "bloques": [
+    {
+     "texto": "La implicación p ⇒ q solo es falsa cuando el antecedente es verdadero y el consecuente es falso. Por lo tanto:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "p = V    y    q = F",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "p ∧ q",
+     "marcador": "8.a: p ∧ q",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "p ∧ q",
+         "der": "V ∧ F"
+        },
+        {
+         "der": "p ∧ q = F",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "∼p ∨ q",
+     "marcador": "8.b: ∼p ∨ q",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "∼p ∨ q",
+         "der": "∼V ∨ F"
+        },
+        {
+         "rel": "=",
+         "der": "F ∨ F",
+         "nota": "Negar V"
+        },
+        {
+         "der": "∼p ∨ q = F",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ],
+     "alLado": true
+    },
+    {
+     "numero": "c",
+     "enunciado": "q ⇒ p",
+     "marcador": "8.c: q ⇒ p",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "q ⇒ p",
+         "der": "F ⇒ V"
+        },
+        {
+         "der": "q ⇒ p = V",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "∼q ⇒ ∼p",
+     "marcador": "8.d: ∼q ⇒ ∼p",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "∼q ⇒ ∼p",
+         "der": "∼F ⇒ ∼V"
+        },
+        {
+         "rel": "=",
+         "der": "V ⇒ F",
+         "nota": "Negar F y V"
+        },
+        {
+         "der": "∼q ⇒ ∼p = F",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ],
+     "alLado": true
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "enunciado": "Verifique que [p ⇒ (q ⇒ r)] ⇒ [(p ⇒ q) ⇒ (p ⇒ r)] es una tautología.",
+   "marcador": "Ejercicio 9: [p ⇒ (q ⇒ r)] ⇒ [(p ⇒ q) ⇒ (p ⇒ r)]",
+   "bloques": [
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "q → r",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "p → (q → r)",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "p → q",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "p → r",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "(p → q) → (p → r)",
+        "color": "#1e1e1e"
+       }
+      ],
+      "nVars": 3,
+      "nombres": "p, q, r",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "(La tabla continúa)",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Continuación de la tabla:",
+     "color": "gris",
+     "tam": "S",
+     "unir": true,
+     "continua": ""
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "[p → (q → r)] → [(p → q) → (p → r)]",
+        "color": "#1971c2"
+       }
+      ],
+      "nVars": 3,
+      "nombres": "p, q, r",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "[p ⇒ (q ⇒ r)] ⇒ [(p ⇒ q) ⇒ (p ⇒ r)]: Tautología",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: Es tautología porque todos los valores de la última columna son V.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Queda verificado que es una tautología.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "enunciado": "Pruebe que:\na) (p ∧ q) ↔ ∼ (p )→ ( ∼q))\nb) [p → (q ∨ r)] ↔ [p ∧ (∼ q) ) → r]",
+   "marcador": "Ejercicio 10: Probar equivalencias",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: para probar que un bicondicional es una tautología (es decir, que los dos lados son equivalentes) se arma su tabla de verdad. También se puede simplificar cada lado con las leyes del álgebra proposicional hasta llegar a la misma expresión.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "(p ∧ q) ↔ ∼ (p )→ ( ∼q))",
+     "marcador": "10.a: (p ∧ q) ↔ ∼(p → ∼q)",
+     "bloques": [
+      {
+       "texto": "La consigna está mal escrita: los paréntesis no están balanceados (en «∼ (p )→ ( ∼q))» se cierran tres y se abren dos), así que la expresión, tal como está, no es una fórmula.",
+       "color": "azul"
+      },
+      {
+       "texto": "Se interpreta que el lado derecho es la negación del condicional: ∼(p → ∼q). Queda (p ∧ q) ↔ ∼(p → ∼q).",
+       "color": "azul"
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ∧ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p → ¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬(p → ¬q)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p ∧ q) ↔ ¬(p → ¬q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(p ∧ q) ↔ ∼(p → ∼q): Tautología",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: Es tautología porque todos los valores de la última columna son V.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Queda probado: (p ∧ q) ≡ ∼(p → ∼q).",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "[p → (q ∨ r)] ↔ [p ∧ (∼ q) ) → r]",
+     "marcador": "10.b: [p → (q ∨ r)] ↔ [(p ∧ ∼q) → r]",
+     "bloques": [
+      {
+       "texto": "La consigna está mal escrita: en «[p ∧ (∼ q) ) → r]» hay un paréntesis que se cierra sin haberse abierto, así que la expresión, tal como está, no es una fórmula.",
+       "color": "azul"
+      },
+      {
+       "texto": "Se interpreta que falta abrir ese paréntesis: [(p ∧ ∼q) → r]. Queda [p → (q ∨ r)] ↔ [(p ∧ ∼q) → r].",
+       "color": "azul"
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "q ∨ r",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p → (q ∨ r)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p ∧ ¬q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p ∧ ¬q) → r",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, q, r",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(La tabla continúa)",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Continuación de la tabla:",
+       "color": "gris",
+       "tam": "S",
+       "unir": true,
+       "continua": ""
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "[p → (q ∨ r)] ↔ [(p ∧ ¬q) → r]",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, q, r",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[p → (q ∨ r)] ↔ [(p ∧ ∼q) → r]: Tautología",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: Es tautología porque todos los valores de la última columna son V.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Queda probado: p → (q ∨ r) ≡ (p ∧ ∼q) → r.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "enunciado": "Pruebe que:\na) [(a → b) ∧ (b → c)] → (a → c)\nb) (a → b) → [(c ∨ a) → (c ∨ b)]",
+   "marcador": "Ejercicio 11: Probar implicaciones",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: «Pruebe que» una implicación: se prueba que es una tautología (vale para cualquier valor de a, b y c) con su tabla de verdad.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "[(a → b) ∧ (b → c)] → (a → c)",
+     "marcador": "11.a: [(a → b) ∧ (b → c)] → (a → c)",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "a → b",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "b → c",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(a → b) ∧ (b → c)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "a → c",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "a, b, c",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(La tabla continúa)",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Continuación de la tabla:",
+       "color": "gris",
+       "tam": "S",
+       "unir": true,
+       "continua": ""
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "[(a → b) ∧ (b → c)] → (a → c)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "a, b, c",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "[(a → b) ∧ (b → c)] → (a → c): Tautología",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: Es tautología porque todos los valores de la última columna son V.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Queda probado: es una tautología (ley del silogismo hipotético).",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "(a → b) → [(c ∨ a) → (c ∨ b)]",
+     "marcador": "11.b: (a → b) → [(c ∨ a) → (c ∨ b)]",
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "a → b",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "c ∨ a",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "c ∨ b",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(c ∨ a) → (c ∨ b)",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "a, b, c",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(La tabla continúa)",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Continuación de la tabla:",
+       "color": "gris",
+       "tam": "S",
+       "unir": true,
+       "continua": ""
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "(a → b) → [(c ∨ a) → (c ∨ b)]",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "a, b, c",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "(a → b) → [(c ∨ a) → (c ∨ b)]: Tautología",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: Es tautología porque todos los valores de la última columna son V.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Queda probado: es una tautología.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "enunciado": "Siendo p y q proposiciones cualesquiera, la proposición (p → q) ↔ [(p ∨ q) ↔ q],\na) ¿Es siempre verdadera?\nb) ¿Es verdadera si y sólo si p lo es?\nc) ¿Es verdadera si y sólo si q es falsa?",
+   "marcador": "Ejercicio 12: (p → q) ↔ [(p ∨ q) ↔ q]",
+   "bloques": [
+    {
+     "texto": "Se arma la tabla de verdad de la proposición:",
+     "color": "azul"
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "p → q",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "p ∨ q",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "(p ∨ q) ↔ q",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "(p → q) ↔ [(p ∨ q) ↔ q]",
+        "color": "#1971c2"
+       }
+      ],
+      "nVars": 2,
+      "nombres": "p, q",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "(p → q) ↔ [(p ∨ q) ↔ q]: Tautología",
+     "color": "azul"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "¿Es siempre verdadera?",
+     "marcador": "12.a: ¿Es siempre verdadera?",
+     "bloques": [
+      {
+       "texto": "Sí. Es una tautología: la última columna de la tabla tiene todos los valores V.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "¿Es verdadera si y sólo si p lo es?",
+     "marcador": "12.b: ¿Verdadera si y sólo si p lo es?",
+     "bloques": [
+      {
+       "texto": "No. La proposición también es verdadera cuando p es falsa (filas 3 y 4 de la tabla): por ejemplo, con p = F y q = F la proposición es V.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "¿Es verdadera si y sólo si q es falsa?",
+     "marcador": "12.c: ¿Verdadera si y sólo si q es falsa?",
+     "bloques": [
+      {
+       "texto": "No. La proposición también es verdadera cuando q es verdadera (filas 1 y 3 de la tabla): por ejemplo, con p = V y q = V la proposición es V.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

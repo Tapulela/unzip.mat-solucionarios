@@ -1,0 +1,2437 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Solucionario Matemática 1 — Teoría de conjuntos",
+ "tema": "Teoría de conjuntos",
+ "cabecera": "Matemática 1\nTeoría de conjuntos",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Teoría de conjuntos",
+  "fuente": "Trabajo Práctico N.º 3: Teoría de conjuntos, Matemática I LSI-PUC-ASC, segunda cursada 2025",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "enunciado": "Escriba en extensión los siguientes conjuntos:\nA = {x ∈ N : x < 9}\nB = {x ∈ Z : −3 ≤ x ≤ 5}\nC = {x ∈ Z − {0} : −4 ≤ x ≤ 2}",
+   "marcador": "Ejercicio 1: Por extensión",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: N es ℕ = {1, 2, 3, …}, los números naturales, y Z es ℤ, los enteros.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "A: los naturales menores que 9.",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "A",
+       "der": "{1, 2, 3, 4, 5, 6, 7, 8}",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    },
+    {
+     "texto": "B: los enteros entre −3 y 5, incluidos los dos.",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "B",
+       "der": "{−3, −2, −1, 0, 1, 2, 3, 4, 5}",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    },
+    {
+     "texto": "C: los enteros entre −4 y 2, incluidos los dos, sin el 0.",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "C",
+       "der": "{−4, −3, −2, −1, 1, 2}",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "enunciado": "Indique V/F y justifique brevemente:",
+   "marcador": "Ejercicio 2: Verdadero o falso",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "2 ∈ {1, 2, 3, 4}",
+     "marcador": "2.a: 2 ∈ {1, 2, 3, 4}",
+     "bloques": [
+      {
+       "texto": "Verdadera: 2 es uno de los elementos del conjunto.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "{2} ⊆ {1, 2, 3}",
+     "marcador": "2.b: {2} ⊆ {1, 2, 3}",
+     "bloques": [
+      {
+       "texto": "Verdadera: el único elemento de {2}, el 2, pertenece a {1, 2, 3}.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "5 ∈ {1, 2, 3, 4}",
+     "marcador": "2.c: 5 ∈ {1, 2, 3, 4}",
+     "bloques": [
+      {
+       "texto": "Falsa: 5 no es ninguno de los elementos del conjunto.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "{1, 4} ⊆ {1, 2, 3}",
+     "marcador": "2.d: {1, 4} ⊆ {1, 2, 3}",
+     "bloques": [
+      {
+       "texto": "Falsa: 4 ∈ {1, 4} y 4 ∉ {1, 2, 3}.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "{∅} ⊆ {∅, 1}",
+     "marcador": "2.e: {∅} ⊆ {∅, 1}",
+     "bloques": [
+      {
+       "texto": "Verdadera: el único elemento de {∅} es ∅, y ∅ es un elemento de {∅, 1}.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "enunciado": "Defina por comprensión:",
+   "marcador": "Ejercicio 3: Por comprensión",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "El conjunto de los enteros que son cuadrados perfectos menores o iguales a 100.",
+     "marcador": "3.a: Cuadrados perfectos ≤ 100",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "A = {x ∈ ℤ : x = n² con n ∈ ℤ ∧ x ≤ 100}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: por extensión es {0, 1, 4, 9, 16, 25, 36, 49, 64, 81, 100}.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "El conjunto de múltiplos enteros de 9 (positivos, cero y negativos)",
+     "marcador": "3.b: Múltiplos enteros de 9",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "B = {x ∈ ℤ : x = 9k con k ∈ ℤ}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "el conjunto de números impares y menores de 20.",
+     "marcador": "3.c: Impares menores que 20",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "C = {x ∈ ℤ : x = 2k + 1 con k ∈ ℤ ∧ x < 20}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: los impares son enteros, y la consigna no los limita a los positivos: C es infinito (…, −3, −1, 1, 3, …, 19).",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "enunciado": "Clasifique cada conjunto como vacío, unitario, finito o infinito. Justifique con un ejemplo o una frase corta:",
+   "marcador": "Ejercicio 4: Clasificar conjuntos",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "A = {x : x es día de la semana laborable}",
+     "marcador": "4.a: Días laborables",
+     "bloques": [
+      {
+       "texto": "Finito: A = {lunes, martes, miércoles, jueves, viernes} tiene 5 elementos.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "B = {x : x es una vocal de «griz»}",
+     "marcador": "4.b: Vocales de «griz»",
+     "bloques": [
+      {
+       "texto": "Unitario: la única vocal de «griz» es la i, así que B = {i}.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "C = {1, 3, 5, 7, …}",
+     "marcador": "4.c: {1, 3, 5, 7, …}",
+     "bloques": [
+      {
+       "texto": "Infinito: son todos los impares positivos; después de cualquier impar hay otro, sumándole 2.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "D = {x : x es habitante del planeta Saturno}",
+     "marcador": "4.d: Habitantes de Saturno",
+     "bloques": [
+      {
+       "texto": "Vacío: Saturno no tiene habitantes, así que D = ∅.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "enunciado": "Dados A = {1, 2, 3, 4,5} y B = {3, 4, 5, 6,7}, calcule: A ∪ B, A ∩ B, A − B, B – A",
+   "marcador": "Ejercicio 5: Operaciones",
+   "items": [
+    {
+     "numero": "1",
+     "enunciado": "A ∪ B",
+     "marcador": "5.1: A ∪ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∪ B",
+         "der": "{x : x ∈ A ∨ x ∈ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 3, 4, 5, 6, 7}",
+         "nota": [
+          "Reemplazar: los elementos",
+          "que están en A o en B"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∪ B = {1, 2, 3, 4, 5, 6, 7}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "2",
+     "enunciado": "A ∩ B",
+     "marcador": "5.2: A ∩ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∩ B",
+         "der": "{x : x ∈ A ∧ x ∈ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 4, 5}",
+         "nota": [
+          "Reemplazar: los elementos",
+          "que están en A y en B"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∩ B = {3, 4, 5}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "3",
+     "enunciado": "A − B",
+     "marcador": "5.3: A − B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A − B",
+         "der": "{x : x ∈ A ∧ x ∉ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2}",
+         "nota": [
+          "Reemplazar: los de A",
+          "que no están en B"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "A − B = {1, 2}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "4",
+     "enunciado": "B − A",
+     "marcador": "5.4: B − A",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "B − A",
+         "der": "{x : x ∈ B ∧ x ∉ A}"
+        },
+        {
+         "rel": "=",
+         "der": "{6, 7}",
+         "nota": [
+          "Reemplazar: los de B",
+          "que no están en A"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "B − A = {6, 7}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "enunciado": "Si U = {1, 2, . . . , 10} y A = {1, 3, 5, 7, 9}, B = {3, 4, 5, 6,7}, determine A̅, B̅, (̅A̅ ̅∩̅ ̅B̅)̅",
+   "marcador": "Ejercicio 6: Complementos",
+   "items": [
+    {
+     "numero": "1",
+     "enunciado": "A̅",
+     "marcador": "6.1: Complemento de A",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A̅",
+         "der": "{x ∈ U : x ∉ A}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 4, 6, 8, 10}",
+         "nota": [
+          "Reemplazar: los de U",
+          "que no están en A"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "A̅ = {2, 4, 6, 8, 10}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "2",
+     "enunciado": "B̅",
+     "marcador": "6.2: Complemento de B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "B̅",
+         "der": "{x ∈ U : x ∉ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 8, 9, 10}",
+         "nota": [
+          "Reemplazar: los de U",
+          "que no están en B"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "B̅ = {1, 2, 8, 9, 10}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "3",
+     "enunciado": "(̅A̅ ̅∩̅ ̅B̅)̅",
+     "marcador": "6.3: Complemento de A ∩ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∩ B",
+         "der": "{x ∈ A : x ∈ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 5, 7}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(̅A̅ ̅∩̅ ̅B̅)̅",
+         "der": "{x ∈ U : x ∉ A ∩ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 4, 6, 8, 9, 10}",
+         "nota": [
+          "Reemplazar: los de U",
+          "que no están en A ∩ B"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "(̅A̅ ̅∩̅ ̅B̅)̅ = {1, 2, 4, 6, 8, 9, 10}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "enunciado": "En U = {1, . . . , 12}, sea A = {x ∈ U : x par y x < 10} y B = {x ∈ U : x múltiplo de 3}. Halle: A, B, A ∩ B, A ∪ B, A´, A − B",
+   "marcador": "Ejercicio 7: Operaciones en U = {1, …, 12}",
+   "items": [
+    {
+     "numero": "1",
+     "enunciado": "A",
+     "marcador": "7.1: A",
+     "bloques": [
+      {
+       "texto": "Los pares de U menores que 10:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A",
+         "der": "{2, 4, 6, 8}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "2",
+     "enunciado": "B",
+     "marcador": "7.2: B",
+     "bloques": [
+      {
+       "texto": "Los múltiplos de 3 de U:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "B",
+         "der": "{3, 6, 9, 12}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ],
+     "alLado": true
+    },
+    {
+     "numero": "3",
+     "enunciado": "A ∩ B",
+     "marcador": "7.3: A ∩ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∩ B",
+         "der": "{x : x ∈ A ∧ x ∈ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{6}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∩ B = {6}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "4",
+     "enunciado": "A ∪ B",
+     "marcador": "7.4: A ∪ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∪ B",
+         "der": "{x : x ∈ A ∨ x ∈ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 3, 4, 6, 8, 9, 12}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∪ B = {2, 3, 4, 6, 8, 9, 12}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "5",
+     "enunciado": "A´",
+     "marcador": "7.5: A´",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A´",
+         "der": "{x ∈ U : x ∉ A}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 3, 5, 7, 9, 10, 11, 12}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A´ = {1, 3, 5, 7, 9, 10, 11, 12}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "6",
+     "enunciado": "A − B",
+     "marcador": "7.6: A − B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A − B",
+         "der": "{x : x ∈ A ∧ x ∉ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 4, 8}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A − B = {2, 4, 8}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "enunciado": "Construya P(A) para A = {a, b,c} y verifique que |P(A)| = 2 elevado a |A|",
+   "marcador": "Ejercicio 8: P(A) para A = {a, b, c}",
+   "bloques": [
+    {
+     "texto": "P(A) es el conjunto de todos los subconjuntos de A, ordenados por cantidad de elementos:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "P(A)",
+       "der": "{∅, {a}, {b}, {c}, {a, b}, {a, c}, {b, c}, {a, b, c}}",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    },
+    {
+     "texto": "Verificación:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "|P(A)|",
+       "der": "8"
+      },
+      {
+       "izq": "2 elevado a |A|",
+       "der": "2³",
+       "nota": "|A| = 3",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "8"
+      },
+      {
+       "der": [
+        "|P(A)| = 2³ = 8  ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "enunciado": "Liste todos los subconjuntos propios de C = {1, 2, 3, 4}.",
+   "marcador": "Ejercicio 9: Subconjuntos propios",
+   "bloques": [
+    {
+     "texto": "Son todos los subconjuntos de C salvo el mismo C. C tiene 2⁴ = 16 subconjuntos, así que tiene 15 propios:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "Con 0 elementos:  ∅",
+       "color": "azul"
+      },
+      {
+       "der": "Con 1 elemento:  {1}, {2}, {3}, {4}",
+       "color": "azul"
+      },
+      {
+       "der": "Con 2 elementos:  {1, 2}, {1, 3}, {1, 4}, {2, 3}, {2, 4}, {3, 4}",
+       "color": "azul"
+      },
+      {
+       "der": "Con 3 elementos:  {1, 2, 3}, {1, 2, 4}, {1, 3, 4}, {2, 3, 4}",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: A ⊂ C (subconjunto propio) quiere decir A ⊆ C y A ≠ C. Por eso ∅ es propio y C no.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "enunciado": "Sean los conjuntos: A = {1, 2, 3, 4, 5}; B = {1, 2}; C = {1, 5}; D = {1, 4}; E = {1}. ¿Cuál de todos ellos es subconjunto de todos los demás?",
+   "marcador": "Ejercicio 10: Subconjunto de todos",
+   "bloques": [
+    {
+     "texto": "E = {1}: su único elemento, el 1, pertenece a A, a B, a C y a D. Así que E ⊆ A, E ⊆ B, E ⊆ C y E ⊆ D.",
+     "color": "azul"
+    },
+    {
+     "texto": "Ninguno de los otros sirve: cada uno tiene un elemento distinto de 1, que no está en E.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "E es subconjunto de todos los demás",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "enunciado": "Sea el conjunto, A = {x / x ∈ IN, x < 5}, ¿Cuántos subconjuntos podemos construir a partir de A?",
+   "marcador": "Ejercicio 11: Cantidad de subconjuntos",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "izq": "A",
+       "der": "{1, 2, 3, 4}",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "A tiene 4 elementos, y un conjunto de n elementos tiene 2ⁿ subconjuntos:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "|P(A)|",
+       "der": "2 elevado a |A|"
+      },
+      {
+       "rel": "=",
+       "der": "2⁴",
+       "nota": "|A| = 4",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "16"
+      },
+      {
+       "der": "|P(A)| = 16",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    },
+    {
+     "texto": "Se pueden construir 16 subconjuntos.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "enunciado": "Dados los conjuntos:\nH = {x ∈ Z / x − 2 = 0}\nI = {x ∈ Z / 2x − 6 = 0}\nJ = {x ∈ Z / 2 < x < 3}\nEntonces es verdadero que:\nI  La cardinalidad de H e I es la misma\nII  H ∪ I = J\nIII  H ∩ I = J",
+   "marcador": "Ejercicio 12: H, I y J",
+   "bloques": [
+    {
+     "texto": "Primero se escribe cada conjunto por extensión.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "x − 2",
+       "der": "0"
+      },
+      {
+       "rel": "",
+       "der": [
+        "x − 2 ",
+        {
+         "t": "+ 2",
+         "color": "suma"
+        },
+        " = 0 ",
+        {
+         "t": "+ 2",
+         "color": "suma"
+        }
+       ],
+       "nota": [
+        "Sumar 2 en los",
+        "dos miembros"
+       ],
+       "notaColor": "suma"
+      },
+      {
+       "izq": "x",
+       "der": "2"
+      },
+      {
+       "der": "H = {2}",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "izq": "2x − 6",
+       "der": "0"
+      },
+      {
+       "rel": "",
+       "der": [
+        "2x − 6 ",
+        {
+         "t": "+ 6",
+         "color": "suma"
+        },
+        " = 0 ",
+        {
+         "t": "+ 6",
+         "color": "suma"
+        }
+       ],
+       "nota": [
+        "Sumar 6 en los",
+        "dos miembros"
+       ],
+       "notaColor": "suma"
+      },
+      {
+       "izq": "2x",
+       "der": "6"
+      },
+      {
+       "rel": "",
+       "der": [
+        "2x ",
+        {
+         "t": "· ½",
+         "color": "producto"
+        },
+        " = 6 ",
+        {
+         "t": "· ½",
+         "color": "producto"
+        }
+       ],
+       "nota": [
+        "Multiplicar por ½ en",
+        "los dos miembros"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "izq": "x",
+       "der": "3"
+      },
+      {
+       "der": "I = {3}",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    },
+    {
+     "texto": "J: no hay ningún entero entre 2 y 3.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "J = ∅",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    },
+    {
+     "seccion": "I  La cardinalidad de H e I es la misma",
+     "bloques": [
+      {
+       "texto": "Verdadera: |H| = 1 e |I| = 1.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "II  H ∪ I = J",
+     "bloques": [
+      {
+       "texto": "Falsa: H ∪ I = {2, 3} y J = ∅.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "III  H ∩ I = J",
+     "bloques": [
+      {
+       "texto": "Verdadera: H ∩ I = ∅ (no tienen elementos en común) y J = ∅.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "Son verdaderas I y III",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "enunciado": "Verifique, tomando U = {x ∈ N : x ≤ 6} y los conjuntos A = {x ∈ N : x − 4 ≤ 2}, B = {x ∈ N : −9 ≤ 2x ≤ 5}, que se cumple la ley de De Morgan (A ∪ B)´ = A´ ∩ B´, (̅A̅ ̅∩̅ ̅B̅)̅ = A̅ ∪ B̅",
+   "marcador": "Ejercicio 13: Leyes de De Morgan",
+   "bloques": [
+    {
+     "seccion": "Los conjuntos por extensión",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "U",
+         "der": "{1, 2, 3, 4, 5, 6}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "x − 4",
+         "rel": "≤",
+         "der": "2"
+        },
+        {
+         "rel": "",
+         "der": [
+          "x − 4 ",
+          {
+           "t": "+ 4",
+           "color": "suma"
+          },
+          " ≤ 2 ",
+          {
+           "t": "+ 4",
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Sumar 4 en los",
+          "dos miembros"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x",
+         "rel": "≤",
+         "der": "6"
+        },
+        {
+         "der": "A = {1, 2, 3, 4, 5, 6}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "−9 ≤ 2x ≤ 5"
+        },
+        {
+         "rel": "",
+         "der": [
+          "−9 ",
+          {
+           "t": "· ½",
+           "color": "producto"
+          },
+          " ≤ 2x ",
+          {
+           "t": "· ½",
+           "color": "producto"
+          },
+          " ≤ 5 ",
+          {
+           "t": "· ½",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Multiplicar por ½",
+          "en los tres miembros"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": [
+          "−",
+          {
+           "frac": [
+            "9",
+            "2"
+           ]
+          },
+          " ≤ x ≤ ",
+          {
+           "frac": [
+            "5",
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "der": "B = {1, 2}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: los naturales entre −4,5 y 2,5 son 1 y 2.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ],
+     "marcador": true
+    },
+    {
+     "seccion": "Primera ley: (A ∪ B)´ = A´ ∩ B´",
+     "bloques": [
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "A ∪ B",
+           "der": "{1, 2, 3, 4, 5, 6}"
+          },
+          {
+           "izq": "(A ∪ B)´",
+           "der": "{x ∈ U : x ∉ A ∪ B}"
+          },
+          {
+           "rel": "=",
+           "der": "∅",
+           "nota": "Reemplazar",
+           "notaColor": "producto"
+          }
+         ],
+         "notas": "arriba"
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "A´",
+           "der": "∅"
+          },
+          {
+           "izq": "B´",
+           "der": "{3, 4, 5, 6}"
+          },
+          {
+           "izq": "A´ ∩ B´",
+           "der": "∅ ∩ {3, 4, 5, 6}"
+          },
+          {
+           "rel": "=",
+           "der": "∅"
+          }
+         ],
+         "notas": "arriba"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "(A ∪ B)´ = A´ ∩ B´ = ∅  ",
+          {
+           "marca": "ok"
+          }
+         ],
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ],
+     "marcador": true
+    },
+    {
+     "seccion": "Segunda ley: (̅A̅ ̅∩̅ ̅B̅)̅ = A̅ ∪ B̅",
+     "bloques": [
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "A ∩ B",
+           "der": "{1, 2}"
+          },
+          {
+           "izq": "(̅A̅ ̅∩̅ ̅B̅)̅",
+           "der": "{x ∈ U : x ∉ A ∩ B}"
+          },
+          {
+           "rel": "=",
+           "der": "{3, 4, 5, 6}",
+           "nota": "Reemplazar",
+           "notaColor": "producto"
+          }
+         ],
+         "notas": "arriba"
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "A̅",
+           "der": "∅"
+          },
+          {
+           "izq": "B̅",
+           "der": "{3, 4, 5, 6}"
+          },
+          {
+           "izq": "A̅ ∪ B̅",
+           "der": "∅ ∪ {3, 4, 5, 6}"
+          },
+          {
+           "rel": "=",
+           "der": "{3, 4, 5, 6}"
+          }
+         ],
+         "notas": "arriba"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "(̅A̅ ̅∩̅ ̅B̅)̅ = A̅ ∪ B̅ = {3, 4, 5, 6}  ",
+          {
+           "marca": "ok"
+          }
+         ],
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ],
+     "marcador": true
+    },
+    {
+     "texto": "Las dos leyes de De Morgan se cumplen.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "enunciado": "Sean los conjuntos A = {x ∈ N : x ≤ 5, x par}, B = {x ∈ N : x ≤ 7, x impar}, y verifique que |A ∪ B| = |A| + |B| − |A ∩ B|",
+   "marcador": "Ejercicio 14: |A ∪ B| = |A| + |B| − |A ∩ B|",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "izq": "A",
+       "der": "{2, 4}",
+       "color": "azul"
+      },
+      {
+       "izq": "B",
+       "der": "{1, 3, 5, 7}",
+       "color": "azul"
+      },
+      {
+       "izq": "A ∪ B",
+       "der": "{1, 2, 3, 4, 5, 7}",
+       "color": "azul"
+      },
+      {
+       "izq": "A ∩ B",
+       "der": "∅",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Miembro izquierdo",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|A ∪ B|",
+         "der": "6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Miembro derecho",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "|A| + |B| − |A ∩ B|"
+        },
+        {
+         "rel": "=",
+         "der": "2 + 4 − 0",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "6"
+        }
+       ]
+      }
+     ],
+     "alLado": true
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "|A ∪ B| = |A| + |B| − |A ∩ B| = 6  ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "enunciado": "Halle y Compare A − (B − C) con (A − B) − C usando A = {1, 2, 3, 4}, B = {3, 4, 5}, C = {4, 5, 6}. Explique brevemente la diferencia.",
+   "marcador": "Ejercicio 15: A − (B − C) y (A − B) − C",
+   "bloques": [
+    {
+     "seccion": "A − (B − C)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "B − C",
+         "der": "{x : x ∈ B ∧ x ∉ C}"
+        },
+        {
+         "rel": "=",
+         "der": "{3}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "B − C = {3}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A − (B − C)",
+         "der": "{x : x ∈ A ∧ x ∉ B − C}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 4}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A − (B − C) = {1, 2, 4}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ],
+     "marcador": true
+    },
+    {
+     "seccion": "(A − B) − C",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A − B",
+         "der": "{x : x ∈ A ∧ x ∉ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A − B = {1, 2}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(A − B) − C",
+         "der": "{x : x ∈ A − B ∧ x ∉ C}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "(A − B) − C = {1, 2}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ],
+     "marcador": true
+    },
+    {
+     "texto": "Son distintos: A − (B − C) = {1, 2, 4} y (A − B) − C = {1, 2}. La diferencia es el 4: en B − C se le sacan a B los elementos de C, así que el 4 deja de estar y no se le quita a A. En cambio, en (A − B) − C el 4 se quita (ya en A − B).",
+     "color": "azul"
+    },
+    {
+     "texto": "Por lo tanto la diferencia de conjuntos no es asociativa: el lugar de los paréntesis cambia el resultado.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "enunciado": [
+    "En una clase de 40 estudiantes, 25 estudian Matemática, 20 Programación y 10 ambas. Calcule:",
+    "a) Los que estudian solo Matemática.",
+    "b) Los que estudian solo Programación.",
+    "c) Los que no estudian ninguna."
+   ],
+   "marcador": "Ejercicio 16: Matemática y Programación",
+   "bloques": [
+    {
+     "texto": "Llamamos M y P a los conjuntos de estudiantes que estudian Matemática y Programación. Los 10 que estudian ambas están en M ∩ P.",
+     "color": "azul"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Los que estudian solo Matemática.",
+     "marcador": "16.a: Solo Matemática",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "solo M",
+         "der": "|M| − |M ∩ P|"
+        },
+        {
+         "rel": "=",
+         "der": "25 − 10",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "15"
+        },
+        {
+         "der": "Solo Matemática: 15",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Los que estudian solo Programación.",
+     "marcador": "16.b: Solo Programación",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "solo P",
+         "der": "|P| − |M ∩ P|"
+        },
+        {
+         "rel": "=",
+         "der": "20 − 10",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "10"
+        },
+        {
+         "der": "Solo Programación: 10",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Los que no estudian ninguna.",
+     "marcador": "16.c: Ninguna",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "ninguna",
+         "der": "40 − (solo M + solo P + |M ∩ P|)"
+        },
+        {
+         "rel": "=",
+         "der": "40 − (15 + 10 + 10)",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "40 − 35"
+        },
+        {
+         "rel": "=",
+         "der": "5"
+        },
+        {
+         "der": "Ninguna: 5",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      },
+      {
+       "texto": "El diagrama de Venn queda así:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "generador": "venn",
+       "op": {
+        "nombres": "M, P",
+        "filas": [
+         {
+          "texto": "U = 40"
+         },
+         {
+          "texto": "solo M = 15"
+         },
+         {
+          "texto": "solo P = 10"
+         },
+         {
+          "texto": "|M ∩ P| = 10"
+         },
+         {
+          "texto": "ninguno = 5"
+         }
+        ],
+        "variables": "",
+        "mostrar": "planteo",
+        "tamano": "chico",
+        "tamTexto": "M",
+        "cardinales": "no",
+        "trazos": "distintos",
+        "colores": false,
+        "datos": false,
+        "referencias": false,
+        "ecuaciones": false,
+        "pasos": false,
+        "textos": "debajo",
+        "titulos": false
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "enunciado": [
+    "Si A = {n ∈ N : n ≤ 12, n par} y B = {n ∈ N : n ≤ 12, n impar}, determine A ∪ B, A ∩ B, A − B, B − A, AΔB.",
+    "1) A ∪ B   2) A ∩ B   3) A − B   4) B − A   5) AΔB"
+   ],
+   "marcador": "Ejercicio 17: Pares e impares hasta 12",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "izq": "A",
+       "der": "{2, 4, 6, 8, 10, 12}",
+       "color": "azul"
+      },
+      {
+       "izq": "B",
+       "der": "{1, 3, 5, 7, 9, 11}",
+       "color": "azul"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "1",
+     "enunciado": "A ∪ B",
+     "marcador": "17.1: A ∪ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∪ B",
+         "der": "{x : x ∈ A ∨ x ∈ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∪ B = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "2",
+     "enunciado": "A ∩ B",
+     "marcador": "17.2: A ∩ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∩ B",
+         "der": "{x : x ∈ A ∧ x ∈ B}"
+        },
+        {
+         "rel": "=",
+         "der": "∅",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∩ B = ∅",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: ningún natural es par e impar a la vez.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "3",
+     "enunciado": "A − B",
+     "marcador": "17.3: A − B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A − B",
+         "der": "{x : x ∈ A ∧ x ∉ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 4, 6, 8, 10, 12}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A − B = {2, 4, 6, 8, 10, 12}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "4",
+     "enunciado": "B − A",
+     "marcador": "17.4: B − A",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "B − A",
+         "der": "{x : x ∈ B ∧ x ∉ A}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 3, 5, 7, 9, 11}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "B − A = {1, 3, 5, 7, 9, 11}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "5",
+     "enunciado": "AΔB",
+     "marcador": "17.5: AΔB",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "AΔB",
+         "der": "(A − B) ∪ (B − A)"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "AΔB = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "enunciado": [
+    "En U = {1, 2, . . . , 15}, A = {2, 4, 6, 8, 10}, B = {3, 6, 9, 12}.",
+    "a) Dibuje un diagrama de Venn,",
+    "b) sombree A ∪ B, A ∩ B, A − B,",
+    "c) indique la cardinalidad de cada conjunto y de las operaciones."
+   ],
+   "marcador": "Ejercicio 18: Diagrama de Venn en U = {1, …, 15}",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Dibuje un diagrama de Venn",
+     "marcador": "18.a: Diagrama de Venn",
+     "bloques": [
+      {
+       "texto": "Los elementos de cada zona del diagrama:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Solo en A:  {2, 4, 8, 10}",
+         "color": "azul"
+        },
+        {
+         "der": "En A y en B:  {6}",
+         "color": "azul"
+        },
+        {
+         "der": "Solo en B:  {3, 9, 12}",
+         "color": "azul"
+        },
+        {
+         "der": "Fuera de A y de B:  {1, 5, 7, 11, 13, 14, 15}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Diagrama de Venn, con la cantidad de elementos de cada zona:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "generador": "venn",
+       "op": {
+        "nombres": "A, B",
+        "filas": [
+         {
+          "texto": "U = 15"
+         },
+         {
+          "texto": "solo A = 4"
+         },
+         {
+          "texto": "solo B = 3"
+         },
+         {
+          "texto": "|A ∩ B| = 1"
+         },
+         {
+          "texto": "ninguno = 7"
+         }
+        ],
+        "variables": "",
+        "mostrar": "planteo",
+        "tamano": "chico",
+        "tamTexto": "M",
+        "cardinales": "no",
+        "trazos": "distintos",
+        "colores": false,
+        "datos": false,
+        "referencias": false,
+        "ecuaciones": false,
+        "pasos": false,
+        "textos": "debajo",
+        "titulos": false
+       }
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Sombree A ∪ B, A ∩ B, A − B",
+     "marcador": "18.b: Sombrear operaciones",
+     "bloques": [
+      {
+       "texto": "A ∪ B: se sombrean las tres zonas de adentro de los círculos (solo A, A y B, solo B): {2, 3, 4, 6, 8, 9, 10, 12}.",
+       "color": "azul"
+      },
+      {
+       "texto": "A ∩ B: se sombrea solo la zona común a los dos círculos: {6}.",
+       "color": "azul"
+      },
+      {
+       "texto": "A − B: se sombrea la zona de A que no está en B: {2, 4, 8, 10}.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Indique la cardinalidad de cada conjunto y de las operaciones.",
+     "marcador": "18.c: Cardinalidades",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|U|",
+         "der": "15",
+         "color": "azul"
+        },
+        {
+         "izq": "|A|",
+         "der": "5",
+         "color": "azul"
+        },
+        {
+         "izq": "|B|",
+         "der": "4",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|A ∪ B|",
+         "der": "8",
+         "color": "azul"
+        },
+        {
+         "izq": "|A ∩ B|",
+         "der": "1",
+         "color": "azul"
+        },
+        {
+         "izq": "|A − B|",
+         "der": "4",
+         "color": "azul"
+        }
+       ],
+       "alLado": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "enunciado": [
+    "Si A = {x ∈ N : x ≤ 15, y 2 | x} y B = {x ∈ N : x ≤ 15, 5 | x}, halle A ∩ B, A ∪ B, AΔB, A̅ ̅−̅ ̅B̅.",
+    "1) A ∩ B   2) A ∪ B   3) AΔB   4) A̅ ̅−̅ ̅B̅"
+   ],
+   "marcador": "Ejercicio 19: Múltiplos de 2 y de 5 hasta 15",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: 2 | x se lee «2 divide a x», es decir, x es múltiplo de 2. La consigna no dice cuál es el conjunto universal; para el complemento se toma U = {x ∈ ℕ : x ≤ 15}.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "A",
+       "der": "{2, 4, 6, 8, 10, 12, 14}",
+       "color": "azul"
+      },
+      {
+       "izq": "B",
+       "der": "{5, 10, 15}",
+       "color": "azul"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "1",
+     "enunciado": "A ∩ B",
+     "marcador": "19.1: A ∩ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∩ B",
+         "der": "{x : x ∈ A ∧ x ∈ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{10}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∩ B = {10}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "2",
+     "enunciado": "A ∪ B",
+     "marcador": "19.2: A ∪ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∪ B",
+         "der": "{x : x ∈ A ∨ x ∈ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 4, 5, 6, 8, 10, 12, 14, 15}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∪ B = {2, 4, 5, 6, 8, 10, 12, 14, 15}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "3",
+     "enunciado": "AΔB",
+     "marcador": "19.3: AΔB",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "AΔB",
+         "der": "(A − B) ∪ (B − A)"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 4, 6, 8, 12, 14} ∪ {5, 15}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 4, 5, 6, 8, 12, 14, 15}"
+        },
+        {
+         "der": "AΔB = {2, 4, 5, 6, 8, 12, 14, 15}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "4",
+     "enunciado": "A̅ ̅−̅ ̅B̅",
+     "marcador": "19.4: Complemento de A − B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A − B",
+         "der": "{x : x ∈ A ∧ x ∉ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 4, 6, 8, 12, 14}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A̅ ̅−̅ ̅B̅",
+         "der": "{x ∈ U : x ∉ A − B}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 3, 5, 7, 9, 10, 11, 13, 15}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A̅ ̅−̅ ̅B̅ = {1, 3, 5, 7, 9, 10, 11, 13, 15}",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "enunciado": "En 80 estudiantes: |A| = 45, |B| = 40, |C| = ?, |A ∩ B| = 22, |A ∩ C| = 18, |B ∩ C| = 16, |A ∩ B ∩ C| = 10, |A ∪ B ∪ C| = 70. Determine |C|",
+   "marcador": "Ejercicio 20: Inclusión y exclusión",
+   "bloques": [
+    {
+     "texto": "Se usa el principio de inclusión y exclusión para tres conjuntos:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "|A ∪ B ∪ C|",
+       "der": "|A| + |B| + |C| − |A ∩ B| − |A ∩ C| − |B ∩ C| + |A ∩ B ∩ C|"
+      },
+      {
+       "izq": "",
+       "rel": "",
+       "der": [
+        "70 = 45 + 40 + |C| − 22 − 18 − 16 + 10"
+       ],
+       "nota": "Reemplazar los datos",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "",
+       "rel": "",
+       "der": "70 = 39 + |C|"
+      },
+      {
+       "izq": "",
+       "rel": "",
+       "der": [
+        "70 ",
+        {
+         "t": "− 39",
+         "color": "suma"
+        },
+        " = 39 + |C| ",
+        {
+         "t": "− 39",
+         "color": "suma"
+        }
+       ],
+       "nota": [
+        "Restar 39 en los",
+        "dos miembros"
+       ],
+       "notaColor": "suma"
+      },
+      {
+       "izq": "",
+       "rel": "",
+       "der": "31 = |C|"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "der": "|C| = 31",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "enunciado": "Dados los conjuntos: A = {1, 2}, B = {2, 3, 4} y C = {2}. ¿Cuántos subconjuntos tiene (A ∩ B ∩ C)?",
+   "marcador": "Ejercicio 21: Subconjuntos de A ∩ B ∩ C",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "izq": "A ∩ B ∩ C",
+       "der": "{x : x ∈ A ∧ x ∈ B ∧ x ∈ C}"
+      },
+      {
+       "rel": "=",
+       "der": "{2}",
+       "nota": [
+        "Reemplazar: el único",
+        "elemento común es 2"
+       ],
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "texto": "Tiene un elemento, así que tiene 2¹ = 2 subconjuntos: ∅ y {2}.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "A ∩ B ∩ C tiene 2 subconjuntos",
+       "color": "azul",
+       "caja": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "enunciado": [
+    "En un total de 250 personas encuestadas sobre su desayuno se obtuvieron las siguientes respuestas, 30 personas tomaban té con leche, 40 personas tomaban café con leche, 80 personas tomaban leche, 130 personas tomaban té o leche y 150 tomaban café o leche",
+    "a) ¿Cuántas personas tomaban té puro?",
+    "b) ¿Cuántas personas tomaban leche pura?",
+    "c) ¿Cuántas personas tomaban café puro?",
+    "d) ¿Cuántas personas no tomaba ninguna de estas tres cosas al desayuno?"
+   ],
+   "marcador": "Ejercicio 22: Encuesta del desayuno",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la consigna no dice cuántas personas toman té y café a la vez. Se asume que nadie mezcla té con café: T ∩ C = ∅ (también nadie toma las tres cosas).",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Llamamos T, C y L a los conjuntos de personas que toman té, café y leche. Datos: |T ∩ L| = 30, |C ∩ L| = 40, |L| = 80, |T ∪ L| = 130 y |C ∪ L| = 150.",
+     "color": "azul"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "¿Cuántas personas tomaban té puro?",
+     "marcador": "22.a: Té puro",
+     "bloques": [
+      {
+       "texto": "Primero |T|, con |T ∪ L| = |T| + |L| − |T ∩ L|:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "130",
+         "der": "|T| + 80 − 30"
+        },
+        {
+         "izq": "130",
+         "der": "|T| + 50"
+        },
+        {
+         "rel": "",
+         "der": [
+          "130 ",
+          {
+           "t": "− 50",
+           "color": "suma"
+          },
+          " = |T| + 50 ",
+          {
+           "t": "− 50",
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Restar 50 en los",
+          "dos miembros"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "izq": "80",
+         "der": "|T|"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "té puro",
+         "der": "|T| − |T ∩ L|"
+        },
+        {
+         "rel": "=",
+         "der": "80 − 30",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "50"
+        },
+        {
+         "der": "Té puro: 50 personas",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "¿Cuántas personas tomaban leche pura?",
+     "marcador": "22.b: Leche pura",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "leche pura",
+         "der": "|L| − |T ∩ L| − |C ∩ L|"
+        },
+        {
+         "rel": "=",
+         "der": "80 − 30 − 40",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "10"
+        },
+        {
+         "der": "Leche pura: 10 personas",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "¿Cuántas personas tomaban café puro?",
+     "marcador": "22.c: Café puro",
+     "bloques": [
+      {
+       "texto": "Primero |C|, con |C ∪ L| = |C| + |L| − |C ∩ L|:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "150",
+         "der": "|C| + 80 − 40"
+        },
+        {
+         "izq": "150",
+         "der": "|C| + 40"
+        },
+        {
+         "rel": "",
+         "der": [
+          "150 ",
+          {
+           "t": "− 40",
+           "color": "suma"
+          },
+          " = |C| + 40 ",
+          {
+           "t": "− 40",
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Restar 40 en los",
+          "dos miembros"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "izq": "110",
+         "der": "|C|"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "café puro",
+         "der": "|C| − |C ∩ L|"
+        },
+        {
+         "rel": "=",
+         "der": "110 − 40",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "70"
+        },
+        {
+         "der": "Café puro: 70 personas",
+         "color": "azul",
+         "caja": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "¿Cuántas personas no tomaba ninguna de estas tres cosas al desayuno?",
+     "marcador": "22.d: Ninguna",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "ninguna",
+         "der": "250 − (té puro + café puro + leche pura + |T ∩ L| + |C ∩ L|)"
+        },
+        {
+         "rel": "=",
+         "der": "250 − (50 + 70 + 10 + 30 + 40)",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "250 − 200"
+        },
+        {
+         "rel": "=",
+         "der": "50"
+        },
+        {
+         "der": "Ninguna: 50 personas",
+         "color": "azul",
+         "caja": true
+        }
+       ],
+       "tam": "S"
+      },
+      {
+       "texto": "El diagrama de Venn queda así:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "generador": "venn",
+       "op": {
+        "nombres": "T, C, L",
+        "filas": [
+         {
+          "texto": "U = 250"
+         },
+         {
+          "texto": "solo T = 50"
+         },
+         {
+          "texto": "solo C = 70"
+         },
+         {
+          "texto": "solo L = 10"
+         },
+         {
+          "texto": "T ∩ C − L = 0"
+         },
+         {
+          "texto": "T ∩ L − C = 30"
+         },
+         {
+          "texto": "C ∩ L − T = 40"
+         },
+         {
+          "texto": "los tres = 0"
+         },
+         {
+          "texto": "ninguno = 50"
+         }
+        ],
+        "variables": "",
+        "mostrar": "planteo",
+        "tamano": "chico",
+        "tamTexto": "M",
+        "cardinales": "no",
+        "trazos": "distintos",
+        "colores": false,
+        "datos": false,
+        "referencias": false,
+        "ecuaciones": false,
+        "pasos": false,
+        "textos": "debajo",
+        "titulos": false
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

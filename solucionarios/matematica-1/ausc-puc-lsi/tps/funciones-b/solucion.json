@@ -1,0 +1,2869 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Solucionario Matemática 1 — Funciones",
+ "tema": "Funciones",
+ "cabecera": "Matemática 1\nFunciones",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Funciones",
+  "fuente": "Trabajo Práctico: Funciones, Matemática I LSI-PUC-ASC, segunda cursada 2025",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "enunciado": "¿Cuál(es) de los siguientes diagramas representa(n) una función f de un conjunto A en un conjunto B?",
+   "marcador": "Ejercicio 1: ¿Qué diagramas son funciones?",
+   "bloques": [
+    {
+     "texto": "f es función de A en B si cada elemento de A tiene una y solo una imagen en B: de cada elemento de A sale exactamente una flecha."
+    },
+    {
+     "seccion": "Diagrama I",
+     "bloques": [
+      {
+       "generador": "relaciones",
+       "op": {
+        "filas": [
+         {
+          "nombre": "A",
+          "texto": "{−2, −1, 0, 1}",
+          "color": "#1971c2"
+         },
+         {
+          "nombre": "B",
+          "texto": "{1, 2, 5}",
+          "color": "#2f9e44"
+         },
+         {
+          "nombre": "f",
+          "texto": "{(−2, 5), (−1, 2), (0, 1), (1, 2)}",
+          "base": "A × B",
+          "color": "#e03131"
+         }
+        ],
+        "cartesiano": false,
+        "sagital": true,
+        "grafo": false,
+        "escribir": false,
+        "mostrarDef": false,
+        "dominio": false,
+        "propiedades": false,
+        "clases": false,
+        "titulos": false,
+        "ancho": "angosto"
+       }
+      },
+      {
+       "texto": "De cada elemento de A sale una sola flecha (que dos lleguen al 2 está permitido): es función.",
+       "color": "azul"
+      }
+     ],
+     "marcador": "Diagrama I"
+    },
+    {
+     "seccion": "Diagrama II",
+     "bloques": [
+      {
+       "generador": "relaciones",
+       "op": {
+        "filas": [
+         {
+          "nombre": "A",
+          "texto": "{−2, −1, 0, 1}",
+          "color": "#1971c2"
+         },
+         {
+          "nombre": "B",
+          "texto": "{0, 1}",
+          "color": "#2f9e44"
+         },
+         {
+          "nombre": "f",
+          "texto": "{(−1, 1), (0, 0), (1, 1)}",
+          "base": "A × B",
+          "color": "#e03131"
+         }
+        ],
+        "cartesiano": false,
+        "sagital": true,
+        "grafo": false,
+        "escribir": false,
+        "mostrarDef": false,
+        "dominio": false,
+        "propiedades": false,
+        "clases": false,
+        "titulos": false,
+        "ancho": "angosto"
+       }
+      },
+      {
+       "texto": "Del −2 no sale ninguna flecha: −2 no tiene imagen, no es función.",
+       "color": "azul"
+      }
+     ],
+     "marcador": "Diagrama II"
+    },
+    {
+     "seccion": "Diagrama III",
+     "bloques": [
+      {
+       "generador": "relaciones",
+       "op": {
+        "filas": [
+         {
+          "nombre": "A",
+          "texto": "{0, 1}",
+          "color": "#1971c2"
+         },
+         {
+          "nombre": "B",
+          "texto": "{−1, 0, 1}",
+          "color": "#2f9e44"
+         },
+         {
+          "nombre": "f",
+          "texto": "{(0, 0), (1, −1), (1, 1)}",
+          "base": "A × B",
+          "color": "#e03131"
+         }
+        ],
+        "cartesiano": false,
+        "sagital": true,
+        "grafo": false,
+        "escribir": false,
+        "mostrarDef": false,
+        "dominio": false,
+        "propiedades": false,
+        "clases": false,
+        "titulos": false,
+        "ancho": "angosto"
+       }
+      },
+      {
+       "texto": "Del 1 salen dos flechas (al −1 y al 1): 1 tiene dos imágenes, no es función.",
+       "color": "azul"
+      }
+     ],
+     "marcador": "Diagrama III"
+    },
+    {
+     "pasos": [
+      {
+       "der": "Solo el diagrama I representa una función de A en B.",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: las flechas de los diagramas se leyeron del dibujo de la consigna: compararlas con el original.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "enunciado": [
+    "Sea A = {1, 2, 3, 4, 5} y B = {a, e, i, o, u}. Determina cuáles de los siguientes conjuntos de pares ordenados determinan una función de A en B.",
+    "a. A = {(1, a), (2, e), (3, i), (4, o), (5, u)}",
+    "b. B = {(2, a), (3, e), (4, i)}",
+    "c. C = {(1, a), (1, e), (1, i), (1, o), (1, u)}",
+    "d. D = {(2, u), (3, u), (r, e), (1, i)}",
+    "e. E = {(1, u), (4, o), (4, e), (2, a)}"
+   ],
+   "marcador": "Ejercicio 2: Pares ordenados que son función",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en la consigna los dos primeros conjuntos de pares se llaman A y B, igual que los conjuntos de partida y de llegada; acá se los llama por la letra del ítem para no confundirlos. Un conjunto de pares es función de A en B si cada elemento de A aparece como primer elemento de exactamente un par.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "der": "Solo el conjunto del ítem a es una función de A en B.",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "{(1, a), (2, e), (3, i), (4, o), (5, u)}",
+     "marcador": "2.a",
+     "bloques": [
+      {
+       "texto": "1, 2, 3, 4 y 5 aparecen una vez cada uno: es función.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "{(2, a), (3, e), (4, i)}",
+     "marcador": "2.b",
+     "bloques": [
+      {
+       "texto": "1 y 5 no tienen imagen: no es función.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "{(1, a), (1, e), (1, i), (1, o), (1, u)}",
+     "marcador": "2.c",
+     "bloques": [
+      {
+       "texto": "1 tiene cinco imágenes, y 2, 3, 4 y 5 ninguna: no es función.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "{(2, u), (3, u), (r, e), (1, i)}",
+     "marcador": "2.d",
+     "bloques": [
+      {
+       "texto": "r no es un elemento de A, y 4 y 5 no tienen imagen: no es función.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "{(1, u), (4, o), (4, e), (2, a)}",
+     "marcador": "2.e",
+     "bloques": [
+      {
+       "texto": "4 tiene dos imágenes (o y e), y 3 y 5 ninguna: no es función.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "enunciado": [
+    "Determinar cuál de las siguientes afirmaciones es verdadera.",
+    "a. La función f(x) = x² es inyectiva",
+    "b. El dominio de f(x) = 4x es el conjunto ℕ",
+    "c. y = x + 1 no es una función",
+    "d. la imagen de 2 es 5 en la función f(x) = x − 3",
+    "e. La función f(x) = 19x + 5 es inyectiva"
+   ],
+   "marcador": "Ejercicio 3: ¿Cuál es verdadera?",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en la consigna faltan las f de «f(x) = x²» y «f(x) = x − 3». Las funciones se toman de ℝ en ℝ.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "der": "La única afirmación verdadera es la e.",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "La función f(x) = x² es inyectiva",
+     "marcador": "3.a",
+     "bloques": [
+      {
+       "texto": "Dos números distintos tienen la misma imagen:"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(1)",
+         "rel": "=",
+         "der": "1² = 1"
+        },
+        {
+         "izq": "f(−1)",
+         "rel": "=",
+         "der": "(−1)² = 1"
+        }
+       ]
+      },
+      {
+       "texto": "f(1) = f(−1) con 1 ≠ −1: no es inyectiva. La afirmación es falsa.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "El dominio de f(x) = 4x es el conjunto ℕ",
+     "marcador": "3.b",
+     "bloques": [
+      {
+       "texto": "4x se puede calcular para cualquier número real: el dominio es ℝ, no ℕ. La afirmación es falsa.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "y = x + 1 no es una función",
+     "marcador": "3.c",
+     "bloques": [
+      {
+       "texto": "A cada x ∈ ℝ le corresponde un único y = x + 1: sí es función. La afirmación es falsa.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "La imagen de 2 es 5 en la función f(x) = x − 3",
+     "marcador": "3.d",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "f(x)",
+         "rel": "=",
+         "der": "x − 3"
+        },
+        {
+         "izq": "f(2)",
+         "der": [
+          "",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          " − 3"
+         ],
+         "nota": "Reemplazar x = 2",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "−1"
+        }
+       ]
+      },
+      {
+       "texto": "La imagen de 2 es −1, no 5. La afirmación es falsa.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "La función f(x) = 19x + 5 es inyectiva",
+     "marcador": "3.e",
+     "bloques": [
+      {
+       "texto": "Sean a, b tales que f(a) = f(b):"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(a)",
+         "rel": "=",
+         "der": "f(b)"
+        },
+        {
+         "izq": {
+          "t": "19a + 5",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": {
+          "t": "19b + 5",
+          "color": "producto"
+         },
+         "nota": "Reemplazar en f(x) = 19x + 5",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "19a + 5 ",
+          {
+           "t": "− 5",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "19b + 5 ",
+          {
+           "t": "− 5",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 5 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "19a",
+         "rel": "=",
+         "der": "19b"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "19a",
+            {
+             "t": "19",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "19b",
+            {
+             "t": "19",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir los dos miembros por 19",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a",
+         "rel": "=",
+         "der": "b"
+        }
+       ]
+      },
+      {
+       "texto": "f(a) = f(b) implica a = b: es inyectiva. La afirmación es verdadera.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "enunciado": [
+    "Si la función viene dada por",
+    "f(x) = 5 si x > 0;  f(x) = 2x² si x ≤ 0",
+    "Entonces se afirma que son verdaderas o falsas:",
+    "I) f(0) = 0   II) f(2) = 5   III) f(−1) = 5"
+   ],
+   "marcador": "Ejercicio 4: Función por tramos",
+   "bloques": [
+    {
+     "texto": "Para cada valor se mira en qué tramo está x:"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "f(x)",
+       "rel": "=",
+       "der": "5 si x > 0;  2x² si x ≤ 0"
+      },
+      {
+       "izq": "f(0)",
+       "rel": "=",
+       "der": [
+        "2 · ",
+        {
+         "t": "0",
+         "color": "producto"
+        },
+        "² = 0"
+       ],
+       "nota": "0 ≤ 0: tramo 2x²",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "f(2)",
+       "rel": "=",
+       "der": "5",
+       "nota": "2 > 0: tramo 5",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "f(−1)",
+       "rel": "=",
+       "der": [
+        "2 · (",
+        {
+         "t": "−1",
+         "color": "producto"
+        },
+        ")² = 2 · 1 = 2"
+       ],
+       "nota": "−1 ≤ 0: tramo 2x²",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "I) Verdadera   II) Verdadera   III) Falsa (f(−1) = 2)",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "enunciado": "Sea la función f(x) = x y g(x) = −2x − x. Hallar el valor de 2f(x) + g(x)",
+   "marcador": "Ejercicio 5: 2f(x) + g(x)",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "2f(x) + g(x)"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2 · ",
+        {
+         "t": "x",
+         "color": "producto"
+        },
+        " + (",
+        {
+         "t": "−2x − x",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Reemplazar f(x) y g(x)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "2x − 2x − x",
+       "nota": "Quitar el paréntesis",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "−x",
+       "nota": "Sumar los términos semejantes",
+       "notaColor": "suma"
+      },
+      {
+       "der": "2f(x) + g(x) = −x",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "enunciado": "Se define la función f(x) = x³ + 3, con x ∈ ℝ, ¿Cuál es el valor de x en f(x) = 11?",
+   "marcador": "Ejercicio 6: f(x) = 11",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "izq": "f(x)",
+       "rel": "=",
+       "der": "11"
+      },
+      {
+       "izq": {
+        "t": "x³ + 3",
+        "color": "producto"
+       },
+       "rel": "=",
+       "der": "11",
+       "nota": "Reemplazar f(x) = x³ + 3",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "x³ + 3 ",
+        {
+         "t": "− 3",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "11 ",
+        {
+         "t": "− 3",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 3 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "x³",
+       "rel": "=",
+       "der": "8"
+      },
+      {
+       "izq": [
+        {
+         "raiz": "x³",
+         "indice": "3"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "raiz": "8",
+         "indice": "3"
+        }
+       ],
+       "nota": "Raíz cúbica en los dos miembros",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "x",
+       "rel": "=",
+       "der": "2"
+      },
+      {
+       "der": "x = 2",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Verificación: f(2) = 2³ + 3 = 8 + 3 = 11"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "enunciado": [
+    "¿Cuál(es) es(son) función(es) inyectiva(s)?",
+    "I) y = (x − 120)/2   II) f(x) = 10x³ − 6   III) y = x"
+   ],
+   "marcador": "Ejercicio 7: ¿Cuáles son inyectivas?",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: las tres se toman de ℝ en ℝ. Una función es inyectiva si f(a) = f(b) implica a = b.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "I) y = (x − 120)/2",
+     "bloques": [
+      {
+       "texto": "Sean a, b tales que f(a) = f(b):"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(a)",
+         "rel": "=",
+         "der": "f(b)"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            {
+             "t": "a − 120",
+             "color": "producto"
+            },
+            "2"
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "b − 120",
+             "color": "producto"
+            },
+            "2"
+           ]
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": {
+          "t": "a − 120",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": {
+          "t": "b − 120",
+          "color": "producto"
+         },
+         "nota": "Multiplicar por 2 los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a",
+         "rel": "=",
+         "der": "b",
+         "nota": "Sumar 120 en los dos miembros",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "Es inyectiva.",
+       "color": "azul"
+      }
+     ],
+     "marcador": "I"
+    },
+    {
+     "seccion": "II) f(x) = 10x³ − 6",
+     "bloques": [
+      {
+       "texto": "Sean a, b tales que f(a) = f(b):"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(a)",
+         "rel": "=",
+         "der": "f(b)"
+        },
+        {
+         "izq": {
+          "t": "10a³ − 6",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": {
+          "t": "10b³ − 6",
+          "color": "producto"
+         },
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "10a³",
+         "rel": "=",
+         "der": "10b³",
+         "nota": "Sumar 6 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "a³",
+         "rel": "=",
+         "der": "b³",
+         "nota": "Dividir los dos miembros por 10",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a",
+         "rel": "=",
+         "der": "b",
+         "nota": [
+          "Raíz cúbica (índice impar:",
+          "un solo resultado)"
+         ],
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Es inyectiva.",
+       "color": "azul"
+      }
+     ],
+     "marcador": "II"
+    },
+    {
+     "seccion": "III) y = x",
+     "bloques": [
+      {
+       "texto": "Sean a, b tales que f(a) = f(b):"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(a)",
+         "rel": "=",
+         "der": "f(b)"
+        },
+        {
+         "izq": "a",
+         "rel": "=",
+         "der": "b",
+         "nota": "Reemplazar en f(x) = x",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Es inyectiva.",
+       "color": "azul"
+      }
+     ],
+     "marcador": "III"
+    },
+    {
+     "pasos": [
+      {
+       "der": "Las tres funciones (I, II y III) son inyectivas.",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "enunciado": [
+    "Analizar la inyectividad y la sobreyectividad de las siguientes funciones y hallar la imagen en cada caso:",
+    "a) f: ℕ → ℕ dada por f(n) = n + 2",
+    "b) g: ℤ → ℤ dada por g(z) = 3z − 2",
+    "c) b: ℝ → ℝ dada por b(x) = x² − 1",
+    "d) f: ℕ × ℕ → ℕ dada por f(n) = n² + 2n"
+   ],
+   "marcador": "Ejercicio 8: Inyectividad y sobreyectividad",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: ℕ = {1, 2, 3, …}. f es sobreyectiva si todo elemento del codominio es imagen de alguno del dominio: Im f = codominio.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "f: ℕ → ℕ dada por f(n) = n + 2",
+     "marcador": "8.a: f(n) = n + 2",
+     "bloques": [
+      {
+       "texto": "Sean a, b tales que f(a) = f(b):"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(a)",
+         "rel": "=",
+         "der": "f(b)"
+        },
+        {
+         "izq": {
+          "t": "a + 2",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": {
+          "t": "b + 2",
+          "color": "producto"
+         },
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a",
+         "rel": "=",
+         "der": "b",
+         "nota": "Restar 2 en los dos miembros",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "f es inyectiva.",
+       "color": "azul"
+      },
+      {
+       "texto": "Imagen: se despeja n de y = n + 2 y se ve para qué y ∈ ℕ queda n ∈ ℕ:"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "y",
+         "rel": "=",
+         "der": "n + 2"
+        },
+        {
+         "izq": "y − 2",
+         "rel": "=",
+         "der": "n",
+         "nota": "Restar 2 en los dos miembros",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "n = y − 2 ∈ ℕ solo si y − 2 ≥ 1, es decir, y ≥ 3. El 1 y el 2 no son imagen de ningún natural."
+      },
+      {
+       "pasos": [
+        {
+         "der": "Im f = {3, 4, 5, …} ≠ ℕ: inyectiva, no sobreyectiva",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "g: ℤ → ℤ dada por g(z) = 3z − 2",
+     "marcador": "8.b: g(z) = 3z − 2",
+     "bloques": [
+      {
+       "texto": "Sean a, b tales que g(a) = g(b):"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "g(a)",
+         "rel": "=",
+         "der": "g(b)"
+        },
+        {
+         "izq": {
+          "t": "3a − 2",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": {
+          "t": "3b − 2",
+          "color": "producto"
+         },
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "3a",
+         "rel": "=",
+         "der": "3b",
+         "nota": "Sumar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "a",
+         "rel": "=",
+         "der": "b",
+         "nota": "Dividir los dos miembros por 3",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "g es inyectiva.",
+       "color": "azul"
+      },
+      {
+       "texto": "Imagen: se despeja z de y = 3z − 2:"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "y",
+         "rel": "=",
+         "der": "3z − 2"
+        },
+        {
+         "izq": "y + 2",
+         "rel": "=",
+         "der": "3z",
+         "nota": "Sumar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "y + 2",
+            "3"
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": "z",
+         "nota": "Dividir los dos miembros por 3",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "z es entero solo si y + 2 es múltiplo de 3. Por ejemplo, y = 0 no es imagen: z = 2/3 ∉ ℤ."
+      },
+      {
+       "pasos": [
+        {
+         "der": "Im g = {…, −5, −2, 1, 4, 7, …} ≠ ℤ: inyectiva, no sobreyectiva",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "b: ℝ → ℝ dada por b(x) = x² − 1",
+     "marcador": "8.c: b(x) = x² − 1",
+     "bloques": [
+      {
+       "texto": "No es inyectiva: b(1) = 1² − 1 = 0 y b(−1) = (−1)² − 1 = 0, con 1 ≠ −1."
+      },
+      {
+       "texto": "Imagen: se despeja x de y = x² − 1:"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "y",
+         "rel": "=",
+         "der": "x² − 1"
+        },
+        {
+         "izq": "y + 1",
+         "rel": "=",
+         "der": "x²",
+         "nota": "Sumar 1 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "√(y + 1)",
+         "rel": "=",
+         "der": "|x|",
+         "nota": "Raíz cuadrada: √(x²) = |x|",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "La raíz existe solo si y + 1 ≥ 0, es decir, y ≥ −1. Por ejemplo, y = −2 no es imagen."
+      },
+      {
+       "pasos": [
+        {
+         "der": "Im b = [−1, ∞) ≠ ℝ: ni inyectiva ni sobreyectiva",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "f: ℕ × ℕ → ℕ dada por f(n) = n² + 2n",
+     "marcador": "8.d: f(n) = n² + 2n",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: la consigna está mal escrita: el dominio dice ℕ × ℕ (pares), pero la fórmula tiene una sola variable. Se toma f: ℕ → ℕ.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Sean a, b tales que f(a) = f(b):"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(a)",
+         "rel": "=",
+         "der": "f(b)"
+        },
+        {
+         "izq": {
+          "t": "a² + 2a",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": {
+          "t": "b² + 2b",
+          "color": "producto"
+         },
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a² + 2a + 1",
+         "rel": "=",
+         "der": "b² + 2b + 1",
+         "nota": "Sumar 1 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "(a + 1)²",
+         "rel": "=",
+         "der": "(b + 1)²",
+         "nota": "Trinomio cuadrado perfecto",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a + 1",
+         "rel": "=",
+         "der": "b + 1",
+         "nota": [
+          "Raíz cuadrada; a + 1 y b + 1",
+          "son positivos"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a",
+         "rel": "=",
+         "der": "b",
+         "nota": "Restar 1 en los dos miembros",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "f es inyectiva.",
+       "color": "azul"
+      },
+      {
+       "texto": "Imagen: y = n² + 2n = (n + 1)² − 1, con n ∈ ℕ. La menor es f(1) = 3, y después 8, 15, 24, … (un cuadrado menos 1). Por ejemplo, 1 no es imagen."
+      },
+      {
+       "pasos": [
+        {
+         "der": "Im f = {3, 8, 15, 24, …} ≠ ℕ: inyectiva, no sobreyectiva",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "enunciado": "Sea f(x) = 5x − 1 y g(x) = −5x + 1. Hallar f(g(2))",
+   "marcador": "Ejercicio 9: f(g(2))",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "izq": "g(x)",
+       "rel": "=",
+       "der": "−5x + 1"
+      },
+      {
+       "izq": "g(2)",
+       "rel": "=",
+       "der": [
+        "−5 · ",
+        {
+         "t": "2",
+         "color": "producto"
+        },
+        " + 1"
+       ],
+       "nota": "Reemplazar x = 2 en g",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "−10 + 1"
+      },
+      {
+       "rel": "=",
+       "der": "−9"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "f(g(2))"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "f(",
+        {
+         "t": "−9",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Reemplazar g(2) = −9",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "5 · (",
+        {
+         "t": "−9",
+         "color": "producto"
+        },
+        ") − 1"
+       ],
+       "nota": "Reemplazar x = −9 en f",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "−45 − 1"
+      },
+      {
+       "rel": "=",
+       "der": "−46"
+      },
+      {
+       "der": "f(g(2)) = −46",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "enunciado": "Si f(x) = x² − 3 y h(z) = z + 4, calcular el valor de 3f(−1) + 5h(2)",
+   "marcador": "Ejercicio 10: 3f(−1) + 5h(2)",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "izq": "f(x)",
+       "rel": "=",
+       "der": "x² − 3"
+      },
+      {
+       "izq": "f(−1)",
+       "rel": "=",
+       "der": [
+        "(",
+        {
+         "t": "−1",
+         "color": "producto"
+        },
+        ")² − 3 = 1 − 3 = −2"
+       ],
+       "nota": "Reemplazar x = −1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "h(2)",
+       "rel": "=",
+       "der": [
+        {
+         "t": "2",
+         "color": "producto"
+        },
+        " + 4 = 6"
+       ],
+       "nota": "Reemplazar z = 2",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "3f(−1) + 5h(2)"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "3 · (",
+        {
+         "t": "−2",
+         "color": "producto"
+        },
+        ") + 5 · ",
+        {
+         "t": "6",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar los valores",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "−6 + 30"
+      },
+      {
+       "rel": "=",
+       "der": "24"
+      },
+      {
+       "der": "3f(−1) + 5h(2) = 24",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "enunciado": [
+    "Sea f: ℕ → ℕ la función definida por",
+    "f(n) = n + 2 si n ≤ 4;  f(n) = n − 2 si n > 4",
+    "Encuentre f(1); f(3); f(4); f(5); f(10)"
+   ],
+   "marcador": "Ejercicio 11: Función por tramos en ℕ",
+   "bloques": [
+    {
+     "texto": "Para cada valor se mira en qué tramo está n:"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "f(n)",
+       "rel": "=",
+       "der": "n + 2 si n ≤ 4;  n − 2 si n > 4"
+      },
+      {
+       "izq": "f(1)",
+       "rel": "=",
+       "der": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " + 2 = 3"
+       ],
+       "nota": "1 ≤ 4: tramo n + 2",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "f(3)",
+       "rel": "=",
+       "der": [
+        {
+         "t": "3",
+         "color": "producto"
+        },
+        " + 2 = 5"
+       ],
+       "nota": "3 ≤ 4: tramo n + 2",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "f(4)",
+       "rel": "=",
+       "der": [
+        {
+         "t": "4",
+         "color": "producto"
+        },
+        " + 2 = 6"
+       ],
+       "nota": "4 ≤ 4: tramo n + 2",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "f(5)",
+       "rel": "=",
+       "der": [
+        {
+         "t": "5",
+         "color": "producto"
+        },
+        " − 2 = 3"
+       ],
+       "nota": "5 > 4: tramo n − 2",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "f(10)",
+       "rel": "=",
+       "der": [
+        {
+         "t": "10",
+         "color": "producto"
+        },
+        " − 2 = 8"
+       ],
+       "nota": "10 > 4: tramo n − 2",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "f(1) = 3;  f(3) = 5;  f(4) = 6;  f(5) = 3;  f(10) = 8",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "enunciado": [
+    "Sean f(x) = 2x − 1 y g(x) = x + 2 dos funciones reales. Encontrar:",
+    "a. (f ∘ g)(2)",
+    "b. (g ∘ f)(2)",
+    "c. (f ∘ f)(3)"
+   ],
+   "marcador": "Ejercicio 12: Composición en un punto",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en la consigna faltan los nombres: se toma f(x) = 2x − 1 y g(x) = x + 2. (f ∘ g)(x) = f(g(x)): primero se aplica g y después f.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "(f ∘ g)(2)",
+     "marcador": "12.a",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "(f ∘ g)(2)",
+         "rel": "=",
+         "der": "f(g(2))"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "f(",
+          {
+           "t": "2 + 2",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Calcular g(2) = 2 + 2",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "f(4)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2 · ",
+          {
+           "t": "4",
+           "color": "producto"
+          },
+          " − 1"
+         ],
+         "nota": "Reemplazar x = 4 en f",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "7"
+        },
+        {
+         "der": "(f ∘ g)(2) = 7",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "(g ∘ f)(2)",
+     "marcador": "12.b",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "(g ∘ f)(2)",
+         "rel": "=",
+         "der": "g(f(2))"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "g(",
+          {
+           "t": "2 · 2 − 1",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Calcular f(2) = 2 · 2 − 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "g(3)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          " + 2"
+         ],
+         "nota": "Reemplazar x = 3 en g",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "5"
+        },
+        {
+         "der": "(g ∘ f)(2) = 5",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "(f ∘ f)(3)",
+     "marcador": "12.c",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "(f ∘ f)(3)",
+         "rel": "=",
+         "der": "f(f(3))"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "f(",
+          {
+           "t": "2 · 3 − 1",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Calcular f(3) = 2 · 3 − 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "f(5)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2 · ",
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " − 1"
+         ],
+         "nota": "Reemplazar x = 5 en f",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "9"
+        },
+        {
+         "der": "(f ∘ f)(3) = 9",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "enunciado": [
+    "Sean A = {−2, −1, 0, 1, 2} y B = {−1, 0, 1, 2, 3} y f: A → B definida mediante f(a) = a² − 1. Determinar:",
+    "a) f(0)  b) f(−1)  c) f(−2)  d) f⁻¹(−1)  e) f⁻¹(3)"
+   ],
+   "marcador": "Ejercicio 13: Imágenes y preimágenes",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: f no es inyectiva (f(−2) = f(2)), así que no tiene función inversa: f⁻¹(y) es la preimagen de y, el conjunto de los a ∈ A con f(a) = y.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "f(0)",
+     "marcador": "13.a",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "f(a)",
+         "rel": "=",
+         "der": "a² − 1"
+        },
+        {
+         "izq": "f(0)",
+         "rel": "=",
+         "der": [
+          "",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          "² − 1 = −1"
+         ],
+         "nota": "Reemplazar a = 0",
+         "notaColor": "producto"
+        },
+        {
+         "der": "f(0) = −1",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "f(−1)",
+     "marcador": "13.b",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "f(a)",
+         "rel": "=",
+         "der": "a² − 1"
+        },
+        {
+         "izq": "f(−1)",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "−1",
+           "color": "producto"
+          },
+          ")² − 1 = 1 − 1 = 0"
+         ],
+         "nota": "Reemplazar a = −1",
+         "notaColor": "producto"
+        },
+        {
+         "der": "f(−1) = 0",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "f(−2)",
+     "marcador": "13.c",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "f(a)",
+         "rel": "=",
+         "der": "a² − 1"
+        },
+        {
+         "izq": "f(−2)",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "−2",
+           "color": "producto"
+          },
+          ")² − 1 = 4 − 1 = 3"
+         ],
+         "nota": "Reemplazar a = −2",
+         "notaColor": "producto"
+        },
+        {
+         "der": "f(−2) = 3",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "f⁻¹(−1)",
+     "marcador": "13.d",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "a² − 1",
+         "rel": "=",
+         "der": "−1"
+        },
+        {
+         "izq": "a²",
+         "rel": "=",
+         "der": "0",
+         "nota": "Sumar 1 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "a",
+         "rel": "=",
+         "der": "0"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "f⁻¹(−1) = {0}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "f⁻¹(3)",
+     "marcador": "13.e",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "a² − 1",
+         "rel": "=",
+         "der": "3"
+        },
+        {
+         "izq": "a²",
+         "rel": "=",
+         "der": "4",
+         "nota": "Sumar 1 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "|a|",
+         "rel": "=",
+         "der": "2",
+         "nota": "Raíz cuadrada: √(a²) = |a|",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "a = 2 ∨ a = −2"
+        }
+       ]
+      },
+      {
+       "texto": "Los dos están en A."
+      },
+      {
+       "pasos": [
+        {
+         "der": "f⁻¹(3) = {−2, 2}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "enunciado": [
+    "Dada la función f: ℝ → ℝ definida por:",
+    "f(x) = x si x ≤ 0;  f(x) = x² si 0 < x ≤ 2;  f(x) = 5 si 2 < x",
+    "Hallar f⁻¹(B) para: a) B = (4)  b) B = {4, 5}  c) B = ]0, 4] ∪ {5}"
+   ],
+   "marcador": "Ejercicio 14: Preimágenes de una función por tramos",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: f⁻¹(B) es la preimagen de B: el conjunto de los x ∈ ℝ con f(x) ∈ B. Se busca tramo por tramo.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "generador": "funcion",
+     "op": {
+      "filas": [
+       {
+        "nombre": "f",
+        "texto": "x => x",
+        "color": "#1971c2",
+        "dominio": "x <= 0"
+       },
+       {
+        "nombre": "f",
+        "texto": "x => x**2",
+        "color": "#1971c2",
+        "dominio": "0 < x <= 2"
+       },
+       {
+        "nombre": "f",
+        "texto": "x => 5",
+        "color": "#1971c2",
+        "dominio": "x > 2"
+       }
+      ],
+      "xMin": "-3",
+      "xMax": "5",
+      "yAuto": false,
+      "yMin": "-3",
+      "yMax": "6",
+      "tamano": "mini",
+      "escalaIgual": false,
+      "tamNumeros": "S",
+      "fuente": "normal",
+      "grosor": "normal",
+      "cuadricula": true,
+      "cuadrada": true,
+      "soloEnteros": true,
+      "ocultarNumeros": false,
+      "referencia": false,
+      "posReferencia": "arriba",
+      "marcarExtremos": true,
+      "titulos": false
+     }
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "B = (4)",
+     "marcador": "14.a",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: «(4)» se lee como el conjunto {4}.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Tramo x ≤ 0: x = 4 no cumple x ≤ 0. Tramo 0 < x ≤ 2: x² = 4 da x = 2 (el −2 no está en el tramo). Tramo x > 2: f vale 5 ≠ 4."
+      },
+      {
+       "pasos": [
+        {
+         "der": "f⁻¹({4}) = {2}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "B = {4, 5}",
+     "marcador": "14.b",
+     "bloques": [
+      {
+       "texto": "Para el 4, del ítem a: x = 2. Para el 5: tramo x ≤ 0, x = 5 no cumple; tramo 0 < x ≤ 2, x² = 5 da x = √5 ≈ 2,24 > 2, no cumple; tramo x > 2, f(x) = 5 para todos: (2, ∞)."
+      },
+      {
+       "pasos": [
+        {
+         "der": "f⁻¹({4, 5}) = {2} ∪ (2, ∞) = [2, ∞)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "B = ]0, 4] ∪ {5}",
+     "marcador": "14.c",
+     "bloques": [
+      {
+       "texto": "Tramo x ≤ 0: f(x) = x ≤ 0, nunca está en ]0, 4] ni es 5. Tramo 0 < x ≤ 2: f(x) = x² está entre 0 (sin incluir) y 4: todos sirven. Tramo x > 2: f(x) = 5 ∈ B: todos sirven."
+      },
+      {
+       "pasos": [
+        {
+         "der": "f⁻¹(B) = (0, 2] ∪ (2, ∞) = (0, ∞)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "enunciado": [
+    "Hallar una expresión para f ∘ g en los siguientes casos e indique la imagen de f ∘ g:",
+    "a) f: ℝ → ℝ, f(x) = |x| y g: ℝ → ℝ, g(x) = x² − 3x",
+    "b) f: ℝ → ℝ × ℝ, f(x) = x² + 1 y g: ℕ → ℝ, g(n) = √n"
+   ],
+   "marcador": "Ejercicio 15: Expresión e imagen de f ∘ g",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "f(x) = |x| y g(x) = x² − 3x",
+     "marcador": "15.a",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "(f ∘ g)(x)",
+         "rel": "=",
+         "der": "f(g(x))"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "f(",
+          {
+           "t": "x² − 3x",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar g(x)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "|x² − 3x|",
+         "nota": "Aplicar f",
+         "notaColor": "producto"
+        },
+        {
+         "der": "(f ∘ g)(x) = |x² − 3x|",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Imagen: se despeja x de y = |x² − 3x|. Un valor absoluto nunca es negativo, así que y ≥ 0, y x² − 3x = y ∨ x² − 3x = −y. Para y ≥ 0, x² − 3x − y = 0 tiene discriminante 9 + 4y > 0: siempre hay un x real."
+      },
+      {
+       "pasos": [
+        {
+         "der": "Im(f ∘ g) = [0, ∞)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "f(x) = x² + 1 y g(n) = √n",
+     "marcador": "15.b",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: el codominio de f está mal escrito: f(x) = x² + 1 es un número real, no un par de ℝ × ℝ. Se toma f: ℝ → ℝ.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(f ∘ g)(n)",
+         "rel": "=",
+         "der": "f(g(n))"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "f(",
+          {
+           "t": "√n",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar g(n)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "√n",
+           "color": "producto"
+          },
+          ")² + 1"
+         ],
+         "nota": "Aplicar f",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "n + 1",
+         "nota": "(√n)² = n, porque n ≥ 0",
+         "notaColor": "producto"
+        },
+        {
+         "der": "(f ∘ g)(n) = n + 1, con n ∈ ℕ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Imagen: n ∈ ℕ = {1, 2, 3, …}, entonces n + 1 toma los valores 2, 3, 4, …"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Im(f ∘ g) = {2, 3, 4, …}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "enunciado": [
+    "Dadas las funciones",
+    "f: ℕ → ℕ, f(n) = n²/4 si n es par; f(n) = 2n + 1 en caso contrario,  y  g: ℕ × ℕ → ℕ, g(n, m) = n · m",
+    "Hallar (f ∘ g)(2, 3); (f ∘ g)(1, 1) y (f ∘ g)⁻¹(25)"
+   ],
+   "marcador": "Ejercicio 16: f ∘ g con g(n, m) = n · m",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "izq": "g(n, m)",
+       "rel": "=",
+       "der": "n · m"
+      },
+      {
+       "izq": "(f ∘ g)(2, 3)",
+       "rel": "=",
+       "der": [
+        "f(",
+        {
+         "t": "2 · 3",
+         "color": "producto"
+        },
+        ") = f(6)"
+       ],
+       "nota": "Calcular g(2, 3)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "",
+        {
+         "frac": [
+          {
+           "t": "6²",
+           "color": "producto"
+          },
+          "4"
+         ]
+        },
+        " = ",
+        {
+         "frac": [
+          "36",
+          "4"
+         ]
+        },
+        " = 9"
+       ],
+       "nota": "6 es par: n²/4",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "(f ∘ g)(1, 1)",
+       "rel": "=",
+       "der": [
+        "f(",
+        {
+         "t": "1 · 1",
+         "color": "producto"
+        },
+        ") = f(1)"
+       ],
+       "nota": "Calcular g(1, 1)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2 · ",
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " + 1 = 3"
+       ],
+       "nota": "1 es impar: 2n + 1",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "(f ∘ g)(2, 3) = 9;  (f ∘ g)(1, 1) = 3",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "(f ∘ g)⁻¹(25)",
+     "bloques": [
+      {
+       "texto": "Son los pares (n, m) con f(n · m) = 25. Primero se buscan los k ∈ ℕ con f(k) = 25:"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(k)",
+         "rel": "=",
+         "der": "25"
+        },
+        {
+         "izq": [
+          "k par: ",
+          {
+           "frac": [
+            "k²",
+            "4"
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": "25  ⇒  k² = 100  ⇒  k = 10",
+         "nota": "10 es par: sirve",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "k impar: 2k + 1",
+         "rel": "=",
+         "der": "25  ⇒  2k = 24  ⇒  k = 12",
+         "nota": "12 no es impar: no sirve",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Entonces n · m = 10, con n, m ∈ ℕ:"
+      },
+      {
+       "pasos": [
+        {
+         "der": "(f ∘ g)⁻¹(25) = {(1, 10), (2, 5), (5, 2), (10, 1)}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": "(f ∘ g)⁻¹(25)"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "enunciado": "Sean f: ℕ → ℝ, f(n) = √n y g: ℝ → ℝ⁺, g(x) = x² + 1, entonces g ∘ f: ℕ → ℝ⁺ está determinada por:",
+   "marcador": "Ejercicio 17: g ∘ f",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "izq": "(g ∘ f)(n)",
+       "rel": "=",
+       "der": "g(f(n))"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "g(",
+        {
+         "t": "√n",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Reemplazar f(n) = √n",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(",
+        {
+         "t": "√n",
+         "color": "producto"
+        },
+        ")² + 1"
+       ],
+       "nota": "Aplicar g",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "n + 1",
+       "nota": "(√n)² = n, porque n ≥ 0",
+       "notaColor": "producto"
+      },
+      {
+       "der": "(g ∘ f)(n) = n + 1",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "enunciado": [
+    "La velocidad de un móvil en función del tiempo que recorre 1 km se representa por la gráfica siguiente:",
+    "a) ¿Cuál es la velocidad en t = 1 hora?",
+    "b) Al aumentar el tiempo, ¿a qué velocidad tiende el móvil?",
+    "c) ¿Es una función creciente o decreciente?"
+   ],
+   "marcador": "Ejercicio 18: Velocidad en función del tiempo",
+   "bloques": [
+    {
+     "texto": "Para recorrer 1 km en t horas la velocidad es v = 1/t (km/h): es la curva del gráfico.",
+     "unir": true
+    },
+    {
+     "generador": "funcion",
+     "op": {
+      "filas": [
+       {
+        "nombre": "v",
+        "texto": "x => 1/x",
+        "color": "#e03131",
+        "dominio": "x > 0.2"
+       }
+      ],
+      "xMin": "0",
+      "xMax": "4.5",
+      "yAuto": false,
+      "yMin": "0",
+      "yMax": "5",
+      "tamano": "mini",
+      "escalaIgual": false,
+      "tamNumeros": "S",
+      "fuente": "normal",
+      "grosor": "normal",
+      "cuadricula": true,
+      "cuadrada": true,
+      "soloEnteros": true,
+      "ocultarNumeros": false,
+      "referencia": false,
+      "posReferencia": "arriba",
+      "marcarExtremos": true,
+      "titulos": false
+     }
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "¿Cuál es la velocidad en t = 1 hora?",
+     "marcador": "18.a",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "v(t)",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "t"
+           ]
+          }
+         ]
+        },
+        {
+         "izq": "v(1)",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            {
+             "t": "1",
+             "color": "producto"
+            }
+           ]
+          },
+          " = 1"
+         ],
+         "nota": "Reemplazar t = 1",
+         "notaColor": "producto"
+        },
+        {
+         "der": "v(1) = 1 km/h",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Al aumentar el tiempo, ¿a qué velocidad tiende el móvil?",
+     "marcador": "18.b",
+     "bloques": [
+      {
+       "texto": "Cuanto más grande es t, más chico es 1/t: v(2) = 0,5; v(4) = 0,25; v(10) = 0,1. La curva se acerca al eje t."
+      },
+      {
+       "pasos": [
+        {
+         "der": "La velocidad tiende a 0 km/h",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "¿Es una función creciente o decreciente?",
+     "marcador": "18.c",
+     "bloques": [
+      {
+       "texto": "Si t₁ < t₂, entonces 1/t₁ > 1/t₂ (con t > 0): a más tiempo, menos velocidad."
+      },
+      {
+       "pasos": [
+        {
+         "der": "Es decreciente",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "enunciado": "Escribir el dominio de las siguientes funciones:",
+   "marcador": "Ejercicio 19: Dominio desde el gráfico",
+   "bloques": [
+    {
+     "espacio": 8
+    },
+    {
+     "texto": "Nota para el estudiante: acá va el gráfico de la consigna (hay que pegarlo a mano en la pizarra: no se puede armar con el generador).",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "El dominio son los x para los que hay un punto del gráfico. La curva sigue en los dos extremos y se corta en tres asíntotas verticales, donde la función no está definida: x = −2, x = 0 y x = 4."
+    },
+    {
+     "pasos": [
+      {
+       "der": "Dom f = ℝ − {−2, 0, 4}",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: los valores de las asíntotas se leyeron del gráfico (cada cuadrado es una unidad): compararlos con el original.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "enunciado": "Dado el siguiente gráfico de una función, indique los intervalos de crecimiento,",
+   "marcador": "Ejercicio 20: Intervalos de crecimiento",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la consigna está cortada después de «crecimiento,»; se indican los intervalos de crecimiento, decrecimiento y donde es constante.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "generador": "funcion",
+     "op": {
+      "filas": [
+       {
+        "nombre": "f",
+        "texto": "x => 2",
+        "color": "#e03131",
+        "dominio": "-9 <= x <= -6"
+       },
+       {
+        "nombre": "f",
+        "texto": "x => 0.5 + 1.5*Math.cos(Math.PI*(x + 6)/3)",
+        "color": "#e03131",
+        "dominio": "-6 < x <= -3"
+       },
+       {
+        "nombre": "f",
+        "texto": "x => 1.5 - 2.5*Math.cos(Math.PI*(x + 3)/3)",
+        "color": "#e03131",
+        "dominio": "-3 < x <= 0"
+       },
+       {
+        "nombre": "f",
+        "texto": "x => 3 + Math.cos(Math.PI*x/3)",
+        "color": "#e03131",
+        "dominio": "0 < x <= 3"
+       },
+       {
+        "nombre": "f",
+        "texto": "x => 3 - Math.cos(Math.PI*(x - 3)/3)",
+        "color": "#e03131",
+        "dominio": "3 < x <= 6"
+       },
+       {
+        "nombre": "f",
+        "texto": "x => 4",
+        "color": "#e03131",
+        "dominio": "6 < x <= 8"
+       }
+      ],
+      "xMin": "-10",
+      "xMax": "9",
+      "yAuto": false,
+      "yMin": "-2",
+      "yMax": "5",
+      "tamano": "mini",
+      "escalaIgual": false,
+      "tamNumeros": "S",
+      "fuente": "normal",
+      "grosor": "normal",
+      "cuadricula": true,
+      "cuadrada": true,
+      "soloEnteros": true,
+      "ocultarNumeros": false,
+      "referencia": false,
+      "posReferencia": "arriba",
+      "marcarExtremos": true,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "Se recorre el gráfico de izquierda a derecha (Dom f = [−9, 8]):"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "Creciente en",
+       "rel": "",
+       "der": "(−3, 0) y (3, 6)"
+      },
+      {
+       "izq": "Decreciente en",
+       "rel": "",
+       "der": "(−6, −3) y (0, 3)"
+      },
+      {
+       "izq": "Constante en",
+       "rel": "",
+       "der": "(−9, −6) y (6, 8)"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "der": "Crece en (−3, 0) ∪ (3, 6); decrece en (−6, −3) ∪ (0, 3); constante en (−9, −6) ∪ (6, 8)",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "texto": "Nota para el estudiante: el gráfico se rearmó con el generador a partir del original (mismos puntos: (−6, 2), (−3, −1), (0, 4), (3, 2), (6, 4)); los tramos curvos son aproximados.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "enunciado": [
+    "Representar gráficamente las siguientes funciones lineales e indicar dominio, imagen, intervalos de crecimiento o decrecimiento:",
+    [
+     "a) y = −",
+     {
+      "frac": [
+       "3",
+       "4"
+      ]
+     },
+     "x   b) y = 1,5x − 2   c) y = ",
+     {
+      "frac": [
+       "1",
+       "2"
+      ]
+     },
+     "x + 3"
+    ]
+   ],
+   "marcador": "Ejercicio 21: Funciones lineales",
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "y = −3/4 x",
+     "marcador": "21.a: y = −3/4 x",
+     "bloques": [
+      {
+       "generador": "funcion",
+       "op": {
+        "filas": [
+         {
+          "nombre": "y",
+          "texto": "x => -3*x/4",
+          "color": "#1971c2",
+          "puntos": "0, 4"
+         }
+        ],
+        "xMin": "-4",
+        "xMax": "4",
+        "yAuto": false,
+        "yMin": "-3",
+        "yMax": "3",
+        "tamano": "mini",
+        "escalaIgual": false,
+        "tamNumeros": "S",
+        "fuente": "normal",
+        "grosor": "normal",
+        "cuadricula": true,
+        "cuadrada": true,
+        "soloEnteros": true,
+        "ocultarNumeros": false,
+        "referencia": false,
+        "posReferencia": "arriba",
+        "marcarExtremos": true,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "Es una recta de pendiente −3/4 < 0. Dominio: se puede calcular para cualquier x real. Imagen: se despeja x."
+      },
+      {
+       "pasos": [
+        {
+         "izq": "y",
+         "rel": "=",
+         "der": [
+          "−",
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          },
+          "x"
+         ]
+        },
+        {
+         "izq": "4y",
+         "rel": "=",
+         "der": "−3x",
+         "nota": "Multiplicar por 4 los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "−",
+          {
+           "frac": [
+            "4y",
+            "3"
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": "x",
+         "nota": "Dividir los dos miembros por −3",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Para cualquier y real hay un x: la imagen es ℝ."
+      },
+      {
+       "pasos": [
+        {
+         "der": "Dom = ℝ;  Im = ℝ;  decreciente en ℝ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "y = 1,5x − 2",
+     "marcador": "21.b: y = 1,5x − 2",
+     "bloques": [
+      {
+       "generador": "funcion",
+       "op": {
+        "filas": [
+         {
+          "nombre": "y",
+          "texto": "x => 1.5*x - 2",
+          "color": "#1971c2",
+          "puntos": "0, 2"
+         }
+        ],
+        "xMin": "-2",
+        "xMax": "4",
+        "yAuto": false,
+        "yMin": "-4",
+        "yMax": "4",
+        "tamano": "mini",
+        "escalaIgual": false,
+        "tamNumeros": "S",
+        "fuente": "normal",
+        "grosor": "normal",
+        "cuadricula": true,
+        "cuadrada": true,
+        "soloEnteros": true,
+        "ocultarNumeros": false,
+        "referencia": false,
+        "posReferencia": "arriba",
+        "marcarExtremos": true,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "Es una recta de pendiente 1,5 > 0. Dominio: se puede calcular para cualquier x real. Imagen: se despeja x."
+      },
+      {
+       "pasos": [
+        {
+         "izq": "y",
+         "rel": "=",
+         "der": "1,5x − 2"
+        },
+        {
+         "izq": "y + 2",
+         "rel": "=",
+         "der": "1,5x",
+         "nota": "Sumar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "y + 2",
+            "1,5"
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": "x",
+         "nota": "Dividir los dos miembros por 1,5",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Para cualquier y real hay un x: la imagen es ℝ."
+      },
+      {
+       "pasos": [
+        {
+         "der": "Dom = ℝ;  Im = ℝ;  creciente en ℝ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "y = 1/2 x + 3",
+     "marcador": "21.c: y = 1/2 x + 3",
+     "bloques": [
+      {
+       "generador": "funcion",
+       "op": {
+        "filas": [
+         {
+          "nombre": "y",
+          "texto": "x => x/2 + 3",
+          "color": "#1971c2",
+          "puntos": "-6, 0"
+         }
+        ],
+        "xMin": "-7",
+        "xMax": "3",
+        "yAuto": false,
+        "yMin": "-1",
+        "yMax": "5",
+        "tamano": "mini",
+        "escalaIgual": false,
+        "tamNumeros": "S",
+        "fuente": "normal",
+        "grosor": "normal",
+        "cuadricula": true,
+        "cuadrada": true,
+        "soloEnteros": true,
+        "ocultarNumeros": false,
+        "referencia": false,
+        "posReferencia": "arriba",
+        "marcarExtremos": true,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "Es una recta de pendiente 1/2 > 0. Dominio: se puede calcular para cualquier x real. Imagen: se despeja x."
+      },
+      {
+       "pasos": [
+        {
+         "izq": "y",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          "x + 3"
+         ]
+        },
+        {
+         "izq": "y − 3",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          "x"
+         ],
+         "nota": "Restar 3 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2(y − 3)",
+         "rel": "=",
+         "der": "x",
+         "nota": "Multiplicar por 2 los dos miembros",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Para cualquier y real hay un x: la imagen es ℝ."
+      },
+      {
+       "pasos": [
+        {
+         "der": "Dom = ℝ;  Im = ℝ;  creciente en ℝ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
