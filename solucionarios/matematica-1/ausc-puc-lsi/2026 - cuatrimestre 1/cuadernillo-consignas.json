@@ -1,0 +1,234 @@
+{
+ "formato": "unzip.mat/cuadernillo@1",
+ "titulo": "Consignas Matemática 1 — Año 2026 · Cuatrimestre 1",
+ "cabecera": "Matemática 1\nConsignas de los trabajos prácticos - Año 2026 - Cuatrimestre 1",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Cuadernillo de consignas",
+  "fuente": "Trabajos prácticos de Matemática I, primer cuatrimestre 2026",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "escala": 0.8,
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true,
+  "partesEnImpar": true
+ },
+ "soloConsignas": {
+  "factor": 0.8,
+  "min": 4,
+  "max": 16
+ },
+ "plantillas": {
+  "titulo": "Matemática 1 — {rotulo}: {tema}",
+  "subtitulo": "Consignas · Año 2026 · Cuatrimestre 1",
+  "cabecera": "Matemática 1\n{rotulo} - {temaCabecera} - Consignas - Año 2026 - Cuatrimestre 1",
+  "marcador": "{rotulo}: {tema}"
+ },
+ "marcadores": {
+  "ejercicio": "{rotulo}",
+  "item": "{rotulo}: {enunciado}"
+ },
+ "partes": [
+  {
+   "tipo": "caratula",
+   "antetitulo": "Matemática 1",
+   "titulo": "Consignas de los trabajos prácticos",
+   "subtitulo": "Año 2026 · Cuatrimestre 1",
+   "lineas": [
+    "Trabajos prácticos 1 a 10 y supuestos teóricos, con lugar para resolverlos"
+   ],
+   "pie": "AUSC - PUC - LSI"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Enlaces",
+   "sinCabecera": true,
+   "impar": false,
+   "enIndice": false,
+   "bloques": [
+    {
+     "texto": "La versión digital de este cuadernillo, el solucionario con las resoluciones paso a paso y los proyectos con los que se armaron. En el PDF, cada código también se puede tocar.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "espacio": 1
+    },
+    {
+     "qr": "https://github.com/Tapulela/unzip.mat-solucionarios/releases/download/consignas-matematica-1-2026-c1/Consignas-Matematica-1-2026-C1.pdf",
+     "titulo": "Este cuadernillo en PDF"
+    },
+    {
+     "qr": "https://github.com/Tapulela/unzip.mat-solucionarios/releases/download/cuadernillo-matematica-1-2026-c1/Solucionario-Matematica-1-2026-C1.pdf",
+     "titulo": "Solucionario (las resoluciones)",
+     "alLado": true
+    },
+    {
+     "espacio": 1
+    },
+    {
+     "qr": "https://github.com/Tapulela/unzip.mat-solucionarios",
+     "titulo": "Repositorio del solucionario"
+    },
+    {
+     "qr": "https://tapulela.github.io/unzip.mat/",
+     "titulo": "Pizarra unzip.mat en línea",
+     "alLado": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Presentación",
+   "enIndice": false,
+   "bloques": [
+    "Este cuadernillo reúne las consignas de los trabajos prácticos y de los supuestos teóricos de Matemática 1, en el mismo orden que el solucionario. Debajo de cada ejercicio, o de cada ítem, queda un lugar en blanco para resolverlo a mano.",
+    "El lugar es aproximado: se calculó a partir del largo de cada resolución. Si no alcanza, se puede seguir en una hoja aparte.",
+    "Algunas cosas a tener en cuenta:",
+    "•  No es un material oficial de la cátedra.",
+    "•  Puede contener errores. Se agradece el aviso de cualquier error o sugerencia.",
+    "•  Conviene resolver cada ejercicio sin ayuda y recién después compararlo con el solucionario (los ejercicios tienen los mismos números en los dos cuadernillos).",
+    "•  Ante una duda sobre cómo se espera una respuesta, vale lo que indique el docente del curso.",
+    {
+     "espacio": 1
+    },
+    "De estudiantes para estudiantes."
+   ]
+  },
+  {
+   "tipo": "indice",
+   "titulo": "Contenido",
+   "impar": false,
+   "compacto": true,
+   "soloEjercicios": true
+  },
+  {
+   "ruta": "../tps/logica-proposicional-b/solucion.json",
+   "rotulo": "T.P. 1"
+  },
+  {
+   "ruta": "../tps/logica-proposicional-2-a/solucion.json",
+   "rotulo": "T.P. 2"
+  },
+  {
+   "ruta": "../tps/teoria-de-conjuntos-b/solucion.json",
+   "rotulo": "T.P. 3"
+  },
+  {
+   "ruta": "../tps/relaciones-binarias-b/solucion.json",
+   "rotulo": "T.P. 4"
+  },
+  {
+   "ruta": "../tps/estructuras-algebraicas-b/solucion.json",
+   "rotulo": "T.P. 5"
+  },
+  {
+   "ruta": "../tps/algebra-de-boole-b/solucion.json",
+   "rotulo": "T.P. 6"
+  },
+  {
+   "ruta": "../tps/sistemas-numericos-n-y-z-a/solucion.json",
+   "rotulo": "T.P. 7",
+   "bloques": [
+    {
+     "texto": "Aclaración: en el enunciado de la cátedra este trabajo práctico figura como «Trabajo Práctico 6». Se optó por llamarlo T.P. 7 porque en el primer cuatrimestre de 2026 el número 6 está repetido: ya hay otro T.P. 6 (Álgebra de Boole).",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "ruta": "../tps/numeros-reales/solucion.json",
+   "rotulo": "T.P. 8",
+   "bloques": [
+    {
+     "texto": "Aclaración: en el enunciado de la cátedra este trabajo práctico figura como «Trabajo Práctico 7: Números Reales». Se optó por llamarlo T.P. 8 porque en el primer cuatrimestre de 2026 el número 7 ya corresponde a Sistemas numéricos ℕ y ℤ.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "ruta": "../tps/progresiones-y-combinatoria/solucion.json",
+   "rotulo": "T.P. 9",
+   "bloques": [
+    {
+     "texto": "Aclaración: en el enunciado de la cátedra este trabajo práctico figura como «Trabajo Práctico 8: Progresiones y combinatoria». Se optó por llamarlo T.P. 9 porque en el primer cuatrimestre de 2026 el número 8 ya corresponde a Números reales.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "ruta": "../tps/numeros-complejos-a/solucion.json",
+   "rotulo": "T.P. 10"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Supuestos teóricos",
+   "bloques": [
+    "Esta sección reúne las consignas de los supuestos teóricos de la materia. No llevan número: hay uno por tema y van en el mismo orden que los trabajos prácticos.",
+    "Cada supuesto teórico empieza en una hoja nueva y lleva su propia cabecera.",
+    {
+     "espacio": 1
+    },
+    {
+     "seccion": "Temas",
+     "bloques": [
+      "•  Teoría de conjuntos",
+      "•  Relaciones binarias",
+      "•  Estructuras algebraicas",
+      "•  Números naturales y enteros",
+      "•  Números reales"
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "../tps/supuestos-teoricos-teoria-de-conjuntos/solucion.json",
+   "rotulo": "Supuestos teóricos",
+   "nivel": 2,
+   "marcador": "{tema}"
+  },
+  {
+   "ruta": "../tps/supuestos-teoricos-relaciones-binarias/solucion.json",
+   "rotulo": "Supuestos teóricos",
+   "nivel": 2,
+   "marcador": "{tema}"
+  },
+  {
+   "ruta": "../tps/supuestos-teoricos-estructuras-algebraicas/solucion.json",
+   "rotulo": "Supuestos teóricos",
+   "nivel": 2,
+   "marcador": "{tema}"
+  },
+  {
+   "ruta": "../tps/supuestos-teoricos-naturales-y-enteros/solucion.json",
+   "rotulo": "Supuestos teóricos",
+   "nivel": 2,
+   "marcador": "{tema}"
+  },
+  {
+   "ruta": "../tps/supuestos-teoricos-numeros-reales/solucion.json",
+   "rotulo": "Supuestos teóricos",
+   "nivel": 2,
+   "marcador": "{tema}"
+  }
+ ]
+}
