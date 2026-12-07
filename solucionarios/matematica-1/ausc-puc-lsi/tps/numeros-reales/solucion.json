@@ -427,7 +427,7 @@
                   "izq": "|x − 8|",
                   "rel": "=",
                   "der": "1",
-                  "nota": "√ de ambos miembros: √(a²) = |a|",
+                  "nota": "Raíz cuadrada en ambos miembros: √(a²) = |a|",
                   "notaColor": "producto"
                 },
                 {
@@ -780,7 +780,7 @@
                       ]
                     }
                   ],
-                  "nota": "√ de ambos miembros: √(a²) = |a|",
+                  "nota": "Raíz cuadrada en ambos miembros: √(a²) = |a|",
                   "notaColor": "producto"
                 },
                 {
@@ -965,7 +965,7 @@
                   "izq": "|x − 6|",
                   "rel": "=",
                   "der": "√27",
-                  "nota": "√ de ambos miembros: √(a²) = |a|",
+                  "nota": "Raíz cuadrada en ambos miembros: √(a²) = |a|",
                   "notaColor": "producto"
                 },
                 {
@@ -1288,7 +1288,7 @@
                     }
                   ],
                   "nota": [
-                    "√ de ambos miembros:",
+                    "Raíz cuadrada en ambos miembros:",
                     "√(a²) = |a|; √4 = 2"
                   ],
                   "notaColor": "producto"
@@ -1587,7 +1587,7 @@
                       ]
                     }
                   ],
-                  "nota": "√ de ambos miembros: √(a²) = |a|",
+                  "nota": "Raíz cuadrada en ambos miembros: √(a²) = |a|",
                   "notaColor": "producto"
                 },
                 {
@@ -1869,7 +1869,7 @@
                     }
                   ],
                   "nota": [
-                    "√ de ambos miembros:",
+                    "Raíz cuadrada en ambos miembros:",
                     "√(a²) = |a|; √4 = 2"
                   ],
                   "notaColor": "producto"
@@ -2293,7 +2293,7 @@
                       ]
                     }
                   ],
-                  "nota": "√ de ambos miembros: √(a²) = |a|",
+                  "nota": "Raíz cuadrada en ambos miembros: √(a²) = |a|",
                   "notaColor": "producto"
                 },
                 {
@@ -3559,7 +3559,11 @@
       "enunciado": "Resolver la siguiente desigualdad: x² − x − 2 > 0",
       "bloques": [
         {
-          "texto": "Para factorizar x² − x − 2 se aplica descomposición: el término lineal se arma con a y c (b = a + c, −1 = 1 + (−2)):",
+          "texto": "Para factorizar x² − x − 2 se aplica descomposición: el término lineal se arma con a y c:",
+          "unir": true
+        },
+        {
+          "texto": "b = a + c,  −1 = 1 + (−2)",
           "unir": true
         },
         {
@@ -4147,7 +4151,7 @@
               "rel": "≠",
               "der": "4",
               "nota": [
-                "√ de ambos miembros:",
+                "Raíz cuadrada en ambos miembros:",
                 "√(x²) = |x|; √16 = 4"
               ],
               "notaColor": "producto"

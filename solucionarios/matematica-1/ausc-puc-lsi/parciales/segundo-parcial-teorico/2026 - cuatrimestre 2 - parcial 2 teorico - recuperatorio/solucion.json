@@ -1274,7 +1274,7 @@
    "enunciado": "Demostrar para todo n ≥ 1 que 4ⁿ − 1 es divisible por 3",
    "bloques": [
     {
-     "texto": "Un entero a es divisible por 3 si existe q ∈ ℤ tal que a = 3 · q. Se demuestra por inducción.",
+     "texto": "Un entero es divisible por 3 si es igual a 3 por un entero. Se demuestra por inducción.",
      "color": "azul"
     },
     {
@@ -1356,7 +1356,7 @@
       },
       {
        "rel": "",
-       "der": "4ᵏ − 1 = 3 · q, con q ∈ ℤ",
+       "der": "∃p ∈ ℤ: 4ᵏ − 1 = 3p",
        "caja": "#e8590c"
       },
       {
@@ -1367,119 +1367,133 @@
       },
       {
        "rel": "",
-       "der": "4ᵏ⁺¹ − 1 = 3 · q′, con q′ ∈ ℤ"
+       "der": "∃q ∈ ℤ: 4ᵏ⁺¹ − 1 = 3q"
       }
      ],
      "entero": true
     },
     {
+     "texto": "Demostración, partiendo de la hipótesis:",
+     "color": "azul",
+     "unir": true
+    },
+    {
      "pasos": [
       {
-       "der": "4ᵏ⁺¹ − 1"
+       "izq": "4ᵏ − 1",
+       "rel": "=",
+       "der": "3p"
       },
       {
-       "rel": "=",
-       "der": [
-        {
-         "t": "4 · 4ᵏ",
-         "color": "producto"
-        },
-        " − 1"
-       ],
-       "nota": [
-        "Producto de potencias de igual base:",
-        "4ᵏ⁺¹ = 4 · 4ᵏ"
-       ],
-       "notaColor": "producto"
-      },
-      {
-       "rel": "=",
-       "der": [
-        "4 · 4ᵏ",
-        {
-         "t": " − 4 + 4",
-         "color": "suma"
-        },
-        " − 1"
-       ],
-       "nota": "Restar y sumar 4",
-       "notaColor": "suma"
-      },
-      {
-       "rel": "=",
-       "der": [
-        {
-         "t": "4 · (",
-         "color": "producto"
-        },
-        "4ᵏ ",
-        {
-         "t": "−",
-         "color": "producto"
-        },
-        " 1",
-        {
-         "t": ")",
-         "color": "producto"
-        },
-        " + 4 − 1"
-       ],
-       "nota": "Sacar factor común 4",
-       "notaColor": "producto"
-      },
-      {
-       "rel": "=",
-       "der": [
-        "4 · ",
+       "izq": [
         "(4ᵏ − 1)",
-        " + ",
         {
-         "t": "3",
+         "t": " · 4",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "3p",
+        {
+         "t": " · 4",
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar ambos miembros por 4",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "4ᵏ",
+        {
+         "t": " · 4",
+         "color": "producto"
+        },
+        " − 1",
+        {
+         "t": " · 4",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": "3p · 4",
+       "nota": "Aplicar la distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "4",
+        {
+         "t": "ᵏ⁺¹",
+         "color": "producto"
+        },
+        " − 1 · 4"
+       ],
+       "rel": "=",
+       "der": "3p · 4",
+       "nota": "Producto de potencias de igual base",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "4ᵏ⁺¹ − ",
+        {
+         "t": "4",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": {
+        "t": "12p",
+        "color": "producto"
+       },
+       "nota": "Resolver los productos",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "4ᵏ⁺¹ − 4",
+        {
+         "t": " + 3",
          "color": "suma"
         }
        ],
-       "nota": "Resolver la resta",
-       "notaColor": "suma",
-       "marcar": {
-        "de": 1,
-        "a": 1,
-        "texto": [
-         "Aplicar hipótesis de inducción"
-        ],
-        "color": "#e8590c"
-       }
-      },
-      {
        "rel": "=",
        "der": [
-        "4 · ",
+        "12p",
         {
-         "t": "3 · q",
-         "color": "#e8590c"
-        },
-        " + 3"
-       ]
-      },
-      {
-       "rel": "=",
-       "der": [
-        {
-         "t": "12q",
-         "color": "producto"
-        },
-        " + 3"
+         "t": " + 3",
+         "color": "suma"
+        }
        ],
-       "nota": "Resolver el producto",
-       "notaColor": "producto"
+       "nota": "Sumar 3 en ambos miembros",
+       "notaColor": "suma"
       },
       {
+       "izq": [
+        "4ᵏ⁺¹ ",
+        {
+         "t": "− 1",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": "12p + 3",
+       "nota": "Resolver la suma",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        "4ᵏ⁺¹ − 1"
+       ],
        "rel": "=",
        "der": [
         {
          "t": "3 · (",
          "color": "producto"
         },
-        "4q ",
+        "4p ",
         {
          "t": "+",
          "color": "producto"
@@ -1496,21 +1510,32 @@
      ]
     },
     {
-     "texto": "q es entero, por hipótesis. 4q es entero, porque el producto de enteros es entero. 4q + 1 es entero, porque la suma de enteros es entera. Con q′ = 4q + 1 ∈ ℤ:",
-     "color": "azul",
-     "unir": true
+     "pasos": [
+      {
+       "der": "→ p es entero, por hipótesis.",
+       "color": "azul"
+      },
+      {
+       "der": "→ 4p es entero, porque el producto de enteros es entero.",
+       "color": "azul"
+      },
+      {
+       "der": "→ 4p + 1 es entero, porque la suma de enteros es entera.",
+       "color": "azul"
+      }
+     ]
     },
     {
      "pasos": [
       {
-       "der": "4ᵏ⁺¹ − 1 = 3 · (4q + 1), con 4q + 1 ∈ ℤ",
+       "der": "4ᵏ⁺¹ − 1 = 3 · (4p + 1), con 4p + 1 ∈ ℤ",
        "color": "azul",
        "caja": "azul"
       }
      ]
     },
     {
-     "texto": "P(k) → P(k + 1). Como vale P(1), por inducción:",
+     "texto": "Partiendo de la hipótesis, se llegó a que 4ᵏ⁺¹ − 1 es igual a 3 por un entero, es decir, es múltiplo de 3. Por lo tanto P(k) → P(k + 1). Como vale P(1), por inducción:",
      "color": "azul",
      "unir": true
     },

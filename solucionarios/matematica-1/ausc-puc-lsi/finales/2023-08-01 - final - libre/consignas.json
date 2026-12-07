@@ -1,0 +1,129 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Consignas · 1 de agosto de 2023",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 01/08/2023",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2023,
+  "tp": "Examen final libre",
+  "fuente": "Foto del examen final libre del 01/08/2023 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Circuito de compuertas NOR",
+   "enunciado": "Dado el siguiente esquema obtenga la función de salida (S) y simplifíquela",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Veces que se ejecuta WRITE",
+   "enunciado": "Dado el siguiente programa de ordenador, calcular el número de veces que ejecuta la instrucción WRITE:\nFOR I = 1 TO 10 DO\n    FOR J = 16 DOWNTO 7 STEP 2 DO\n        FOR K = 6 TO 15 DO\n            WRITE ((I − K)ᴶ)",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Aprobaré lógica, si Dios quiere",
+   "enunciado": [
+    "Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a cada constante proposicional que uses, y escribiéndolos en forma condicional con la conclusión como consecuente:",
+    "Aprobaré lógica, si Dios quiere. Aprobaré lógica si y sólo si estudio y hago todos los ejercicios. Sin embargo, no he hecho los ejercicios, así que Dios no quiere que apruebe lógica"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: aSb ⇔ ∃m ∈ ℤ: a = b · 3ᵐ⁺¹ en ℝ",
+   "enunciado": "En el conjunto de los números reales ℝ definimos la relación S por: aSb ⇔ ∃m ∈ ℤ tal que a = b · 3ᵐ⁺¹. Analice utilizando las propiedades.",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Inducción 7 · 16ⁿ⁻¹ + 3 divisible por 5",
+   "enunciado": "Demostrar por inducción matemática que 7 · 16ⁿ⁻¹ + 3 es divisible entre 5, para todo n ∈ ℕ.",
+   "bloques": []
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: x² − x − 2 > 0",
+   "enunciado": "Resolver la siguiente desigualdad: x² − x − 2 > 0 y graficar el conjunto solución",
+   "bloques": []
+  },
+  {
+   "numero": 7,
+   "marcador": "Ejercicio 7: z · √2 cis 315° = 1",
+   "enunciado": "Determinar un número complejo z, tal que multiplicado por √2 cis 315° sea igual a uno",
+   "bloques": []
+  },
+  {
+   "numero": 8,
+   "marcador": "Ejercicio 8: Estructura de (S, +, ·), S = {a + b√2}",
+   "enunciado": "Sean S = {a + b · √2 / a, b ∈ ℚ} y las operaciones de adición y multiplicación definidas en ℝ. Analizar la estructura de la terna (S, +, ·)",
+   "bloques": []
+  },
+  {
+   "numero": 9,
+   "marcador": "Ejercicio 9: Funciones 1/(3x − x²) y √(x² − 1)",
+   "enunciado": "Dadas las funciones: a) determine el dominio de definición, b) la composición de fog, c) la función inversa si es posible, e) analice la paridad.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "9.a: Dominios",
+     "enunciado": "Determine el dominio de definición",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "9.b: Composición f∘g",
+     "enunciado": "La composición f∘g",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "9.c: Función inversa",
+     "enunciado": "La función inversa si es posible",
+     "bloques": []
+    },
+    {
+     "numero": "e",
+     "marcador": "9.e: Paridad",
+     "enunciado": "Analice la paridad",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "marcador": "Ejercicio 10: S₆ = 9 · S₃, hallar la razón",
+   "enunciado": "La suma de los 6 primeros términos de una es 9 veces la suma de los tres primeros términos, determine su razón. (a₁ ≠ 0, r ≠ 1)",
+   "bloques": []
+  }
+ ]
+}

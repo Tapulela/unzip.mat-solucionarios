@@ -71,7 +71,7 @@
             "decimal exacto"
            ],
            [
-            "∛8",
+            "√[3]8",
             "2",
             "natural"
            ],
@@ -365,7 +365,7 @@
             }
            ],
            [
-            "∛8",
+            "√[3]8",
             {
              "t": "∈",
              "color": "azul"
@@ -4833,7 +4833,11 @@
          ]
         },
         {
-         "texto": "Para factorizar 2k² + 3k + 1 se aplica descomposición: el término lineal se arma con a y c (b = a + c, 3 = 2 + 1):",
+         "texto": "Para factorizar 2k² + 3k + 1 se aplica descomposición: el término lineal se arma con a y c:",
+         "unir": true
+        },
+        {
+         "texto": "b = a + c,  3 = 2 + 1",
          "unir": true
         },
         {

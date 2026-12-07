@@ -305,7 +305,7 @@
        ]
       },
       {
-       "texto": "Nota para el estudiante: en ℝ, la raíz cúbica de un número es única (no aparece ± como en la raíz cuadrada), por eso ∛(a³) = a para todo a ∈ ℝ.",
+       "texto": "Nota para el estudiante: en ℝ, la raíz cúbica de un número es única (no aparece ± como en la raíz cuadrada), por eso √[3](a³) = a para todo a ∈ ℝ.",
        "color": "gris",
        "tam": "S"
       },
@@ -362,7 +362,7 @@
        ]
       },
       {
-       "texto": "La raíz cúbica existe para todo y ∈ ℝ, también para los negativos (por ejemplo ∛(−8) = −2). Verificación:"
+       "texto": "La raíz cúbica existe para todo y ∈ ℝ, también para los negativos (por ejemplo √[3](−8) = −2). Verificación:"
       },
       {
        "pasos": [
@@ -1075,44 +1075,34 @@
          "pasos": [
           {
            "rel": "",
-           "der": {
-            "tabla": [
-             [
-              "x = 1 ⇒ ",
-              "1 ∈ ℝ",
-              " → ",
-              "f(−1) = f(1)"
-             ],
-             [
-              "",
-              "",
-              "",
-              "−2 = 0"
-             ],
-             [
-              "",
-              {
-               "t": "V",
-               "color": "verde"
-              },
-              "→",
-              {
-               "t": "F",
-               "color": "rojo"
-              }
-             ],
-             [
-              "",
-              "",
-              {
-               "t": "F",
-               "color": "rojo"
-              },
-              ""
-             ]
-            ],
-            "alinear": "centro"
-           }
+           "der": "x = 1  ⇒  1 ∈ ℝ → f(−1) = f(1)"
+          },
+          {
+           "rel": "",
+           "der": "x = 1  ⇒  1 ∈ ℝ → −2 = 0"
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "                   V",
+             "color": "verde"
+            },
+            "    →",
+            {
+             "t": "      F",
+             "color": "rojo"
+            }
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "                           F",
+             "color": "rojo"
+            }
+           ]
           }
          ],
          "entero": true
@@ -1235,44 +1225,34 @@
          "pasos": [
           {
            "rel": "",
-           "der": {
-            "tabla": [
-             [
-              "x = 1 ⇒ ",
-              "1 ∈ ℝ",
-              " → ",
-              "f(−1) = −f(1)"
-             ],
-             [
-              "",
-              "",
-              "",
-              "−2 = 0"
-             ],
-             [
-              "",
-              {
-               "t": "V",
-               "color": "verde"
-              },
-              "→",
-              {
-               "t": "F",
-               "color": "rojo"
-              }
-             ],
-             [
-              "",
-              "",
-              {
-               "t": "F",
-               "color": "rojo"
-              },
-              ""
-             ]
-            ],
-            "alinear": "centro"
-           }
+           "der": "x = 1  ⇒  1 ∈ ℝ → f(−1) = −f(1)"
+          },
+          {
+           "rel": "",
+           "der": "x = 1  ⇒  1 ∈ ℝ → −2 = 0"
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "                   V",
+             "color": "verde"
+            },
+            "    →",
+            {
+             "t": "      F",
+             "color": "rojo"
+            }
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "                           F",
+             "color": "rojo"
+            }
+           ]
           }
          ],
          "entero": true
@@ -3440,44 +3420,49 @@
          "pasos": [
           {
            "rel": "",
-           "der": {
-            "tabla": [
-             [
-              "x = 1 ⇒ ",
-              "1 ∈ ℝ − {7}",
-              " → ",
-              "h(−1) = h(1)"
-             ],
-             [
-              "",
-              "",
-              "",
-              "−3/8 = −1/2"
-             ],
-             [
-              "",
-              {
-               "t": "V",
-               "color": "verde"
-              },
-              "→",
-              {
-               "t": "F",
-               "color": "rojo"
-              }
-             ],
-             [
-              "",
-              "",
-              {
-               "t": "F",
-               "color": "rojo"
-              },
-              ""
+           "der": "x = 1  ⇒  1 ∈ ℝ − {7} → h(−1) = h(1)"
+          },
+          {
+           "rel": "",
+           "der": [
+            "x = 1  ⇒  1 ∈ ℝ − {7} → −",
+            {
+             "frac": [
+              "3",
+              "8"
              ]
-            ],
-            "alinear": "centro"
-           }
+            },
+            " = −",
+            {
+             "frac": [
+              "1",
+              "2"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "                        V",
+             "color": "verde"
+            },
+            "         →",
+            {
+             "t": "        F",
+             "color": "rojo"
+            }
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "                                    F",
+             "color": "rojo"
+            }
+           ]
           }
          ],
          "entero": true
@@ -3621,44 +3606,49 @@
          "pasos": [
           {
            "rel": "",
-           "der": {
-            "tabla": [
-             [
-              "x = 1 ⇒ ",
-              "1 ∈ ℝ − {7}",
-              " → ",
-              "h(−1) = −h(1)"
-             ],
-             [
-              "",
-              "",
-              "",
-              "−3/8 = 1/2"
-             ],
-             [
-              "",
-              {
-               "t": "V",
-               "color": "verde"
-              },
-              "→",
-              {
-               "t": "F",
-               "color": "rojo"
-              }
-             ],
-             [
-              "",
-              "",
-              {
-               "t": "F",
-               "color": "rojo"
-              },
-              ""
+           "der": "x = 1  ⇒  1 ∈ ℝ − {7} → h(−1) = −h(1)"
+          },
+          {
+           "rel": "",
+           "der": [
+            "x = 1  ⇒  1 ∈ ℝ − {7} → −",
+            {
+             "frac": [
+              "3",
+              "8"
              ]
-            ],
-            "alinear": "centro"
-           }
+            },
+            " = ",
+            {
+             "frac": [
+              "1",
+              "2"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "                        V",
+             "color": "verde"
+            },
+            "         →",
+            {
+             "t": "       F",
+             "color": "rojo"
+            }
+           ]
+          },
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "                                    F",
+             "color": "rojo"
+            }
+           ]
           }
          ],
          "entero": true

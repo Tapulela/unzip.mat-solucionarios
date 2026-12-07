@@ -13633,7 +13633,7 @@
      ],
      "bloques": [
       {
-       "texto": "Por De Moivre, las raíces cúbicas de z₃ = [1; π/4] tienen módulo ∛1 = 1 y argumentos (π/4 + 2kπ) / 3, con k = 0, 1 y 2."
+       "texto": "Por De Moivre, las raíces cúbicas de z₃ = [1; π/4] tienen módulo √[3]1 = 1 y argumentos (π/4 + 2kπ) / 3, con k = 0, 1 y 2."
       },
       {
        "pasos": [

@@ -71,6 +71,15 @@ function reglas(sol, av) {
     (ej.items || []).forEach((it, j) => induccionDosPasos(it, plano(ej.enunciado) + " " + plano(it.enunciado), `ejercicios[${i}].items[${j}]`));
   });
 
+  // B2: en una inducción, el entero de P(k + 1) con prima («q′ ∈ ℤ») se confunde con el
+  // inverso o el complemento (en estructuras, a′ sí es el inverso: ahí no se avisa)
+  (sol.ejercicios || []).forEach((ej, i) => {
+    const txt = JSON.stringify(ej.bloques || []).concat(JSON.stringify(ej.items || []));
+    if (!/Hipótesis de inducción|inducci[óo]n/i.test(txt)) return;
+    const m = txt.match(/(?<![\p{L}\p{N}])\p{L}[′']\s*∈\s*[ℤℕ]/u);
+    if (m) av(`ejercicios[${i}]`, `«${m[0]}»: la prima se confunde con el inverso o el complemento; usar otra letra (p, q, r…)` + R("B2"));
+  });
+
   // los textos de la resolución (no los enunciados ni los marcadores, que copian la consigna)
   const conjuntos = /conjuntos/i.test(`${sol.tema || ""} ${sol.titulo || ""} ${sol.meta?.tp || ""}`);
   const textos = (x, r, out) => {
@@ -94,6 +103,13 @@ function reglas(sol, av) {
       av(donde, `en una fracción se dice «numerador» y «denominador», no «arriba» y «abajo» (${JSON.stringify(t).slice(0, 50)})` + R("B2"));
     if (/\(c \+ di\) ?·? ?\(c − di\) = c² \+ d²/.test(t))
       av(donde, "el denominador del cociente va paso a paso: diferencia de cuadrados, distribuir la potencia, i² = (−1) y resolver" + R("D9"));
+    // B: raíces dibujadas (la pizarra dibuja √ con su radicando en el mismo texto, y √[n] con índice)
+    if (/[∛∜]/.test(t)) av(donde, `«∛» y «∜» no se dibujan: usar «√[3]…» o { "raiz": …, "indice": "3" } (${JSON.stringify(t).slice(0, 40)})` + R("B1"));
+    for (const m of t.matchAll(/√/g)) {
+      const resto = t.slice(m.index);
+      if (!/^√(?:\[[^\]]+\])?(\((?:[^()]|\([^()]*\))*\)|[0-9]+(?:[.,][0-9]+)?|[A-Za-zΔπρ](?![A-Za-z]))/.test(resto))
+        av(donde, `la raíz no se puede dibujar: el radicando tiene que ir entero en el mismo texto que «√», o usar { "raiz": [...] } (${JSON.stringify(t).slice(0, 40)})` + R("B1"));
+    }
     if (conjuntos && /\.nota(\[\d+\])?$/.test(donde) && /(?<![Ll]ey(es)? de )De Morgan/.test(t))
       av(donde, "en la nota va «Ley de De Morgan», no «De Morgan» solo" + R("D2"));
   }
@@ -103,6 +119,15 @@ function reglas(sol, av) {
     if (typeof o.texto === "string" && o.color === "gris" && !/^Nota para el estudiante:/.test(o.texto)
       && !/^\(/.test(o.texto) && !/^[^.]{1,40}:$/.test(o.texto.trim()))
       av(donde, `un texto gris empieza con «Nota para el estudiante:» (${JSON.stringify(o.texto).slice(0, 40)})` + R("B1"));
+    // C2: el caso evaluado con algo para calcular (f(1), 1 ∗ 2, 1 + 3) lleva un renglón más
+    // abajo, igual pero con los valores, antes de los V y F
+    if (Array.isArray(o.pasos) && o.pasos.length > 1) {
+      const r0 = plano(o.pasos[0].der), r1 = plano(o.pasos[1].der);
+      const desp = r0.includes("⇒") && r0.includes("→") ? r0.slice(r0.indexOf("⇒") + 1) : "";
+      if (desp && !/\/\s*0\b/.test(desp) && !r1.includes("⇒")
+        && /\p{L}\(\s*[−-]?\d|[\d)]\s*[+−·∗∘]\s*[(−]*\d|\|\p{L}/u.test(desp))
+        av(donde + ".pasos[1]", `en el caso evaluado, antes de los V y F va el mismo renglón con los valores calculados (${JSON.stringify(r0).slice(0, 50)})` + R("C2"));
+    }
     if (!o.generador) return;
     const op = o.op || {};
     if (o.generador === "recta" && op.estilo !== "lineas") av(donde + ".op.estilo", "las rectas van con \"lineas\" (se imprimen en blanco y negro)" + R("B9"));

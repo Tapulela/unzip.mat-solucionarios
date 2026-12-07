@@ -12,4 +12,7 @@ Los ejercicios por tema están en el [banco de preguntas](../banco/finales.md).
 
 ## Índice
 
-Todavía no hay finales cargados.
+- [Resuelto] [2023-08-01 - Final libre](2023-08-01%20-%20final%20-%20libre/) — tomado el 01/08/2023
+  - [Consigna](2023-08-01%20-%20final%20-%20libre/consigna.png)
+  - [Resolución](2023-08-01%20-%20final%20-%20libre/solucion.json)
+  - [Solo consignas](2023-08-01%20-%20final%20-%20libre/consignas.json)

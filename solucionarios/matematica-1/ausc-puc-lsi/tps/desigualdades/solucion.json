@@ -4368,7 +4368,12 @@
      "enunciado": "x² − 2x − 3 < 0",
      "bloques": [
       {
-       "texto": "Para factorizar x² − 2x − 3 se aplica descomposición: el término lineal se arma con a y c (b = a + c, −2 = 1 + (−3)):",
+       "texto": "Para factorizar x² − 2x − 3 se aplica descomposición: el término lineal se arma con a y c:",
+       "unir": true,
+       "tam": "S"
+      },
+      {
+       "texto": "b = a + c,  −2 = 1 + (−3)",
        "unir": true,
        "tam": "S"
       },

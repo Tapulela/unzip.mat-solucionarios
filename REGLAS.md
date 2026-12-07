@@ -100,6 +100,14 @@ Antes de entregar, cada resolución cumple:
   lo mismo un «2/5 de litro» dentro de un problema. Las raíces escritas con √ ya se
   dibujan solas. La barra que no es una fracción queda como está: «tal que»
   ({x / …}, ∃x ∈ ℝ / …), «y/o» y el conjunto cociente ((ℝ × ℝ)/R).
+- **Las raíces se dibujan siempre, con su gancho y la raya sobre el radicando**, en la
+  consigna y en la resolución. Nunca los caracteres ∛ o ∜ (la pizarra no los dibuja):
+  la raíz con índice va como item, `{ "raiz": "r³", "indice": "3" }` (en un renglón de
+  pasos, así se mide bien y no deja un hueco antes del «=»), o `√[3]8` dentro de un
+  texto o de una celda de tabla. El radicando va entero en el mismo texto que el √
+  (`√(x² − 1)`); si una parte va en color, la raíz es un item `{ "raiz": [...] }`, nunca
+  «√(» y «)» en textos separados ni un «√» suelto antes de otro item. En las notas,
+  «Raíz cuadrada en ambos miembros», no «√ de ambos miembros». *(validador)*
 - **Las barras arriba de una letra o de una expresión se dibujan** («(a ⊗ b)» con la
   barra encima, el inverso o el complemento), igual que en el trabajo práctico: nunca
   «(a ⊗ b)‾» ni un apóstrofo en su lugar. **En el JSON:** cada carácter que va debajo
@@ -149,6 +157,14 @@ Antes de entregar, cada resolución cumple:
   resultado.» (sin «Módulo:»). El rótulo no repite lo que ya dice el título.
 - **Valor absoluto**: se dice de qué es «lo de adentro»: «lo de adentro del valor
   absoluto».
+- **Variables sin ambigüedad (muy importante).** En las proposiciones con
+  cuantificadores (y en las demostraciones que las usan), cada variable lleva una
+  notación que no se pueda confundir con otro concepto de la materia. Nada de primas
+  para una variable nueva: «∃q′ ∈ ℤ» se lee como el inverso de q (estructuras) o su
+  complemento (Boole). Se usa otra letra: en una inducción de divisibilidad, P(k) con
+  «∃p ∈ ℤ» y P(k + 1) con «∃q ∈ ℤ». Tampoco se reutiliza una letra que ya tiene
+  significado en el ejercicio (el conjunto S, la relación R, la variable x de la
+  función). *(validador: una variable con prima que pertenece a ℤ, ℕ, ℚ o ℝ)*
 
 ## B3. Lo que dice la consigna
 
@@ -243,6 +259,10 @@ Antes de entregar, cada resolución cumple:
   «1» y «7» en negro. La nota dice «Sacar factor común 90». Las llaves sobre los
   términos que se agrupan (en el renglón de antes) las dibuja la pizarra sola cuando
   la nota dice «factor común»: ese renglón no lleva `arriba` ni `marcar`.
+  **En el JSON:** en una ecuación, la pizarra pone las llaves sobre los términos que
+  ya no están en el renglón siguiente, y solo mira el `izq` si es una lista. Si el
+  factor común sale de un solo miembro, el `izq` del renglón del factor común va como
+  lista (`"izq": ["7 · 16⁽ᵏ⁺¹⁾⁻¹ + 3"]`), así las llaves no caen sobre el otro miembro.
 - **Distributiva con flechas**: la pizarra dibuja sola las flechas del factor a cada
   término cuando la nota del paso dice «distributiva» (no «inversa distributiva»),
   en el color de la nota. El producto se escribe entero en el renglón de antes
@@ -378,6 +398,13 @@ Antes de entregar, cada resolución cumple:
 - **La demostración se escribe completa y como parte de la respuesta**: la hipótesis
   es un paso explícito («Hipótesis: A ⊆ C y B ⊆ C»), después «Sea x ∈ …», cada paso con
   la definición o propiedad que usa, y al final la conclusión.
+- **Se parte de la hipótesis.** Siempre que se pueda, el desarrollo empieza en la
+  hipótesis (la igualdad que se supone verdadera) y la transforma, un paso por renglón,
+  hasta llegar a la tesis; no se parte de la tesis para llegar a la hipótesis. Al
+  final se dice qué se logró: «Partiendo de la hipótesis, se llegó a que … es igual a
+  5 por un entero, es decir, es múltiplo de 5». Se parte de la tesis solo si no hay
+  otra forma razonable (por ejemplo, cuando la tesis es una existencia que se resuelve
+  despejando, como en la propiedad reflexiva de una relación).
 - **Si hay varios métodos**, se elige uno y se aclara en gris que existen otros,
   nombrándolos: tabla de verdad, simplificación con las leyes del álgebra
   proposicional, razonamiento deductivo, mostrar que el bicondicional es una
@@ -461,6 +488,14 @@ Se usa para analizar una propiedad (relaciones, estructuras, paridad):
 2. «Definición aplicada:» y, en el mismo renglón, la misma fórmula con el conjunto, la
    relación, la operación o la función del ejercicio.
 
+3. «Es decir:» y la definición aplicada reescrita con la condición que define a la
+   relación, la operación o la función (D3, paso 3; D4).
+
+**El mismo criterio en todas las propiedades de un ejercicio**: si una lleva el «Es
+decir:», lo llevan todas las que se analizan (reflexiva, simétrica, transitiva,
+antisimétrica…), aunque la propiedad no se cumpla. Si no entra en un renglón, se parte
+en dos, con el consecuente («→ …») en el segundo.
+
 **En el JSON:** el rótulo lleva `"unir": true` y la fórmula, `"alLado": true`.
 
 ## C2. Contraejemplo de un «para todo» (caso evaluado)
@@ -478,7 +513,15 @@ de verdad, como el generador de propiedades de relaciones binarias:
 3. Por qué vale cada parte: «1 ∈ ℕ es verdadera, y 1 + 3 ≥ 7 es falsa porque
    1 + 3 = 4 y 4 < 7».
 4. **El caso evaluado**: la implicación con los valores reemplazados
-   («x = 1  ⇒  1 ∈ ℕ → 1 + 3 ≥ 7»); debajo, centrado bajo cada parte, su valor y el
+   («x = 1  ⇒  1 ∈ ℕ → 1 + 3 ≥ 7»). **Si tiene algo para calcular** (una imagen
+   f(−1), una operación definida 1 ∗ 2, una cuenta 1 + 3, un cardinal |M|, una
+   operación de conjuntos A ∪ B), un renglón más abajo se repite todo igual, con eso
+   reemplazado por su valor: se aplica la definición (de la función, de la operación)
+   antes de dar el valor de verdad («x = 1  ⇒  1 ∈ ℝ − {0, 3} → f(−1) = f(1)» y
+   debajo «x = 1  ⇒  1 ∈ ℝ − {0, 3} → −¼ = ½», con las fracciones como `frac`). Vale
+   para todo contraejemplo, en el antecedente y en el consecuente. Lo que no se puede
+   calcular (1/0, un «∃») queda como está. Debajo del último renglón, centrado bajo
+   cada parte, su valor y el
    conector («V  →  F»); y debajo del conector principal, el resultado (F). **V siempre
    en verde y F siempre en rojo**, también en el renglón del resultado; el conector en
    tinta. Con ∧ hay un renglón más (primero se resuelve el ∧). La alineación, con la
@@ -502,6 +545,8 @@ se acumule, el ancho de cada tramo se mide como lo hace la pizarra, con
 `window.__pizarraGeneradores.medir(texto, 20, __pizarraGeneradores.FUENTES.normal)` en
 la página de unzip.mat; la posición de cada parte del renglón de arriba (que es un solo
 tramo) se sigue midiendo con `measureText`.
+Una fracción del renglón de arriba (`frac`) es otro tramo y ocupa el ancho del mayor de
+numerador y denominador más medio tamaño de letra (10 en M).
 
 ## C4. Miembro izquierdo y miembro derecho
 
@@ -860,9 +905,21 @@ alternativa del principio de inducción):
 1. «Paso 1: Probar para n = 1» (o para el primer n de la consigna).
 2. «Paso 2: Probar que P(k) → P(k + 1)». Adentro van la hipótesis de inducción,
    «Hipótesis de inducción, P(k):» con la proposición en un recuadro naranja
-   (#e8590c), la tesis, «Tesis, P(k + 1):», y el desarrollo que parte de la tesis y usa
-   la hipótesis. Nunca un «Paso 3».
-3. La conclusión: «P(k) → P(k + 1). Como vale P(1), por inducción:» y el recuadro.
+   (#e8590c), la tesis, «Tesis, P(k + 1):», cada una con su cuantificador y una letra
+   distinta para el entero («∃p ∈ ℤ: 7 · 16ᵏ⁻¹ + 3 = 5p» y
+   «∃q ∈ ℤ: 7 · 16⁽ᵏ⁺¹⁾⁻¹ + 3 = 5q», nunca q′, B2), y el desarrollo, que **parte de la
+   hipótesis** (B7): la igualdad de P(k) se transforma con operaciones en los dos
+   miembros (multiplicar por 16, distributiva, producto de potencias, restar 45,
+   sacar factor común) hasta que el miembro izquierdo es el de P(k + 1) y el derecho,
+   5 por un entero. Nunca un «Paso 3».
+3. La conclusión: por qué el factor es entero («p es entero, por hipótesis, así que
+   16p − 9 también es entero»), el recuadro con la igualdad a la que se llegó
+   («7 · 16⁽ᵏ⁺¹⁾⁻¹ + 3 = 5 · (16p − 9), con 16p − 9 ∈ ℤ»), lo que se logró («Partiendo
+   de la hipótesis, se llegó a que … es igual a 5 por un entero»), «P(k) → P(k + 1).
+   Como vale P(1), por inducción:» y el recuadro final. **No se relacionan las
+   variables de la hipótesis y de la tesis** (nada de «con q = 16p − 9»): p y q son
+   independientes, y alcanza con llegar a 5 por un entero para que se cumpla la tesis.
+   Escribir la relación confunde al estudiante.
 
 *(validador: un «Paso 3» en una inducción de divisibilidad o de desigualdad)*
 
@@ -931,8 +988,8 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
 - **Si no es par (o impar)**, con las recetas C1 y C2: «Definición general:» con
   ∀x: x ∈ Dom f → f(−x) = f(x), «Definición aplicada:» con el dominio y el nombre de la
   función, «La propiedad no se cumple. Lo demostramos con un contraejemplo…», el caso
-  evaluado («x = 1 ⇒ 1 ∈ ℝ → f(−1) = f(1)», debajo los valores, V y F y el resultado F
-  debajo del →) y al final «Para x = 1 la proposición es falsa, por lo tanto f no es
+  evaluado («x = 1 ⇒ 1 ∈ ℝ → f(−1) = f(1)»; debajo el mismo renglón con las imágenes,
+  «x = 1 ⇒ 1 ∈ ℝ → −2 = 0»; debajo V y F y el resultado F debajo del →) y al final «Para x = 1 la proposición es falsa, por lo tanto f no es
   par».
 - **Rango (o imagen) con el dominio de la relación inversa**: se despeja x en función
   de y, un paso por renglón, y se ve para qué valores de y existe x dentro del dominio

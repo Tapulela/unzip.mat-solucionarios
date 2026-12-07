@@ -158,7 +158,7 @@
    "rotulo": "T.P. 5"
   },
   {
-   "ruta": "../tps/campos-numericos/solucion.json",
+   "ruta": "../tps/campos-numericos-a/solucion.json",
    "rotulo": "T.P. 6",
    "marcadores": {
     "ejercicio": "{rotulo}: {enunciado}",
@@ -178,7 +178,7 @@
    "rotulo": "T.P. 9"
   },
   {
-   "ruta": "../tps/funciones/solucion.json",
+   "ruta": "../tps/funciones-a/solucion.json",
    "rotulo": "T.P. 10"
   },
   {
