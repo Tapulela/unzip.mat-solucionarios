@@ -99,7 +99,15 @@
   {
    "numero": 2,
    "marcador": "Ejercicio 2: mcm y MCD",
-   "enunciado": "Calcula el mcm y el MCD de los siguientes números:",
+   "enunciado": [
+    "Calcula el mcm y el MCD de los siguientes números:",
+    "a) 9 y 12",
+    "b) 18 y 48",
+    "c) 8 y 15",
+    "d) 108 y 630",
+    "e) 140 y 300",
+    "f) 693 y 1485"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: el MCD es el producto de los factores primos comunes con el menor exponente, y el mcm el de los factores comunes y no comunes con el mayor exponente.",
@@ -1417,7 +1425,14 @@
   {
    "numero": 14,
    "marcador": "Ejercicio 14: Inducción",
-   "enunciado": "Demostrar por inducción que:",
+   "enunciado": [
+    "Demostrar por inducción que:",
+    "a) Probar la igualdad (para todo n ∈ ℕ):",
+    "b) Probar la igualdad (para todo n ∈ ℕ):",
+    "c) Probar la igualdad (para todo n ∈ ℕ):",
+    "d) Probar la igualdad (para todo n ∈ ℕ):",
+    "e) Probar la igualdad (para todo n ∈ ℕ):"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: para probar que una igualdad vale para todo n ∈ ℕ se prueba que vale para n = 1 (paso 1) y que, si vale para n = k (hipótesis de inducción, paso 2), también vale para n = k + 1 (paso 3). En la consigna el punto (1.5¹, n.(n + 1)) indica un producto: acá se escribe con ·.",

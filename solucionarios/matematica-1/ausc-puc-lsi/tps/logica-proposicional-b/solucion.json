@@ -39,7 +39,14 @@
   {
    "numero": 1,
    "marcador": true,
-   "enunciado": "Indique cual (es) de los siguientes enunciados son proposiciones:",
+   "enunciado": [
+    "Indique cual (es) de los siguientes enunciados son proposiciones:",
+    "a) 8 + 9 = 19 − 2",
+    "b) ¡Estudie lógica proposicional!",
+    "c) Los hombres pueden vivir sin agua",
+    "d) 2 · 7 = 13 + 1 y 6 − 16 = 2 · 5",
+    "e) ¿El silencio es fundamental para dormir?"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: una proposición es un enunciado del que se puede decir si es verdadero o falso (pero no las dos cosas). Las preguntas, las órdenes y las exclamaciones no son proposiciones.",
@@ -1191,7 +1198,14 @@
   {
    "numero": 7,
    "marcador": true,
-   "enunciado": "Sean las proposiciones:\np: la computación es fácil\nq: los ASC deben saber computación\nEntonces, traduzca a lenguaje verbal las proposiciones siguientes y ¿Cuál(es) a su juicio representa(n) una expresión aceptable en el sentido cotidiano?",
+   "enunciado": [
+    "Sean las proposiciones:\np: la computación es fácil\nq: los ASC deben saber computación\nEntonces, traduzca a lenguaje verbal las proposiciones siguientes y ¿Cuál(es) a su juicio representa(n) una expresión aceptable en el sentido cotidiano?",
+    "a) p ∧ q",
+    "b) ∼(p ∨ q)",
+    "c) ∼(q ∨ ∼p)",
+    "d) ∼(p ∨ ∼q)",
+    "e) p ⇒ q"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: ∼ es la negación (¬) y ⇒ es el condicional (→). En el sentido cotidiano, q es verdadera: los ASC deben saber computación. Por eso no es aceptable una expresión que diga que no deben saberla.",

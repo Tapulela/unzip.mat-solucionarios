@@ -1753,7 +1753,12 @@
   {
    "numero": 7,
    "marcador": "Ejercicio 7: Potencias de base 10",
-   "enunciado": "Expresa en forma de potencias de base 10:",
+   "enunciado": [
+    "Expresa en forma de potencias de base 10:",
+    "a) 50000",
+    "b) 3200",
+    "c) 3000000"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: un 1 seguido de n ceros es 10ⁿ: 100 = 10², 10 000 = 10⁴. Se separan los ceros finales del número.",
@@ -1919,7 +1924,12 @@
   {
    "numero": 8,
    "marcador": "Ejercicio 8: Descomposición en base 10",
-   "enunciado": "Utilizando potencias, haz la descomposición en base 10 de estos números:",
+   "enunciado": [
+    "Utilizando potencias, haz la descomposición en base 10 de estos números:",
+    "a) 3257",
+    "b) 10256",
+    "c) 125368"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: cada cifra vale según el lugar que ocupa: unidades (10⁰ = 1), decenas (10¹), centenas (10²), unidades de mil (10³)…",
@@ -2251,7 +2261,12 @@
   {
    "numero": 10,
    "marcador": "Ejercicio 10: Descomposición en base 10 (repetido)",
-   "enunciado": "Utilizando potencias, haz la descomposición en base 10 de estos números:",
+   "enunciado": [
+    "Utilizando potencias, haz la descomposición en base 10 de estos números:",
+    "a) 3257",
+    "b) 10 256",
+    "c) 125 368"
+   ],
    "bloques": [
     {
      "texto": "La consigna y los números son los mismos que en el ejercicio 8 (en 10 256 y 125 368 el espacio solo separa los miles). El desarrollo está en el ejercicio 8; los resultados son:",
@@ -2377,7 +2392,15 @@
   {
    "numero": 12,
    "marcador": "Ejercicio 12: mcm y MCD",
-   "enunciado": "Calcula el mcm y el MCD de los siguientes números:",
+   "enunciado": [
+    "Calcula el mcm y el MCD de los siguientes números:",
+    "a) 9 y 12",
+    "b) 18 y 48",
+    "c) 8 y 15",
+    "d) 108 y 630",
+    "e) 140 y 300",
+    "f) 693 y 1485"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: el MCD es el producto de los factores primos comunes con el menor exponente, y el mcm el de los factores comunes y no comunes con el mayor exponente.",
@@ -3668,7 +3691,12 @@
   {
    "numero": 23,
    "marcador": "Ejercicio 23: Algoritmo de Euclides",
-   "enunciado": "Calcular por el algoritmo de Euclides, el MCD de:",
+   "enunciado": [
+    "Calcular por el algoritmo de Euclides, el MCD de:",
+    "a) 172 y 16",
+    "b) 2656 y 848",
+    "c) 31278 y 842"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: se divide el mayor por el menor; después, el divisor por el resto, y así hasta que el resto sea 0. El último resto distinto de 0 es el MCD. Funciona porque MCD(a, b) = MCD(b, r).",
@@ -4267,7 +4295,14 @@
   {
    "numero": 30,
    "marcador": "Ejercicio 30: Inducción",
-   "enunciado": "Demostrar por inducción que:",
+   "enunciado": [
+    "Demostrar por inducción que:",
+    "a) Probar la igualdad (para todo n ∈ ℕ):",
+    "b) Probar la igualdad (para todo n ∈ ℕ):",
+    "c) Probar la igualdad (para todo n ∈ ℕ):",
+    "d) Probar la igualdad (para todo n ∈ ℕ):",
+    "e) Probar la igualdad (para todo n ∈ ℕ):"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: para probar que una igualdad vale para todo n ∈ ℕ se prueba que vale para n = 1 (paso 1) y que, si vale para n = k (hipótesis de inducción, paso 2), también vale para n = k + 1 (paso 3). En la consigna el punto (1.5¹, n.(n + 1)) indica un producto: acá se escribe con ·.",

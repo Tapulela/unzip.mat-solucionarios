@@ -38,7 +38,11 @@
  "ejercicios": [
   {
    "numero": 1,
-   "enunciado": "Sean los siguientes conjuntos\nA = {1, 2, 3, 4}\nB = {1, 4, 9, 16, 25}\ny los siguientes conjuntos incluidos al producto cartesiano de A × B, decir si son relaciones binarias:",
+   "enunciado": [
+    "Sean los siguientes conjuntos\nA = {1, 2, 3, 4}\nB = {1, 4, 9, 16, 25}\ny los siguientes conjuntos incluidos al producto cartesiano de A × B, decir si son relaciones binarias:",
+    "1) R1 = {(x, y) ∈ A × B | x + y ≤ 12}",
+    "2) R2 = {(x, y) ∈ A × B | y = x²}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: una relación binaria de A en B es cualquier subconjunto de A × B.",
@@ -1306,7 +1310,14 @@
   },
   {
    "numero": 8,
-   "enunciado": "Averiguar las propiedades de las relaciones binarias sobre el conjunto A = {1, 2, 3, 4}",
+   "enunciado": [
+    "Averiguar las propiedades de las relaciones binarias sobre el conjunto A = {1, 2, 3, 4}",
+    "1) R1 = {(1, 1), (2, 2), (3, 3), (4, 4)}",
+    "2) R2 = {(1, 1), (1, 2), (2, 1)}",
+    "3) R3 = {(2, 3), (3, 4), (2, 4)}",
+    "4) R4 = {(1, 1), (3, 1), (1, 2), (3, 2)}",
+    "5) R5 = {(1, 1), (1, 3), (3, 1), (2, 3), (3, 2)}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: se analizan las propiedades reflexiva, simétrica, antisimétrica y transitiva. La arreflexiva, la asimétrica y la atransitiva se analizan solo cuando no se cumple la propiedad correspondiente.",

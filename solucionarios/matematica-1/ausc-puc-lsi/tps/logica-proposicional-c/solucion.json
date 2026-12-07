@@ -39,7 +39,20 @@
   {
    "numero": 1,
    "marcador": true,
-   "enunciado": "Indique cual (es) de los siguientes enunciados son proposiciones:",
+   "enunciado": [
+    "Indique cual (es) de los siguientes enunciados son proposiciones:",
+    "a) 8 + 7 = 19 − 4",
+    "b) ¡Estudie lógica proposicional!",
+    "c) Los hombres no pueden vivir sin agua",
+    "d) 2 · 6 = 13 + 1 y 6 − 2 = 2 · 5",
+    "e) ¿El silencio es fundamental para dormir?",
+    "f) 20 − 16 = 4",
+    "g) Candelaria es un departamento de la provincia de Misiones",
+    "h) Un lápiz no es un elemento de librería",
+    "i) ¿Eres estudiante de Informática?",
+    "j) 15 < 18",
+    "k) Ponga atención"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: una proposición es un enunciado del que se puede decir si es verdadero o falso (pero no las dos cosas). Las preguntas, las órdenes y las exclamaciones no son proposiciones.",
@@ -812,7 +825,15 @@
   {
    "numero": 6,
    "marcador": true,
-   "enunciado": "Clasifique como tautología, contradicción y contingencia los siguientes esquemas compuestos utilizando las tablas de verdad:",
+   "enunciado": [
+    "Clasifique como tautología, contradicción y contingencia los siguientes esquemas compuestos utilizando las tablas de verdad:",
+    "a) [(p ∧ q) → q] ∨ p",
+    "b) ¬(p ∧ q) ∨ p",
+    "c) (p → q) ∧ p",
+    "d) [(p → ¬q) ∨ p] → q",
+    "e) p → (p ∨ q)",
+    "f) ¬p ∧ ¬(p ∧ q)"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: un esquema es tautología si la última columna tiene solo V, contradicción si tiene solo F, y contingencia si tiene V y F.",
@@ -1090,7 +1111,13 @@
   {
    "numero": 7,
    "marcador": true,
-   "enunciado": "Si p y q son proposiciones falsa y verdadera respectivamente, halle el valor de verdad de las siguientes proposiciones:",
+   "enunciado": [
+    "Si p y q son proposiciones falsa y verdadera respectivamente, halle el valor de verdad de las siguientes proposiciones:",
+    "a) p ∧ (p → q)",
+    "b) (p ∧ q) → p",
+    "c) p ∨ (p → q)",
+    "d) (p ∨ q) ↔ [p ∨ (p → q)]"
+   ],
    "bloques": [
     {
      "pasos": [
@@ -2853,7 +2880,12 @@
   {
    "numero": 12,
    "marcador": true,
-   "enunciado": "Demuestre que cada uno de los siguientes argumentos es válido (es decir, que la proposición es una tautología), usando el álgebra de proposiciones.",
+   "enunciado": [
+    "Demuestre que cada uno de los siguientes argumentos es válido (es decir, que la proposición es una tautología), usando el álgebra de proposiciones.",
+    "a) [(p ⇒ q) ∧ p] ⇒ q",
+    "b) [(p ⇒ q) ∧ (∼p)] ⇒ ∼p",
+    "c) [(p ⇒ q) ∧ (q ⇒ r)] ⇒ (p ⇒ r)"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en los ejercicios 12, 13 y 14 el enunciado usa ⇒, ⇔ y ∼ para el condicional, el bicondicional y la negación. En la resolución se escriben →, ↔ y ¬, como en el resto del trabajo práctico.",

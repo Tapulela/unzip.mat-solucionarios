@@ -76,6 +76,8 @@ function reglas(sol, av) {
     if (/absorci[óo]n(?! (total|parcial))/i.test(t)) av(donde, "la absorción lleva su tipo: «absorción total» o «absorción parcial»" + R("D1, D2"));
     if (/(es|son) (una )?relaci(ón|ones) de orden(?! (amplio|estricto))|\bes de orden(?! (amplio|estricto))/.test(t))
       av(donde, "toda relación de orden lleva su tipo: «de orden amplio» o «de orden estricto»" + R("D3"));
+    if (/\barriba y abajo\b|(^|\.\s|[(,]\s?)(arriba|abajo)\s*:|\b(distributiva|calcular|restar|sumar|simplificar|multiplicar|dividir) (arriba|abajo)\b/i.test(t))
+      av(donde, `en una fracción se dice «numerador» y «denominador», no «arriba» y «abajo» (${JSON.stringify(t).slice(0, 50)})` + R("B2"));
     if (conjuntos && /\.nota(\[\d+\])?$/.test(donde) && /(?<![Ll]ey(es)? de )De Morgan/.test(t))
       av(donde, "en la nota va «Ley de De Morgan», no «De Morgan» solo" + R("D2"));
   }
@@ -396,8 +398,8 @@ export function soloConsignas(sol, espacio = false) {
     // ítem va con su lugar para resolver, así que esos renglones no se repiten arriba
     if (Array.isArray(ej.enunciado) && (ej.items || []).length) {
       const rot = new Set(ej.items.filter((it) => incluyeItem(ej.enunciado, it)).map((it) => norm(String(it.numero ?? "")) + ")"));
-      const resto = ej.enunciado.filter((r) => !(typeof r === "string" && [...rot].some((x) => norm(r).startsWith(x))));
-      if (resto.length && resto.length < ej.enunciado.length) e.enunciado = resto;
+      const resto = ej.enunciado.filter((r) => ![...rot].some((x) => norm(plano(r)).startsWith(x)));
+      if (resto.length && resto.length < ej.enunciado.length) e.enunciado = resto.length === 1 && typeof resto[0] === "string" ? resto[0] : resto;
     }
     if (Array.isArray(ej.items) && ej.items.length) {
       e.items = ej.items.map((it) => {

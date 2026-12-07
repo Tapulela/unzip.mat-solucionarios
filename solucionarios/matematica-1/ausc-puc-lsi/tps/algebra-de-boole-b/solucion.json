@@ -39,7 +39,14 @@
   {
    "numero": 1,
    "marcador": "Ejercicio 1: Teoremas básicos",
-   "enunciado": "Demostrar los siguientes teoremas básicos del álgebra Booleana. Considerar los dos valores posibles de A, 0 y 1:",
+   "enunciado": [
+    "Demostrar los siguientes teoremas básicos del álgebra Booleana. Considerar los dos valores posibles de A, 0 y 1:",
+    "a) A + 1 = 1",
+    "b) A·0 = 0",
+    "c) A + A = A",
+    "d) A = A",
+    "e) A·A = 0"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en todo el trabajo práctico el complemento de A se escribe A' (en la consigna está con una barra arriba), el producto con un punto (A·B) y la suma con +.",
@@ -749,7 +756,12 @@
   {
    "numero": 4,
    "marcador": "Ejercicio 4: Secuencias A = 011001 y B = 110100",
-   "enunciado": "Dadas las secuencias\nA = 011001\nB = 110100\ncalcular:",
+   "enunciado": [
+    "Dadas las secuencias\nA = 011001\nB = 110100\ncalcular:",
+    "1) (A + B)' y A'·B'",
+    "2) (A·B)' y A' + B'",
+    "3) ¿Qué se puede deducir de los resultados?"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: las operaciones se hacen bit a bit, en cada posición: la suma da 1 si alguno de los dos bits es 1; el producto da 1 solo si los dos son 1; el complemento cambia cada 0 por 1 y cada 1 por 0.",

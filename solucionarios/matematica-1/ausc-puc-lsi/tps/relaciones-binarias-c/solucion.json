@@ -263,7 +263,12 @@
   },
   {
    "numero": 2,
-   "enunciado": "Sea\nA = {a, b, c} y\nB = {a, b, d}.",
+   "enunciado": [
+    "Sea\nA = {a, b, c} y\nB = {a, b, d}.",
+    "a) Liste los pares ordenados de A × A",
+    "b) Liste los pares ordenados de A × B",
+    "c) Liste los elementos del conjunto {(x, y) / (x, y) ∈ A × B ∧ x = y}."
+   ],
    "marcador": "Ejercicio 2: A × A, A × B y {(x, y) ∈ A × B | x = y}",
    "bloques": [
     {
@@ -353,7 +358,12 @@
   },
   {
    "numero": 3,
-   "enunciado": "Sea\nS = {0, 1, 2, 3, 4} y\nT = {0, 2, 4}.",
+   "enunciado": [
+    "Sea\nS = {0, 1, 2, 3, 4} y\nT = {0, 2, 4}.",
+    "a) ¿Cuántos pares ordenados hay en S × T? ¿En T × S?",
+    "b) Liste los elementos de",
+    "c) Para cada uno de los ítems anteriores, represente el conjunto en un diagrama de ejes cartesianos."
+   ],
    "marcador": "Ejercicio 3: pares de S × T y T × S",
    "bloques": [
     {
@@ -932,7 +942,13 @@
   },
   {
    "numero": 5,
-   "enunciado": "Considérense los conjuntos\nA = {a, b, c},\nB = {2, 3, 4} y\nB = {3, 4, 5}. Hallar:",
+   "enunciado": [
+    "Considérense los conjuntos\nA = {a, b, c},\nB = {2, 3, 4} y\nB = {3, 4, 5}. Hallar:",
+    "a) A × (B ∪ C)",
+    "b) (A × B) ∪ (A × C)",
+    "c) A × (B ∩ C)",
+    "d) (A × B) ∩ (A × C)"
+   ],
    "marcador": "Ejercicio 5: producto cartesiano con unión e intersección",
    "bloques": [
     {
@@ -1102,7 +1118,12 @@
   },
   {
    "numero": 6,
-   "enunciado": "Para cada uno de los gráficos que se indican determine:",
+   "enunciado": [
+    "Para cada uno de los gráficos que se indican determine:",
+    "a) El conjunto de partida y el de llegada (primer y segundo factor) por extensión.",
+    "b) Cada una de las relaciones en notación conjuntista.",
+    "c) El dominio de pre imágenes y el dominio de imágenes de cada una de las relaciones."
+   ],
    "marcador": "Ejercicio 6: relaciones dadas por diagramas sagitales",
    "bloques": [
     {
@@ -1600,7 +1621,14 @@
   },
   {
    "numero": 7,
-   "enunciado": "Sea A = ℕ y sea B = {1, 2, −1, 0}. ¿Las siguientes son relaciones de A en B?",
+   "enunciado": [
+    "Sea A = ℕ y sea B = {1, 2, −1, 0}. ¿Las siguientes son relaciones de A en B?",
+    "a) ℜ₁ = {(1, 0), (2, −1)}",
+    "b) ℜ₂ = ∅",
+    "c) ℜ₃ = {(n, 2) ∈ ℕ × T | n es impar}",
+    "d) ℜ₄ = {(a, b) ∈ ℤ × ℤ | a + b ≥ 0} es una relación en ℤ.",
+    "e) ℜ₅ = {(n, a) ∈ ℕ × ℤ | 2n = a²} es una relación de ℕ en ℤ."
+   ],
    "marcador": "Ejercicio 7: ¿relaciones de ℕ en B?",
    "bloques": [
     {
@@ -3814,7 +3842,12 @@
   },
   {
    "numero": 9,
-   "enunciado": "Dado A = {1, 2, 3}, dada la ℛ analizar si es de equivalencia, b) en el caso que lo sea determinar las clases de equivalencia y el conjunto cociente",
+   "enunciado": [
+    "Dado A = {1, 2, 3}, dada la ℛ analizar si es de equivalencia, b) en el caso que lo sea determinar las clases de equivalencia y el conjunto cociente",
+    "a) ℛ₁ = {(1, 1), (1, 2), (1, 3), (2, 3), (3, 2)}",
+    "b) ℛ₂ = {(1, 1), (2, 2), (3, 3)}",
+    "c) ℛ₃ = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)}"
+   ],
    "marcador": "Ejercicio 9: ¿relaciones de equivalencia en {1, 2, 3}?",
    "bloques": [
     {
@@ -6590,7 +6623,11 @@
   },
   {
    "numero": 10,
-   "enunciado": "En A = {1, 2, 3, 4} definimos las siguientes relaciones:\nAnalice el orden de las mismas.",
+   "enunciado": [
+    "En A = {1, 2, 3, 4} definimos las siguientes relaciones:\nAnalice el orden de las mismas.",
+    "a) ℛ₁ = {(1, 1), (2, 2), (3, 3), (4, 4), (1, 2), (1, 3), (1, 4), (2, 3)}",
+    "b) ℛ₂ = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)}"
+   ],
    "marcador": "Ejercicio 10: analizar el orden",
    "bloques": [
     {
@@ -14126,7 +14163,11 @@
   },
   {
    "numero": 15,
-   "enunciado": "Si\nE = {x | x ∈ χ: 1 ≤ x < 10} y\nF = {x | x ∈ χ: x < 8}\nSe definen las relaciones:\nℜ₁ = {(x, y) | (x, y) ∈ E × F: 3x + 2y = 24}\nℜ₂ = {(x, y) | (x, y) ∈ F × F: x − y = 0}\nℜ₃ = {(x, y) | (x, y) ∈ F × F: x + y > 15}\nℜ₄ = {(x, y) | (x, y) ∈ E × E: 2x − y = 0}\nℜ₅ = {(x, y) | (x, y) ∈ E × F: x + y < 2}\nDetermine.",
+   "enunciado": [
+    "Si\nE = {x | x ∈ χ: 1 ≤ x < 10} y\nF = {x | x ∈ χ: x < 8}\nSe definen las relaciones:\nℜ₁ = {(x, y) | (x, y) ∈ E × F: 3x + 2y = 24}\nℜ₂ = {(x, y) | (x, y) ∈ F × F: x − y = 0}\nℜ₃ = {(x, y) | (x, y) ∈ F × F: x + y > 15}\nℜ₄ = {(x, y) | (x, y) ∈ E × E: 2x − y = 0}\nℜ₅ = {(x, y) | (x, y) ∈ E × F: x + y < 2}\nDetermine.",
+    "a) Cada una de las relaciones por extensión.",
+    "b) Clasifique las relaciones según sus propiedades."
+   ],
    "marcador": "Ejercicio 15: cinco relaciones entre E y F",
    "bloques": [
     {

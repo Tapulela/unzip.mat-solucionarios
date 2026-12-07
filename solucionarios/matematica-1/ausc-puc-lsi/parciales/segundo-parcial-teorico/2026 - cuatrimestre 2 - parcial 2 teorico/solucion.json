@@ -356,7 +356,7 @@
        ]
       },
       {
-       "texto": "Nota para el estudiante: multiplicar un número complejo por su conjugado siempre «borra» la parte imaginaria. Por eso se usa para dividir complejos: se multiplica arriba y abajo por el conjugado del denominador y el denominador queda real.",
+       "texto": "Nota para el estudiante: multiplicar un número complejo por su conjugado siempre «borra» la parte imaginaria. Por eso se usa para dividir complejos: se multiplican el numerador y el denominador por el conjugado del denominador y el denominador queda real.",
        "color": "gris",
        "tam": "S"
       }
@@ -370,7 +370,12 @@
     "sucesiones"
    ],
    "marcador": "Ejercicio 2: Seguidores (progresión geométrica)",
-   "enunciado": "Un youtuber de Posadas empieza con 200 seguidores. Cada mes, su cantidad de seguidores se triplica.",
+   "enunciado": [
+    "Un youtuber de Posadas empieza con 200 seguidores. Cada mes, su cantidad de seguidores se triplica.",
+    "a) ¿Cuántos seguidores tendrá al cabo de 6 meses?",
+    "b) ¿Cuántos seguidores acumuló en total durante esos 6 meses? Es decir, la suma de los seguidores de cada mes.",
+    "d) ¿En qué mes superará los 100.000 seguidores?"
+   ],
    "bloques": [
     {
      "seccion": "Planteo",
@@ -1762,7 +1767,13 @@
   {
    "numero": 5,
    "marcador": "Ejercicio 5: Operaciones cerradas",
-   "enunciado": "Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos elementos del conjunto, ¿el resultado queda dentro? Explique, ejemplifique.",
+   "enunciado": [
+    "Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos elementos del conjunto, ¿el resultado queda dentro? Explique, ejemplifique.",
+    "a) ¿La resta es cerrada en ℕ?",
+    "b) ¿La división es cerrada en ℤ?",
+    "c) ¿La suma es cerrada en ℚ?",
+    "d) Todo número real es racional."
+   ],
    "bloques": [
     {
      "texto": "Una operación ∗ es cerrada en un conjunto A si ∀a, b: a ∈ A ∧ b ∈ A → a ∗ b ∈ A. Para mostrar que no lo es alcanza con un contraejemplo; para mostrar que sí lo es, hay que demostrarlo.",

@@ -362,7 +362,15 @@
   },
   {
    "numero": 5,
-   "enunciado": "Determinar el valor de verdad de las afirmaciones siguientes:",
+   "enunciado": [
+    "Determinar el valor de verdad de las afirmaciones siguientes:",
+    "a) 0 es el menor de los enteros positivos.",
+    "b) 1 es el menor de los racionales positivos.",
+    "c) El conjunto de racionales negativos tiene un elemento máximo.",
+    "d) 0 es el menor de los enteros no negativos.",
+    "e) 0 es el mayor de los racionales que no son positivos.",
+    "f) Entre 5 y 6 no hay números enteros."
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: positivo significa mayor que 0 y negativo, menor que 0. El 0 no es positivo ni negativo.",

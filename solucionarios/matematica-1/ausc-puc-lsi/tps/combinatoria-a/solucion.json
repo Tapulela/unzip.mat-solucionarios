@@ -40,7 +40,13 @@
   {
    "numero": 1,
    "marcador": true,
-   "enunciado": "Calculá:",
+   "enunciado": [
+    "Calculá:",
+    "a) 4! + 3!",
+    "b) 6! − 4!",
+    "c) 5! − (2! · 3!)",
+    "d) 0! + 1!"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: n! (n factorial) es el producto de todos los naturales desde n hasta 1. Por ejemplo, 4! = 4 · 3 · 2 · 1. En este ejercicio solo se calculan factoriales, por eso no se analiza el orden ni la repetición.",
@@ -320,7 +326,14 @@
   {
    "numero": 2,
    "marcador": true,
-   "enunciado": "Decí si es Permutación (P), Arreglo (A) o Combinación (C):",
+   "enunciado": [
+    "Decí si es Permutación (P), Arreglo (A) o Combinación (C):",
+    "a) Ordenar 5 fotos en la pared",
+    "b) Elegir 2 delegados de 20 alumnos",
+    "c) Formar número de 3 cifras con dígitos 1-6 sin repetir",
+    "d) Anagrama de la palabra SOL",
+    "e) Elegir 1º y 2º premio entre 10 rifas"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: para decidir se hacen tres preguntas. ¿Importa el orden? ¿Hay elementos repetidos? ¿Se usan todos los elementos? Si se usan todos y importa el orden es una permutación (P), y si además hay elementos repetidos es una permutación con repetición. Si se eligen algunos e importa el orden es un arreglo (A). Si se eligen algunos y no importa el orden es una combinación (C).",
@@ -859,7 +872,12 @@
   {
    "numero": 4,
    "marcador": "Ejercicio 4: Arreglos",
-   "enunciado": "Aplicar fórmula: resolver",
+   "enunciado": [
+    "Aplicar fórmula: resolver",
+    "a) ¿Cuántos números de 3 cifras sin repetir se pueden formar con 1, 2, 3, 4, 5?",
+    "b) Podio olímpico entre 8 corredores. ¿Cuántos podios posibles?",
+    "c) Contraseña de 4 letras distintas de 26 letras. ¿Cuántas contraseñas?"
+   ],
    "bloques": [
     {
      "texto": "Fórmula de los arreglos sin repetición de m elementos tomados de a n:",
@@ -1252,7 +1270,12 @@
   {
    "numero": 5,
    "marcador": "Ejercicio 5: Combinaciones",
-   "enunciado": "Aplicar fórmula: resolver",
+   "enunciado": [
+    "Aplicar fórmula: resolver",
+    "a) De 7 alumnos elegir 3 para un trabajo. ¿Cuántos grupos?",
+    "b) En un torneo de 6 equipos, cada uno juega contra todos 1 vez. ¿Cuántos partidos?",
+    "c) De 10 preguntas elegir 6 para examen. ¿Cuántas formas?"
+   ],
    "bloques": [
     {
      "texto": "Fórmula de las combinaciones sin repetición de m elementos tomados de a n:",
@@ -2347,7 +2370,11 @@
   {
    "numero": 7,
    "marcador": "Ejercicio 7: MISIONES",
-   "enunciado": "Con la palabra MISIONES:",
+   "enunciado": [
+    "Con la palabra MISIONES:",
+    "a) ¿Cuántos anagramas totales? (2 S)",
+    "b) ¿Cuántos empiezan con M?"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: la consigna marca que hay 2 S, pero también hay 2 I. Hay que dividir por las dos repeticiones.",

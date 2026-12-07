@@ -377,7 +377,13 @@
   {
    "numero": 5,
    "marcador": true,
-   "enunciado": "Dados los conjuntos:\nA = {x ∈ ℕ | x < 3},\nB = {x ∈ ℕ | x + 1 = 3}.\nEntonces ellos verifican que:",
+   "enunciado": [
+    "Dados los conjuntos:\nA = {x ∈ ℕ | x < 3},\nB = {x ∈ ℕ | x + 1 = 3}.\nEntonces ellos verifican que:",
+    "a) A ∩ B = 2",
+    "b) A ∩ B = {1, 2}",
+    "c) A ∪ B = {1, 2, 3}",
+    "d) A ∩ B = {2}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en la materia ℕ = {1, 2, 3, …}.",
@@ -490,7 +496,14 @@
   {
    "numero": 6,
    "marcador": true,
-   "enunciado": "Sean los conjuntos:\nP = {x ∈ ℕ | x es divisor de 12}\nQ = {x ∈ ℕ | x es divisor de 24}\n¿Cuál de las siguientes alternativas es incorrecta?",
+   "enunciado": [
+    "Sean los conjuntos:\nP = {x ∈ ℕ | x es divisor de 12}\nQ = {x ∈ ℕ | x es divisor de 24}\n¿Cuál de las siguientes alternativas es incorrecta?",
+    "a) P ∪ Q = {1, 2, 3, 4, 6, 8, 12, 24}",
+    "b) P ∩ Q = {1, 2, 3, 4, 6, 12}",
+    "c) P ⊆ Q",
+    "d) P − Q = {8, 24}",
+    "e) (Q − P) ∪ (P − Q) = {8, 24}"
+   ],
    "bloques": [
     {
      "pasos": [
@@ -597,7 +610,14 @@
   {
    "numero": 7,
    "marcador": true,
-   "enunciado": "Dados los conjuntos:\nA = {x ∈ ℕ | x es múltiplo de 2} y\nB = {x ∈ ℕ | x es múltiplo de 3},\nentonces se puede afirmar que:",
+   "enunciado": [
+    "Dados los conjuntos:\nA = {x ∈ ℕ | x es múltiplo de 2} y\nB = {x ∈ ℕ | x es múltiplo de 3},\nentonces se puede afirmar que:",
+    "a) A ∪ B = {múltiplos de 5}",
+    "b) A ∩ B = {múltiplos de 5}",
+    "c) A ∪ B = {múltiplos de 6}",
+    "d) A ∩ B = {6, 12, 18, 24}",
+    "e) A − B = {−1}"
+   ],
    "bloques": [
     {
      "pasos": [
@@ -1312,7 +1332,13 @@
   {
    "numero": 10,
    "marcador": true,
-   "enunciado": "De un total de 60 alumnos de un colegio:\n• 15 estudian francés solamente,\n• 11 estudian francés e inglés,\n• 12 estudian alemán solamente,\n• 8 estudian francés y alemán;\n• 10 estudian inglés solamente,\n• 5 estudian inglés y alemán, y\n• 3 los tres idiomas\nDetermina:",
+   "enunciado": [
+    "De un total de 60 alumnos de un colegio:\n• 15 estudian francés solamente,\n• 11 estudian francés e inglés,\n• 12 estudian alemán solamente,\n• 8 estudian francés y alemán;\n• 10 estudian inglés solamente,\n• 5 estudian inglés y alemán, y\n• 3 los tres idiomas\nDetermina:",
+    "a) ¿Cuántos no estudian ningún idioma?",
+    "b) ¿Cuántos estudian alemán?",
+    "c) ¿Cuántos estudian alemán e inglés solamente?",
+    "d) ¿Cuántos estudian francés?"
+   ],
    "bloques": [
     {
      "texto": "Llamamos F, I y A a los conjuntos de alumnos que estudian francés, inglés y alemán. «11 estudian francés e inglés» cuenta a todos los que estudian esos dos idiomas, también a los 3 que estudian los tres. Lo mismo con francés y alemán, y con inglés y alemán.",
@@ -1773,7 +1799,11 @@
   {
    "numero": 11,
    "marcador": true,
-   "enunciado": "En una propuesta sobre preferencias de los canales T.V., 7, 9, 13 se obtuvo la siguiente información:\n55 Encuestados ven el canal 7\n15 solo ven el canal 7 y el canal 9\n33 Ven el canal 7 y el canal 13\n3 Solo ven el canal 13\n25 Ven los tres canales\n46 Ven el canal 9\n6 No ven T.V.\n2 Solo ven el canal 13 y el canal 9\nSeñale:",
+   "enunciado": [
+    "En una propuesta sobre preferencias de los canales T.V., 7, 9, 13 se obtuvo la siguiente información:\n55 Encuestados ven el canal 7\n15 solo ven el canal 7 y el canal 9\n33 Ven el canal 7 y el canal 13\n3 Solo ven el canal 13\n25 Ven los tres canales\n46 Ven el canal 9\n6 No ven T.V.\n2 Solo ven el canal 13 y el canal 9\nSeñale:",
+    "a) La cantidad de personas encuestadas",
+    "b) La cantidad de personas que ven solo el canal 9"
+   ],
    "bloques": [
     {
      "texto": "Llamamos S, N y T a los conjuntos de personas que ven el canal 7 (siete), el 9 (nueve) y el 13 (trece). «33 ven el canal 7 y el canal 13» cuenta también a los 25 que ven los tres. En cambio, «solo ven el canal 7 y el canal 9» son los que ven esos dos y no el 13.",
@@ -2129,7 +2159,17 @@
   {
    "numero": 12,
    "marcador": "Ejercicio 12: Encuesta a 250 empleados",
-   "enunciado": "El departamento de estadística de una empresa realiza una encuesta entre 250 empleados con el fin de adoptar un plan de pensiones diseñado por el departamento. Los resultados se recogen en la siguiente tabla (abajo).\nUtilizando las siguientes notaciones:\nS: conjunto de empleados que contestaron a favor\nN: conjunto de empleados que contestaron en contra\nC: conjunto de capataces\nD: conjunto de trabajadores eventuales\nT: conjunto de trabajadores supernumerarios\nF: conjunto de trabajadores fijos\nDeterminar el número de empleados de:",
+   "enunciado": [
+    "El departamento de estadística de una empresa realiza una encuesta entre 250 empleados con el fin de adoptar un plan de pensiones diseñado por el departamento. Los resultados se recogen en la siguiente tabla (abajo).\nUtilizando las siguientes notaciones:\nS: conjunto de empleados que contestaron a favor\nN: conjunto de empleados que contestaron en contra\nC: conjunto de capataces\nD: conjunto de trabajadores eventuales\nT: conjunto de trabajadores supernumerarios\nF: conjunto de trabajadores fijos\nDeterminar el número de empleados de:",
+    "a) S",
+    "b) C",
+    "c) D",
+    "d) T",
+    "e) C ∪ D",
+    "f) S ∩ D",
+    "g) (D ∪ T) ∩ N",
+    "h) N − (D ∪ T)"
+   ],
    "bloques": [
     {
      "texto": "Tabla de la consigna:",
@@ -2548,7 +2588,15 @@
   {
    "numero": 13,
    "marcador": true,
-   "enunciado": "Sea U = {1, 2, 3, 4, 5, …, 12} el conjunto universal. Consideremos los subconjuntos\nA = {1, 3, 5, 7, 9, 11},\nB = {2, 3, 5, 7, 11},\nD = {2, 4, 8} y\nC = {2, 3, 6, 12}.\nDetermina los conjuntos:",
+   "enunciado": [
+    "Sea U = {1, 2, 3, 4, 5, …, 12} el conjunto universal. Consideremos los subconjuntos\nA = {1, 3, 5, 7, 9, 11},\nB = {2, 3, 5, 7, 11},\nD = {2, 4, 8} y\nC = {2, 3, 6, 12}.\nDetermina los conjuntos:",
+    "a) A ∪ B",
+    "b) A ∩ C",
+    "c) (A ∪ B) ∩ Cᶜ",
+    "d) A − B",
+    "e) C − D",
+    "f) (B − D) ∪ (D − B)"
+   ],
    "items": [
     {
      "numero": "a",

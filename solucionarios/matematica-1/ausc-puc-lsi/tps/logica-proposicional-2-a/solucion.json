@@ -39,7 +39,15 @@
   {
    "numero": 1,
    "marcador": true,
-   "enunciado": "Arme las tablas de verdad y clasifique como tautología, contradicción y contingencia los siguientes esquemas compuestos:",
+   "enunciado": [
+    "Arme las tablas de verdad y clasifique como tautología, contradicción y contingencia los siguientes esquemas compuestos:",
+    "a) [(p ∧ q) → q] ∨ p",
+    "b) (p → q) ∧ p",
+    "c) p → (p ∨ q)",
+    "d) ¬(p ∧ q) ∨ p",
+    "e) [(p → ¬q) ∨ p] → q",
+    "f) ¬p ∧ ¬(p ∧ q)"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: un esquema es tautología si la última columna tiene solo V, contradicción si tiene solo F, y contingencia si tiene V y F.",
@@ -317,7 +325,13 @@
   {
    "numero": 2,
    "marcador": true,
-   "enunciado": "Si p y q son proposiciones falsa y verdadera respectivamente, halle el valor de verdad de las siguientes proposiciones:",
+   "enunciado": [
+    "Si p y q son proposiciones falsa y verdadera respectivamente, halle el valor de verdad de las siguientes proposiciones:",
+    "a) p ∧ (p → q)",
+    "b) (p ∧ q) → p",
+    "c) p ∨ (p → q)",
+    "d) (p ∨ q) ↔ [p ∨ (p → q)]"
+   ],
    "bloques": [
     {
      "pasos": [
@@ -1809,7 +1823,21 @@
   {
    "numero": 6,
    "marcador": true,
-   "enunciado": "Confeccione la tabla de verdad de las siguientes proposiciones compuestas",
+   "enunciado": [
+    "Confeccione la tabla de verdad de las siguientes proposiciones compuestas",
+    "a) (p → q) ∧ (q ↔ ¬p)",
+    "b) (p ∧ ¬q) ∨ (¬p ↔ q)",
+    "c) (p ∧ q) ↔ (¬p ∨ q)",
+    "d) p → ¬(q ⊻ ¬p)",
+    "e) p ⊻ (¬q → p)",
+    "f) (p ∧ q) ↔ ¬q",
+    "g) (p ∨ q) ↔ (¬p ∧ ¬q)",
+    "h) (p → q) ↔ (¬q ∧ p)",
+    "i) [p → (q ∨ ¬p)] → ¬q",
+    "j) ¬(p ∨ q) ↔ (p ∧ ¬q)",
+    "k) ¬(p → ¬q) ⊻ p",
+    "l) (p ∧ q) → q"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en el trabajo práctico la negación se escribe −, el condicional ⇒, el bicondicional ⇔ y la disyunción excluyente Δ. Acá se escriben ¬, →, ↔ y ⊻, como en el resto de la materia. p ⊻ q es verdadera cuando p y q valen distinto.",
@@ -2399,7 +2427,12 @@
   {
    "numero": 7,
    "marcador": true,
-   "enunciado": "Niegue y transforme usando leyes lógicas la proposición compuesta ¬p ∧ (q → r)",
+   "enunciado": [
+    "Niegue y transforme usando leyes lógicas la proposición compuesta ¬p ∧ (q → r)",
+    "a) (p ∨ q) → ¬r",
+    "b) (p ∧ q) → r",
+    "c) p ∨ ¬(q → r)"
+   ],
    "bloques": [
     {
      "pasos": [
@@ -3549,7 +3582,34 @@
   {
    "numero": 10,
    "marcador": true,
-   "enunciado": "Determinar el valor de verdad de las siguientes proposiciones:",
+   "enunciado": [
+    "Determinar el valor de verdad de las siguientes proposiciones:",
+    "a) ∀x ∈ ℕ, x + 2 ≥ 5",
+    "b) ∃x ∈ ℕ / x + 5 = 0",
+    "c) ∀x ∈ ℚ, x² ≥ 9",
+    "d) Si x ∈ ℝ, x² > 0",
+    "e) ∀x ∈ ℝ, x⁰ = 1",
+    [
+     "f) ∃x ∈ ℝ / x⁻¹ = ",
+     {
+      "frac": [
+       "1",
+       "x"
+      ]
+     }
+    ],
+    [
+     "g) ∀x ∈ ℝ / ",
+     {
+      "frac": [
+       "x² − 4",
+       "x + 2"
+      ]
+     },
+     " = x − 2"
+    ],
+    "h) ∃x ∈ ℝ / x² − 9 = 0"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: para probar que un «para todo» es falso alcanza con un contraejemplo; para probar que un «existe» es verdadero alcanza con un ejemplo. Un «existe» falso se prueba mostrando que ningún valor lo cumple.",

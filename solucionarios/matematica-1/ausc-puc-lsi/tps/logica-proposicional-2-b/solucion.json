@@ -39,7 +39,12 @@
   {
    "numero": 1,
    "marcador": true,
-   "enunciado": "Demuestre que cada uno de los siguientes argumentos es válido (es decir, que la proposición es una tautología), usando el álgebra de proposiciones:",
+   "enunciado": [
+    "Demuestre que cada uno de los siguientes argumentos es válido (es decir, que la proposición es una tautología), usando el álgebra de proposiciones:",
+    "a) [(p ∨ q) ∧ (∼p)] ⇒ q",
+    "b) (p ∧ q) ⇒ p v (p ∧ q) ⇒ q",
+    "c) p ⇒ (p ∨ q)"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: el enunciado usa ⇒ y ∼ para el condicional y la negación. En la resolución se escriben → y ¬, como en el resto del trabajo práctico.",
@@ -424,7 +429,15 @@
   {
    "numero": 2,
    "marcador": true,
-   "enunciado": "Además, identifique cada una de las siguientes «frases» con alguno de los argumentos anteriores",
+   "enunciado": [
+    "Además, identifique cada una de las siguientes «frases» con alguno de los argumentos anteriores",
+    "a) José tiene un cuaderno o un lápiz, José no tiene un cuaderno, por lo tanto, José tiene un lápiz.",
+    "b) Si José gana el concurso entonces obtendrá una beca, José ganó el concurso, por lo tanto, José obtendrá la beca.",
+    "c) Si José gana el concurso entonces obtendrá una beca, José no obtuvo la beca, por lo tanto, José no ganó el concurso.",
+    "d) Todos los monos son desordenados, luego, los monos son desordenados o son peludos.",
+    "e) Si no llueve entonces se perderá la cosecha, si se pierde la cosecha entonces no se podrá cancelar la deuda entonces, si no llueve, no se podrá cancelar la deuda.",
+    "f) Ningún estudiante es ocioso y María es una excelente bailarina, luego, ningún estudiante es ocioso."
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: los argumentos anteriores son los del ejercicio 1: 1.a [(p ∨ q) ∧ ¬p] → q, 1.b [(p ∧ q) → p] ∨ [(p ∧ q) → q] y 1.c p → (p ∨ q). Para comparar, cada frase se formaliza como [premisas] → conclusión.",
@@ -742,7 +755,21 @@
   {
    "numero": 3,
    "marcador": true,
-   "enunciado": "Confeccione la tabla de verdad de las siguientes proposiciones compuestas",
+   "enunciado": [
+    "Confeccione la tabla de verdad de las siguientes proposiciones compuestas",
+    "a) (p → q) ∧ (q ↔ ¬p)",
+    "b) (p ∧ ¬q) ∨ (¬p ↔ q)",
+    "c) (p ∧ q) ↔ (¬p ∨ q)",
+    "d) p → ¬(q ⊻ ¬p)",
+    "e) p ⊻ (¬q → p)",
+    "f) (p ∧ q) ↔ ¬q",
+    "g) (p ∨ q) ↔ (¬p ∧ ¬q)",
+    "h) (p → q) ↔ (¬q ∧ p)",
+    "i) [p → (q ∨ ¬p)] → ¬q",
+    "j) ¬(p ∨ q) ↔ (p ∧ ¬q)",
+    "k) ¬(p → ¬q) ⊻ p",
+    "l) (p ∧ q) → q"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en el trabajo práctico la negación se escribe −, el condicional ⇒, el bicondicional ⇔ y la disyunción excluyente Δ. Acá se escriben ¬, →, ↔ y ⊻, como en el resto de la materia. p ⊻ q es verdadera cuando p y q valen distinto.",
@@ -1332,7 +1359,12 @@
   {
    "numero": 4,
    "marcador": true,
-   "enunciado": "Niegue y transforme usando leyes lógicas la proposición compuesta ¬p ∧ (q → r)",
+   "enunciado": [
+    "Niegue y transforme usando leyes lógicas la proposición compuesta ¬p ∧ (q → r)",
+    "a) (p ∨ q) → ¬r",
+    "b) (p ∧ q) → r",
+    "c) p ∨ ¬(q → r)"
+   ],
    "bloques": [
     {
      "pasos": [
@@ -2482,7 +2514,24 @@
   {
    "numero": 7,
    "marcador": true,
-   "enunciado": "Determinar el valor de verdad de las siguientes proposiciones",
+   "enunciado": [
+    "Determinar el valor de verdad de las siguientes proposiciones",
+    "a) ∀x ∈ ℕ, x + 3 ≥ 7",
+    "b) ∃x ∈ ℕ tal que x + 5 = 0",
+    "c) ∀x ∈ ℚ, x² ≥ 9",
+    "d) Si x ∈ ℝ, x² > 0",
+    "e) ∀x ∈ ℝ, x⁰ = 1",
+    [
+     "f) ∃x ∈ ℝ ∴ x⁻¹ = ",
+     {
+      "frac": [
+       "1",
+       "x"
+      ]
+     }
+    ],
+    "g) ∃x ∈ ℝ / x² − 9 = 0"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: para probar que un «para todo» es falso alcanza con un contraejemplo; para probar que un «existe» es verdadero alcanza con un ejemplo. Un «existe» falso se prueba mostrando que ningún valor lo cumple.",
@@ -3621,7 +3670,12 @@
   {
    "numero": 10,
    "marcador": true,
-   "enunciado": "Diseña el circuito lógico de la proposición:",
+   "enunciado": [
+    "Diseña el circuito lógico de la proposición:",
+    "a) ∼p ∨ (∼r ∨ ∼q)",
+    "b) [(p ∧ q ∧ r) ∨ (∼p ∧ q ∧ r)] ∨ ∼r",
+    "c) [p ∧ (q ∨ r) ∧ (p ∨ r)] ∧ ∼r"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: ∧ se dibuja en serie (un interruptor detrás del otro) y ∨ en paralelo (en ramas distintas).",

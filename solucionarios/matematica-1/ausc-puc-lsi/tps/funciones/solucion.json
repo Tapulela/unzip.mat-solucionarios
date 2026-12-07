@@ -2996,7 +2996,28 @@
   {
    "numero": 9,
    "marcador": true,
-   "enunciado": "Determine si las siguientes funciones son par, impar o ninguna de las dos.",
+   "enunciado": [
+    "Determine si las siguientes funciones son par, impar o ninguna de las dos.",
+    "a) f(x) = x² − |x|",
+    [
+     "b) g(x) = ",
+     {
+      "frac": [
+       "3x",
+       "x² + 1"
+      ]
+     }
+    ],
+    [
+     "c) h(x) = ",
+     {
+      "frac": [
+       "x² + 2",
+       "x − 7"
+      ]
+     }
+    ]
+   ],
    "bloques": [
     {
      "texto": "f es par si f(−x) = f(x) para todo x del dominio, e impar si f(−x) = −f(x) para todo x del dominio."
@@ -4195,7 +4216,11 @@
   {
    "numero": 13,
    "marcador": true,
-   "enunciado": "Representa y define como función \"a trozos\" en cada caso, su dominio e imagen:",
+   "enunciado": [
+    "Representa y define como función \"a trozos\" en cada caso, su dominio e imagen:",
+    "a) y = |−2x − 2|",
+    "b) y = |x² − 9|"
+   ],
    "bloques": [
     {
      "texto": "Definición del valor absoluto: |u| = u si u ≥ 0, y |u| = −u si u < 0."

@@ -431,7 +431,14 @@
   {
    "numero": 7,
    "marcador": "Ejercicio 7: Tautología, contingencia o contradicción",
-   "enunciado": "Establecer si las siguientes proposiciones son , tautologías, contingencia o contradicción",
+   "enunciado": [
+    "Establecer si las siguientes proposiciones son , tautologías, contingencia o contradicción",
+    "a) (p → q) ∧ (q → q)",
+    "b) [p ∧ (q ∨ r)] → [(p ∧ q) ∨ (p ∧ q)]",
+    "c) (p ∨∼ q) → q",
+    "d) p → (p ∨ q)",
+    "e) [(p → q) ∨ (r → s)] → [(p ∨ r) → (q ∨ s)]"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: el enunciado usa ∼ para la negación; en la resolución se escribe ¬. Una fórmula es tautología si la última columna tiene solo V, contradicción si tiene solo F, y contingencia si tiene V y F.",
@@ -906,7 +913,11 @@
   {
    "numero": 9,
    "marcador": "Ejercicio 9: Adición y simplificación",
-   "enunciado": "Demostrar la adición p → (p ∨ q), la simplificación (p ∧ q) → p",
+   "enunciado": [
+    "Demostrar la adición p → (p ∨ q), la simplificación (p ∧ q) → p",
+    "1) Adición: p → (p ∨ q)",
+    "2) Simplificación: (p ∧ q) → p"
+   ],
    "bloques": [
     {
      "texto": "Por el ejercicio 8, demostrar que p implica lógicamente p ∨ q (y que p ∧ q implica lógicamente p) es lo mismo que demostrar que el condicional es una tautología. Se simplifica cada condicional con las leyes del álgebra proposicional hasta llegar a V.",
@@ -1141,7 +1152,11 @@
   {
    "numero": 10,
    "marcador": "Ejercicio 10: Leyes de De Morgan",
-   "enunciado": "Demostrar las Leyes de De Morgan:",
+   "enunciado": [
+    "Demostrar las Leyes de De Morgan:",
+    "a) ~(p ∨ q) ↔∼ p ∧∼ q",
+    "b) ~(p ∧ q) ↔ ~p ∨ ~q"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: estas equivalencias son leyes del álgebra proposicional, así que simplificar con ellas sería usar lo que se quiere demostrar. Por eso se usa la tabla de verdad: se muestra que el bicondicional es una tautología. También se puede con un razonamiento deductivo, analizando cuándo cada lado es V o F.",
@@ -1301,7 +1316,11 @@
   {
    "numero": 11,
    "marcador": "Ejercicio 11: Equivalencias por simplificación",
-   "enunciado": "Establecer las siguientes equivalencias simplificando las proposiciones del lado izquierdo:",
+   "enunciado": [
+    "Establecer las siguientes equivalencias simplificando las proposiciones del lado izquierdo:",
+    "a) [(p ∧ q) → p] ↔ T",
+    "b) ~(~(p ∨ q) → ~p) ↔ C"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: T representa una tautología (siempre V) y C una contradicción (siempre F).",

@@ -1199,7 +1199,15 @@
   },
   {
    "numero": 6,
-   "enunciado": "Expresar el subconjunto de los números reales que satisface las condiciones siguientes como un intervalo o unión de intervalos:",
+   "enunciado": [
+    "Expresar el subconjunto de los números reales que satisface las condiciones siguientes como un intervalo o unión de intervalos:",
+    "a) x ≥ 4 y x < 5",
+    "b) x < 2 y x ≥ −3",
+    "c) x > −5 o x < −6",
+    "d) x ≠ −1",
+    "e) x > −2",
+    "f) x < 2 o x ≥ 4"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: una «y» es una conjunción: se toman los x que cumplen las dos condiciones, es decir, la intersección de los intervalos. Una «o» es una disyunción: se toman los x que cumplen al menos una, es decir, la unión.",

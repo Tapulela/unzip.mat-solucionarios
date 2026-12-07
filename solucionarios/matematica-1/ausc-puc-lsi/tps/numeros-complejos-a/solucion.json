@@ -359,7 +359,17 @@
   {
    "numero": 2,
    "marcador": true,
-   "enunciado": "Dados los números complejos:\nz₁ = 4 + 5i\nz₂ = 3 − 2i\nz₃ = −2 + 3i\nz₄ = 1 + i\nRealiza y representa en el plano de Argand las siguientes operaciones:",
+   "enunciado": [
+    "Dados los números complejos:\nz₁ = 4 + 5i\nz₂ = 3 − 2i\nz₃ = −2 + 3i\nz₄ = 1 + i\nRealiza y representa en el plano de Argand las siguientes operaciones:",
+    "a) z₁ + z₂",
+    "b) z₂ + z₃",
+    "c) z₁ − z₄",
+    "d) z₃ + z₄",
+    "e) z₁ − z₃",
+    "f) z₁ + z₂ − z₃",
+    "g) z₁ + z₄ − z₂",
+    "h) z₁ − (z₄ − z₂) + z₃"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en cada gráfico, w es el resultado de la operación. En las sumas y restas de dos números se ve el paralelogramo: el resultado es su diagonal.",
@@ -1724,8 +1734,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -1744,8 +1754,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -1900,8 +1910,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -1920,8 +1930,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -2082,8 +2092,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -2102,8 +2112,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -2265,8 +2275,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -2285,8 +2295,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -2447,8 +2457,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -2467,8 +2477,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -2714,8 +2724,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -2734,8 +2744,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -2906,8 +2916,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -2926,8 +2936,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -3389,7 +3399,27 @@
   {
    "numero": 4,
    "marcador": true,
-   "enunciado": "Calcular:",
+   "enunciado": [
+    "Calcular:",
+    "a) (3 + 7i) · (−5 + 2i)",
+    [
+     "b) ",
+     {
+      "frac": [
+       "5 + 4i",
+       "5 + 6i"
+      ]
+     },
+     " − ",
+     {
+      "frac": [
+       "1",
+       "61"
+      ]
+     },
+     " i · (3 − 2i)"
+    ]
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en el trabajo práctico hay dos ejercicios con el número 4; este es el segundo.",
@@ -3550,8 +3580,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -3570,8 +3600,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -3894,7 +3924,33 @@
      }
     ],
     "z₄ = 7i",
-    "Calcular las siguientes operaciones:"
+    "Calcular las siguientes operaciones:",
+    "a) (z₁ − z₂) · z₃",
+    "b) z₁ · z₄ + z₃ · z₄",
+    "c) conjugado de (z₁ + z₄ − 5z₂)",
+    "d) z₁ + z₃⁻¹",
+    "e) z₂⁻¹",
+    "f) conjugado de (z̄₁ · z̄₂)",
+    "g) (conjugado de (z₁ + z₂))⁻¹",
+    "h) z₁⁻¹ · z₃",
+    [
+     "i) ",
+     {
+      "frac": [
+       "z₁",
+       "z₂"
+      ]
+     }
+    ],
+    [
+     "j) ",
+     {
+      "frac": [
+       "z₁",
+       "2 · z₃ + z₄"
+      ]
+     }
+    ]
    ],
    "bloques": [
     {
@@ -4566,8 +4622,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -4586,8 +4642,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -4868,8 +4924,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -4888,8 +4944,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -5031,8 +5087,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -5051,8 +5107,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -5243,8 +5299,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -5263,8 +5319,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -5488,8 +5544,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -5508,8 +5564,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -6542,7 +6598,25 @@
   {
    "numero": 8,
    "marcador": true,
-   "enunciado": "Determinar el módulo, el argumento, la forma polar y la forma trigonométrica de los siguientes números complejos:",
+   "enunciado": [
+    "Determinar el módulo, el argumento, la forma polar y la forma trigonométrica de los siguientes números complejos:",
+    "a) 2 + 2i",
+    "b) −2 + 2i",
+    "c) 2 − 2i",
+    "d) −√5",
+    "e) −2 − 2i",
+    [
+     "f) ",
+     {
+      "frac": [
+       "5",
+       "3"
+      ]
+     },
+     " i"
+    ],
+    "g) √3 + i"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: la forma polar [ρ; φ] es la que el trabajo práctico escribe como ρ con subíndice φ (por ejemplo, 4π en el ejercicio 14). Los argumentos se dan entre 0 y 2π.",
@@ -8254,7 +8328,17 @@
   {
    "numero": 10,
    "marcador": true,
-   "enunciado": "Consideren los números complejos:\nz₁ = −2 + i\nz₂ = 3 + 5i\nz₃ = 4 − i\ny resuelvan las siguientes operaciones:",
+   "enunciado": [
+    "Consideren los números complejos:\nz₁ = −2 + i\nz₂ = 3 + 5i\nz₃ = 4 − i\ny resuelvan las siguientes operaciones:",
+    "a) z₁ + z₂ − z₃",
+    "b) z₁ + z̄₂ − z₃",
+    "c) z̄₁ − z̄₃",
+    "d) 5 · z₃",
+    "e) (z₁ + z₂) · z₃",
+    "f) (−z₁ + z̄₂) · (z̄₁ − z₃)",
+    "g) z₁ · z₂ − z₃",
+    "h) (z₃)²"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: z̄ es el conjugado de z: si z = a + bi, z̄ = a − bi.",
@@ -8914,7 +8998,63 @@
   {
    "numero": 12,
    "marcador": true,
-   "enunciado": "Consideren los complejos:\nz₁ = 3 − i\nz₂ = −4i\nz₃ = 7 + 2i\ny resuelvan las siguientes divisiones:",
+   "enunciado": [
+    "Consideren los complejos:\nz₁ = 3 − i\nz₂ = −4i\nz₃ = 7 + 2i\ny resuelvan las siguientes divisiones:",
+    [
+     "a) ",
+     {
+      "frac": [
+       "z₂",
+       "z₁"
+      ]
+     }
+    ],
+    [
+     "b) ",
+     {
+      "frac": [
+       "z₁",
+       "z₃"
+      ]
+     }
+    ],
+    [
+     "c) ",
+     {
+      "frac": [
+       "z₃",
+       "z₂"
+      ]
+     }
+    ],
+    [
+     "d) ",
+     {
+      "frac": [
+       "z₂",
+       "z₃"
+      ]
+     }
+    ],
+    [
+     "e) ",
+     {
+      "frac": [
+       "z̄₃",
+       "z̄₂"
+      ]
+     }
+    ],
+    [
+     "f) ",
+     {
+      "frac": [
+       "1",
+       "z₁"
+      ]
+     }
+    ]
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en el trabajo práctico no hay ejercicio 11: después del 10 sigue el 12.",
@@ -8991,8 +9131,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -9011,8 +9151,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -9183,8 +9323,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -9203,8 +9343,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -9385,8 +9525,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -9405,8 +9545,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -9579,8 +9719,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -9599,8 +9739,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -9770,8 +9910,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -9790,8 +9930,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -9964,8 +10104,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -9984,8 +10124,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -10644,7 +10784,29 @@
      }
     ],
     "z₄ = 1 − √3",
-    "realizar las operaciones que se indican a continuación expresando los resultados en forma binómica:"
+    "realizar las operaciones que se indican a continuación expresando los resultados en forma binómica:",
+    "a) z₁ · z₂",
+    "b) z₁ + z₃",
+    "c) z₄³",
+    "d) z₁ · z₃",
+    [
+     "e) ",
+     {
+      "frac": [
+       "z₂",
+       "z₃"
+      ]
+     }
+    ],
+    "f) √z₂",
+    "g) z₂⁴",
+    [
+     "h) ",
+     {
+      "raiz": "z₃",
+      "indice": "3"
+     }
+    ]
    ],
    "bloques": [
     {
@@ -11796,7 +11958,31 @@
       ]
      },
      " i"
-    ]
+    ],
+    "a) z₁ + z₂",
+    "b) z₄ − z₃",
+    "c) 3z₁ − z₃",
+    "d) z₂ · z₄",
+    [
+     "e) ",
+     {
+      "frac": [
+       "z₁",
+       "z₃"
+      ]
+     }
+    ],
+    [
+     "f) ",
+     {
+      "frac": [
+       "z₃",
+       "z₄"
+      ]
+     },
+     " + z₁"
+    ],
+    "g) (z₁ · z₃) − z₂"
    ],
    "bloques": [
     {
@@ -12992,8 +13178,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -13012,8 +13198,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -13437,7 +13623,7 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por 21",
+          "Multiplicar numerador y denominador por 21",
           "para sacar las fracciones"
          ],
          "notaColor": "producto"
@@ -13502,8 +13688,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -13522,8 +13708,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -14222,6 +14408,29 @@
       ]
      },
      " + 3i"
+    ],
+    [
+     "a) ",
+     {
+      "frac": [
+       "z₁",
+       "z₃"
+      ]
+     }
+    ],
+    "b) z₂ + z₄",
+    "c) −z₆ − z₂",
+    "d) z₂ + z₃",
+    "e) z₄ · z₆",
+    "f) z₁ · z₅",
+    [
+     "g) ",
+     {
+      "frac": [
+       "z₆",
+       "z₄"
+      ]
+     }
     ]
    ],
    "bloques": [
@@ -14300,8 +14509,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -14320,8 +14529,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -15878,7 +16087,7 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por 8",
+          "Multiplicar numerador y denominador por 8",
           "para sacar la fracción"
          ],
          "notaColor": "producto"
@@ -15943,8 +16152,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -15963,8 +16172,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -17124,8 +17333,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -17144,8 +17353,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },
@@ -17728,8 +17937,8 @@
           }
          ],
          "nota": [
-          "Multiplicar arriba y abajo por",
-          "el conjugado del denominador"
+          "Multiplicar numerador y denominador",
+          "por el conjugado del denominador"
          ],
          "notaColor": "producto"
         },
@@ -17748,8 +17957,8 @@
           }
          ],
          "nota": [
-          "Arriba: distributiva",
-          "Abajo: (c + di)(c − di) = c² + d²"
+          "Numerador: distributiva",
+          "Denominador: (c + di)(c − di) = c² + d²"
          ],
          "notaColor": "producto"
         },

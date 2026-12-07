@@ -38,7 +38,22 @@
  "ejercicios": [
   {
    "numero": 1,
-   "enunciado": "Enumera cinco elementos de cada uno de los siguientes conjuntos:",
+   "enunciado": [
+    "Enumera cinco elementos de cada uno de los siguientes conjuntos:",
+    "a) {n | n es natural y n es divisible por 5}",
+    [
+     "b) {",
+     {
+      "frac": [
+       "1",
+       "n"
+      ]
+     },
+     " | n es primo}"
+    ],
+    "c) {2ⁿ | n es natural}",
+    "d) {r | r es racional y 0 < r < 1}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en la materia ℕ = {1, 2, 3, …}. Cada conjunto tiene infinitos elementos; se dan cinco de ellos.",
@@ -375,7 +390,13 @@
   },
   {
    "numero": 4,
-   "enunciado": "Si X = {1, 2, 3, 4} liste los elementos de cada uno de los siguientes conjuntos:",
+   "enunciado": [
+    "Si X = {1, 2, 3, 4} liste los elementos de cada uno de los siguientes conjuntos:",
+    "a) {A | A ⊆ X y A tiene 2 elementos}",
+    "b) {A | A ⊆ X y A tiene 1 elemento}",
+    "c) {A | A es subconjunto propio de X}",
+    "d) {A | A ⊆ X y 1 ∈ A}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: los elementos de estos conjuntos son subconjuntos de X. Se ordenan por cantidad de elementos y, a igual cantidad, de menor a mayor.",
@@ -560,7 +581,12 @@
   },
   {
    "numero": 7,
-   "enunciado": "Determine cuál(es) de las siguientes proposiciones es (son) falsas:",
+   "enunciado": [
+    "Determine cuál(es) de las siguientes proposiciones es (son) falsas:",
+    "a) ∅′ = U",
+    "b) A ∩ A′ = U",
+    "c) A ∪ A′ = U"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: U es el conjunto universal y A′ es el complemento de A respecto de U.",
@@ -709,7 +735,12 @@
   },
   {
    "numero": 9,
-   "enunciado": "Si M y N son dos conjuntos con tres elementos cada uno. ¿Cuál de las siguientes afirmaciones es (son) siempre verdadera(s)?",
+   "enunciado": [
+    "Si M y N son dos conjuntos con tres elementos cada uno. ¿Cuál de las siguientes afirmaciones es (son) siempre verdadera(s)?",
+    "a) M = N",
+    "b) M ∪ N tiene 6 elementos",
+    "c) M − N = ∅"
+   ],
    "bloques": [
     {
      "texto": "«Siempre verdadera» es un «para todo»: la afirmación tiene que valer para cualquier par de conjuntos de tres elementos, ∀M, N: |M| = 3 ∧ |N| = 3 → afirmación.",
@@ -1005,7 +1036,13 @@
   },
   {
    "numero": 10,
-   "enunciado": "Si A ∪ B = U, entonces, es siempre verdadero que:",
+   "enunciado": [
+    "Si A ∪ B = U, entonces, es siempre verdadero que:",
+    "a) B = A′",
+    "b) B = A − B",
+    "c) A ∩ B = ∅",
+    "d) (A ∪ B)′ = ∅"
+   ],
    "bloques": [
     {
      "texto": "«Es siempre verdadero» es un «para todo»: ∀A, B: A ∪ B = U → afirmación. Para los contraejemplos de a), b) y c) usamos U = {1, 2} y A = B = U, que cumplen la hipótesis porque A ∪ B = {1, 2} = U.",
@@ -1279,7 +1316,11 @@
   },
   {
    "numero": 11,
-   "enunciado": "Mostrar que los siguientes conjuntos son vacíos",
+   "enunciado": [
+    "Mostrar que los siguientes conjuntos son vacíos",
+    "a) (A ∪ B)′ ∩ (C ∪ B′)′",
+    "b) A ∩ [B′ ∪ (C ∩ A′)′]′"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en cada paso se aplica una sola ley; lo que cambia va en violeta.",
@@ -1553,7 +1594,14 @@
   },
   {
    "numero": 12,
-   "enunciado": "Utilizando las propiedades de asociatividad, conmutatividad y distributividad de la unión y la intersección, y las Leyes de Morgan, compruebe las siguientes identidades. Ilustre cada caso con un diagrama de Venn. Recuerde que A − B = A ∩ Bᶜ.",
+   "enunciado": [
+    "Utilizando las propiedades de asociatividad, conmutatividad y distributividad de la unión y la intersección, y las Leyes de Morgan, compruebe las siguientes identidades. Ilustre cada caso con un diagrama de Venn. Recuerde que A − B = A ∩ Bᶜ.",
+    "a) (Aᶜ ∩ B)ᶜ = A ∪ Bᶜ",
+    "b) A ∩ (B ∪ A)ᶜ = ∅",
+    "c) (A − B) − C = (A − C) − (B − C)",
+    "d) (A ∩ B) ∪ (A ∩ Bᶜ) = A",
+    "e) (A ∪ B) ∩ (A ∪ Bᶜ) = A"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en cada ítem se parte de un miembro y se aplica una ley por paso hasta llegar al otro. En el diagrama de Venn las regiones se numeran (R₁, R₂, …) y cada conjunto se escribe como la unión de las regiones que ocupa: si los dos miembros ocupan las mismas regiones, la identidad se ve en el dibujo.",
@@ -2267,7 +2315,11 @@
   },
   {
    "numero": 13,
-   "enunciado": "Simplifique la expresión de modo que A, B y C aparezcan a lo sumo una vez:",
+   "enunciado": [
+    "Simplifique la expresión de modo que A, B y C aparezcan a lo sumo una vez:",
+    "a) ((Aᶜ ∪ Cᶜ) ∩ B)ᶜ ∪ (A ∪ (C ∩ B)ᶜ ∪ C)ᶜ",
+    "b) (A ∪ (B ∪ C)ᶜ)ᶜ ∩ (Aᶜ ∪ (B ∩ C)ᶜ)ᶜ"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: se trabaja sobre la expresión completa, con una ley por paso.",
@@ -2585,7 +2637,13 @@
   },
   {
    "numero": 14,
-   "enunciado": "Demostrar las siguientes igualdades e ilustrarlas con diagramas de Venn:",
+   "enunciado": [
+    "Demostrar las siguientes igualdades e ilustrarlas con diagramas de Venn:",
+    "a) (A − C) ∪ (B − C) = (A ∪ B) − C",
+    "b) (A − B) ∩ (A − C) = A − (B ∪ C)",
+    "c) (A − C) − (B − C) = (A − B) − C",
+    "d) (A − B) ∩ B = ∅"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: se usa A − B = A ∩ Bᶜ y las mismas leyes del ejercicio 12. Las regiones del diagrama se numeran como allí.",

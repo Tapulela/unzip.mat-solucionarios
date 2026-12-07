@@ -1283,7 +1283,13 @@
   {
    "numero": 3,
    "marcador": true,
-   "enunciado": "Sea la relación binaria definida en ℕ₀ = {0, 1, 2, 3, …} por\na R b ⇔ a + b = 2\nRazonar la veracidad o falsedad de los siguientes enunciados y justificar.",
+   "enunciado": [
+    "Sea la relación binaria definida en ℕ₀ = {0, 1, 2, 3, …} por\na R b ⇔ a + b = 2\nRazonar la veracidad o falsedad de los siguientes enunciados y justificar.",
+    "a) El conjunto cociente tiene un único elemento.",
+    "b) El conjunto cociente solo tiene 2 elementos.",
+    "c) El conjunto cociente solo tiene 3 elementos.",
+    "d) La relación no es de equivalencia."
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: la consigna llama N al conjunto {0, 1, 2, 3, …}, que incluye el 0. Acá se lo escribe ℕ₀.",
@@ -2317,7 +2323,12 @@
   {
    "numero": 6,
    "marcador": true,
-   "enunciado": "En el plano real ℝ × ℝ se considera la relación binaria V definida así: dados (x₁, y₁), (x₂, y₂) ∈ ℝ × ℝ,\n(x₁, y₁) V (x₂, y₂) ⇔ y₁ = y₂\nSe pide:",
+   "enunciado": [
+    "En el plano real ℝ × ℝ se considera la relación binaria V definida así: dados (x₁, y₁), (x₂, y₂) ∈ ℝ × ℝ,\n(x₁, y₁) V (x₂, y₂) ⇔ y₁ = y₂\nSe pide:",
+    "1) Probar que V es una relación de equivalencia en ℝ × ℝ.",
+    "2) Describir cómo son las clases de equivalencia.",
+    "3) Interpretar el conjunto cociente (ℝ × ℝ)/V."
+   ],
    "bloques": [
     {
      "texto": "V está formada por todos los pares de puntos del plano que tienen la misma segunda coordenada, es decir, que están a la misma altura.",
@@ -2975,7 +2986,13 @@
   {
    "numero": 8,
    "marcador": true,
-   "enunciado": "Explicar por qué las siguientes relaciones son de equivalencia.",
+   "enunciado": [
+    "Explicar por qué las siguientes relaciones son de equivalencia.",
+    "1) La relación de igualdad.",
+    "2) La relación de congruencia entre figuras geométricas.",
+    "3) La relación de semejanza entre triángulos.",
+    "4) La relación de equivalencia entre figuras geométricas."
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: una relación es de equivalencia si es reflexiva, simétrica y transitiva. En cada ítem se define la relación y se explica por qué cumple cada propiedad. En las definiciones aplicadas se escribe directamente la condición de la relación en lugar de «∈ R».",

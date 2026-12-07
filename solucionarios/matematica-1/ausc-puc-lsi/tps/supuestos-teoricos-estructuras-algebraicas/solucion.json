@@ -2496,7 +2496,11 @@
   },
   {
    "numero": 5,
-   "enunciado": "En el grupo conmutativo (G, ∗) con elemento neutro e definimos la operación: a ∗ b + e",
+   "enunciado": [
+    "En el grupo conmutativo (G, ∗) con elemento neutro e definimos la operación: a ∗ b + e",
+    "a) Demostrar si (G, +, ∗) es un anillo conmutativo con divisores de 0",
+    "b) Si G = {e, a, b} hacer las tablas de las operaciones + y ∗"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: la consigna está incompleta: un grupo (G, ∗) tiene una sola operación, y para hablar del anillo (G, +, ∗) hacen falta dos. Se toma la versión del libro de Armando Rojo (Álgebra I) de la que sale el ejercicio: (G, +) es el grupo conmutativo con neutro e, y en G se define la operación ∗ por a ∗ b = e.",

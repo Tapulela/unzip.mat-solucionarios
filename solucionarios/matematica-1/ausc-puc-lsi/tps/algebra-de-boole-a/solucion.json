@@ -38,7 +38,13 @@
  "ejercicios": [
   {
    "numero": 1,
-   "enunciado": "Calcula, en caso de que existan, los valores de la variable x que satisfacen las siguientes ecuaciones:",
+   "enunciado": [
+    "Calcula, en caso de que existan, los valores de la variable x que satisfacen las siguientes ecuaciones:",
+    "a) x·1 = 0",
+    "b) x + x = 0",
+    "c) x·1 = x",
+    "d) x·x' = 1"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en todo el trabajo práctico, el complemento de A se escribe A' (en la consigna está con una barra arriba). La variable x toma los valores 0 o 1.",

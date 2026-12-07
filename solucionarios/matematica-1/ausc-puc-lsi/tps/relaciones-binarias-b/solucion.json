@@ -28116,7 +28116,12 @@
   },
   {
    "numero": 12,
-   "enunciado": "Si A = {x ∈ ℕ | x es impar ∧ 3 < x < 11} y\nB = {x ∈ ℕ | x³ ≤ 100 ∨ x = 12}.\n¿Cuál de las siguientes relaciones están definidas de A en B?",
+   "enunciado": [
+    "Si A = {x ∈ ℕ | x es impar ∧ 3 < x < 11} y\nB = {x ∈ ℕ | x³ ≤ 100 ∨ x = 12}.\n¿Cuál de las siguientes relaciones están definidas de A en B?",
+    "a) R = {(9, 2), (5, 4), (7, 3)}",
+    "b) R = {(3, 1), (5, 2), (7, 3), (9, 4)}",
+    "c) R = {(5, 12), (7, 4)}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: una relación de A en B es un subconjunto de A × B: cada par tiene que tener el primer elemento en A y el segundo en B.",
@@ -28262,7 +28267,14 @@
   },
   {
    "numero": 13,
-   "enunciado": "Dada la relación R definida por\nR = {(x, y) ∈ ℝ × ℝ | |x − y| ≤ 4}\nes cierto que:",
+   "enunciado": [
+    "Dada la relación R definida por\nR = {(x, y) ∈ ℝ × ℝ | |x − y| ≤ 4}\nes cierto que:",
+    "a) R es reflexiva",
+    "b) R es simétrica",
+    "c) R es transitiva",
+    "d) R es de equivalencia",
+    "e) R no es de equivalencia"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: el conjunto es infinito, así que no se pueden revisar todos los casos uno por uno. Si una propiedad se cumple, se demuestra; si no se cumple, alcanza con un contraejemplo.",
@@ -29845,7 +29857,7 @@
        "color": "azul"
       },
       {
-       "texto": "• dos zonas arriba y abajo, entre la circunferencia y los vértices (0, √2) y (0, −√2);",
+       "texto": "• dos zonas, una arriba y otra abajo, entre la circunferencia y los vértices (0, √2) y (0, −√2);",
        "color": "azul"
       },
       {

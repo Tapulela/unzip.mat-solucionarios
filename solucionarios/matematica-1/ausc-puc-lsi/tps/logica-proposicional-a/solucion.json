@@ -2292,7 +2292,13 @@
   },
   {
    "numero": 8,
-   "enunciado": "Demostrar las siguientes equivalencias lógicas.",
+   "enunciado": [
+    "Demostrar las siguientes equivalencias lógicas.",
+    "1) ¬¬p ≡ p",
+    "2) p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r)",
+    "3) ¬(p ∧ q) ≡ ¬p ∨ ¬q",
+    "4) ¬(p ∨ q) ≡ ¬p ∧ ¬q"
+   ],
    "bloques": [
     {
      "texto": "Dos fórmulas son equivalentes (≡) si tienen el mismo valor de verdad en todas las filas de la tabla. Se arma la tabla de las dos y se comparan sus columnas (en azul).",
@@ -3330,7 +3336,14 @@
   },
   {
    "numero": 11,
-   "enunciado": "Dados los circuitos, escribir la fórmula lógica que los representa.",
+   "enunciado": [
+    "Dados los circuitos, escribir la fórmula lógica que los representa.",
+    "a) Circuito:",
+    "b) Circuito:",
+    "c) Circuito:",
+    "d) Circuito:",
+    "e) Circuito:"
+   ],
    "bloques": [
     {
      "texto": "Interruptores en serie: conjunción (∧). Interruptores en paralelo: disyunción (∨). La lámpara se prende cuando la fórmula es V.",

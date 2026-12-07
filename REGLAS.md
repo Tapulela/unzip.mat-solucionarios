@@ -132,6 +132,12 @@ Antes de entregar, cada resolución cumple:
   «tal que» o «para todo»: se escribe «A ≠ C dado que 3 ∈ A…». El lenguaje formal de la
   materia (∈, ⊆, ∪, ⇒, ¬…) sí se usa, porque es parte de lo que se aprende.
 - Tampoco «:» para dividir: se escribe «6 = 2 · 3» o «6 dividido 2».
+- **Numerador y denominador, nunca «arriba» y «abajo».** En una fracción se nombran
+  sus partes con el término específico: «Multiplicar numerador y denominador por el
+  conjugado del denominador», «Numerador: distributiva» y «Denominador:
+  (c + di)(c − di) = c² + d²», «Restar en el numerador y en el denominador»
+  (respectivamente, si se dice qué se hace en cada uno). Vale para las notas, los
+  textos y las notas para el estudiante. *(validador)*
 - **Abreviaturas parejas.** Si se abrevian nombres, todas las abreviaturas tienen la
   misma cantidad de letras (Pr, In, Po; no P, I, Po).
 - **Rótulos cortos**: «Reemplazar» (no «Reemplazar los valores»), «Forma polar del
@@ -296,7 +302,8 @@ Antes de entregar, cada resolución cumple:
   un numerador con su denominador («2x/2»). Al multiplicar por −1 los negativos se
   multiplican y nada se tacha: «−x · (−1) > −2 · (−1)» y debajo «x > 2», con la nota
   «Multiplicar».
-- **Lo que se cancela se tacha en el renglón donde aparece**, arriba y abajo: en
+- **Lo que se cancela se tacha en el renglón donde aparece**, en el numerador y en el
+  denominador: en
   «8 · 7 · 6 · 5 · 4 · 3! / (2! · 3!)» los dos 3!, con la nota «Simplificar 3!» al lado;
   en «ae/a = 7a/a» las a; en «ae/7 · 7» el 7 y el «· 7». El renglón siguiente ya no los
   tiene. **En el JSON:** `"tachar": true` en cada texto que se cancela (si es parte de
@@ -917,9 +924,10 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
   cálculo del módulo (ρ o |z|) a la izquierda y el del argumento (α, φ) a la derecha.
 - **Raíces n-ésimas** con el generador `raicesC`, con `"partir": true` (el cálculo se
   reparte entre hojas) y `"columnas": 2` (las raíces en dos columnas, si entran).
-- **Cociente**: se multiplica arriba y abajo por el conjugado del denominador; arriba,
-  la distributiva y abajo (c + di)(c − di) = c² + d²; después i² = −1, agrupar y
-  separar la parte real y la imaginaria.
+- **Cociente**: se multiplican el numerador y el denominador por el conjugado del
+  denominador; en el numerador, la distributiva, y en el denominador,
+  (c + di)(c − di) = c² + d²; después i² = −1, agrupar y separar la parte real y la
+  imaginaria (B2: «numerador» y «denominador», no «arriba» y «abajo»).
 
 ---
 

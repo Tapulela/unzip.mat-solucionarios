@@ -39,7 +39,14 @@
   {
    "numero": 1,
    "marcador": "Ejercicio 1: Teoremas básicos",
-   "enunciado": "Demostrar los siguientes teoremas básicos del álgebra Booleana. Considerar los dos valores posibles de A, 0 y 1:",
+   "enunciado": [
+    "Demostrar los siguientes teoremas básicos del álgebra Booleana. Considerar los dos valores posibles de A, 0 y 1:",
+    "a) A + 1 = 1",
+    "b) A·0 = 0",
+    "c) A + A = A",
+    "d) A = A",
+    "e) A·A = 0"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en todo el trabajo práctico el complemento de A se escribe A' (en la consigna está con una barra arriba), el producto con un punto (A·B) y la suma con +.",
@@ -1309,7 +1316,11 @@
   {
    "numero": 3,
    "marcador": "Ejercicio 3: B = {1, 0} con otras tablas",
-   "enunciado": "Sea B el conjunto de dos elementos [0,1], con operaciones + y ∗ definidas por las tablas. Los complementos se definen por 1' = 0 y 0' = 1:",
+   "enunciado": [
+    "Sea B el conjunto de dos elementos [0,1], con operaciones + y ∗ definidas por las tablas. Los complementos se definen por 1' = 0 y 0' = 1:",
+    "a) Decir si es un álgebra de Boole.",
+    "b) Si a = 10110, b = 01101, halle a + b, a ∗ b, y los complementos de a y b."
+   ],
    "bloques": [
     {
      "pasos": [
@@ -1737,7 +1748,12 @@
   {
    "numero": 4,
    "marcador": "Ejercicio 4: Divisores de 70 con MCM y mcd",
-   "enunciado": "Sean D₇₀ = [1, 2, 5, 7, 10, 14, 35, 70], los divisores de 70, definidas las operaciones +, ∗ y ' por\na + b = MCM(a, b) (mínimo común múltiplo de a y b),\na ∗ b = mcd(a, b) (máximo común divisor de a y b) y\na' = 70/a:",
+   "enunciado": [
+    "Sean D₇₀ = [1, 2, 5, 7, 10, 14, 35, 70], los divisores de 70, definidas las operaciones +, ∗ y ' por\na + b = MCM(a, b) (mínimo común múltiplo de a y b),\na ∗ b = mcd(a, b) (máximo común divisor de a y b) y\na' = 70/a:",
+    "a) Decir si es álgebra de Boole, cuál sería el elemento cero y el uno.",
+    "b) Encuentre el valor de A = 35 ∗ (2 + 7'), B = (35 ∗ 10) + 14.",
+    "c) ¿Cómo están ordenados los elementos de D₇₀?"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: 70 = 2·5·7, sin primos repetidos. Cada divisor de 70 es el producto de algunos de los primos 2, 5 y 7 (el 1, de ninguno). El MCM de dos divisores junta los primos de los dos, y el mcd deja solo los que tienen en común.",
@@ -3026,7 +3042,14 @@
   {
    "numero": 9,
    "marcador": "Ejercicio 9: Demostrar y enunciar el dual",
-   "enunciado": "En un álgebra de Boole demuestre y exprese el enunciado dual correspondiente:",
+   "enunciado": [
+    "En un álgebra de Boole demuestre y exprese el enunciado dual correspondiente:",
+    "a) A + b + 1 = 1",
+    "b) A·b·0 = 0",
+    "c) (b + c)·(c' + b) = b",
+    "d) (a + b)·a'·b' = 0",
+    "e) (a + (b·a))' + 1 = 1"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: el enunciado dual se obtiene cambiando cada + por ·, cada · por +, cada 0 por 1 y cada 1 por 0. Los complementos (') quedan igual. Si un enunciado vale en toda álgebra de Boole, su dual también vale (principio de dualidad).",
@@ -3378,7 +3401,12 @@
   {
    "numero": 10,
    "marcador": "Ejercicio 10: Secuencias A = 011001 y B = 110100",
-   "enunciado": "Dadas las secuencias\nA = 011001\nB = 110100\ncalcular:",
+   "enunciado": [
+    "Dadas las secuencias\nA = 011001\nB = 110100\ncalcular:",
+    "1) (A + B)' y A'·B'",
+    "2) (A·B)' y A' + B'",
+    "3) ¿Qué se puede deducir de los resultados?"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: las operaciones se hacen bit a bit, en cada posición: la suma da 1 si alguno de los dos bits es 1; el producto da 1 solo si los dos son 1; el complemento cambia cada 0 por 1 y cada 1 por 0.",
@@ -4279,7 +4307,12 @@
   {
    "numero": 15,
    "marcador": "Ejercicio 15: Valor de expresiones",
-   "enunciado": "Calcule el valor de cada una de las expresiones Booleanas siguientes:",
+   "enunciado": [
+    "Calcule el valor de cada una de las expresiones Booleanas siguientes:",
+    "a) 1 + 0 + 0·1",
+    "b) 1·1·1",
+    "c) 1 + (1·0·1)"
+   ],
    "items": [
     {
      "numero": "a",

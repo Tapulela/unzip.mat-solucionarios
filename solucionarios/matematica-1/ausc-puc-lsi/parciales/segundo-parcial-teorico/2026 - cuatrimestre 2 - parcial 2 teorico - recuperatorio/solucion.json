@@ -103,8 +103,8 @@
         }
        ],
        "nota": [
-        "Multiplicar arriba y abajo por",
-        "el conjugado del denominador"
+        "Multiplicar numerador y denominador",
+        "por el conjugado del denominador"
        ],
        "notaColor": "producto"
       },
@@ -117,8 +117,8 @@
         ]
        },
        "nota": [
-        "Arriba: distributiva",
-        "Abajo: (c + di)(c − di) = c² + d²"
+        "Numerador: distributiva",
+        "Denominador: (c + di)(c − di) = c² + d²"
        ],
        "notaColor": "producto"
       },
@@ -866,7 +866,7 @@
        ]
       },
       {
-       "texto": "Nota para el estudiante: se puede verificar reemplazando en la consigna. Con k = 0, z = −2/(−i) = 2/i, y multiplicando arriba y abajo por −i queda −2i/1 = −2i.",
+       "texto": "Nota para el estudiante: se puede verificar reemplazando en la consigna. Con k = 0, z = −2/(−i) = 2/i, y multiplicando numerador y denominador por −i queda −2i/1 = −2i.",
        "color": "gris",
        "tam": "S"
       }

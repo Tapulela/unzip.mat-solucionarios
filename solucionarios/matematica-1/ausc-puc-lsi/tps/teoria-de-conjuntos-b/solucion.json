@@ -39,7 +39,14 @@
   {
    "numero": 1,
    "marcador": true,
-   "enunciado": "Define por extensión cada uno de los siguientes conjuntos, usando la notación «…» cuando sea necesario:",
+   "enunciado": [
+    "Define por extensión cada uno de los siguientes conjuntos, usando la notación «…» cuando sea necesario:",
+    "a) {x | x es entero y −3 < x < 4}",
+    "b) {x | x es entero positivo y x es un múltiplo de 3}",
+    "c) {x | (3x − 1)(x + 2) = 0}",
+    "d) {x | x es entero y (3x − 1)(x + 2) = 0}",
+    "e) {x | 2x es entero positivo}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: para escribir los resultados, a los conjuntos de los ítems a, b, c, d y e los llamamos A, B, C, D y E.",
@@ -281,7 +288,15 @@
   {
    "numero": 2,
    "marcador": true,
-   "enunciado": "Describe por extensión cada uno de los siguientes conjuntos o escribe ∅ si son vacíos:",
+   "enunciado": [
+    "Describe por extensión cada uno de los siguientes conjuntos o escribe ∅ si son vacíos:",
+    "a) {n | n ∈ ℕ y n² = 9}",
+    "b) {x | x ∈ ℝ y x² = 9}",
+    "c) {n | n ∈ ℤ y 3 < |n| < 7}",
+    "d) {x | x ∈ ℝ, x < 1 y x ≥ 2}",
+    "e) {x | x ∈ ℚ, x² = 3}",
+    "f) {3n + 1 | n ∈ ℕ y n ≤ 6}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: a los conjuntos de los ítems a, b, c, d, e y f los llamamos A, B, C, D, E y F. En la materia ℕ = {1, 2, 3, …}.",
@@ -548,7 +563,14 @@
   {
    "numero": 3,
    "marcador": true,
-   "enunciado": "Sea X = {0, 1, 2}. Lista los elementos de cada uno de los siguientes conjuntos:",
+   "enunciado": [
+    "Sea X = {0, 1, 2}. Lista los elementos de cada uno de los siguientes conjuntos:",
+    "a) {z | z = 2x y x ∈ X}",
+    "b) {z | z = x + y donde x e y son elementos de X}",
+    "c) {z | z ∈ X o −z ∈ X}",
+    "d) {z | x = z + y donde x e y son elementos de X}",
+    "e) {z | z es entero y z² ∈ X}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: a los conjuntos de los ítems a, b, c, d y e los llamamos A, B, C, D y E. Un elemento que aparece varias veces se escribe una sola vez.",
@@ -818,7 +840,30 @@
   {
    "numero": 4,
    "marcador": true,
-   "enunciado": "Determina la cardinalidad de cada uno de los siguientes conjuntos:",
+   "enunciado": [
+    "Determina la cardinalidad de cada uno de los siguientes conjuntos:",
+    [
+     "a) {x | x es entero y ",
+     {
+      "frac": [
+       "1",
+       "8"
+      ]
+     },
+     " < x < ",
+     {
+      "frac": [
+       "17",
+       "2"
+      ]
+     },
+     "}"
+    ],
+    "b) {x | x ∈ ℝ y √x es entero}",
+    "c) {x | x ∈ ℝ, x² = 1 o 2x² = 1}",
+    "d) {a, b, c, {a, b, c}}",
+    "e) {a, {b, c}, {a, b, c}}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: a los conjuntos de los ítems a, b, c, d y e los llamamos A, B, C, D y E. La cardinalidad de A es la cantidad de elementos de A, y se escribe |A|.",
@@ -1184,7 +1229,41 @@
   {
    "numero": 5,
    "marcador": true,
-   "enunciado": "Defina por extensión los siguientes subconjuntos de ℕ:",
+   "enunciado": [
+    "Defina por extensión los siguientes subconjuntos de ℕ:",
+    [
+     "a) {x | x + 1 es par y x < ",
+     {
+      "frac": [
+       "19",
+       "3"
+      ]
+     },
+     "}"
+    ],
+    [
+     "b) {x | x + 1 es impar y x < ",
+     {
+      "frac": [
+       "22",
+       "3"
+      ]
+     },
+     "}"
+    ],
+    [
+     "c) {2x − 1 | x ∈ ℕ y x < ",
+     {
+      "frac": [
+       "32",
+       "5"
+      ]
+     },
+     "}"
+    ],
+    "d) {3x − 1 | x ∈ ℕ y 5 ≤ x ≤ 8}",
+    "e) {n | n ∈ ℕ y 2n + 3 < 15}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: a los conjuntos de los ítems a, b, c, d y e los llamamos A, B, C, D y E. En la materia ℕ = {1, 2, 3, …}.",
@@ -1527,7 +1606,13 @@
   {
    "numero": 6,
    "marcador": true,
-   "enunciado": "Para cada uno de los siguientes pares de conjuntos A y B definir por extensión A y B y decir si A ⊆ B, B ⊆ A o ninguna de las anteriores.",
+   "enunciado": [
+    "Para cada uno de los siguientes pares de conjuntos A y B definir por extensión A y B y decir si A ⊆ B, B ⊆ A o ninguna de las anteriores.",
+    "a) A = {x ∈ ℕ | x es par y x² ≤ 149}\nB = {x ∈ ℕ | x + 1 es impar y x ≤ 10}",
+    "b) A = {x ∈ ℕ | x es par y x² ≤ 130}\nB = {x ∈ ℕ | x + 1 es par y x ≤ 12}",
+    "c) A = {x ∈ ℕ | x es impar y x² ≥ 4 y x² ≤ 141}\nB = {x ∈ ℕ | x − 1 es par y x ≤ 9}",
+    "d) A = {x ∈ ℕ | x es par y x² ≤ 150}\nB = {x ∈ ℕ | x − 1 es impar y x ≤ 11}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en la materia ℕ = {1, 2, 3, …}. A ⊆ B quiere decir que todo elemento de A es elemento de B. Para ver que no se cumple, alcanza con un elemento de A que no esté en B.",
@@ -1713,7 +1798,15 @@
   {
    "numero": 7,
    "marcador": true,
-   "enunciado": "En cada uno de los siguientes casos establece si x ∈ A, x ⊆ A, ambas cosas o ninguna:",
+   "enunciado": [
+    "En cada uno de los siguientes casos establece si x ∈ A, x ⊆ A, ambas cosas o ninguna:",
+    "a) x = {1}\nA = {1, 2, 3}",
+    "b) x = {1}\nA = {{1}, {2}, {3}}",
+    "c) x = {1}\nA = {1, 2, {1, 2}}",
+    "d) x = {1, 2}\nA = {1, 2, {1, 2}}",
+    "e) x = {1}\nA = {{1, 2, 3}}",
+    "f) x = 1\nA = {{1}, {2}, {3}}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: x ∈ A dice que x es uno de los elementos de A. x ⊆ A dice que x es un conjunto y que todos sus elementos están en A.",
@@ -2636,7 +2729,13 @@
   {
    "numero": 12,
    "marcador": true,
-   "enunciado": "Describe por extensión el conjunto de partes de cada uno de los siguientes conjuntos y calcula su cardinal:",
+   "enunciado": [
+    "Describe por extensión el conjunto de partes de cada uno de los siguientes conjuntos y calcula su cardinal:",
+    "a) A = {1}",
+    "b) B = {a, b}",
+    "c) S = {1, 2, 3}",
+    "d) C = {1, a, x, w}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: el conjunto de partes P(A) es el conjunto de todos los subconjuntos de A, incluidos ∅ y A. Si A tiene n elementos, |P(A)| = 2ⁿ. Los subconjuntos se ordenan por cantidad de elementos, de menor a mayor.",
@@ -2790,7 +2889,12 @@
   {
    "numero": 14,
    "marcador": true,
-   "enunciado": "Dados los conjuntos:\nH = {x ∈ ℤ | x − 2 = 0},\nI = {x ∈ ℤ | 2x − 6 = 0},\nJ = {x ∈ ℤ | 2 ≤ x ≤ 3}\nEntonces es verdadero que:",
+   "enunciado": [
+    "Dados los conjuntos:\nH = {x ∈ ℤ | x − 2 = 0},\nI = {x ∈ ℤ | 2x − 6 = 0},\nJ = {x ∈ ℤ | 2 ≤ x ≤ 3}\nEntonces es verdadero que:",
+    "a) La cardinalidad de H e I es la misma",
+    "b) H ∪ I = J",
+    "c) H ∩ I = J"
+   ],
    "bloques": [
     {
      "texto": "Primero se escribe cada conjunto por extensión.",
@@ -3000,7 +3104,12 @@
   {
    "numero": 15,
    "marcador": true,
-   "enunciado": "Si x toma el valor −1 o 1, ¿Cuál de las siguientes alternativas representa pares de conjuntos iguales?",
+   "enunciado": [
+    "Si x toma el valor −1 o 1, ¿Cuál de las siguientes alternativas representa pares de conjuntos iguales?",
+    "a) A = {x / x² ∈ 1}; A′ = {x / x² ∈ 1}",
+    "b) B = {1, −1}; B′ = {2x² − 1 = 1}",
+    "c) C = {0, 1}; C′ = {x/(1 − x)² = 0}"
+   ],
    "bloques": [
     {
      "texto": "La consigna está mal redactada. En «x² ∈ 1» se usa el símbolo ∈ (pertenece) entre dos elementos, x² y 1. Pero ∈ está definido solo para relacionar un elemento con un conjunto, y 1 no es un conjunto sino un número. Por eso, así escrito, «x² ∈ 1» no tiene sentido.",
@@ -3495,7 +3604,13 @@
   {
    "numero": 20,
    "marcador": true,
-   "enunciado": "Dados los conjuntos:\nA = {x ∈ ℕ | x < 3},\nB = {x ∈ ℕ | x + 1 = 3}.\nEntonces ellos verifican que:",
+   "enunciado": [
+    "Dados los conjuntos:\nA = {x ∈ ℕ | x < 3},\nB = {x ∈ ℕ | x + 1 = 3}.\nEntonces ellos verifican que:",
+    "a) A ∩ B = 2",
+    "b) A ∩ B = {1, 2}",
+    "c) A ∪ B = {1, 2, 3}",
+    "d) A ∩ B = {2}"
+   ],
    "bloques": [
     {
      "texto": "Nota para el estudiante: en la materia ℕ = {1, 2, 3, …}.",
@@ -3608,7 +3723,14 @@
   {
    "numero": 21,
    "marcador": true,
-   "enunciado": "Sean los conjuntos:\nP = {x ∈ ℕ | x es divisor de 12}\nQ = {x ∈ ℕ | x es divisor de 24}\n¿Cuál de las siguientes alternativas es incorrecta?",
+   "enunciado": [
+    "Sean los conjuntos:\nP = {x ∈ ℕ | x es divisor de 12}\nQ = {x ∈ ℕ | x es divisor de 24}\n¿Cuál de las siguientes alternativas es incorrecta?",
+    "a) P ∪ Q = {1, 2, 3, 4, 6, 8, 12, 24}",
+    "b) P ∩ Q = {1, 2, 3, 4, 6, 12}",
+    "c) P ⊆ Q",
+    "d) P − Q = {8, 24}",
+    "e) (Q − P) ∪ (P − Q) = {8, 24}"
+   ],
    "bloques": [
     {
      "pasos": [
@@ -3715,7 +3837,14 @@
   {
    "numero": 22,
    "marcador": true,
-   "enunciado": "Dados los conjuntos:\nA = {x ∈ ℕ | x es múltiplo de 2} y\nB = {x ∈ ℕ | x es múltiplo de 3},\nentonces se puede afirmar que:",
+   "enunciado": [
+    "Dados los conjuntos:\nA = {x ∈ ℕ | x es múltiplo de 2} y\nB = {x ∈ ℕ | x es múltiplo de 3},\nentonces se puede afirmar que:",
+    "a) A ∪ B = {múltiplos de 5}",
+    "b) A ∩ B = {múltiplos de 5}",
+    "c) A ∪ B = {múltiplos de 6}",
+    "d) A ∩ B = {6, 12, 18, 24}",
+    "e) A − B = {−1}"
+   ],
    "bloques": [
     {
      "pasos": [
@@ -4430,7 +4559,13 @@
   {
    "numero": 25,
    "marcador": true,
-   "enunciado": "De un total de 60 alumnos de un colegio:\n• 15 estudian francés solamente,\n• 11 estudian francés e inglés,\n• 12 estudian alemán solamente,\n• 8 estudian francés y alemán;\n• 10 estudian inglés solamente,\n• 5 estudian inglés y alemán, y\n• 3 los tres idiomas\nDetermina:",
+   "enunciado": [
+    "De un total de 60 alumnos de un colegio:\n• 15 estudian francés solamente,\n• 11 estudian francés e inglés,\n• 12 estudian alemán solamente,\n• 8 estudian francés y alemán;\n• 10 estudian inglés solamente,\n• 5 estudian inglés y alemán, y\n• 3 los tres idiomas\nDetermina:",
+    "a) ¿Cuántos no estudian ningún idioma?",
+    "b) ¿Cuántos estudian alemán?",
+    "c) ¿Cuántos estudian alemán e inglés solamente?",
+    "d) ¿Cuántos estudian francés?"
+   ],
    "bloques": [
     {
      "texto": "Llamamos F, I y A a los conjuntos de alumnos que estudian francés, inglés y alemán. «11 estudian francés e inglés» cuenta a todos los que estudian esos dos idiomas, también a los 3 que estudian los tres. Lo mismo con francés y alemán, y con inglés y alemán.",
@@ -4891,7 +5026,11 @@
   {
    "numero": 26,
    "marcador": true,
-   "enunciado": "En una propuesta sobre preferencias de los canales T.V., 7, 9, 13 se obtuvo la siguiente información:\n55 Encuestados ven el canal 7\n15 solo ven el canal 7 y el canal 9\n33 Ven el canal 7 y el canal 13\n3 Solo ven el canal 13\n25 Ven los tres canales\n46 Ven el canal 9\n6 No ven T.V.\n2 Solo ven el canal 13 y el canal 9\nSeñale:",
+   "enunciado": [
+    "En una propuesta sobre preferencias de los canales T.V., 7, 9, 13 se obtuvo la siguiente información:\n55 Encuestados ven el canal 7\n15 solo ven el canal 7 y el canal 9\n33 Ven el canal 7 y el canal 13\n3 Solo ven el canal 13\n25 Ven los tres canales\n46 Ven el canal 9\n6 No ven T.V.\n2 Solo ven el canal 13 y el canal 9\nSeñale:",
+    "a) La cantidad de personas encuestadas",
+    "b) La cantidad de personas que ven solo el canal 9"
+   ],
    "bloques": [
     {
      "texto": "Llamamos S, N y T a los conjuntos de personas que ven el canal 7 (siete), el 9 (nueve) y el 13 (trece). «33 ven el canal 7 y el canal 13» cuenta también a los 25 que ven los tres. En cambio, «solo ven el canal 7 y el canal 9» son los que ven esos dos y no el 13.",
