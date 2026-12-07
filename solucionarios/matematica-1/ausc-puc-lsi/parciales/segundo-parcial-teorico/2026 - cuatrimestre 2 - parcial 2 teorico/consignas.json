@@ -1,0 +1,118 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Segundo parcial teórico",
+ "subtitulo": "Consignas · Año 2026 · Cuatrimestre 2 · 25/11/2026",
+ "tema": "Segundo parcial teórico",
+ "cabecera": "Matemática 1\nSegundo parcial teórico - Año 2026 - Cuatrimestre 2",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Segundo parcial teórico",
+  "fuente": "Foto del examen tomado el 25/11/2026 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: z · z̄ = |z|²",
+   "enunciado": "Demuestre z · z̄ = |z|² y ejemplifique. ¿El resultado es ℂ? Explique.",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Seguidores (progresión geométrica)",
+   "enunciado": "Un youtuber de Posadas empieza con 200 seguidores. Cada mes, su cantidad de seguidores se triplica.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "2.a: Seguidores al cabo de 6 meses",
+     "enunciado": "¿Cuántos seguidores tendrá al cabo de 6 meses?",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "2.b: Seguidores acumulados en 6 meses",
+     "enunciado": "¿Cuántos seguidores acumuló en total durante esos 6 meses? Es decir, la suma de los seguidores de cada mes.",
+     "bloques": []
+    },
+    {
+     "numero": "d",
+     "marcador": "2.d: Mes en que supera los 100.000",
+     "enunciado": "¿En qué mes superará los 100.000 seguidores?",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: V₃⁴ + 3V₂⁴ = V₃⁵ y su generalización",
+   "enunciado": "Demostrar que V₃⁴ + 3V₂⁴ = V₃⁵. Generalice para k.",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Inducción 1 · 1! + … + n · n! = (n − 1)! − 1",
+   "enunciado": [
+    "Demostrar por inducción que para todo n ≥ 1 es",
+    "1 · 1! + 2 · 2! + ⋯ + n · n! = (n − 1)! − 1"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Operaciones cerradas",
+   "enunciado": "Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos elementos del conjunto, ¿el resultado queda dentro? Explique, ejemplifique.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: La resta en ℕ",
+     "enunciado": "¿La resta es cerrada en ℕ?",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: La división en ℤ",
+     "enunciado": "¿La división es cerrada en ℤ?",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "5.c: La suma en ℚ",
+     "enunciado": "¿La suma es cerrada en ℚ?",
+     "bloques": []
+    },
+    {
+     "numero": "d",
+     "marcador": "5.d: Todo número real es racional",
+     "enunciado": "Todo número real es racional.",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

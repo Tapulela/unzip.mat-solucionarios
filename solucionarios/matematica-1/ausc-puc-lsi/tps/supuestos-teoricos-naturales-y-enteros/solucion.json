@@ -740,7 +740,17 @@
          "rel": "=",
          "der": [
           {
-           "t": "2(k − 1)",
+           "t": "2(",
+           "color": "producto"
+          },
+          "k ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " 1",
+          {
+           "t": ")",
            "color": "producto"
           },
           " + 2 − 1"

@@ -1062,14 +1062,26 @@
              "notaColor": "suma"
             },
             {
-             "izq": "e + xe",
+             "izq": [
+              "e + xe"
+             ],
              "rel": "=",
              "der": "0"
             },
             {
              "izq": [
               {
-               "t": "e(1 + x)",
+               "t": "e(",
+               "color": "producto"
+              },
+              "1 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " x",
+              {
+               "t": ")",
                "color": "producto"
               }
              ],
@@ -1172,14 +1184,26 @@
              "notaColor": "suma"
             },
             {
-             "izq": "x' + xx'",
+             "izq": [
+              "x' + xx'"
+             ],
              "rel": "=",
              "der": "−x"
             },
             {
              "izq": [
               {
-               "t": "x'(1 + x)",
+               "t": "x'(",
+               "color": "producto"
+              },
+              "1 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " x",
+              {
+               "t": ")",
                "color": "producto"
               }
              ],
@@ -5547,14 +5571,26 @@
                "notaColor": "suma"
               },
               {
-               "izq": "e + ae",
+               "izq": [
+                "e + ae"
+               ],
                "rel": "=",
                "der": "0"
               },
               {
                "izq": [
                 {
-                 "t": "e(1 + a)",
+                 "t": "e(",
+                 "color": "producto"
+                },
+                "1 ",
+                {
+                 "t": "+",
+                 "color": "producto"
+                },
+                " a",
+                {
+                 "t": ")",
                  "color": "producto"
                 }
                ],
@@ -6028,7 +6064,17 @@
              "rel": "=",
              "der": [
               {
-               "t": "3(k − l)",
+               "t": "3(",
+               "color": "producto"
+              },
+              "k ",
+              {
+               "t": "−",
+               "color": "producto"
+              },
+              " l",
+              {
+               "t": ")",
                "color": "producto"
               },
               " − 1"

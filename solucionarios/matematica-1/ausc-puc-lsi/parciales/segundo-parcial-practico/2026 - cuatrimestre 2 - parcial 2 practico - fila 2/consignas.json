@@ -1,0 +1,126 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Segundo parcial práctico",
+ "subtitulo": "Consignas · Año 2026 · Cuatrimestre 2 · Fila 2",
+ "tema": "Segundo parcial práctico",
+ "cabecera": "Matemática 1\nSegundo parcial práctico - Fila 2 - Año 2026 - Cuatrimestre 2",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Segundo parcial práctico",
+  "fuente": "Foto del examen, Fila 2 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Estructura (ℤ, ∗) con a ∗ b = a + b − 5",
+   "enunciado": "Estudie la estructura algebraica dada por (ℤ, ∗) considerando a ∗ b = a + b − 5.",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Inecuaciones",
+   "enunciado": "Resuelva las siguientes inecuaciones:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "2.a: 2/(3 − x) > 0",
+     "enunciado": [
+      [
+       {
+        "frac": [
+         "2",
+         "3 − x"
+        ]
+       },
+       " > 0"
+      ]
+     ],
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "2.b: x² − x − 12 < 0",
+     "enunciado": "x² − x − 12 < 0",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: MCD, MCM y Bézout de 55 y 20",
+   "enunciado": "Halle el MCD y MCM de 55 y 20. Luego aplique la identidad de Bézout.",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Adopción de mascotas",
+   "enunciado": "En un refugio hay 14 mascotas: 8 perros y 6 gatos. Una familia decide adoptar 3 mascotas.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: Elecciones totales",
+     "enunciado": "¿De cuántas formas distintas puede elegir a las 3 mascotas?",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: 1 perro y 2 gatos",
+     "enunciado": "¿En cuántas elecciones habrá 1 perro y 2 gatos?",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "4.c: Al menos 1 gato",
+     "enunciado": "¿En cuántas elecciones habrá al menos 1 gato?",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: 2, x, 72 en progresión",
+   "enunciado": "Halle x para que 2, x, 72 sean:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: Progresión geométrica",
+     "enunciado": "Una progresión geométrica",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: Progresión aritmética",
+     "enunciado": "Una progresión aritmética",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

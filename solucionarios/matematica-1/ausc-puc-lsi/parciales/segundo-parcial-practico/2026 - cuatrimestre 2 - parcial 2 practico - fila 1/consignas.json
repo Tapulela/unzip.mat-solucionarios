@@ -1,0 +1,126 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Segundo parcial práctico",
+ "subtitulo": "Consignas · Año 2026 · Cuatrimestre 2 · Fila 1",
+ "tema": "Segundo parcial práctico",
+ "cabecera": "Matemática 1\nSegundo parcial práctico - Fila 1 - Año 2026 - Cuatrimestre 2",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Segundo parcial práctico",
+  "fuente": "Foto del examen, Fila 1 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Estructura (ℤ, ∗) con a ∗ b = a + b − 6",
+   "enunciado": "Estudie la estructura algebraica dada por (ℤ, ∗) considerando a ∗ b = a + b − 6.",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Inecuaciones",
+   "enunciado": "Resuelva las siguientes inecuaciones:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "2.a: 4/(3 − x) < 0",
+     "enunciado": [
+      [
+       {
+        "frac": [
+         "4",
+         "3 − x"
+        ]
+       },
+       " < 0"
+      ]
+     ],
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "2.b: x² + x − 12 > 0",
+     "enunciado": "x² + x − 12 > 0",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: MCD, MCM y Bézout de 84 y 35",
+   "enunciado": "Halle el MCD y MCM de 84 y 35. Luego aplique la identidad de Bézout.",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Equipos de proyecto",
+   "enunciado": "En una empresa de tecnología hay 15 empleados: 9 programadores y 6 diseñadores. Se necesita formar un equipo de proyecto de 3 personas.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: Equipos totales",
+     "enunciado": "¿Cuántos equipos totales se pueden formar?",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: 2 programadores y 1 diseñador",
+     "enunciado": "¿Cuántos equipos tienen 2 programadores y 1 diseñador?",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "4.c: Al menos 1 diseñador",
+     "enunciado": "¿Cuántos equipos tienen al menos 1 diseñador?",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: 3, x, 75 en progresión",
+   "enunciado": "Halle x para que 3, x, 75 sean:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: Progresión geométrica",
+     "enunciado": "Una progresión geométrica",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: Progresión aritmética",
+     "enunciado": "Una progresión aritmética",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

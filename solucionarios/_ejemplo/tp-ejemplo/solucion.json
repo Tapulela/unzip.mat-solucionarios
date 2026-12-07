@@ -32,7 +32,7 @@
         {
           "pasos": [
             { "izq": "P(x)", "der": "2x² − 2x − 12" },
-            { "rel": "=", "der": [{ "t": "2", "color": "producto" }, "(x² − x − 6)"], "nota": "Sacar factor común 2", "notaColor": "producto" },
+            { "rel": "=", "der": [{ "t": "2(", "color": "producto" }, "x² ", { "t": "−", "color": "producto" }, " x ", { "t": "−", "color": "producto" }, " 6", { "t": ")", "color": "producto" }], "nota": "Sacar factor común 2", "notaColor": "producto" },
             { "der": ["a = ", { "t": "1", "color": "a" }, "    b = ", { "t": "−1", "color": "b" }, "    c = ", { "t": "−6", "color": "c" }], "nota": "Identificar a, b y c en x² − x − 6" },
             { "izq": "x₁,₂", "der": { "frac": [["−(", { "t": "−1", "color": "b" }, ") ± ", { "raiz": [{ "t": "(−1)", "color": "b" }, "² − 4·", { "t": "1", "color": "a" }, "·(", { "t": "−6", "color": "c" }, ")"] }], ["2·", { "t": "1", "color": "a" }]] }, "nota": "Fórmula cuadrática" },
             { "izq": "x₁,₂", "der": { "frac": [["1 ± ", { "raiz": { "t": "1 + 24", "color": "suma" } }], "2"] }, "nota": "Resolver las operaciones", "notaColor": "suma" },

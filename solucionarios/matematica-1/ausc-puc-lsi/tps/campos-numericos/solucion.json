@@ -1347,12 +1347,22 @@
              "rel": "=",
              "der": [
               {
-               "t": "90 · (1 + 7)",
+               "t": "90 · (",
+               "color": "producto"
+              },
+              "1 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " 7",
+              {
+               "t": ")",
                "color": "producto"
               },
               " − 702"
              ],
-             "nota": "Factor común 90",
+             "nota": "Sacar factor común 90",
              "notaColor": "producto"
             },
             {
@@ -1396,11 +1406,21 @@
              "der": [
               "792 · 8 − ",
               {
-               "t": "702 · (8 + 1)",
+               "t": "702 · (",
+               "color": "producto"
+              },
+              "8 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " 1",
+              {
+               "t": ")",
                "color": "producto"
               }
              ],
-             "nota": "Factor común 702",
+             "nota": "Sacar factor común 702",
              "notaColor": "producto"
             },
             {
@@ -1590,12 +1610,22 @@
              "rel": "=",
              "der": [
               {
-               "t": "828 · (1 + 2)",
+               "t": "828 · (",
+               "color": "producto"
+              },
+              "1 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " 2",
+              {
+               "t": ")",
                "color": "producto"
               },
               " − 1196 · 2"
              ],
-             "nota": "Factor común 828",
+             "nota": "Sacar factor común 828",
              "notaColor": "producto"
             },
             {
@@ -1639,11 +1669,21 @@
              "der": [
               "2024 · 3 − ",
               {
-               "t": "1196 · (3 + 2)",
+               "t": "1196 · (",
+               "color": "producto"
+              },
+              "3 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " 2",
+              {
+               "t": ")",
                "color": "producto"
               }
              ],
-             "nota": "Factor común 1196",
+             "nota": "Sacar factor común 1196",
              "notaColor": "producto"
             },
             {
@@ -1864,12 +1904,22 @@
              "rel": "=",
              "der": [
               {
-               "t": "42 · (1 + 140)",
+               "t": "42 · (",
+               "color": "producto"
+              },
+              "1 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " 140",
+              {
+               "t": ")",
                "color": "producto"
               },
               " − 1480 · 4"
              ],
-             "nota": "Factor común 42",
+             "nota": "Sacar factor común 42",
              "notaColor": "producto"
             },
             {
@@ -1913,11 +1963,21 @@
              "der": [
               "1522 · 141 − ",
               {
-               "t": "1480 · (141 + 4)",
+               "t": "1480 · (",
+               "color": "producto"
+              },
+              "141 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " 4",
+              {
+               "t": ")",
                "color": "producto"
               }
              ],
-             "nota": "Factor común 1480",
+             "nota": "Sacar factor común 1480",
              "notaColor": "producto"
             },
             {
@@ -1985,12 +2045,22 @@
              "rel": "=",
              "der": [
               {
-               "t": "1522 · (141 + 145)",
+               "t": "1522 · (",
+               "color": "producto"
+              },
+              "141 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " 145",
+              {
+               "t": ")",
                "color": "producto"
               },
               " − 3002 · 145"
              ],
-             "nota": "Factor común 1522",
+             "nota": "Sacar factor común 1522",
              "notaColor": "producto"
             },
             {
@@ -2034,11 +2104,21 @@
              "der": [
               "4524 · 286 − ",
               {
-               "t": "3002 · (286 + 145)",
+               "t": "3002 · (",
+               "color": "producto"
+              },
+              "286 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " 145",
+              {
+               "t": ")",
                "color": "producto"
               }
              ],
-             "nota": "Factor común 3002",
+             "nota": "Sacar factor común 3002",
              "notaColor": "producto"
             },
             {
@@ -2254,12 +2334,22 @@
            "rel": "=",
            "der": [
             {
-             "t": "814 · (1 + 2)",
+             "t": "814 · (",
+             "color": "producto"
+            },
+            "1 ",
+            {
+             "t": "+",
+             "color": "producto"
+            },
+            " 2",
+            {
+             "t": ")",
              "color": "producto"
             },
             " − 1210 · 2"
            ],
-           "nota": "Factor común 814",
+           "nota": "Sacar factor común 814",
            "notaColor": "producto"
           },
           {
@@ -2303,11 +2393,21 @@
            "der": [
             "2024 · 3 − ",
             {
-             "t": "1210 · (3 + 2)",
+             "t": "1210 · (",
+             "color": "producto"
+            },
+            "3 ",
+            {
+             "t": "+",
+             "color": "producto"
+            },
+            " 2",
+            {
+             "t": ")",
              "color": "producto"
             }
            ],
-           "nota": "Factor común 1210",
+           "nota": "Sacar factor común 1210",
            "notaColor": "producto"
           },
           {
@@ -2375,12 +2475,22 @@
            "rel": "=",
            "der": [
             {
-             "t": "2024 · (3 + 5)",
+             "t": "2024 · (",
+             "color": "producto"
+            },
+            "3 ",
+            {
+             "t": "+",
+             "color": "producto"
+            },
+            " 5",
+            {
+             "t": ")",
              "color": "producto"
             },
             " − 3234 · 5"
            ],
-           "nota": "Factor común 2024",
+           "nota": "Sacar factor común 2024",
            "notaColor": "producto"
           },
           {
@@ -4036,12 +4146,22 @@
          "rel": "",
          "der": [
           {
-           "t": "3 · (3 · x + 2 · y)",
+           "t": "3 · (",
+           "color": "producto"
+          },
+          "3 · x ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " 2 · y",
+          {
+           "t": ")",
            "color": "producto"
           },
           " = 56"
          ],
-         "nota": "Factor común 3",
+         "nota": "Sacar factor común 3",
          "notaColor": "producto"
         }
        ]
@@ -4740,45 +4860,74 @@
             "2k² ",
             {
              "t": "+ 2k + k",
-             "color": "suma"
+             "color": "b"
             },
             " + 1"
            ],
            "nota": "Aplicar la propiedad distributiva",
-           "notaColor": "suma"
+           "notaColor": "b"
           },
           {
            "rel": "=",
            "der": [
             {
-             "t": "2k(k + 1)",
-             "color": "producto"
+             "t": "2k(",
+             "color": "caso"
+            },
+            "k ",
+            {
+             "t": "+",
+             "color": "caso"
+            },
+            " 1",
+            {
+             "t": ")",
+             "color": "caso"
             },
             " + k + 1"
            ],
            "nota": "Sacar factor común 2k",
-           "notaColor": "producto"
+           "notaColor": "caso"
           },
           {
            "rel": "=",
            "der": [
-            "2k(k + 1) ",
+            "2k(k + 1) + ",
             {
-             "t": "+ 1(k + 1)",
-             "color": "producto"
+             "t": "1(",
+             "color": "b"
+            },
+            "k ",
+            {
+             "t": "+",
+             "color": "b"
+            },
+            " 1",
+            {
+             "t": ")",
+             "color": "b"
             }
            ],
            "nota": "Sacar factor común 1",
-           "notaColor": "producto"
+           "notaColor": "b"
           },
           {
            "rel": "=",
            "der": [
             {
-             "t": "(k + 1)",
+             "t": "(k + 1)(",
              "color": "producto"
             },
-            "(2k + 1)"
+            "2k ",
+            {
+             "t": "+",
+             "color": "producto"
+            },
+            " 1",
+            {
+             "t": ")",
+             "color": "producto"
+            }
            ],
            "nota": "Sacar factor común (k + 1)",
            "notaColor": "producto",
@@ -5780,10 +5929,19 @@
              "frac": [
               [
                {
-                "t": "(k + 1)",
+                "t": "(k + 1)[",
                 "color": "producto"
                },
-               "[k(2k + 1) + 6(k + 1)]"
+               "k(2k + 1) ",
+               {
+                "t": "+",
+                "color": "producto"
+               },
+               " 6(k + 1)",
+               {
+                "t": "]",
+                "color": "producto"
+               }
               ],
               "6"
              ]
@@ -6672,10 +6830,19 @@
            "frac": [
             [
              {
-              "t": "(k + 1)²",
+              "t": "(k + 1)²[",
               "color": "producto"
              },
-             "[k² + 4(k + 1)]"
+             "k² ",
+             {
+              "t": "+",
+              "color": "producto"
+             },
+             " 4(k + 1)",
+             {
+              "t": "]",
+              "color": "producto"
+             }
             ],
             "4"
            ]

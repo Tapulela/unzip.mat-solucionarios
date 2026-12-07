@@ -3573,43 +3573,71 @@
               "rel": "=",
               "der": "x² + x − 2x − 2",
               "nota": "Aplicar la distributiva",
-              "notaColor": "producto"
+              "notaColor": "b"
             },
             {
               "rel": "=",
               "der": [
                 {
-                  "t": "x",
-                  "color": "producto"
+                  "t": "x(",
+                  "color": "caso"
                 },
-                "(x + 1) − 2x − 2"
+                "x ",
+                {
+                  "t": "+",
+                  "color": "caso"
+                },
+                " 1",
+                {
+                  "t": ")",
+                  "color": "caso"
+                },
+                " − 2x − 2"
               ],
               "nota": "Sacar factor común x en el primer grupo",
-              "notaColor": "producto"
+              "notaColor": "caso"
             },
             {
               "rel": "=",
               "der": [
                 "x(x + 1) ",
                 {
-                  "t": "− 2",
-                  "color": "producto"
+                  "t": "− 2(",
+                  "color": "b"
                 },
-                "(x + 1)"
+                "x ",
+                {
+                  "t": "+",
+                  "color": "b"
+                },
+                " 1",
+                {
+                  "t": ")",
+                  "color": "b"
+                }
               ],
               "nota": "Sacar factor común −2 en el segundo",
-              "notaColor": "producto"
+              "notaColor": "b"
             },
             {
               "rel": "=",
               "der": [
                 {
-                  "t": "(x + 1)",
+                  "t": "(x + 1)(",
                   "color": "producto"
                 },
-                "(x − 2)"
+                "x ",
+                {
+                  "t": "−",
+                  "color": "producto"
+                },
+                " 2",
+                {
+                  "t": ")",
+                  "color": "producto"
+                }
               ],
-              "nota": "Sacar factor común el binomio (x + 1)",
+              "nota": "Sacar factor común (x + 1)",
               "notaColor": "producto"
             },
             {
@@ -6182,17 +6210,28 @@
                   "notaColor": "suma"
                 },
                 {
-                  "izq": "(3x − 1)(2x − 4) − (3x − 1)(x + 5)",
+                  "izq": [
+                    "(3x − 1)(2x − 4) − (3x − 1)(x + 5)"
+                  ],
                   "rel": ">",
                   "der": "0"
                 },
                 {
                   "izq": [
                     {
-                      "t": "(3x − 1)",
+                      "t": "(3x − 1)[",
                       "color": "producto"
                     },
-                    "[(2x − 4) − (x + 5)]"
+                    "(2x − 4) ",
+                    {
+                      "t": "−",
+                      "color": "producto"
+                    },
+                    " (x + 5)",
+                    {
+                      "t": "]",
+                      "color": "producto"
+                    }
                   ],
                   "rel": ">",
                   "der": "0",

@@ -19,6 +19,12 @@ solucionarios/
     consigna.png        ← la foto del examen (registro documental)
     solucion.json       ← su resolución (índice en parciales/README.md)
     consignas.json      ← solo las consignas, para practicar (se genera)
+  <materia>/<institucion>/finales/<fecha> - final/
+                          (los mismos archivos que un parcial)
+  <materia>/<institucion>/temas.json
+                        ← los temas de la materia
+  <materia>/<institucion>/banco/parciales.md y finales.md
+                        ← los ejercicios de los exámenes, por tema (se genera)
   <materia>/<institucion>/<año> - cuatrimestre <n>/cuadernillo.json
                         ← los TP de esa cursada, por ruta: carátula, índice,
                           número de cada TP y cabecera con el cuatrimestre
@@ -29,6 +35,7 @@ FORMATO.md              ← cómo se escribe un solucion.json (y un cuadernillo)
 herramientas/validar.mjs
 herramientas/armar-cuadernillo.mjs ← arma el cuadernillo para importarlo
 herramientas/armar-consignas.mjs   ← arma consignas.json de cada parcial
+herramientas/armar-banco.mjs   ← arma los bancos de preguntas por tema
 herramientas/pdf-cuadernillo.mjs   ← genera el PDF del cuadernillo (con marcadores y enlaces)
 mcp/servidor.mjs        ← servidor MCP (validar, guardar, dibujar en la pizarra)
 .claude/skills/resolver-tp/  ← skill para que Claude arme el borrador

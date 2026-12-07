@@ -1,0 +1,26 @@
+{
+ "materia": "Matemática 2",
+ "institucion": "AUSC-PUC-LSI",
+ "temas": [
+  {
+   "id": "vectores",
+   "nombre": "Vectores"
+  },
+  {
+   "id": "rectas",
+   "nombre": "Rectas en el espacio"
+  },
+  {
+   "id": "planos",
+   "nombre": "Planos"
+  },
+  {
+   "id": "espacios-vectoriales",
+   "nombre": "Espacios vectoriales"
+  },
+  {
+   "id": "aplicaciones-lineales",
+   "nombre": "Aplicaciones lineales"
+  }
+ ]
+}

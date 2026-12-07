@@ -1,0 +1,58 @@
+{
+ "materia": "Matemática 1",
+ "institucion": "AUSC-PUC-LSI",
+ "temas": [
+  {
+   "id": "logica-proposicional",
+   "nombre": "Lógica proposicional"
+  },
+  {
+   "id": "teoria-de-conjuntos",
+   "nombre": "Teoría de conjuntos"
+  },
+  {
+   "id": "relaciones-binarias",
+   "nombre": "Relaciones binarias"
+  },
+  {
+   "id": "estructuras-algebraicas",
+   "nombre": "Estructuras algebraicas"
+  },
+  {
+   "id": "algebra-de-boole",
+   "nombre": "Álgebra de Boole"
+  },
+  {
+   "id": "naturales-y-enteros",
+   "nombre": "Números naturales y enteros"
+  },
+  {
+   "id": "induccion",
+   "nombre": "Inducción"
+  },
+  {
+   "id": "racionales-y-reales",
+   "nombre": "Números racionales y reales"
+  },
+  {
+   "id": "desigualdades",
+   "nombre": "Desigualdades e inecuaciones"
+  },
+  {
+   "id": "sucesiones",
+   "nombre": "Sucesiones y progresiones"
+  },
+  {
+   "id": "combinatoria",
+   "nombre": "Combinatoria"
+  },
+  {
+   "id": "funciones",
+   "nombre": "Funciones"
+  },
+  {
+   "id": "numeros-complejos",
+   "nombre": "Números complejos"
+  }
+ ]
+}

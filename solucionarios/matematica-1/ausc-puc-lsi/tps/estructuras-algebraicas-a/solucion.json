@@ -1545,7 +1545,9 @@
            "der": "x"
           },
           {
-           "izq": "xe + e",
+           "izq": [
+            "xe + e"
+           ],
            "rel": "=",
            "der": "x",
            "nota": "Definición de ∗",
@@ -1554,7 +1556,17 @@
           {
            "izq": [
             {
-             "t": "e(x + 1)",
+             "t": "e(",
+             "color": "producto"
+            },
+            "x ",
+            {
+             "t": "+",
+             "color": "producto"
+            },
+            " 1",
+            {
+             "t": ")",
              "color": "producto"
             }
            ],
@@ -2768,14 +2780,26 @@
              "notaColor": "suma"
             },
             {
-             "izq": "e + xe",
+             "izq": [
+              "e + xe"
+             ],
              "rel": "=",
              "der": "0"
             },
             {
              "izq": [
               {
-               "t": "e(1 + x)",
+               "t": "e(",
+               "color": "producto"
+              },
+              "1 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " x",
+              {
+               "t": ")",
                "color": "producto"
               }
              ],
@@ -2879,14 +2903,26 @@
              "notaColor": "suma"
             },
             {
-             "izq": "x' + xx'",
+             "izq": [
+              "x' + xx'"
+             ],
              "rel": "=",
              "der": "−x"
             },
             {
              "izq": [
               {
-               "t": "x'(1 + x)",
+               "t": "x'(",
+               "color": "producto"
+              },
+              "1 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " x",
+              {
+               "t": ")",
                "color": "producto"
               }
              ],
@@ -3415,14 +3451,26 @@
            "notaColor": "suma"
           },
           {
-           "izq": "e − ae",
+           "izq": [
+            "e − ae"
+           ],
            "rel": "=",
            "der": "0"
           },
           {
            "izq": [
             {
-             "t": "e(1 − a)",
+             "t": "e(",
+             "color": "producto"
+            },
+            "1 ",
+            {
+             "t": "−",
+             "color": "producto"
+            },
+            " a",
+            {
+             "t": ")",
              "color": "producto"
             }
            ],
@@ -3549,14 +3597,26 @@
            "notaColor": "suma"
           },
           {
-           "izq": "a' − aa'",
+           "izq": [
+            "a' − aa'"
+           ],
            "rel": "=",
            "der": "−a"
           },
           {
            "izq": [
             {
-             "t": "a'(1 − a)",
+             "t": "a'(",
+             "color": "producto"
+            },
+            "1 ",
+            {
+             "t": "−",
+             "color": "producto"
+            },
+            " a",
+            {
+             "t": ")",
              "color": "producto"
             }
            ],
@@ -5172,14 +5232,26 @@
          "notaColor": "suma"
         },
         {
-         "izq": "a' + 2aa'",
+         "izq": [
+          "a' + 2aa'"
+         ],
          "rel": "=",
          "der": "−a"
         },
         {
          "izq": [
           {
-           "t": "a'(1 + 2a)",
+           "t": "a'(",
+           "color": "producto"
+          },
+          "1 ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " 2a",
+          {
+           "t": ")",
            "color": "producto"
           }
          ],
@@ -8496,14 +8568,26 @@
              "notaColor": "suma"
             },
             {
-             "izq": "e + ae",
+             "izq": [
+              "e + ae"
+             ],
              "rel": "=",
              "der": "0"
             },
             {
              "izq": [
               {
-               "t": "e(1 + a)",
+               "t": "e(",
+               "color": "producto"
+              },
+              "1 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " a",
+              {
+               "t": ")",
                "color": "producto"
               }
              ],
@@ -8630,14 +8714,26 @@
              "notaColor": "suma"
             },
             {
-             "izq": "a' + aa'",
+             "izq": [
+              "a' + aa'"
+             ],
              "rel": "=",
              "der": "−a"
             },
             {
              "izq": [
               {
-               "t": "a'(1 + a)",
+               "t": "a'(",
+               "color": "producto"
+              },
+              "1 ",
+              {
+               "t": "+",
+               "color": "producto"
+              },
+              " a",
+              {
+               "t": ")",
                "color": "producto"
               }
              ],
@@ -10729,7 +10825,9 @@
          }
         },
         {
-         "izq": "a²c + b²c",
+         "izq": [
+          "a²c + b²c"
+         ],
          "rel": "=",
          "der": "0",
          "nota": "Sumar las dos ecuaciones",
@@ -10738,7 +10836,17 @@
         {
          "izq": [
           {
-           "t": "(a² + b²)c",
+           "t": "(",
+           "color": "producto"
+          },
+          "a² ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " b²",
+          {
+           "t": ")c",
            "color": "producto"
           }
          ],
@@ -10774,7 +10882,9 @@
          }
         },
         {
-         "izq": "a²d + b²d",
+         "izq": [
+          "a²d + b²d"
+         ],
          "rel": "=",
          "der": "0",
          "nota": "Sumar las dos ecuaciones",
@@ -10783,7 +10893,17 @@
         {
          "izq": [
           {
-           "t": "(a² + b²)d",
+           "t": "(",
+           "color": "producto"
+          },
+          "a² ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " b²",
+          {
+           "t": ")d",
            "color": "producto"
           }
          ],

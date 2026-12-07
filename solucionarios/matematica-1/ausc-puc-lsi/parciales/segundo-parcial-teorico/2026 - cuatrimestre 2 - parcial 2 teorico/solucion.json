@@ -39,6 +39,9 @@
  "ejercicios": [
   {
    "numero": 1,
+   "temas": [
+    "numeros-complejos"
+   ],
    "marcador": "Ejercicio 1: z · z̄ = |z|²",
    "enunciado": "Demuestre z · z̄ = |z|² y ejemplifique. ¿El resultado es ℂ? Explique.",
    "bloques": [
@@ -363,6 +366,9 @@
   },
   {
    "numero": 2,
+   "temas": [
+    "sucesiones"
+   ],
    "marcador": "Ejercicio 2: Seguidores (progresión geométrica)",
    "enunciado": "Un youtuber de Posadas empieza con 200 seguidores. Cada mes, su cantidad de seguidores se triplica.",
    "bloques": [
@@ -896,6 +902,9 @@
   },
   {
    "numero": 3,
+   "temas": [
+    "combinatoria"
+   ],
    "marcador": "Ejercicio 3: V₃⁴ + 3V₂⁴ = V₃⁵ y su generalización",
    "enunciado": "Demostrar que V₃⁴ + 3V₂⁴ = V₃⁵. Generalice para k.",
    "bloques": [
@@ -1219,10 +1228,19 @@
            "rel": "=",
            "der": [
             {
-             "t": "k(k − 1)",
+             "t": "k(k − 1) · [",
              "color": "producto"
             },
-            " · [(k − 2) + 3]"
+            "(k − 2) ",
+            {
+             "t": "+",
+             "color": "producto"
+            },
+            " 3",
+            {
+             "t": "]",
+             "color": "producto"
+            }
            ],
            "nota": "Sacar factor común k(k − 1)",
            "notaColor": "producto"
@@ -1353,6 +1371,9 @@
   },
   {
    "numero": 4,
+   "temas": [
+    "induccion"
+   ],
    "marcador": "Ejercicio 4: Inducción 1 · 1! + … + n · n! = (n − 1)! − 1",
    "enunciado": [
     "Demostrar por inducción que para todo n ≥ 1 es",
@@ -1675,10 +1696,20 @@
       {
        "izq": [
         {
-         "t": "(k + 1)!",
+         "t": "(k + 1)! · (",
          "color": "producto"
         },
-        " · (1 + (k + 1)) − 1"
+        "1 ",
+        {
+         "t": "+",
+         "color": "producto"
+        },
+        " (k + 1)",
+        {
+         "t": ")",
+         "color": "producto"
+        },
+        " − 1"
        ],
        "rel": "=",
        "der": "(k + 2)! − 1",
@@ -1741,6 +1772,10 @@
    "items": [
     {
      "numero": "a",
+     "temas": [
+      "naturales-y-enteros",
+      "estructuras-algebraicas"
+     ],
      "marcador": "5.a: La resta en ℕ",
      "enunciado": "¿La resta es cerrada en ℕ?",
      "bloques": [
@@ -1837,6 +1872,10 @@
     },
     {
      "numero": "b",
+     "temas": [
+      "naturales-y-enteros",
+      "estructuras-algebraicas"
+     ],
      "marcador": "5.b: La división en ℤ",
      "enunciado": "¿La división es cerrada en ℤ?",
      "bloques": [
@@ -1933,6 +1972,10 @@
     },
     {
      "numero": "c",
+     "temas": [
+      "racionales-y-reales",
+      "estructuras-algebraicas"
+     ],
      "marcador": "5.c: La suma en ℚ",
      "enunciado": "¿La suma es cerrada en ℚ?",
      "bloques": [
@@ -2114,6 +2157,9 @@
     },
     {
      "numero": "d",
+     "temas": [
+      "racionales-y-reales"
+     ],
      "marcador": "5.d: Todo número real es racional",
      "enunciado": "Todo número real es racional.",
      "bloques": [

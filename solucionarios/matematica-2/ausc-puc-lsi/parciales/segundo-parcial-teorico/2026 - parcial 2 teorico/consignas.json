@@ -1,0 +1,90 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 2 — Segundo parcial teórico",
+ "subtitulo": "Consignas · Año 2026",
+ "tema": "Segundo parcial teórico",
+ "cabecera": "Matemática 2\nSegundo parcial teórico - Año 2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 2",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Segundo parcial teórico",
+  "fuente": "Foto del examen (consigna.webp, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Producto escalar y producto vectorial",
+   "enunciado": "Defina producto escalar y vectorial entre vectores. Explique la utilidad de cada uno.",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Ecuación cartesiana del plano",
+   "enunciado": "Deduzca la ecuación cartesiana del plano.",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Aplicación lineal, núcleo e imagen",
+   "enunciado": "Dé la definición de aplicación lineal, núcleo e imagen. ¿Cuándo una aplicación lineal es inyectiva, sobreyectiva y biyectiva?",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Verdadero o falso",
+   "enunciado": "Responda verdadero o falso. Justifique.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: v⃗ × u⃗ = 0⃗ implica ortogonales",
+     "enunciado": "Los vectores v⃗ y u⃗ tienen direcciones ortogonales cuando v⃗ × u⃗ = 0.",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: (3, 5) en gen{(1, 1), (2, 4)}",
+     "enunciado": "El vector (3, 5) está contenido en el espacio generado por {(1, 1), (2, 4)}.",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "4.c: Tres vectores LI en ℝ³ forman una base",
+     "enunciado": "Cualesquiera tres vectores linealmente independientes en ℝ³ forman una base para ℝ³.",
+     "bloques": []
+    },
+    {
+     "numero": "d",
+     "marcador": "4.d: F lineal ⇒ F(x, y) = F(x) · F(y)",
+     "enunciado": "Si F es una aplicación lineal, entonces F(x, y) = F(x) · F(y).",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

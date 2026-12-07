@@ -57,6 +57,9 @@ también a `herramientas/validar.mjs`.
    - lo que cambia en un paso en color, y la nota del mismo color: `suma` (verde) para
      sumar o restar, `producto` (violeta) para multiplicar, dividir, factor común o
      reemplazar;
+   - al sacar factor común, en color solo el factor, los paréntesis y los signos de
+     adentro («90 · (1 + 7)»: «1» y «7» sin color); las llaves y las flechas de la
+     distributiva las dibuja la pizarra a partir de la nota (ver REGLAS.md);
    - las propiedades importantes marcadas con `marcar`;
    - el resultado final en `caja`;
    - las bifurcaciones (dos raíces, dos casos) con `llave` y renglones `rama`;
@@ -111,8 +114,18 @@ también a `herramientas/validar.mjs`.
 - **Exámenes**: pregunta si ya pasó la fecha del examen. Si no pasó, no lo agregues al
   repositorio. Un parcial no va al banco de TP: va en
   `solucionarios/<materia>/<institucion>/parciales/<tipo>/<año> - cuatrimestre <n> - parcial <n> <tipo>[ - <variante>]/`
-  (tipos: primer o segundo parcial práctico, teórico o práctico teórico), con la foto o
+  (tipos: primer o segundo parcial práctico, teórico o práctico teórico; en una materia
+  que se cursa una sola vez por año, como Matemática 2, sin «cuatrimestre <n>»), con la foto o
   el archivo del examen como `consigna.png` (registro documental, siempre) y su
-  `solucion.json`; después se suma al índice de `parciales/README.md` con «[Resuelto]».
+  `solucion.json`. Con `node herramientas/armar-consignas.mjs` se genera al lado
+  `consignas.json`, el examen con solo las consignas (se vuelve a generar cada vez que
+  cambia el `solucion.json`). Después se suma al índice de `parciales/README.md` con
+  «[Resuelto]» y los enlaces a la consigna, la resolución y las consignas solas.
+- **Banco de preguntas**: todo ejercicio de un parcial o un final lleva `temas` (en el
+  ejercicio, o en cada ítem si los ítems son de temas distintos), con los temas de
+  `solucionarios/<materia>/<institucion>/temas.json`. Si falta un tema, se agrega ahí. Al
+  terminar, `node herramientas/armar-banco.mjs` rehace los bancos. Un final va en
+  `solucionarios/<materia>/<institucion>/finales/<año>-<mes>-<día> - final[ - <variante>]/`,
+  con los mismos archivos que un parcial y su lugar en `finales/README.md`.
 - **Git**: por ahora se trabaja directo en `main`, sin ramas ni pull requests. No hagas
   commit ni push sin que el usuario lo pida.

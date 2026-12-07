@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-// Arma la versión «solo consignas» de cada parcial: lee su solucion.json y escribe
+// Arma la versión «solo consignas» de cada parcial o final: lee su solucion.json y escribe
 // al lado consignas.json, con la misma cabecera, el mismo estilo y los enunciados de
 // cada ejercicio e ítem, sin la resolución. Se importa en la pizarra igual que una
 // solución (Generadores → Impresión → «Importar solución (.json)»).
 //   node herramientas/armar-consignas.mjs ruta/solucion.json
-//   node herramientas/armar-consignas.mjs            → todos los parciales de solucionarios/
+//   node herramientas/armar-consignas.mjs            → todos los parciales y finales de solucionarios/
 // consignas.json se genera: no se edita a mano, se corrige el solucion.json y se
 // vuelve a armar.
 import fs from "node:fs";
@@ -15,8 +15,8 @@ import { revisar, buscar, soloConsignas } from "./validar.mjs";
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const rutas = process.argv.slice(2).length ? process.argv.slice(2)
   : buscar(path.join(raiz, "solucionarios"))
-    .filter((r) => path.basename(r) === "solucion.json" && path.resolve(r).split(path.sep).includes("parciales"));
-if (!rutas.length) { console.log("No hay parciales con solucion.json."); process.exit(0); }
+    .filter((r) => path.basename(r) === "solucion.json" && ["parciales", "finales"].some((c) => path.resolve(r).split(path.sep).includes(c)));
+if (!rutas.length) { console.log("No hay parciales ni finales con solucion.json."); process.exit(0); }
 
 let mal = false;
 for (const ruta of rutas) {

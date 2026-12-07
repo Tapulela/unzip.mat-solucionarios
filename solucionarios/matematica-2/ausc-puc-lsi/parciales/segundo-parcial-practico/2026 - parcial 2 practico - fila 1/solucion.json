@@ -1,0 +1,2734 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 2 — Segundo parcial práctico",
+ "subtitulo": "Resolución · Año 2026 · Fila 1",
+ "tema": "Segundo parcial práctico",
+ "cabecera": "Matemática 2\nSegundo parcial práctico - Fila 1 - Año 2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 2",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Segundo parcial práctico",
+  "fuente": "Foto del examen, Fila 1 (consigna.webp, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "vectores"
+   ],
+   "marcador": "Ejercicio 1: Versor v⃗ = (2/3, b, 1/4), v⃗ × PQ⃗ y v⃗ · PQ⃗",
+   "enunciado": [
+    "Hallar el valor de la segunda componente del vector",
+    [
+     "v⃗ = (",
+     {
+      "frac": [
+       "2",
+       "3"
+      ]
+     },
+     ", b, ",
+     {
+      "frac": [
+       "1",
+       "4"
+      ]
+     },
+     ")"
+    ],
+    "sabiendo que v⃗ es un versor. Luego considere P(1, 2, 1); Q(−2, 3, 1) para hallar v⃗ × PQ⃗ y v⃗ · PQ⃗."
+   ],
+   "bloques": [
+    {
+     "seccion": "Valor de b",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Un versor es un vector de módulo 1. Entonces:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|v⃗|",
+         "rel": "=",
+         "der": "1"
+        },
+        {
+         "izq": [
+          {
+           "t": "√(",
+           "color": "producto"
+          },
+          "(",
+          {
+           "frac": [
+            "2",
+            "3"
+           ]
+          },
+          ")² + b² + (",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ")²",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "1",
+         "nota": "Definición de módulo",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "(",
+          {
+           "frac": [
+            "2",
+            "3"
+           ]
+          },
+          ")² + b² + (",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ")²"
+         ],
+         "rel": "=",
+         "der": [
+          "1",
+          {
+           "t": "²",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Elevar al cuadrado",
+          "los dos miembros"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            {
+             "t": "4",
+             "color": "producto"
+            },
+            {
+             "t": "9",
+             "color": "producto"
+            }
+           ]
+          },
+          " + b² + ",
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "16",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": "1",
+         "nota": "Resolver las potencias",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "4",
+            "9"
+           ]
+          },
+          " + b² + ",
+          {
+           "frac": [
+            "1",
+            "16"
+           ]
+          },
+          {
+           "t": " − ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            {
+             "t": "4",
+             "color": "suma"
+            },
+            {
+             "t": "9",
+             "color": "suma"
+            }
+           ]
+          },
+          {
+           "t": " − ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "suma"
+            },
+            {
+             "t": "16",
+             "color": "suma"
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "1",
+          {
+           "t": " − ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            {
+             "t": "4",
+             "color": "suma"
+            },
+            {
+             "t": "9",
+             "color": "suma"
+            }
+           ]
+          },
+          {
+           "t": " − ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "suma"
+            },
+            {
+             "t": "16",
+             "color": "suma"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Restar las dos fracciones",
+          "en los dos miembros"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "izq": "b²",
+         "rel": "=",
+         "der": [
+          "1 − ",
+          {
+           "frac": [
+            "4",
+            "9"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "1",
+            "16"
+           ]
+          }
+         ]
+        },
+        {
+         "izq": "b²",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "144",
+             "color": "producto"
+            },
+            {
+             "t": "144",
+             "color": "producto"
+            }
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            {
+             "t": "64",
+             "color": "producto"
+            },
+            {
+             "t": "144",
+             "color": "producto"
+            }
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            {
+             "t": "9",
+             "color": "producto"
+            },
+            {
+             "t": "144",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Denominador común 144",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "b²",
+         "rel": "=",
+         "der": {
+          "frac": [
+           "71",
+           "144"
+          ]
+         }
+        },
+        {
+         "izq": [
+          {
+           "t": "|b|",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": {
+          "raiz": {
+           "frac": [
+            {
+             "t": "71",
+             "color": "producto"
+            },
+            {
+             "t": "144",
+             "color": "producto"
+            }
+           ]
+          }
+         },
+         "nota": [
+          "Raíz cuadrada",
+          "en los dos miembros"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|b|",
+         "rel": "=",
+         "der": {
+          "frac": [
+           {
+            "t": "√71",
+            "color": "producto"
+           },
+           {
+            "t": "√144",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": [
+          "Raíz del numerador",
+          "y del denominador"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|b|",
+         "rel": "=",
+         "der": {
+          "frac": [
+           "√71",
+           {
+            "t": "12",
+            "color": "producto"
+           }
+          ]
+         },
+         "llave": true
+        },
+        {
+         "der": {
+          "frac": [
+           "√71",
+           "12"
+          ]
+         },
+         "nota": "Dos valores con ese valor absoluto",
+         "rama": "b₁"
+        },
+        {
+         "der": [
+          "−",
+          {
+           "frac": [
+            "√71",
+            "12"
+           ]
+          }
+         ],
+         "rama": "b₂"
+        },
+        {
+         "der": [
+          "b = ",
+          {
+           "frac": [
+            "√71",
+            "12"
+           ]
+          },
+          "  o  b = −",
+          {
+           "frac": [
+            "√71",
+            "12"
+           ]
+          }
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Verificación, con los dos valores de b (al cuadrado dan lo mismo):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|v⃗|²",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "frac": [
+            "2",
+            "3"
+           ]
+          },
+          ")² + (±",
+          {
+           "frac": [
+            "√71",
+            "12"
+           ]
+          },
+          ")² + (",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ")²"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "4",
+            "9"
+           ]
+          },
+          " + ",
+          {
+           "frac": [
+            "71",
+            "144"
+           ]
+          },
+          " + ",
+          {
+           "frac": [
+            "1",
+            "16"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "64",
+            "144"
+           ]
+          },
+          " + ",
+          {
+           "frac": [
+            "71",
+            "144"
+           ]
+          },
+          " + ",
+          {
+           "frac": [
+            "9",
+            "144"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "144",
+           "144"
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: hay dos versores posibles, uno para cada valor de b. Por eso los productos se calculan con b y al final se reemplaza cada valor.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "seccion": "Vector PQ⃗",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "PQ⃗",
+         "rel": "=",
+         "der": "Q − P"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(−2, 3, 1)",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "(1, 2, 1)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "(−2 − 1, 3 − 2, 1 − 1)",
+          "color": "suma"
+         },
+         "nota": [
+          "Restar componente",
+          "a componente"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": "(−3, 1, 0)"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "PQ⃗ = (−3, 1, 0)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "seccion": "Producto vectorial v⃗ × PQ⃗",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Se calcula con el determinante (i, j y k son los versores de los ejes), desarrollado por la primera fila:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "v⃗ × PQ⃗",
+         "rel": "=",
+         "der": [
+          "| ",
+          {
+           "tabla": [
+            [
+             "i",
+             "j",
+             "k"
+            ],
+            [
+             {
+              "frac": [
+               "2",
+               "3"
+              ]
+             },
+             "b",
+             {
+              "frac": [
+               "1",
+               "4"
+              ]
+             }
+            ],
+            [
+             "−3",
+             "1",
+             "0"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          " |"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(b · 0 − ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "4",
+             "color": "producto"
+            }
+           ]
+          },
+          {
+           "t": " · 1) i",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Desarrollar por",
+          "la primera fila"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "− (",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "2",
+             "color": "producto"
+            },
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          },
+          {
+           "t": " · 0 − ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "4",
+             "color": "producto"
+            }
+           ]
+          },
+          {
+           "t": " · (−3)) j",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "+ (",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "2",
+             "color": "producto"
+            },
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          },
+          {
+           "t": " · 1 − b · (−3)) k",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(0 − ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ") i − (0 + ",
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          },
+          ") j + (",
+          {
+           "frac": [
+            "2",
+            "3"
+           ]
+          },
+          " + 3b) k"
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "− ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          " i − ",
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          },
+          " j + (",
+          {
+           "frac": [
+            "2",
+            "3"
+           ]
+          },
+          " + 3b) k"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(− ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ", − ",
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          },
+          ", ",
+          {
+           "frac": [
+            "2",
+            "3"
+           ]
+          },
+          " + 3b)"
+         ],
+         "nota": "Escribir en componentes"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "v⃗ × PQ⃗ = (− ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ", − ",
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          },
+          ", ",
+          {
+           "frac": [
+            "2",
+            "3"
+           ]
+          },
+          " + 3b)"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Se reemplaza cada valor de b en la tercera componente:",
+       "unir": true
+      },
+      {
+       "seccion": "Con b₁ (el positivo)",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "frac": [
+              "2",
+              "3"
+             ]
+            },
+            " + 3 · ",
+            {
+             "frac": [
+              "√71",
+              "12"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "2",
+              "3"
+             ]
+            },
+            " + ",
+            {
+             "frac": [
+              {
+               "t": "√71",
+               "color": "producto"
+              },
+              {
+               "t": "4",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Simplificar 3 con 12",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              {
+               "t": "8",
+               "color": "producto"
+              },
+              {
+               "t": "12",
+               "color": "producto"
+              }
+             ]
+            },
+            " + ",
+            {
+             "frac": [
+              {
+               "t": "3√71",
+               "color": "producto"
+              },
+              {
+               "t": "12",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Denominador común 12",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             "8 + 3√71",
+             "12"
+            ]
+           }
+          }
+         ],
+         "notas": "arriba",
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "Con b₂ (el negativo)",
+       "alLado": true,
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "frac": [
+              "2",
+              "3"
+             ]
+            },
+            " + 3 · (−",
+            {
+             "frac": [
+              "√71",
+              "12"
+             ]
+            },
+            ")"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "2",
+              "3"
+             ]
+            },
+            " − ",
+            {
+             "frac": [
+              {
+               "t": "√71",
+               "color": "producto"
+              },
+              {
+               "t": "4",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Simplificar 3 con 12",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              {
+               "t": "8",
+               "color": "producto"
+              },
+              {
+               "t": "12",
+               "color": "producto"
+              }
+             ]
+            },
+            " − ",
+            {
+             "frac": [
+              {
+               "t": "3√71",
+               "color": "producto"
+              },
+              {
+               "t": "12",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Denominador común 12",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             "8 − 3√71",
+             "12"
+            ]
+           }
+          }
+         ],
+         "notas": "arriba",
+         "entero": true
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "Con b₁:  v⃗ × PQ⃗ = (− ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ", − ",
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          },
+          ", ",
+          {
+           "frac": [
+            "8 + 3√71",
+            "12"
+           ]
+          },
+          ")"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        },
+        {
+         "der": [
+          "Con b₂:  v⃗ × PQ⃗ = (− ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ", − ",
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          },
+          ", ",
+          {
+           "frac": [
+            "8 − 3√71",
+            "12"
+           ]
+          },
+          ")"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Producto escalar v⃗ · PQ⃗",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "v⃗ · PQ⃗",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "frac": [
+            "2",
+            "3"
+           ]
+          },
+          ", b, ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ") · (−3, 1, 0)"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "2",
+             "color": "producto"
+            },
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          },
+          {
+           "t": " · (−3) + b · 1 + ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "4",
+             "color": "producto"
+            }
+           ]
+          },
+          {
+           "t": " · 0",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Multiplicar componente a",
+          "componente y sumar"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "−2",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "b",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "b − 2"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "v⃗ · PQ⃗ = b − 2",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": "centro"
+      },
+      {
+       "texto": "Se reemplaza cada valor de b:",
+       "unir": true
+      },
+      {
+       "seccion": "Con b₁ (el positivo)",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "frac": [
+              "√71",
+              "12"
+             ]
+            },
+            " − 2"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "√71",
+              "12"
+             ]
+            },
+            " − ",
+            {
+             "frac": [
+              {
+               "t": "24",
+               "color": "producto"
+              },
+              {
+               "t": "12",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Denominador común 12",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             "√71 − 24",
+             "12"
+            ]
+           }
+          }
+         ],
+         "notas": "arriba",
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "Con b₂ (el negativo)",
+       "alLado": true,
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "− ",
+            {
+             "frac": [
+              "√71",
+              "12"
+             ]
+            },
+            " − 2"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "− ",
+            {
+             "frac": [
+              "√71",
+              "12"
+             ]
+            },
+            " − ",
+            {
+             "frac": [
+              {
+               "t": "24",
+               "color": "producto"
+              },
+              {
+               "t": "12",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Denominador común 12",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             "−√71 − 24",
+             "12"
+            ]
+           }
+          }
+         ],
+         "notas": "arriba",
+         "entero": true
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "Con b₁:  v⃗ · PQ⃗ = ",
+          {
+           "frac": [
+            "√71 − 24",
+            "12"
+           ]
+          }
+         ],
+         "color": "azul",
+         "caja": "azul"
+        },
+        {
+         "der": [
+          "Con b₂:  v⃗ · PQ⃗ = ",
+          {
+           "frac": [
+            "−√71 − 24",
+            "12"
+           ]
+          }
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "rectas"
+   ],
+   "marcador": "Ejercicio 2: Recta por (5, 3, −2) con dirección (1, −1, 2)",
+   "enunciado": "Rectas en el espacio:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "2.a: Ecuaciones de la recta",
+     "enunciado": "Halle las ecuaciones vectorial, paramétrica y simétrica de la recta que tiene como vector director a (1, −1, 2) y que pasa por el punto (5, 3, −2).",
+     "bloques": [
+      {
+       "texto": "Se llama r a la recta, u⃗ = (1, −1, 2) a su vector director y A = (5, 3, −2) al punto. Cada punto (x, y, z) de r es A más un múltiplo de u⃗:"
+      },
+      {
+       "seccion": "Ecuación vectorial",
+       "marcador": true,
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "r: (x, y, z) = (5, 3, −2) + λ · (1, −1, 2),  λ ∈ ℝ",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "Ecuaciones paramétricas",
+       "marcador": true,
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "(x, y, z)",
+           "rel": "=",
+           "der": "(5, 3, −2) + λ · (1, −1, 2)"
+          },
+          {
+           "izq": "(x, y, z)",
+           "rel": "=",
+           "der": [
+            "(5, 3, −2) + ",
+            {
+             "t": "(λ, −λ, 2λ)",
+             "color": "producto"
+            }
+           ],
+           "nota": [
+            "Multiplicar λ por",
+            "cada componente"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "izq": "(x, y, z)",
+           "rel": "=",
+           "der": {
+            "t": "(5 + λ, 3 − λ, −2 + 2λ)",
+            "color": "suma"
+           },
+           "nota": [
+            "Sumar componente",
+            "a componente"
+           ],
+           "notaColor": "suma"
+          }
+         ]
+        },
+        {
+         "texto": "Dos vectores son iguales si son iguales componente a componente:",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "der": [
+            {
+             "sistema": [
+              "x = 5 + λ",
+              "y = 3 − λ",
+              "z = −2 + 2λ"
+             ]
+            },
+            "   λ ∈ ℝ"
+           ],
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "Ecuaciones simétricas",
+       "marcador": true,
+       "bloques": [
+        {
+         "texto": "Se despeja λ en cada ecuación paramétrica:",
+         "unir": true
+        },
+        {
+         "seccion": "De x",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "x",
+             "rel": "=",
+             "der": "5 + λ"
+            },
+            {
+             "izq": [
+              "x",
+              {
+               "t": " − 5",
+               "color": "suma"
+              }
+             ],
+             "rel": "=",
+             "der": [
+              "5 + λ",
+              {
+               "t": " − 5",
+               "color": "suma"
+              }
+             ],
+             "nota": "Restar 5",
+             "notaColor": "suma"
+            },
+            {
+             "izq": "x − 5",
+             "rel": "=",
+             "der": "λ"
+            }
+           ],
+           "notas": "arriba",
+           "entero": true
+          }
+         ]
+        },
+        {
+         "seccion": "De y",
+         "alLado": true,
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "y",
+             "rel": "=",
+             "der": "3 − λ"
+            },
+            {
+             "izq": [
+              "y",
+              {
+               "t": " − 3",
+               "color": "suma"
+              }
+             ],
+             "rel": "=",
+             "der": [
+              "3 − λ",
+              {
+               "t": " − 3",
+               "color": "suma"
+              }
+             ],
+             "nota": "Restar 3",
+             "notaColor": "suma"
+            },
+            {
+             "izq": "y − 3",
+             "rel": "=",
+             "der": "−λ"
+            },
+            {
+             "izq": {
+              "frac": [
+               "y − 3",
+               {
+                "t": "−1",
+                "color": "producto"
+               }
+              ]
+             },
+             "rel": "=",
+             "der": {
+              "frac": [
+               "−λ",
+               {
+                "t": "−1",
+                "color": "producto"
+               }
+              ]
+             },
+             "nota": "Dividir por −1",
+             "notaColor": "producto"
+            },
+            {
+             "izq": {
+              "frac": [
+               "y − 3",
+               "−1"
+              ]
+             },
+             "rel": "=",
+             "der": "λ"
+            }
+           ],
+           "notas": "arriba",
+           "entero": true
+          }
+         ]
+        },
+        {
+         "seccion": "De z",
+         "alLado": true,
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "z",
+             "rel": "=",
+             "der": "−2 + 2λ"
+            },
+            {
+             "izq": [
+              "z",
+              {
+               "t": " + 2",
+               "color": "suma"
+              }
+             ],
+             "rel": "=",
+             "der": [
+              "−2 + 2λ",
+              {
+               "t": " + 2",
+               "color": "suma"
+              }
+             ],
+             "nota": "Sumar 2",
+             "notaColor": "suma"
+            },
+            {
+             "izq": "z + 2",
+             "rel": "=",
+             "der": "2λ"
+            },
+            {
+             "izq": {
+              "frac": [
+               "z + 2",
+               {
+                "t": "2",
+                "color": "producto"
+               }
+              ]
+             },
+             "rel": "=",
+             "der": {
+              "frac": [
+               "2λ",
+               {
+                "t": "2",
+                "color": "producto"
+               }
+              ]
+             },
+             "nota": "Dividir por 2",
+             "notaColor": "producto"
+            },
+            {
+             "izq": {
+              "frac": [
+               "z + 2",
+               "2"
+              ]
+             },
+             "rel": "=",
+             "der": "λ"
+            }
+           ],
+           "notas": "arriba",
+           "entero": true
+          }
+         ]
+        },
+        {
+         "texto": "Como las tres expresiones son iguales a λ, son iguales entre sí:",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "der": [
+            "r:  ",
+            {
+             "frac": [
+              "x − 5",
+              "1"
+             ]
+            },
+            " = ",
+            {
+             "frac": [
+              "y − 3",
+              "−1"
+             ]
+            },
+            " = ",
+            {
+             "frac": [
+              "z + 2",
+              "2"
+             ]
+            }
+           ],
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Nota para el estudiante: el denominador 1 se puede no escribir. Se deja para que se vea que los denominadores son las componentes de u⃗.",
+         "color": "gris",
+         "tam": "S"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "2.b: Recta perpendicular",
+     "enunciado": "Determine una recta perpendicular a la obtenida.",
+     "bloques": [
+      {
+       "texto": "Dos rectas son perpendiculares si se cortan y sus vectores directores son perpendiculares, es decir, su producto escalar es 0. Para que se corten, la recta s pasa por el mismo punto A = (5, 3, −2) de r."
+      },
+      {
+       "texto": "Se busca un vector director w⃗ = (w₁, w₂, w₃) de s con u⃗ · w⃗ = 0:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "u⃗ · w⃗",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": {
+          "t": "(1, −1, 2) · (w₁, w₂, w₃)",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": "0",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": {
+          "t": "w₁ − w₂ + 2w₃",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": "0",
+         "nota": [
+          "Multiplicar componente a",
+          "componente y sumar"
+         ],
+         "notaColor": "producto"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Hay infinitas soluciones. Se elige w₃ = 0 y w₁ = 1; entonces 1 − w₂ = 0 y w₂ = 1. Queda w⃗ = (1, 1, 0)."
+      },
+      {
+       "texto": "Verificación:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "u⃗ · w⃗",
+         "rel": "=",
+         "der": "(1, −1, 2) · (1, 1, 0)"
+        },
+        {
+         "rel": "=",
+         "der": "1 · 1 + (−1) · 1 + 2 · 0"
+        },
+        {
+         "rel": "=",
+         "der": "1 − 1 + 0"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "0 ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "s: (x, y, z) = (5, 3, −2) + μ · (1, 1, 0),  μ ∈ ℝ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: cualquier w⃗ ≠ 0⃗ con u⃗ · w⃗ = 0 sirve, por ejemplo (2, 0, −1). Cada uno da otra recta perpendicular a r por el punto A.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "planos"
+   ],
+   "marcador": "Ejercicio 3: Plano por P, Q y R",
+   "enunciado": "Determine la ecuación general del plano que contiene los puntos P(1, 2, 1), Q(−2, 3, 1) y R(0, 5, 1).",
+   "bloques": [
+    {
+     "seccion": "Dos vectores del plano",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "PQ⃗",
+         "rel": "=",
+         "der": "Q − P"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(−2, 3, 1)",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "(1, 2, 1)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "(−2 − 1, 3 − 2, 1 − 1)",
+          "color": "suma"
+         },
+         "nota": [
+          "Restar componente",
+          "a componente"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": "(−3, 1, 0)"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "PR⃗",
+         "rel": "=",
+         "der": "R − P"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(0, 5, 1)",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "(1, 2, 1)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "(0 − 1, 5 − 2, 1 − 1)",
+          "color": "suma"
+         },
+         "nota": [
+          "Restar componente",
+          "a componente"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": "(−1, 3, 0)"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true,
+       "alLado": true
+      }
+     ]
+    },
+    {
+     "seccion": "Vector normal",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "El producto vectorial de dos vectores del plano es perpendicular al plano (vector normal n⃗):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "n⃗",
+         "rel": "=",
+         "der": "PQ⃗ × PR⃗"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "| ",
+          {
+           "tabla": [
+            [
+             "i",
+             "j",
+             "k"
+            ],
+            [
+             "−3",
+             "1",
+             "0"
+            ],
+            [
+             "−1",
+             "3",
+             "0"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          " |"
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "(1 · 0 − 0 · 3) i − ((−3) · 0 − 0 · (−1)) j",
+          "color": "producto"
+         },
+         "nota": [
+          "Desarrollar por",
+          "la primera fila"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": {
+          "t": "+ ((−3) · 3 − 1 · (−1)) k",
+          "color": "producto"
+         }
+        },
+        {
+         "rel": "=",
+         "der": "(0 − 0) i − (0 − 0) j + (−9 + 1) k",
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "0 i − 0 j − 8 k"
+        },
+        {
+         "rel": "=",
+         "der": "(0, 0, −8)",
+         "nota": "Escribir en componentes"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "n⃗ = (0, 0, −8)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Ecuación del plano",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Un punto X = (x, y, z) está en el plano si PX⃗ es perpendicular a n⃗, es decir, n⃗ · (X − P) = 0:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "n⃗ · (X − P)",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": {
+          "t": "(0, 0, −8) · (x − 1, y − 2, z − 1)",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": "0",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": {
+          "t": "0 · (x − 1) + 0 · (y − 2) − 8 · (z − 1)",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": "0",
+         "nota": [
+          "Multiplicar componente a",
+          "componente y sumar"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "−8z + 8",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "izq": {
+          "frac": [
+           "−8z + 8",
+           {
+            "t": "−8",
+            "color": "producto"
+           }
+          ]
+         },
+         "rel": "=",
+         "der": {
+          "frac": [
+           "0",
+           {
+            "t": "−8",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": [
+          "Dividir por −8",
+          "en los dos miembros"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "z − 1",
+         "rel": "=",
+         "der": "0"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "π: z − 1 = 0",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Verificación: P, Q y R tienen z = 1, así que los tres cumplen z − 1 = 0."
+      },
+      {
+       "texto": "Nota para el estudiante: la ecuación general es ax + by + cz + d = 0; acá a = 0, b = 0, c = 1 y d = −1. Es el plano horizontal z = 1, porque los tres puntos están a la misma altura.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "espacios-vectoriales"
+   ],
+   "marcador": "Ejercicio 4: Subespacio generado por S y base",
+   "enunciado": [
+    "Determine el subespacio de ℝ³ generado por",
+    "S = {(1, 2, 1), (3, −1, 0), (4, 1, 1)}",
+    "y halle una base de dicho subespacio."
+   ],
+   "bloques": [
+    {
+     "seccion": "Subespacio generado",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "El subespacio generado por S, gen(S), son todas las combinaciones lineales de los vectores de S. Un vector (x, y, z) está en gen(S) si existen α, β, γ ∈ ℝ con:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(x, y, z)",
+         "rel": "=",
+         "der": "α · (1, 2, 1) + β · (3, −1, 0) + γ · (4, 1, 1)"
+        }
+       ]
+      },
+      {
+       "texto": "Igualando componente a componente queda un sistema en α, β y γ. Se busca para qué (x, y, z) tiene solución, con el método de Gauss en la matriz ampliada:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "3",
+             "4",
+             "│",
+             "x"
+            ],
+            [
+             "2",
+             "−1",
+             "1",
+             "│",
+             "y"
+            ],
+            [
+             "1",
+             "0",
+             "1",
+             "│",
+             "z"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ]
+        },
+        {
+         "rel": "∼",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "3",
+             "4",
+             "│",
+             "x"
+            ],
+            [
+             {
+              "t": "0",
+              "color": "producto"
+             },
+             {
+              "t": "−7",
+              "color": "producto"
+             },
+             {
+              "t": "−7",
+              "color": "producto"
+             },
+             "│",
+             {
+              "t": "y − 2x",
+              "color": "producto"
+             }
+            ],
+            [
+             "1",
+             "0",
+             "1",
+             "│",
+             "z"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "nota": "F₂ → F₂ − 2 · F₁",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "∼",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "3",
+             "4",
+             "│",
+             "x"
+            ],
+            [
+             "0",
+             "−7",
+             "−7",
+             "│",
+             "y − 2x"
+            ],
+            [
+             {
+              "t": "0",
+              "color": "suma"
+             },
+             {
+              "t": "−3",
+              "color": "suma"
+             },
+             {
+              "t": "−3",
+              "color": "suma"
+             },
+             "│",
+             {
+              "t": "z − x",
+              "color": "suma"
+             }
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "nota": "F₃ → F₃ − F₁",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "∼",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "3",
+             "4",
+             "│",
+             "x"
+            ],
+            [
+             "0",
+             "−7",
+             "−7",
+             "│",
+             "y − 2x"
+            ],
+            [
+             {
+              "t": "0",
+              "color": "producto"
+             },
+             {
+              "t": "0",
+              "color": "producto"
+             },
+             {
+              "t": "0",
+              "color": "producto"
+             },
+             "│",
+             {
+              "t": "−x − 3y + 7z",
+              "color": "producto"
+             }
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "nota": "F₃ → 7 · F₃ − 3 · F₂",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Cuenta de la última columna de F₃:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "7 · (z − x) − 3 · (y − 2x)"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "7z − 7x − 3y + 6x",
+          "color": "producto"
+         },
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "−x − 3y + 7z"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "La última fila dice 0 · α + 0 · β + 0 · γ = −x − 3y + 7z. El sistema tiene solución solo si −x − 3y + 7z = 0, o sea, multiplicando por −1, x + 3y − 7z = 0."
+      },
+      {
+       "pasos": [
+        {
+         "der": "gen(S) = {(x, y, z) ∈ ℝ³ / x + 3y − 7z = 0}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Verificación con los vectores de S:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "(1, 2, 1):  1 + 3 · 2 − 7 · 1 = 0 ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "der": [
+          "(3, −1, 0):  3 + 3 · (−1) − 7 · 0 = 0 ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "der": [
+          "(4, 1, 1):  4 + 3 · 1 − 7 · 1 = 0 ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: gen(S) es un plano que pasa por el origen, no todo ℝ³. Eso pasa porque los tres vectores de S no son linealmente independientes.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "seccion": "Base del subespacio",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "En la matriz escalonada quedaron dos filas no nulas: el rango es 2, así que uno de los vectores de S es combinación lineal de los otros. Se ve que el tercero es la suma de los dos primeros:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "(1, 2, 1) + (3, −1, 0)"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "(1 + 3, 2 − 1, 1 + 0)",
+          "color": "suma"
+         },
+         "nota": [
+          "Sumar componente",
+          "a componente"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": "(4, 1, 1)"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Entonces (4, 1, 1) no agrega nada y gen(S) = gen{(1, 2, 1), (3, −1, 0)}. Falta ver que estos dos son linealmente independientes:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "α · (1, 2, 1) + β · (3, −1, 0)",
+         "rel": "=",
+         "der": "(0, 0, 0)"
+        },
+        {
+         "izq": {
+          "t": "(α + 3β, 2α − β, α)",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": "(0, 0, 0)",
+         "nota": [
+          "Multiplicar y sumar",
+          "componente a componente"
+         ],
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "De la tercera componente, α = 0. Reemplazando en la segunda, 2 · 0 − β = 0, entonces β = 0. La única combinación que da el vector nulo es la trivial: son linealmente independientes."
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {(1, 2, 1), (3, −1, 0)}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "gen(S) tiene dimensión 2.",
+       "color": "azul",
+       "alLado": "centro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "aplicaciones-lineales"
+   ],
+   "marcador": "Ejercicio 5: ¿T(x, y) = (x − y, y + 1, 2x) es lineal?",
+   "enunciado": [
+    "Determine si la siguiente aplicación de ℝ² en ℝ³ es lineal:",
+    "T(x, y) = (x − y, y + 1, 2x)"
+   ],
+   "bloques": [
+    {
+     "texto": "T es lineal si cumple dos condiciones: la suma (T(u⃗ + v⃗) = T(u⃗) + T(v⃗)) y el producto por un escalar (T(k · u⃗) = k · T(u⃗)). Si falla una, no es lineal."
+    },
+    {
+     "seccion": "Análisis de la suma",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀u⃗, v⃗ ∈ V: T(u⃗ + v⃗) = T(u⃗) + T(v⃗)",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀u⃗, v⃗ ∈ ℝ²: T(u⃗ + v⃗) = T(u⃗) + T(v⃗)",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Sean u⃗ = (x₁, y₁) y v⃗ = (x₂, y₂) en ℝ²."
+      },
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "T(u⃗ + v⃗)"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "T",
+            {
+             "t": "(x₁ + x₂, y₁ + y₂)",
+             "color": "suma"
+            }
+           ],
+           "nota": "Sumar los vectores",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "t": "((x₁ + x₂) − (y₁ + y₂), (y₁ + y₂) + 1, 2(x₁ + x₂))",
+            "color": "producto"
+           },
+           "nota": "Definición de T",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "(x₁ + x₂ − y₁ − y₂, y₁ + y₂ + 1, 2x₁ + 2x₂)",
+           "nota": "Quitar los paréntesis"
+          }
+         ],
+         "notas": "arriba",
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "T(u⃗) + T(v⃗)"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "T",
+            {
+             "t": "(x₁, y₁)",
+             "color": "producto"
+            },
+            " + T",
+            {
+             "t": "(x₂, y₂)",
+             "color": "producto"
+            }
+           ],
+           "nota": "Reemplazar u⃗ y v⃗",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "t": "(x₁ − y₁, y₁ + 1, 2x₁) + (x₂ − y₂, y₂ + 1, 2x₂)",
+            "color": "producto"
+           },
+           "nota": "Definición de T",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "t": "(x₁ − y₁ + x₂ − y₂, y₁ + 1 + y₂ + 1, 2x₁ + 2x₂)",
+            "color": "suma"
+           },
+           "nota": [
+            "Sumar componente",
+            "a componente"
+           ],
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": "(x₁ + x₂ − y₁ − y₂, y₁ + y₂ + 2, 2x₁ + 2x₂)",
+           "nota": "Propiedad conmutativa"
+          }
+         ],
+         "notas": "arriba",
+         "entero": true
+        }
+       ]
+      },
+      {
+       "texto": "La primera y la tercera componente son iguales en los dos miembros. Se comparan las segundas:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "y₁ + y₂ + 1 ≠ y₁ + y₂ + 2 ",
+          {
+           "marca": "mal"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los dos miembros son distintos, por lo tanto no se cumple la condición de la suma.",
+       "color": "azul"
+      },
+      {
+       "texto": "Por ejemplo, con u⃗ = (1, 0) y v⃗ = (0, 1):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "T(u⃗ + v⃗)",
+         "rel": "=",
+         "der": "T(1, 1) = (0, 2, 2)"
+        },
+        {
+         "izq": "T(u⃗) + T(v⃗)",
+         "rel": "=",
+         "der": "(1, 1, 2) + (−1, 2, 0) = (0, 3, 2)"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "T no es una transformación lineal",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: como falla la condición de la suma, no hace falta analizar la del producto por un escalar. Otra forma rápida de verlo: una transformación lineal lleva el vector nulo al vector nulo, y acá T(0, 0) = (0, 1, 0) ≠ (0, 0, 0). El problema es el «+ 1» de la segunda componente.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  }
+ ]
+}

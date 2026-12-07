@@ -1,0 +1,1352 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 2 — Segundo parcial teórico",
+ "subtitulo": "Resolución · Año 2026",
+ "tema": "Segundo parcial teórico",
+ "cabecera": "Matemática 2\nSegundo parcial teórico - Año 2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 2",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Segundo parcial teórico",
+  "fuente": "Foto del examen (consigna.webp, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "vectores"
+   ],
+   "marcador": "Ejercicio 1: Producto escalar y producto vectorial",
+   "enunciado": "Defina producto escalar y vectorial entre vectores. Explique la utilidad de cada uno.",
+   "bloques": [
+    {
+     "seccion": "Producto escalar",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición: dados u⃗ = (u₁, u₂, u₃) y v⃗ = (v₁, v₂, v₃) en ℝ³, el producto escalar es el número real",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "u⃗ · v⃗ = u₁v₁ + u₂v₂ + u₃v₃",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "El resultado es un escalar (un número), no un vector. También se puede calcular con los módulos y el ángulo θ entre los vectores (0 ≤ θ ≤ π):",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "u⃗ · v⃗ = |u⃗| · |v⃗| · cos θ",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Ejemplo con u⃗ = (1, 2, 3) y v⃗ = (2, 0, 1):",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "u⃗ · v⃗",
+         "der": "1 · 2 + 2 · 0 + 3 · 1"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "3",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "5"
+        }
+       ]
+      },
+      {
+       "texto": "Utilidad:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "• Calcular el ángulo entre dos vectores: cos θ = (u⃗ · v⃗) / (|u⃗| · |v⃗|).",
+       "color": "azul"
+      },
+      {
+       "texto": "• Saber si dos vectores son ortogonales (perpendiculares): u⃗ ⊥ v⃗ ⇔ u⃗ · v⃗ = 0.",
+       "color": "azul"
+      },
+      {
+       "texto": "• Calcular el módulo de un vector: |u⃗|² = u⃗ · u⃗.",
+       "color": "azul"
+      },
+      {
+       "texto": "• Calcular la proyección de un vector sobre otro y, en física, el trabajo de una fuerza (W = F⃗ · d⃗).",
+       "color": "azul"
+      },
+      {
+       "texto": "• Escribir la ecuación de un plano a partir de su vector normal (ver el ejercicio 2).",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Producto vectorial",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición: dados u⃗ = (u₁, u₂, u₃) y v⃗ = (v₁, v₂, v₃) en ℝ³, el producto vectorial es el vector",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "u⃗ × v⃗ = (u₂v₃ − u₃v₂, u₃v₁ − u₁v₃, u₁v₂ − u₂v₁)",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "que se obtiene desarrollando el determinante de la matriz con filas (i⃗, j⃗, k⃗), u⃗ y v⃗. Solo está definido en ℝ³ y el resultado es un vector con:",
+       "color": "azul"
+      },
+      {
+       "texto": "• dirección perpendicular a u⃗ y a v⃗ a la vez;",
+       "color": "azul"
+      },
+      {
+       "texto": "• sentido dado por la regla de la mano derecha;",
+       "color": "azul"
+      },
+      {
+       "texto": "• módulo |u⃗ × v⃗| = |u⃗| · |v⃗| · sen θ.",
+       "color": "azul"
+      },
+      {
+       "texto": "Ejemplo con u⃗ = (1, 2, 3) y v⃗ = (2, 0, 1):",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "u⃗ × v⃗",
+         "der": "(2 · 1 − 3 · 0, 3 · 2 − 1 · 1, 1 · 0 − 2 · 2)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          ", ",
+          {
+           "t": "6",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          ", ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "4",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(2, 5, −4)"
+        }
+       ]
+      },
+      {
+       "texto": "Es perpendicular a los dos: (2, 5, −4) · (1, 2, 3) = 2 + 10 − 12 = 0 y (2, 5, −4) · (2, 0, 1) = 4 + 0 − 4 = 0.",
+       "color": "azul"
+      },
+      {
+       "texto": "Utilidad:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "• Hallar un vector perpendicular a otros dos, por ejemplo el vector normal de un plano a partir de dos vectores del plano: n⃗ = u⃗ × v⃗.",
+       "color": "azul"
+      },
+      {
+       "texto": "• Calcular áreas: |u⃗ × v⃗| es el área del paralelogramo de lados u⃗ y v⃗, y la mitad es el área del triángulo.",
+       "color": "azul"
+      },
+      {
+       "texto": "• Saber si dos vectores son paralelos: u⃗ ∥ v⃗ ⇔ u⃗ × v⃗ = 0⃗.",
+       "color": "azul"
+      },
+      {
+       "texto": "• Con el producto mixto (u⃗ × v⃗) · w⃗, calcular el volumen de un paralelepípedo y saber si tres vectores son coplanares. En física, el momento de una fuerza.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "planos"
+   ],
+   "marcador": "Ejercicio 2: Ecuación cartesiana del plano",
+   "enunciado": "Deduzca la ecuación cartesiana del plano.",
+   "bloques": [
+    {
+     "seccion": "Deducción",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Un plano π queda determinado por un punto P₀(x₀, y₀, z₀) que pertenece a él y un vector normal n⃗ = (a, b, c) ≠ 0⃗, perpendicular al plano.",
+       "color": "azul"
+      },
+      {
+       "texto": "Sea P(x, y, z) un punto cualquiera del espacio. P está en el plano si y solo si el vector P₀P⃗ está contenido en el plano, es decir, si es perpendicular a n⃗. Por la utilidad del producto escalar (ejercicio 1):",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "P ∈ π ⇔ P₀P⃗ ⊥ n⃗ ⇔ n⃗ · P₀P⃗ = 0",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Se reemplaza y se desarrolla:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "n⃗ · P₀P⃗",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          {
+           "t": "(a, b, c)",
+           "color": "producto"
+          },
+          " · ",
+          {
+           "t": "(x − x₀, y − y₀, z − z₀)",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": [
+          "Reemplazar n⃗ y",
+          "P₀P⃗ = P − P₀"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": {
+          "t": "a(x − x₀) + b(y − y₀) + c(z − z₀)",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": "0",
+         "nota": [
+          "Definición de",
+          "producto escalar"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": {
+          "t": "ax − ax₀ + by − by₀ + cz − cz₀",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": "0",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "ax + by + cz ",
+          {
+           "t": "− ax₀ − by₀ − cz₀",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Propiedad conmutativa",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          "ax + by + cz + ",
+          {
+           "t": "d",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": [
+          "Llamar",
+          "d = −ax₀ − by₀ − cz₀"
+         ],
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "La ecuación cartesiana (o general) del plano es:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "π: ax + by + cz + d = 0, con n⃗ = (a, b, c) y d = −(ax₀ + by₀ + cz₀)",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Los coeficientes de x, y, z son las componentes del vector normal. Si en lugar de n⃗ se conocen dos vectores u⃗ y v⃗ del plano (no paralelos), el vector normal es n⃗ = u⃗ × v⃗ (ejercicio 1).",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Ejemplo",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Plano que pasa por P₀(1, 2, 3) con n⃗ = (2, −1, 4):",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "a(x − x₀) + b(y − y₀) + c(z − z₀)",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          "(x − ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          ") + ",
+          {
+           "t": "(−1)",
+           "color": "producto"
+          },
+          "(y − ",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          ") + ",
+          {
+           "t": "4",
+           "color": "producto"
+          },
+          "(z − ",
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": {
+          "t": "2x − 2 − y + 2 + 4z − 12",
+          "color": "producto"
+         },
+         "rel": "=",
+         "der": "0",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "2x − y + 4z ",
+          {
+           "t": "− 12",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Sumar −2 + 2 − 12",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "π: 2x − y + 4z − 12 = 0",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Verificación con P₀: 2 · 1 − 2 + 4 · 3 − 12 = 2 − 2 + 12 − 12 = 0, así que P₀ ∈ π.",
+       "color": "tinta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "aplicaciones-lineales"
+   ],
+   "marcador": "Ejercicio 3: Aplicación lineal, núcleo e imagen",
+   "enunciado": "Dé la definición de aplicación lineal, núcleo e imagen. ¿Cuándo una aplicación lineal es inyectiva, sobreyectiva y biyectiva?",
+   "bloques": [
+    {
+     "seccion": "Aplicación lineal",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Sean V y W espacios vectoriales sobre ℝ. Una función F: V → W es una aplicación (transformación) lineal si cumple, para todo u⃗, v⃗ ∈ V y todo α ∈ ℝ:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "F(u⃗ + v⃗) = F(u⃗) + F(v⃗)",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "F(α · u⃗) = α · F(u⃗)",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "texto": "Es decir, F conserva la suma de vectores y el producto por un escalar. Consecuencia: F(0⃗_V) = 0⃗_W (si F(0⃗) ≠ 0⃗, F no es lineal).",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Núcleo e imagen",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "El núcleo de F es el conjunto de vectores de V cuya imagen es el vector nulo de W:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "Nu(F) = {v⃗ ∈ V / F(v⃗) = 0⃗_W}",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "La imagen de F es el conjunto de vectores de W que son imagen de algún vector de V:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "Im(F) = {w⃗ ∈ W / ∃v⃗ ∈ V, F(v⃗) = w⃗}",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nu(F) es un subespacio de V e Im(F) es un subespacio de W. Si V tiene dimensión finita, vale el teorema de la dimensión:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "dim V = dim Nu(F) + dim Im(F)",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Inyectiva, sobreyectiva y biyectiva",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Inyectiva (monomorfismo): vectores distintos tienen imágenes distintas. Para una aplicación lineal alcanza con mirar el núcleo:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "F inyectiva ⇔ Nu(F) = {0⃗_V} ⇔ dim Nu(F) = 0",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Sobreyectiva (epimorfismo): todo vector de W es imagen de alguno de V:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "F sobreyectiva ⇔ Im(F) = W ⇔ dim Im(F) = dim W",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Biyectiva (isomorfismo): es inyectiva y sobreyectiva a la vez:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "F biyectiva ⇔ Nu(F) = {0⃗_V} y Im(F) = W",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Por el teorema de la dimensión, si dim V = dim W, F es inyectiva si y solo si es sobreyectiva, y en ese caso es biyectiva.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Ejemplo",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "F: ℝ² → ℝ², F(x, y) = (x + y, x − y). Núcleo: se busca F(x, y) = (0, 0).",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(x + y, x − y)",
+         "rel": "=",
+         "der": "(0, 0)"
+        },
+        {
+         "izq": {
+          "t": "x + y + x − y",
+          "color": "suma"
+         },
+         "rel": "=",
+         "der": {
+          "t": "0 + 0",
+          "color": "suma"
+         },
+         "nota": [
+          "Sumar las dos",
+          "componentes"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2x",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "2x",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "0",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Dividir por 2",
+          "los dos miembros"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": "0"
+        }
+       ]
+      },
+      {
+       "texto": "Con x = 0, de x + y = 0 queda y = 0. Entonces Nu(F) = {(0, 0)} y F es inyectiva. Por el teorema de la dimensión, dim Im(F) = 2 − 0 = 2 = dim ℝ², así que Im(F) = ℝ² y F es sobreyectiva.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "F es biyectiva (isomorfismo)",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Verdadero o falso",
+   "enunciado": "Responda verdadero o falso. Justifique.",
+   "items": [
+    {
+     "numero": "a",
+     "temas": [
+      "vectores"
+     ],
+     "marcador": "4.a: v⃗ × u⃗ = 0⃗ implica ortogonales",
+     "enunciado": "Los vectores v⃗ y u⃗ tienen direcciones ortogonales cuando v⃗ × u⃗ = 0.",
+     "bloques": [
+      {
+       "texto": "El producto vectorial da un vector, así que «= 0» es el vector nulo 0⃗ = (0, 0, 0). Dos vectores son ortogonales cuando su producto escalar es 0. La afirmación es un «para todo»:",
+       "color": "azul"
+      },
+      {
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀v⃗, u⃗: v⃗ × u⃗ = 0⃗ → v⃗ · u⃗ = 0",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "Con v⃗ = (1, 0, 0) y u⃗ = (2, 0, 0):",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "v⃗ × u⃗",
+         "der": "(0 · 0 − 0 · 0, 0 · 2 − 1 · 0, 1 · 0 − 0 · 2)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          ", ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          ", ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(0, 0, 0)"
+        },
+        {
+         "izq": "v⃗ · u⃗",
+         "der": "1 · 2 + 0 · 0 + 0 · 0",
+         "seccion": true
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "2"
+        }
+       ]
+      },
+      {
+       "texto": "v⃗ × u⃗ = 0⃗ es verdadera, y v⃗ · u⃗ = 0 es falsa porque v⃗ · u⃗ = 2 y 2 ≠ 0.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "v⃗ = (1, 0, 0), u⃗ = (2, 0, 0)  ⇒  v⃗ × u⃗ = 0⃗ → v⃗ · u⃗ = 0"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                                 V",
+           "color": "verde"
+          },
+          "         →",
+          {
+           "t": "         F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                                                F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para v⃗ = (1, 0, 0) y u⃗ = (2, 0, 0) la implicación es falsa, por lo tanto no se cumple para todo par de vectores. Lo que dice v⃗ × u⃗ = 0⃗ es que los vectores son paralelos (|v⃗ × u⃗| = |v⃗| · |u⃗| · sen θ = 0, con θ = 0 o θ = π), no ortogonales.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Es falso: v⃗ × u⃗ = 0⃗ ⇔ v⃗ ∥ u⃗, y v⃗ ⊥ u⃗ ⇔ v⃗ · u⃗ = 0",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "temas": [
+      "espacios-vectoriales"
+     ],
+     "marcador": "4.b: (3, 5) en gen{(1, 1), (2, 4)}",
+     "enunciado": "El vector (3, 5) está contenido en el espacio generado por {(1, 1), (2, 4)}.",
+     "bloques": [
+      {
+       "texto": "La afirmación es verdadera y se demuestra. (3, 5) está en el espacio generado si es combinación lineal de (1, 1) y (2, 4), es decir, si existen α, β ∈ ℝ tales que:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "α(1, 1) + β(2, 4)",
+         "rel": "=",
+         "der": "(3, 5)"
+        },
+        {
+         "izq": [
+          {
+           "t": "(α, α)",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "(2β, 4β)",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "(3, 5)",
+         "nota": "Producto por un escalar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": {
+          "t": "(α + 2β, α + 4β)",
+          "color": "suma"
+         },
+         "rel": "=",
+         "der": "(3, 5)",
+         "nota": "Suma de vectores",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "Dos vectores son iguales si son iguales sus componentes:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": {
+          "sistema": [
+           "α + 2β = 3",
+           "α + 4β = 5"
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "texto": "Se resta la primera ecuación a la segunda:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "α + 4β − (α + 2β)",
+         "rel": "=",
+         "der": "5 − 3"
+        },
+        {
+         "izq": [
+          "α + 4β ",
+          {
+           "t": "− α − 2β",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "5 − 3",
+         "nota": [
+          "Signo − delante",
+          "del paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": {
+          "t": "2β",
+          "color": "suma"
+         },
+         "rel": "=",
+         "der": "5 − 3",
+         "nota": "Agrupar α − α y 4β − 2β",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2β",
+         "rel": "=",
+         "der": "2"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "2β",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "2",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Dividir por 2",
+          "los dos miembros"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "β",
+         "rel": "=",
+         "der": "1"
+        }
+       ]
+      },
+      {
+       "texto": "Se reemplaza β = 1 en la primera ecuación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "α + 2β",
+         "rel": "=",
+         "der": "3"
+        },
+        {
+         "izq": [
+          "α + 2 · ",
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "3",
+         "nota": "Reemplazar β = 1",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "α + 2",
+         "rel": "=",
+         "der": "3"
+        },
+        {
+         "izq": [
+          "α + 2 ",
+          {
+           "t": "− 2",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "3 ",
+          {
+           "t": "− 2",
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Restar 2 a los",
+          "dos miembros"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "izq": "α",
+         "rel": "=",
+         "der": "1"
+        }
+       ]
+      },
+      {
+       "texto": "Verificación:",
+       "color": "tinta",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "1 · (1, 1) + 1 · (2, 4)",
+         "der": "(1, 1) + (2, 4)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(3, 5) ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "Es verdadero: (3, 5) = 1 · (1, 1) + 1 · (2, 4)",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: (1, 1) y (2, 4) son linealmente independientes (no son múltiplo uno del otro), así que generan todo ℝ² y cualquier vector del plano está en el espacio generado.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "temas": [
+      "espacios-vectoriales"
+     ],
+     "marcador": "4.c: Tres vectores LI en ℝ³ forman una base",
+     "enunciado": "Cualesquiera tres vectores linealmente independientes en ℝ³ forman una base para ℝ³.",
+     "bloques": [
+      {
+       "texto": "La afirmación es verdadera y se demuestra. Un conjunto es base de ℝ³ si es linealmente independiente y genera ℝ³.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "texto": "Hipótesis: v⃗₁, v⃗₂, v⃗₃ ∈ ℝ³ son linealmente independientes.",
+         "color": "azul"
+        },
+        {
+         "texto": "Tesis: {v⃗₁, v⃗₂, v⃗₃} es una base de ℝ³.",
+         "color": "azul"
+        },
+        {
+         "texto": "Por la hipótesis ya son linealmente independientes. Falta ver que generan ℝ³.",
+         "color": "azul"
+        },
+        {
+         "texto": "Sea w⃗ ∈ ℝ³. Se buscan α₁, α₂, α₃ ∈ ℝ tales que α₁v⃗₁ + α₂v⃗₂ + α₃v⃗₃ = w⃗. Igualando componentes es un sistema de 3 ecuaciones con 3 incógnitas, A · (α₁, α₂, α₃) = w⃗, donde A es la matriz de 3 × 3 cuyas columnas son v⃗₁, v⃗₂ y v⃗₃.",
+         "color": "azul"
+        },
+        {
+         "texto": "Como los vectores son linealmente independientes, la única solución de α₁v⃗₁ + α₂v⃗₂ + α₃v⃗₃ = 0⃗ es α₁ = α₂ = α₃ = 0: el sistema homogéneo es compatible determinado, por lo tanto det A ≠ 0.",
+         "color": "azul"
+        },
+        {
+         "texto": "Con det A ≠ 0, el sistema A · (α₁, α₂, α₃) = w⃗ es compatible determinado para cualquier w⃗ (regla de Cramer): todo w⃗ ∈ ℝ³ es combinación lineal de v⃗₁, v⃗₂ y v⃗₃, así que generan ℝ³.",
+         "color": "azul"
+        },
+        {
+         "texto": "Conclusión: {v⃗₁, v⃗₂, v⃗₃} es linealmente independiente y genera ℝ³, por lo tanto es una base de ℝ³.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "Es verdadero: tres vectores LI de ℝ³ son una base de ℝ³",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: también sale de que dim ℝ³ = 3: en un espacio de dimensión n, cualquier conjunto de n vectores linealmente independientes es una base.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "temas": [
+      "aplicaciones-lineales"
+     ],
+     "marcador": "4.d: F lineal ⇒ F(x, y) = F(x) · F(y)",
+     "enunciado": "Si F es una aplicación lineal, entonces F(x, y) = F(x) · F(y).",
+     "bloques": [
+      {
+       "texto": "La consigna está mal escrita: en F(x, y) la función se aplica a un par (su dominio sería ℝ²), y en F(x) y F(y) se aplica a un solo número (su dominio sería ℝ). Una función tiene un solo dominio, así que la igualdad, tal como está, no tiene sentido.",
+       "color": "azul"
+      },
+      {
+       "texto": "Se interpreta que compara con la propiedad de la suma de una aplicación lineal: F: ℝ → ℝ lineal y F(x + y) = F(x) · F(y). La afirmación es un «para todo»:",
+       "color": "azul"
+      },
+      {
+       "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Como implicación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀F, x, y: F lineal → F(x + y) = F(x) · F(y)",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "F(x) = 2x es lineal, porque F(x + y) = 2(x + y) = 2x + 2y = F(x) + F(y) y F(αx) = 2αx = α · 2x = α · F(x). Con x = 1 e y = 2:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "F(1 + 2)",
+         "der": "F(3)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2 · ",
+          {
+           "t": "3",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar en F(x) = 2x",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "6"
+        },
+        {
+         "izq": "F(1) · F(2)",
+         "der": [
+          {
+           "t": "2 · 1",
+           "color": "producto"
+          },
+          " · ",
+          {
+           "t": "2 · 2",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar en F(x) = 2x",
+         "notaColor": "producto",
+         "seccion": true
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          " · ",
+          {
+           "t": "4",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "8"
+        }
+       ]
+      },
+      {
+       "texto": "«F lineal» es verdadera, y F(1 + 2) = F(1) · F(2) es falsa porque F(1 + 2) = 6, F(1) · F(2) = 8 y 6 ≠ 8.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "F(x) = 2x, x = 1, y = 2  ⇒  F lineal → F(1 + 2) = F(1) · F(2)"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                                      V",
+           "color": "verde"
+          },
+          "        →",
+          {
+           "t": "               F",
+           "color": "rojo"
+          }
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "                                                                                     F",
+           "color": "rojo"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para F(x) = 2x, x = 1 e y = 2 la implicación es falsa, por lo tanto no se cumple para toda aplicación lineal. Lo que cumple una aplicación lineal es F(x + y) = F(x) + F(y): F(1 + 2) = 6 = 2 + 4 = F(1) + F(2).",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Es falso: si F es lineal, F(x + y) = F(x) + F(y), no F(x) · F(y)",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

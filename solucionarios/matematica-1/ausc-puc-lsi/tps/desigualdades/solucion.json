@@ -4202,45 +4202,74 @@
           "x² ",
           {
            "t": "+ x − 3x",
-           "color": "suma"
+           "color": "b"
           },
           " − 3"
          ],
          "nota": "Aplicar la propiedad distributiva",
-         "notaColor": "suma"
+         "notaColor": "b"
         },
         {
          "rel": "=",
          "der": [
           {
-           "t": "x(x + 1)",
-           "color": "producto"
+           "t": "x(",
+           "color": "caso"
+          },
+          "x ",
+          {
+           "t": "+",
+           "color": "caso"
+          },
+          " 1",
+          {
+           "t": ")",
+           "color": "caso"
           },
           " − 3x − 3"
          ],
          "nota": "Sacar factor común x",
-         "notaColor": "producto"
+         "notaColor": "caso"
         },
         {
          "rel": "=",
          "der": [
           "x(x + 1) ",
           {
-           "t": "− 3(x + 1)",
-           "color": "producto"
+           "t": "− 3(",
+           "color": "b"
+          },
+          "x ",
+          {
+           "t": "+",
+           "color": "b"
+          },
+          " 1",
+          {
+           "t": ")",
+           "color": "b"
           }
          ],
          "nota": "Sacar factor común −3",
-         "notaColor": "producto"
+         "notaColor": "b"
         },
         {
          "rel": "=",
          "der": [
           {
-           "t": "(x + 1)",
+           "t": "(x + 1)(",
            "color": "producto"
           },
-          "(x − 3)"
+          "x ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " 3",
+          {
+           "t": ")",
+           "color": "producto"
+          }
          ],
          "nota": "Sacar factor común (x + 1)",
          "notaColor": "producto",

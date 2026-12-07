@@ -39,6 +39,9 @@
  "ejercicios": [
   {
    "numero": 1,
+   "temas": [
+    "estructuras-algebraicas"
+   ],
    "enunciado": "Estudie la estructura algebraica dada por (ℤ, ∗) considerando a ∗ b = a + b − 6.",
    "bloques": [
     {
@@ -663,6 +666,9 @@
   },
   {
    "numero": 2,
+   "temas": [
+    "desigualdades"
+   ],
    "marcador": "Ejercicio 2: Inecuaciones",
    "enunciado": "Resuelva las siguientes inecuaciones:",
    "items": [
@@ -795,6 +801,9 @@
   },
   {
    "numero": 3,
+   "temas": [
+    "naturales-y-enteros"
+   ],
    "marcador": "Ejercicio 3: MCD, MCM y Bézout de 84 y 35",
    "enunciado": "Halle el MCD y MCM de 84 y 35. Luego aplique la identidad de Bézout.",
    "bloques": [
@@ -945,12 +954,22 @@
          "rel": "=",
          "der": [
           {
-           "t": "35 · (1 + 4)",
+           "t": "35 · (",
+           "color": "producto"
+          },
+          "1 ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " 4",
+          {
+           "t": ")",
            "color": "producto"
           },
           " − 84 · 2"
          ],
-         "nota": "Factor común 35",
+         "nota": "Sacar factor común 35",
          "notaColor": "producto"
         },
         {
@@ -993,6 +1012,9 @@
   },
   {
    "numero": 4,
+   "temas": [
+    "combinatoria"
+   ],
    "marcador": "Ejercicio 4: Equipos de proyecto",
    "enunciado": "En una empresa de tecnología hay 15 empleados: 9 programadores y 6 diseñadores. Se necesita formar un equipo de proyecto de 3 personas.",
    "items": [
@@ -1633,6 +1655,9 @@
   },
   {
    "numero": 5,
+   "temas": [
+    "sucesiones"
+   ],
    "marcador": "Ejercicio 5: 3, x, 75 en progresión",
    "enunciado": "Halle x para que 3, x, 75 sean:",
    "items": [

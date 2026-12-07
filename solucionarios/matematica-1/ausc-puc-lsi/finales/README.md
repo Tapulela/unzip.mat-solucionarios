@@ -1,0 +1,15 @@
+# Finales — Matemática 1 (AUSC-PUC-LSI)
+
+Exámenes finales, del más nuevo al más viejo. Cada examen tiene su carpeta con los
+mismos archivos que un [parcial](../parciales/README.md): `consigna.png` (siempre),
+`solucion.json` y `consignas.json`.
+
+Los nombres de las carpetas siguen el patrón `<año>-<mes>-<día> - final[ - <variante>]`
+(por ejemplo, `2026-12-10 - final - fila 1`). Si no se sabe el día, va `<año>-<mes>`.
+Un final se agrega después de la fecha del examen, nunca antes.
+
+Los ejercicios por tema están en el [banco de preguntas](../banco/finales.md).
+
+## Índice
+
+Todavía no hay finales cargados.
