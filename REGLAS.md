@@ -100,6 +100,11 @@ Antes de entregar, cada resolución cumple:
   lo mismo un «2/5 de litro» dentro de un problema. Las raíces escritas con √ ya se
   dibujan solas. La barra que no es una fracción queda como está: «tal que»
   ({x / …}, ∃x ∈ ℝ / …), «y/o» y el conjunto cociente ((ℝ × ℝ)/R).
+- **Las barras arriba de una letra o de una expresión se dibujan** («(a ⊗ b)» con la
+  barra encima, el inverso o el complemento), igual que en el trabajo práctico: nunca
+  «(a ⊗ b)‾» ni un apóstrofo en su lugar. **En el JSON:** cada carácter que va debajo
+  de la barra lleva detrás el carácter combinable U+0305 («a̅», «(̅a̅ ̅⊗̅ ̅b̅)̅»); la
+  pizarra dibuja una raya continua sobre cada tramo (E).
   **En el JSON:** `enunciado` es una lista de renglones: un texto, o una lista de items
   con `frac` (ver «Ejercicios» en [FORMATO.md](FORMATO.md)).
 - **Los datos de la consigna van en renglones separados**: si la consigna define dos o
@@ -242,6 +247,10 @@ Antes de entregar, cada resolución cumple:
   término cuando la nota del paso dice «distributiva» (no «inversa distributiva»),
   en el color de la nota. El producto se escribe entero en el renglón de antes
   («(3 + 2i) · (−2 + 4i)», «(792 − 702) · 8») y en el renglón del paso ya no aparece.
+  Las flechas se dibujan solo sobre el producto que se distribuye. Si el producto está
+  en un numerador, todas las flechas van arriba (las del segundo término del factor,
+  un escalón más altas): abajo está el denominador, y una flecha ahí haría creer que
+  también se distribuye el denominador.
 - **Definición y después reemplazo.** Si se usa una definición (A Δ B, A − B, Aᶜ),
   primero se escribe la definición y en el renglón siguiente se reemplaza.
 - **Las cuentas simples no llevan nota** (sumar o restar números, «Sumar 3 + 9 + 5»).
@@ -302,8 +311,9 @@ Antes de entregar, cada resolución cumple:
   un numerador con su denominador («2x/2»). Al multiplicar por −1 los negativos se
   multiplican y nada se tacha: «−x · (−1) > −2 · (−1)» y debajo «x > 2», con la nota
   «Multiplicar».
-- **Lo que se cancela se tacha en el renglón donde aparece**, en el numerador y en el
-  denominador: en
+- **Lo que se cancela se tacha en el renglón donde aparece, siempre en los dos lugares**:
+  en el numerador y en el denominador (o en el factor y en su inverso), nunca solo en
+  uno: en
   «8 · 7 · 6 · 5 · 4 · 3! / (2! · 3!)» los dos 3!, con la nota «Simplificar 3!» al lado;
   en «ae/a = 7a/a» las a; en «ae/7 · 7» el 7 y el «· 7». El renglón siguiente ya no los
   tiene. **En el JSON:** `"tachar": true` en cada texto que se cancela (si es parte de
@@ -318,9 +328,14 @@ Antes de entregar, cada resolución cumple:
   **En el JSON:** el numerador `[N, {" · " suma}, inversa]` y el denominador
   `[D tachado, {" · " suma}, inversa tachada]`, con la inversa en `"color": "suma"`
   (también la raya: `{ "frac": [...], "color": "suma" }`).
+- **Al multiplicar los dos miembros, el factor va a la derecha** de cada miembro:
+  «−3k · (−1/3) = 0 · (−1/3)», no «(−1/3) · (−3k) = (−1/3) · 0». Solo va a la izquierda
+  si es estrictamente necesario (por ejemplo, una ley no conmutativa en la que hay que
+  operar por izquierda); en ese caso, la nota lo dice («Operar por izquierda con …»).
 - **En una ecuación no se divide por una fracción**: si lo que acompaña a la incógnita
   es una fracción («x/7 · x' = 7»), se multiplican los dos miembros por su inversa
-  («7/x», con la condición x ≠ 0), y a la izquierda se tachan las dos. Así no aparece
+  («7/x», con la condición x ≠ 0, a la derecha de cada miembro), y a la izquierda se
+  tachan las dos. Así no aparece
   una fracción de fracciones.
 - **Nunca se multiplica en cruz.** Para sacar los denominadores de una igualdad entre
   fracciones se aplica la propiedad uniforme una vez por cada denominador: se
@@ -839,6 +854,20 @@ nombre**, sin escribir la ley)
 
 ## D6. Sistemas numéricos ℕ y ℤ
 
+**Inducción de divisibilidad y de desigualdades: siempre en dos pasos** (la forma
+alternativa del principio de inducción):
+
+1. «Paso 1: Probar para n = 1» (o para el primer n de la consigna).
+2. «Paso 2: Probar que P(k) → P(k + 1)». Adentro van la hipótesis de inducción,
+   «Hipótesis de inducción, P(k):» con la proposición en un recuadro naranja
+   (#e8590c), la tesis, «Tesis, P(k + 1):», y el desarrollo que parte de la tesis y usa
+   la hipótesis. Nunca un «Paso 3».
+3. La conclusión: «P(k) → P(k + 1). Como vale P(1), por inducción:» y el recuadro.
+
+*(validador: un «Paso 3» en una inducción de divisibilidad o de desigualdad)*
+
+Las sumas (Σ) siguen el esquema de abajo.
+
 **Inducción, paso 3**, como en el pizarrón:
 
 1. Título «Paso 3: Probar para n = k + 1» y, en la nota, «Reemplazar n = k + 1».
@@ -925,9 +954,18 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
 - **Raíces n-ésimas** con el generador `raicesC`, con `"partir": true` (el cálculo se
   reparte entre hojas) y `"columnas": 2` (las raíces en dos columnas, si entran).
 - **Cociente**: se multiplican el numerador y el denominador por el conjugado del
-  denominador; en el numerador, la distributiva, y en el denominador,
-  (c + di)(c − di) = c² + d²; después i² = −1, agrupar y separar la parte real y la
+  denominador. Después, en un solo renglón, la distributiva en el numerador y la
+  diferencia de cuadrados en el denominador, con una nota de dos partes:
+  «Numerador: distributiva» y «Denominador: diferencia de cuadrados,
+  (c + di)(c − di) = c² − (di)²» (si el denominador es imaginario puro,
+  «Denominador: multiplicar»). Desde ahí, el denominador sigue en renglones
+  sucesivos, uno por paso:
+  1. distribuir la potencia: (di)² = d² · i² (si d = ±1 queda i², y no hace falta);
+  2. reemplazar i² = (−1), con el paréntesis;
+  3. resolver las potencias, el producto y la suma (c² + d²).
+  Nunca la fórmula c² + d² directamente. Después, agrupar y separar la parte real y la
   imaginaria (B2: «numerador» y «denominador», no «arriba» y «abajo»).
+  *(validador: la nota «(c + di)(c − di) = c² + d²»)*
 
 ---
 
@@ -949,3 +987,10 @@ No hace falta hacerlo a mano, pero conviene saberlo para no pelear con el result
   derecha, las pone arriba de cada renglón (la acción en un renglón y la expresión
   resultante en el de abajo).
 - Lo que va al lado (`alLado`) y no entra a lo ancho queda debajo, con un aviso.
+- El recuadro (`caja`) se mide con lo que se dibuja: abarca entera una raíz (√) o un
+  exponente al final del renglón, sin pisarlos.
+- Con las notas arriba (`"notas": "arriba"`), el espacio de la nota va pegado a la
+  expresión que anuncia: las llaves de factor común y las flechas de la distributiva
+  se dibujan entre la nota y su renglón, no entre el renglón anterior y la nota.
+- Un carácter seguido de U+0305 se dibuja con una raya encima, continua en todo el
+  tramo (B1).

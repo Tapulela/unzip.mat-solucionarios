@@ -112,14 +112,67 @@
        "rel": "=",
        "der": {
         "frac": [
-         "−2k − 2i + k²i + ki²",
-         "k² + (−1)²"
+         [
+          {
+           "t": "(−2 + ki) · (k + i)",
+           "color": "producto"
+          }
+         ],
+         [
+          {
+           "t": "(k − i) · (k + i)",
+           "color": "producto"
+          }
+         ]
+        ]
+       },
+       "nota": "Multiplicar las fracciones",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": {
+        "frac": [
+         {
+          "t": "−2k − 2i + k²i + ki²",
+          "color": "producto"
+         },
+         [
+          {
+           "t": "k² − i²",
+           "color": "producto"
+          }
+         ]
         ]
        },
        "nota": [
         "Numerador: distributiva",
-        "Denominador: (c + di)(c − di) = c² + d²"
+        "Denominador: diferencia de cuadrados",
+        "(c + di)(c − di) = c² − (di)²"
        ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": {
+        "frac": [
+         [
+          "−2k − 2i + k²i + k · ",
+          {
+           "t": "(−1)",
+           "color": "producto"
+          }
+         ],
+         [
+          "k² − ",
+          {
+           "t": "(−1)",
+           "color": "producto"
+          }
+         ]
+        ]
+       },
+       "nota": "Reemplazar i² = (−1)",
        "notaColor": "producto"
       },
       {
@@ -129,27 +182,22 @@
          [
           "−2k − 2i + k²i ",
           {
-           "t": "−",
-           "color": "producto"
-          },
-          " ",
-          {
-           "t": "k",
+           "t": "− k",
            "color": "producto"
           }
          ],
          [
-          "k² + ",
+          "k² ",
           {
-           "t": "1",
+           "t": "+ 1",
            "color": "producto"
           }
          ]
         ]
        },
        "nota": [
-        "Reemplazar i² = −1",
-        "y resolver (−1)² = 1"
+        "Resolver los productos:",
+        "k · (−1) = −k y −(−1) = +1"
        ],
        "notaColor": "producto"
       },
@@ -319,7 +367,8 @@
           },
           {
            "t": "(k² + 1)",
-           "color": "producto"
+           "color": "producto",
+           "tachar": true
           }
          ],
          "rel": "=",
@@ -660,7 +709,8 @@
           },
           {
            "t": "(k² + 1)",
-           "color": "producto"
+           "color": "producto",
+           "tachar": true
           }
          ],
          "rel": "=",
@@ -690,36 +740,43 @@
         {
          "izq": [
           {
-           "t": "(−",
-           "color": "producto"
-          },
-          {
-           "frac": [
-            {
-             "t": "1",
-             "color": "producto"
-            },
-            {
-             "t": "3",
-             "color": "producto"
-            }
-           ]
-          },
-          {
-           "t": ") · ",
-           "color": "producto"
-          },
-          {
-           "t": "(−3)",
+           "t": "−3",
            "color": "producto",
            "tachar": true
           },
-          "k"
+          "k",
+          {
+           "t": " · (",
+           "color": "producto"
+          },
+          {
+           "t": "−",
+           "color": "producto",
+           "tachar": true
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "3",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          },
+          {
+           "t": ")",
+           "color": "producto"
+          }
          ],
          "rel": "=",
          "der": [
+          "0",
           {
-           "t": "(−",
+           "t": " · (−",
            "color": "producto"
           },
           {
@@ -735,10 +792,9 @@
            ]
           },
           {
-           "t": ") · ",
+           "t": ")",
            "color": "producto"
-          },
-          "0"
+          }
          ],
          "nota": [
           "Multiplicar ambos miembros",
@@ -1288,7 +1344,13 @@
      "pasos": [
       {
        "der": {
-        "t": "Paso 2: Plantear para n = k (hipótesis de inducción)",
+        "t": "Paso 2: Probar que P(k) → P(k + 1)",
+        "color": "azul"
+       }
+      },
+      {
+       "der": {
+        "t": "Hipótesis de inducción, P(k):",
         "color": "azul"
        }
       },
@@ -1296,24 +1358,19 @@
        "rel": "",
        "der": "4ᵏ − 1 = 3 · q, con q ∈ ℤ",
        "caja": "#e8590c"
-      }
-     ],
-     "entero": true
-    },
-    {
-     "pasos": [
+      },
       {
        "der": {
-        "t": "Paso 3: Probar para n = k + 1",
+        "t": "Tesis, P(k + 1):",
         "color": "azul"
        }
       },
       {
        "rel": "",
-       "der": "Tesis: 4ᵏ⁺¹ − 1 = 3 · q′, con q′ ∈ ℤ"
+       "der": "4ᵏ⁺¹ − 1 = 3 · q′, con q′ ∈ ℤ"
       }
      ],
-     "unir": true
+     "entero": true
     },
     {
      "pasos": [
@@ -1453,7 +1510,7 @@
      ]
     },
     {
-     "texto": "Vale para n = k + 1. Por inducción:",
+     "texto": "P(k) → P(k + 1). Como vale P(1), por inducción:",
      "color": "azul",
      "unir": true
     },
@@ -1601,7 +1658,7 @@
     "estructuras-algebraicas"
    ],
    "marcador": "Ejercicio 5: Inverso de a ∗ b",
-   "enunciado": "Sea ∗ ley de composición interna en E tal que ∗ es asociativa y con elemento neutro e tal que a; b ∈ E tienen elemento inverso a′; b′, entonces demuestre para la ley ∗ se cumple (a ⊗ b)‾ = b‾ ⊗ a‾",
+   "enunciado": "Sea ∗ ley de composición interna en E tal que ∗ es asociativa y con elemento neutro e tal que a; b ∈ E tienen elemento inverso a′; b′, entonces demuestre para la ley ∗ se cumple (̅a̅ ̅⊗̅ ̅b̅)̅ = b̅ ⊗ a̅",
    "bloques": [
     {
      "texto": "La consigna está mal escrita: a la ley la llama ∗ y a los inversos de a y b los llama a′ y b′, pero en la igualdad usa ⊗ para la ley y una barra arriba de a ⊗ b, de b y de a para los inversos. Se interpreta ⊗ como ∗ y la barra como el inverso, así que hay que demostrar:",

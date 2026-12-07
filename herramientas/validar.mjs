@@ -57,6 +57,20 @@ function reglas(sol, av) {
     if (falta.length) av(`ejercicios[${i}].enunciado`, `tiene bloques antes de los ítems: la consigna va completa al principio, también con ${falta.map((it) => `«${it.numero ?? "?"}»`).join(", ")}` + R("B1"));
   });
 
+  // D6: la inducción de divisibilidad o de desigualdades va en dos pasos (P(k) → P(k + 1))
+  const induccionDosPasos = (x, en, donde) => {
+    const txt = JSON.stringify(x.bloques || []);
+    if (!/inducci[óo]n/i.test(txt + en) || !/Paso 3/.test(txt)) return;
+    // «para todo n ≥ 1» es el dominio, no una desigualdad a demostrar
+    const sinDominio = en.replace(/\b[nk]\s*[≥>]\s*\d+/g, "");
+    if (/divisible|m[úu]ltiplo|\||[<>≤≥]/.test(sinDominio))
+      av(donde, "la inducción de divisibilidad o de desigualdades va en dos pasos: «Paso 2: Probar que P(k) → P(k + 1)», sin «Paso 3»" + R("D6"));
+  };
+  (sol.ejercicios || []).forEach((ej, i) => {
+    induccionDosPasos(ej, plano(ej.enunciado), `ejercicios[${i}]`);
+    (ej.items || []).forEach((it, j) => induccionDosPasos(it, plano(ej.enunciado) + " " + plano(it.enunciado), `ejercicios[${i}].items[${j}]`));
+  });
+
   // los textos de la resolución (no los enunciados ni los marcadores, que copian la consigna)
   const conjuntos = /conjuntos/i.test(`${sol.tema || ""} ${sol.titulo || ""} ${sol.meta?.tp || ""}`);
   const textos = (x, r, out) => {
@@ -78,6 +92,8 @@ function reglas(sol, av) {
       av(donde, "toda relación de orden lleva su tipo: «de orden amplio» o «de orden estricto»" + R("D3"));
     if (/\barriba y abajo\b|(^|\.\s|[(,]\s?)(arriba|abajo)\s*:|\b(distributiva|calcular|restar|sumar|simplificar|multiplicar|dividir) (arriba|abajo)\b/i.test(t))
       av(donde, `en una fracción se dice «numerador» y «denominador», no «arriba» y «abajo» (${JSON.stringify(t).slice(0, 50)})` + R("B2"));
+    if (/\(c \+ di\) ?·? ?\(c − di\) = c² \+ d²/.test(t))
+      av(donde, "el denominador del cociente va paso a paso: diferencia de cuadrados, distribuir la potencia, i² = (−1) y resolver" + R("D9"));
     if (conjuntos && /\.nota(\[\d+\])?$/.test(donde) && /(?<![Ll]ey(es)? de )De Morgan/.test(t))
       av(donde, "en la nota va «Ley de De Morgan», no «De Morgan» solo" + R("D2"));
   }

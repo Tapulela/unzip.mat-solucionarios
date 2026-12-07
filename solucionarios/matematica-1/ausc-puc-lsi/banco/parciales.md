@@ -23,7 +23,7 @@ Todavía sin ejercicios: Lógica proposicional, Teoría de conjuntos, Relaciones
 
 ### Segundo parcial teórico · Año 2026 · Cuatrimestre 2 · 25/11/2026 · Ejercicio 5
 
-Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos elementos del conjunto, ¿el resultado queda dentro? Explique, ejemplifique.
+Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos elementos del conjunto, ¿el resultado queda dentro? Explique, ejemplifique. a) ¿La resta es cerrada en ℕ? b) ¿La división es cerrada en ℤ? c) ¿La suma es cerrada en ℚ? d) Todo número real es racional.
 
 - **5.a** ¿La resta es cerrada en ℕ?
 - **5.b** ¿La división es cerrada en ℤ?
@@ -33,7 +33,7 @@ También: Números naturales y enteros, Números racionales y reales. [Resoluci�
 
 ### Recuperatorio del segundo parcial teórico · Año 2026 · Cuatrimestre 2 · Recuperatorio · Ejercicio 5
 
-Sea ∗ ley de composición interna en E tal que ∗ es asociativa y con elemento neutro e tal que a; b ∈ E tienen elemento inverso a′; b′, entonces demuestre para la ley ∗ se cumple (a ⊗ b)‾ = b‾ ⊗ a‾
+Sea ∗ ley de composición interna en E tal que ∗ es asociativa y con elemento neutro e tal que a; b ∈ E tienen elemento inverso a′; b′, entonces demuestre para la ley ∗ se cumple (̅a̅ ̅⊗̅ ̅b̅)̅ = b̅ ⊗ a̅
 
 [Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
 
@@ -61,7 +61,7 @@ Estudie la estructura algebraica dada por (ℤ, ∗) considerando a ∗ b = a + 
 
 ### Segundo parcial teórico · Año 2026 · Cuatrimestre 2 · 25/11/2026 · Ejercicio 5
 
-Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos elementos del conjunto, ¿el resultado queda dentro? Explique, ejemplifique.
+Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos elementos del conjunto, ¿el resultado queda dentro? Explique, ejemplifique. a) ¿La resta es cerrada en ℕ? b) ¿La división es cerrada en ℤ? c) ¿La suma es cerrada en ℚ? d) Todo número real es racional.
 
 - **5.a** ¿La resta es cerrada en ℕ?
 - **5.b** ¿La división es cerrada en ℤ?
@@ -117,7 +117,7 @@ Demostrar para todo n ≥ 1 que 4ⁿ − 1 es divisible por 3
 
 ### Segundo parcial teórico · Año 2026 · Cuatrimestre 2 · 25/11/2026 · Ejercicio 5
 
-Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos elementos del conjunto, ¿el resultado queda dentro? Explique, ejemplifique.
+Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos elementos del conjunto, ¿el resultado queda dentro? Explique, ejemplifique. a) ¿La resta es cerrada en ℕ? b) ¿La división es cerrada en ℤ? c) ¿La suma es cerrada en ℚ? d) Todo número real es racional.
 
 - **5.c** ¿La suma es cerrada en ℚ?
 - **5.d** Todo número real es racional.
@@ -161,7 +161,7 @@ Resuelva las siguientes inecuaciones:
 
 ### Segundo parcial teórico · Año 2026 · Cuatrimestre 2 · 25/11/2026 · Ejercicio 2
 
-Un youtuber de Posadas empieza con 200 seguidores. Cada mes, su cantidad de seguidores se triplica.
+Un youtuber de Posadas empieza con 200 seguidores. Cada mes, su cantidad de seguidores se triplica. a) ¿Cuántos seguidores tendrá al cabo de 6 meses? b) ¿Cuántos seguidores acumuló en total durante esos 6 meses? Es decir, la suma de los seguidores de cada mes. d) ¿En qué mes superará los 100.000 seguidores?
 
 - **2.a** ¿Cuántos seguidores tendrá al cabo de 6 meses?
 - **2.b** ¿Cuántos seguidores acumuló en total durante esos 6 meses? Es decir, la suma de los seguidores de cada mes.

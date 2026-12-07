@@ -101,7 +101,7 @@
   {
    "numero": 5,
    "marcador": "Ejercicio 5: Inverso de a ∗ b",
-   "enunciado": "Sea ∗ ley de composición interna en E tal que ∗ es asociativa y con elemento neutro e tal que a; b ∈ E tienen elemento inverso a′; b′, entonces demuestre para la ley ∗ se cumple (a ⊗ b)‾ = b‾ ⊗ a‾",
+   "enunciado": "Sea ∗ ley de composición interna en E tal que ∗ es asociativa y con elemento neutro e tal que a; b ∈ E tienen elemento inverso a′; b′, entonces demuestre para la ley ∗ se cumple (̅a̅ ̅⊗̅ ̅b̅)̅ = b̅ ⊗ a̅",
    "bloques": []
   }
  ]
