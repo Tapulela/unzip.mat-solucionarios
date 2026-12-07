@@ -2221,6 +2221,48 @@
           },
           {
            "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               "18",
+               {
+                "t": " · ",
+                "color": "suma"
+               },
+               {
+                "t": "2",
+                "color": "suma"
+               }
+              ],
+              [
+               {
+                "frac": [
+                 "1",
+                 {
+                  "t": "2",
+                  "tachar": true
+                 }
+                ]
+               },
+               {
+                "t": " · ",
+                "color": "suma"
+               },
+               {
+                "t": "2",
+                "color": "suma",
+                "tachar": true
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Multiplicar numerador y denominador por 2",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
            "der": "18 · 2"
           },
           {

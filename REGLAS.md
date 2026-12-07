@@ -218,6 +218,16 @@ Antes de entregar, cada resolución cumple:
   resolver («90 · (1 + 7) − 702») y se resuelve en el renglón siguiente
   («90 · 8 − 702»). Lo mismo con la distributiva, el signo − delante de un paréntesis
   y el cambio de orden de los términos (propiedad conmutativa): cada uno es un renglón.
+- **Cómo se pinta el factor común**: en el color del paso van solo el factor, los
+  paréntesis (o corchetes) y los signos que separan los términos de adentro; los
+  términos de adentro, sin color: «90 · (1 + 7)» con «90 · (», «+» y «)» en violeta y
+  «1» y «7» en negro. La nota dice «Sacar factor común 90». Las llaves sobre los
+  términos que se agrupan (en el renglón de antes) las dibuja la pizarra sola cuando
+  la nota dice «factor común»: ese renglón no lleva `arriba` ni `marcar`.
+- **Distributiva con flechas**: la pizarra dibuja sola las flechas del factor a cada
+  término cuando la nota del paso dice «distributiva» (no «inversa distributiva»),
+  en el color de la nota. El producto se escribe entero en el renglón de antes
+  («(3 + 2i) · (−2 + 4i)», «(792 − 702) · 8») y en el renglón del paso ya no aparece.
 - **Definición y después reemplazo.** Si se usa una definición (A Δ B, A − B, Aᶜ),
   primero se escribe la definición y en el renglón siguiente se reemplaza.
 - **Las cuentas simples no llevan nota** (sumar o restar números, «Sumar 3 + 9 + 5»).
@@ -274,11 +284,41 @@ Antes de entregar, cada resolución cumple:
   (propiedad uniforme): «x² + 1 − 1 = 0 − 1», con los dos «− 1» en verde.
   **En el JSON:** como `izq` no admite colores, esos renglones van enteros en `der`,
   con `"rel": ""` y espacios delante para que los «=» queden alineados.
+- **El tachado es solo para lo que se cancela**: una suma con su resta («2 − x − 2») o
+  un numerador con su denominador («2x/2»). Al multiplicar por −1 los negativos se
+  multiplican y nada se tacha: «−x · (−1) > −2 · (−1)» y debajo «x > 2», con la nota
+  «Multiplicar».
+- **Lo que se cancela se tacha en el renglón donde aparece**, arriba y abajo: en
+  «8 · 7 · 6 · 5 · 4 · 3! / (2! · 3!)» los dos 3!, con la nota «Simplificar 3!» al lado;
+  en «ae/a = 7a/a» las a; en «ae/7 · 7» el 7 y el «· 7». El renglón siguiente ya no los
+  tiene. **En el JSON:** `"tachar": true` en cada texto que se cancela (si es parte de
+  un texto más largo, se separa en su propio item).
+- **Fracción de fracciones** («(abc/7)/7», «1/(3/2)», «arctg (53/7)/(7/3)»): se
+  multiplican el numerador y el denominador por la inversa del denominador, en verde,
+  con la nota «Multiplicar numerador y denominador por 1/7» (también en verde). Abajo
+  se tacha lo que se cancela: el denominador y lo que le corresponde en la inversa
+  («7̸ · 1/7̸», «3̸/2̸ · 2̸/3̸»), sin tachar los «1» que quedan. En el renglón siguiente,
+  la fracción simple («abc/49»). No se pasa directo al resultado ni se usa «dividir por
+  una fracción es multiplicar por su inversa».
+  **En el JSON:** el numerador `[N, {" · " suma}, inversa]` y el denominador
+  `[D tachado, {" · " suma}, inversa tachada]`, con la inversa en `"color": "suma"`
+  (también la raya: `{ "frac": [...], "color": "suma" }`).
+- **En una ecuación no se divide por una fracción**: si lo que acompaña a la incógnita
+  es una fracción («x/7 · x' = 7»), se multiplican los dos miembros por su inversa
+  («7/x», con la condición x ≠ 0), y a la izquierda se tachan las dos. Así no aparece
+  una fracción de fracciones.
 - **Nunca se multiplica en cruz.** Para sacar los denominadores de una igualdad entre
   fracciones se aplica la propiedad uniforme una vez por cada denominador: se
   multiplican los dos miembros por el primer denominador (en color en los dos), se
   simplifica, y después lo mismo con el otro. Si el denominador tiene una variable, se
   aclara que no puede valer 0.
+- **Dos fracciones iguales con el mismo numerador no se resuelven con «denominadores
+  iguales».** En «7/(x₁ − 3) = 7/(x₂ − 3)» se multiplican los dos miembros por el inverso
+  del numerador (1/7, en color en los dos, con los 7 tachados), se simplifica a
+  «1/(x₁ − 3) = 1/(x₂ − 3)» y se elevan los dos miembros a la −1 (en color, con la nota
+  «Elevar a la −1 en ambos miembros (los denominadores no son 0)»). Queda
+  «x₁ − 3 = x₂ − 3», con la nota «La potencia −1 invierte la fracción». Si el numerador
+  ya es 1, se eleva directamente.
 
 **Escritura**
 
@@ -465,7 +505,9 @@ orden:
    lineal como suma o resta de a y c («= 2k² + (2 + 1)k + 1», nota «Escribir 3k como
    (2 + 1)k»); aplicar la distributiva («= 2k² + 2k + k + 1»); sacar factor común en el
    primer grupo («= 2k(k + 1) + k + 1»), en el segundo («= 2k(k + 1) + 1(k + 1)», el 1
-   se escribe) y el binomio común («= (k + 1)(2k + 1)», en un recuadro).
+   se escribe) y el binomio común («= (k + 1)(2k + 1)», en un recuadro). Cada factor
+   común en su color, como el generador de la pizarra: la distributiva y el segundo
+   grupo en `b`, el primer grupo en `caso` y el binomio común en `producto`.
 3. **Fórmula cuadrática** (o completar el cuadrado), en los demás casos. Texto antes:
    «Para factorizar 2k² + 3k + 1 se buscan sus raíces con la fórmula cuadrática:» o
    «… se completa el cuadrado:».

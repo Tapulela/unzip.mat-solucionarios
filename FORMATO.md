@@ -69,6 +69,9 @@ se encarga la pizarra.
   violeta en el margen y no se imprime. El PDF que guarda «Imprimir / PDF» no trae
   los marcadores: se agregan después con «Agregar marcadores a un PDF», en el panel
   de Hojas A4.
+- `temas` (en un ejercicio o un ítem de un parcial o un final): lista de temas para el
+  banco de preguntas, por ejemplo `["combinatoria"]`. Los del ítem reemplazan a los del
+  ejercicio. Valen los de `temas.json`, en la carpeta de la materia. La pizarra no los dibuja.
 - `"alLado": true` (en un ítem) lo pone a la derecha del ítem anterior, alineado arriba,
   si los dos entran a lo ancho de la hoja (si no, va debajo, con un aviso). Sirve para
   ítems angostos, como dos tablas de verdad chicas. Los dos quedan en la misma hoja y no
@@ -108,7 +111,7 @@ se encarga la pizarra.
 ### Renglones de `pasos`
 
 ```json
-{ "izq": "P(x)", "rel": "=", "der": [items], "nota": "Sacar factor común 2", "notaColor": "producto" }
+{ "izq": "P(x)", "rel": "=", "der": [{ "t": "2(", "color": "producto" }, "x² ", { "t": "−", "color": "producto" }, " x", { "t": ")", "color": "producto" }], "nota": "Sacar factor común 2", "notaColor": "producto" }
 ```
 
 | Campo | Qué es |
@@ -133,6 +136,7 @@ se encarga la pizarra.
 |---|---|
 | texto | `"2x² − 2x − 12"` |
 | texto con color | `{ "t": "+ 1", "color": "suma" }` |
+| texto tachado | `{ "t": "3!", "color": "producto", "tachar": true }`: una raya en diagonal, como en los generadores, para lo que se cancela (numerador con denominador, suma con resta). `"tachar"` también puede ser un color. |
 | fracción | `{ "frac": [numerador, denominador] }`, donde cada uno es un item o una lista |
 | raíz dibujada | `{ "raiz": radicando }`, y con índice `{ "raiz": radicando, "indice": "n − 1" }` (más chico y arriba del gancho, para que no se lea como un producto). En textos, `√25`, `√(a + b)` y `√[3]8` también se dibujan. |
 | marca dibujada | `{ "marca": "ok" }` (✓ verde) o `{ "marca": "mal" }` (✗ roja) |

@@ -9355,10 +9355,20 @@
          "der": [
           "x² − ",
           {
-           "t": "[(3 + 5i) + (2 + i)]",
+           "t": "[",
            "color": "producto"
           },
-          "x + (2 + i)(3 + 5i)"
+          "(3 + 5i) ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " (2 + i)",
+          {
+           "t": "]x",
+           "color": "producto"
+          },
+          " + (2 + i)(3 + 5i)"
          ],
          "nota": "Sacar factor común x",
          "notaColor": "producto"
@@ -18119,6 +18129,76 @@
          ],
          "nota": "Reemplazar a y b",
          "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            [
+             {
+              "frac": [
+               "√2",
+               "2"
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "2",
+                "color": "suma"
+               },
+               {
+                "t": "√2",
+                "color": "suma"
+               }
+              ],
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "frac": [
+               {
+                "t": "√2",
+                "tachar": true
+               },
+               {
+                "t": "2",
+                "tachar": true
+               }
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "2",
+                "color": "suma",
+                "tachar": true
+               },
+               {
+                "t": "√2",
+                "color": "suma",
+                "tachar": true
+               }
+              ],
+              "color": "suma"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por 2/√2",
+         "notaColor": "suma"
         },
         {
          "rel": "=",

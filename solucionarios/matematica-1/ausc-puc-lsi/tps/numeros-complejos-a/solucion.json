@@ -4326,16 +4326,87 @@
          "der": [
           {
            "frac": [
+            [
+             "1",
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               [
+                {
+                 "t": "2",
+                 "color": "suma"
+                }
+               ],
+               [
+                {
+                 "t": "3",
+                 "color": "suma"
+                }
+               ]
+              ],
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "frac": [
+               [
+                {
+                 "t": "3",
+                 "tachar": true
+                }
+               ],
+               [
+                {
+                 "t": "2",
+                 "tachar": true
+                }
+               ]
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               [
+                {
+                 "t": "2",
+                 "color": "suma",
+                 "tachar": true
+                }
+               ],
+               [
+                {
+                 "t": "3",
+                 "color": "suma",
+                 "tachar": true
+                }
+               ]
+              ],
+              "color": "suma"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por 2/3",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
             "2",
             "3"
            ]
           }
-         ],
-         "nota": [
-          "Dividir por una fracción es",
-          "multiplicar por su inversa"
-         ],
-         "notaColor": "producto"
+         ]
         }
        ]
       },
@@ -12150,6 +12221,76 @@
           "arctg ",
           {
            "frac": [
+            [
+             {
+              "frac": [
+               "53",
+               "7"
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "3",
+                "color": "suma"
+               },
+               {
+                "t": "7",
+                "color": "suma"
+               }
+              ],
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "frac": [
+               {
+                "t": "7",
+                "tachar": true
+               },
+               {
+                "t": "3",
+                "tachar": true
+               }
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "3",
+                "color": "suma",
+                "tachar": true
+               },
+               {
+                "t": "7",
+                "color": "suma",
+                "tachar": true
+               }
+              ],
+              "color": "suma"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por 3/7",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
             "159",
             "49"
            ]
@@ -12672,6 +12813,76 @@
           "arctg ",
           {
            "frac": [
+            [
+             {
+              "frac": [
+               "9",
+               "7"
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "21",
+                "color": "suma"
+               },
+               {
+                "t": "64",
+                "color": "suma"
+               }
+              ],
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "frac": [
+               {
+                "t": "64",
+                "tachar": true
+               },
+               {
+                "t": "21",
+                "tachar": true
+               }
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "21",
+                "color": "suma",
+                "tachar": true
+               },
+               {
+                "t": "64",
+                "color": "suma",
+                "tachar": true
+               }
+              ],
+              "color": "suma"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por 21/64",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
             "27",
             "64"
            ]
@@ -13006,6 +13217,76 @@
          ],
          "nota": "Reemplazar",
          "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            [
+             {
+              "frac": [
+               "17",
+               "53"
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "53",
+                "color": "suma"
+               },
+               {
+                "t": "20",
+                "color": "suma"
+               }
+              ],
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "frac": [
+               {
+                "t": "20",
+                "tachar": true
+               },
+               {
+                "t": "53",
+                "tachar": true
+               }
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "53",
+                "color": "suma",
+                "tachar": true
+               },
+               {
+                "t": "20",
+                "color": "suma",
+                "tachar": true
+               }
+              ],
+              "color": "suma"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por 53/20",
+         "notaColor": "suma"
         },
         {
          "rel": "=",
@@ -13577,6 +13858,76 @@
          ],
          "nota": "Reemplazar",
          "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            [
+             {
+              "frac": [
+               "139",
+               "193"
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "193",
+                "color": "suma"
+               },
+               {
+                "t": "1479",
+                "color": "suma"
+               }
+              ],
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "frac": [
+               {
+                "t": "1479",
+                "tachar": true
+               },
+               {
+                "t": "193",
+                "tachar": true
+               }
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "193",
+                "color": "suma",
+                "tachar": true
+               },
+               {
+                "t": "1479",
+                "color": "suma",
+                "tachar": true
+               }
+              ],
+              "color": "suma"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por 193/1479",
+         "notaColor": "suma"
         },
         {
          "rel": "=",
@@ -14201,6 +14552,76 @@
           "arctg ",
           {
            "frac": [
+            [
+             {
+              "frac": [
+               "9",
+               "20"
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "20",
+                "color": "suma"
+               },
+               {
+                "t": "7",
+                "color": "suma"
+               }
+              ],
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "frac": [
+               {
+                "t": "7",
+                "tachar": true
+               },
+               {
+                "t": "20",
+                "tachar": true
+               }
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "20",
+                "color": "suma",
+                "tachar": true
+               },
+               {
+                "t": "7",
+                "color": "suma",
+                "tachar": true
+               }
+              ],
+              "color": "suma"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por 20/7",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
             "9",
             "7"
            ]
@@ -14554,6 +14975,71 @@
          ],
          "nota": "Reemplazar",
          "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            [
+             "8",
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "8",
+                "color": "suma"
+               },
+               {
+                "t": "31",
+                "color": "suma"
+               }
+              ],
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "frac": [
+               {
+                "t": "31",
+                "tachar": true
+               },
+               {
+                "t": "8",
+                "tachar": true
+               }
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "8",
+                "color": "suma",
+                "tachar": true
+               },
+               {
+                "t": "31",
+                "color": "suma",
+                "tachar": true
+               }
+              ],
+              "color": "suma"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por 8/31",
+         "notaColor": "suma"
         },
         {
          "rel": "=",
@@ -15031,6 +15517,76 @@
          ],
          "nota": "Reemplazar",
          "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            [
+             {
+              "frac": [
+               "29",
+               "8"
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "8",
+                "color": "suma"
+               },
+               {
+                "t": "119",
+                "color": "suma"
+               }
+              ],
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "frac": [
+               {
+                "t": "119",
+                "tachar": true
+               },
+               {
+                "t": "8",
+                "tachar": true
+               }
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "8",
+                "color": "suma",
+                "tachar": true
+               },
+               {
+                "t": "119",
+                "color": "suma",
+                "tachar": true
+               }
+              ],
+              "color": "suma"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por 8/119",
+         "notaColor": "suma"
         },
         {
          "rel": "=",
@@ -15641,6 +16197,76 @@
           "arctg ",
           {
            "frac": [
+            [
+             {
+              "frac": [
+               "19",
+               "208"
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "208",
+                "color": "suma"
+               },
+               {
+                "t": "121",
+                "color": "suma"
+               }
+              ],
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "frac": [
+               {
+                "t": "121",
+                "tachar": true
+               },
+               {
+                "t": "208",
+                "tachar": true
+               }
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "208",
+                "color": "suma",
+                "tachar": true
+               },
+               {
+                "t": "121",
+                "color": "suma",
+                "tachar": true
+               }
+              ],
+              "color": "suma"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por 208/121",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
             "19",
             "121"
            ]
@@ -16039,16 +16665,81 @@
           "arctg ",
           {
            "frac": [
+            [
+             {
+              "frac": [
+               "4",
+               "9"
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "7",
+                "color": "suma"
+               },
+               {
+                "t": "4",
+                "color": "suma"
+               }
+              ],
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "frac": [
+               {
+                "t": "4",
+                "tachar": true
+               },
+               {
+                "t": "7",
+                "tachar": true
+               }
+              ]
+             },
+             {
+              "t": " · ",
+              "color": "suma"
+             },
+             {
+              "frac": [
+               {
+                "t": "7",
+                "color": "suma",
+                "tachar": true
+               },
+               {
+                "t": "4",
+                "color": "suma",
+                "tachar": true
+               }
+              ],
+              "color": "suma"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por 7/4",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
             "7",
             "9"
            ]
           }
-         ],
-         "nota": [
-          "Dividir por una fracción es",
-          "multiplicar por su inversa"
-         ],
-         "notaColor": "producto"
+         ]
         },
         {
          "rel": "≈",

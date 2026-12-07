@@ -1,0 +1,118 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Recuperatorio del segundo parcial práctico",
+ "subtitulo": "Consignas · Año 2026 · Cuatrimestre 2 · Recuperatorio",
+ "tema": "Recuperatorio del segundo parcial práctico",
+ "cabecera": "Matemática 1\nRecuperatorio del segundo parcial práctico - Año 2026 - Cuatrimestre 2",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Recuperatorio del segundo parcial práctico",
+  "fuente": "Foto del examen, recuperatorio del segundo parcial (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: Estructura (ℚ, ∗) con a ∗ b = ab/7",
+   "enunciado": [
+    [
+     "Estudie la estructura algebraica dada por (ℚ, ∗) considerando a ∗ b = ",
+     {
+      "frac": [
+       "ab",
+       "7"
+      ]
+     },
+     "."
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 7,
+   "marcador": "Ejercicio 7: Inecuaciones",
+   "enunciado": "Resuelva las siguientes inecuaciones:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "7.a: −1/(2 − x) < 0",
+     "enunciado": [
+      [
+       {
+        "frac": [
+         "−1",
+         "2 − x"
+        ]
+       },
+       " < 0"
+      ]
+     ],
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "7.b: x² − 10x + 21 > 0",
+     "enunciado": "x² − 10x + 21 > 0",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "marcador": "Ejercicio 8: MCD, MCM y Bézout de 70 y 50",
+   "enunciado": "Halle el MCD y MCM de 70 y 50. Luego aplique la identidad de Bézout.",
+   "bloques": []
+  },
+  {
+   "numero": 9,
+   "marcador": "Ejercicio 9: Combinatoria",
+   "enunciado": "COMBINATORIA:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "9.a: Anagramas de AASSSDIK",
+     "enunciado": "¿Cuántos anagramas se puede formar con las letras AASSSDIK?",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "9.b: Podios con 15 deportistas",
+     "enunciado": "¿Cuántos posibles podios existen en una competición de 15 deportistas?",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "marcador": "Ejercicio 10: Progresión aritmética con a₂ = 5 y a₄ = 27",
+   "enunciado": "En una progresión aritmética el segundo término es 5 y el cuarto es 27. Halle la distancia, el primer y tercer término y la sumatoria entre los primeros 5 términos.",
+   "bloques": []
+  }
+ ]
+}

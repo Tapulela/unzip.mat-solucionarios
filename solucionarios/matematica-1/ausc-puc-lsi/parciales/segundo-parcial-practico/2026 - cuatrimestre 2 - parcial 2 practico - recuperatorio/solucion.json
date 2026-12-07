@@ -1,0 +1,2438 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Recuperatorio del segundo parcial práctico",
+ "subtitulo": "Resolución · Año 2026 · Cuatrimestre 2 · Recuperatorio",
+ "tema": "Recuperatorio del segundo parcial práctico",
+ "cabecera": "Matemática 1\nRecuperatorio del segundo parcial práctico - Año 2026 - Cuatrimestre 2",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Recuperatorio del segundo parcial práctico",
+  "fuente": "Foto del examen, recuperatorio del segundo parcial (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 6,
+   "temas": [
+    "estructuras-algebraicas"
+   ],
+   "marcador": "Ejercicio 6: Estructura (ℚ, ∗) con a ∗ b = ab/7",
+   "enunciado": [
+    [
+     "Estudie la estructura algebraica dada por (ℚ, ∗) considerando a ∗ b = ",
+     {
+      "frac": [
+       "ab",
+       "7"
+      ]
+     },
+     "."
+    ]
+   ],
+   "bloques": [
+    {
+     "seccion": "Análisis de la ley de composición interna",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y: x ∈ A ∧ y ∈ A → x ∗ y ∈ A",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a ∈ ℚ ∧ b ∈ ℚ → a ∗ b ∈ ℚ",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "∀a, b: a ∈ ℚ ∧ b ∈ ℚ → ",
+          {
+           "frac": [
+            "ab",
+            "7"
+           ]
+          },
+          " ∈ ℚ"
+         ],
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "Hipótesis:  a ∈ ℚ  y  b ∈ ℚ",
+           "color": "azul"
+          },
+          {
+           "der": [
+            "Tesis:  ",
+            {
+             "frac": [
+              "ab",
+              "7"
+             ]
+            },
+            " ∈ ℚ"
+           ],
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a ∗ b"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              {
+               "t": "ab",
+               "color": "producto"
+              },
+              {
+               "t": "7",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "der": "→ a y b son racionales, por hipótesis.",
+           "color": "azul"
+          },
+          {
+           "der": "→ ab va a ser racional, dado que el producto de racionales es racional.",
+           "color": "azul"
+          },
+          {
+           "der": "→ 7 es racional y distinto de 0.",
+           "color": "azul"
+          },
+          {
+           "der": [
+            "→ ",
+            {
+             "frac": [
+              "ab",
+              "7"
+             ]
+            },
+            " también será racional, porque el cociente de"
+           ],
+           "color": "azul"
+          },
+          {
+           "der": "    racionales con divisor distinto de 0 es racional.",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "Por lo tanto a ∗ b ∈ ℚ. Queda demostrado que ∗ es ley de composición interna en ℚ. Se cumple.",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad asociativa",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y, z ∈ A: x ∗ (y ∗ z) = (x ∗ y) ∗ z",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b, c ∈ ℚ: a ∗ (b ∗ c) = (a ∗ b) ∗ c",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a ∗ (b ∗ c)"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "a ∗ ",
+            {
+             "t": "(",
+             "color": "producto"
+            },
+            {
+             "frac": [
+              {
+               "t": "bc",
+               "color": "producto"
+              },
+              {
+               "t": "7",
+               "color": "producto"
+              }
+             ]
+            },
+            {
+             "t": ")",
+             "color": "producto"
+            }
+           ],
+           "nota": "Definición de ∗ en b ∗ c",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               {
+                "t": "a · (",
+                "color": "producto"
+               },
+               {
+                "frac": [
+                 "bc",
+                 "7"
+                ]
+               },
+               {
+                "t": ")",
+                "color": "producto"
+               }
+              ],
+              {
+               "t": "7",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              {
+               "frac": [
+                {
+                 "t": "abc",
+                 "color": "producto"
+                },
+                {
+                 "t": "7",
+                 "color": "producto"
+                }
+               ]
+              },
+              "7"
+             ]
+            }
+           ],
+           "nota": "Multiplicar a por la fracción",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               {
+                "frac": [
+                 "abc",
+                 "7"
+                ]
+               },
+               {
+                "t": " · ",
+                "color": "suma"
+               },
+               {
+                "frac": [
+                 {
+                  "t": "1",
+                  "color": "suma"
+                 },
+                 {
+                  "t": "7",
+                  "color": "suma"
+                 }
+                ],
+                "color": "suma"
+               }
+              ],
+              [
+               {
+                "t": "7",
+                "tachar": true
+               },
+               {
+                "t": " · ",
+                "color": "suma"
+               },
+               {
+                "frac": [
+                 {
+                  "t": "1",
+                  "color": "suma"
+                 },
+                 {
+                  "t": "7",
+                  "color": "suma",
+                  "tachar": true
+                 }
+                ],
+                "color": "suma"
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Multiplicar numerador y denominador por 1/7",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "abc",
+              {
+               "t": "49",
+               "color": "producto"
+              }
+             ]
+            }
+           ]
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "alLado": true,
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "(a ∗ b) ∗ c"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "(",
+             "color": "producto"
+            },
+            {
+             "frac": [
+              {
+               "t": "ab",
+               "color": "producto"
+              },
+              {
+               "t": "7",
+               "color": "producto"
+              }
+             ]
+            },
+            {
+             "t": ")",
+             "color": "producto"
+            },
+            " ∗ c"
+           ],
+           "nota": "Definición de ∗ en a ∗ b",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               "(",
+               {
+                "frac": [
+                 "ab",
+                 "7"
+                ]
+               },
+               ")",
+               {
+                "t": " · c",
+                "color": "producto"
+               }
+              ],
+              {
+               "t": "7",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              {
+               "frac": [
+                {
+                 "t": "abc",
+                 "color": "producto"
+                },
+                {
+                 "t": "7",
+                 "color": "producto"
+                }
+               ]
+              },
+              "7"
+             ]
+            }
+           ],
+           "nota": "Multiplicar la fracción por c",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               {
+                "frac": [
+                 "abc",
+                 "7"
+                ]
+               },
+               {
+                "t": " · ",
+                "color": "suma"
+               },
+               {
+                "frac": [
+                 {
+                  "t": "1",
+                  "color": "suma"
+                 },
+                 {
+                  "t": "7",
+                  "color": "suma"
+                 }
+                ],
+                "color": "suma"
+               }
+              ],
+              [
+               {
+                "t": "7",
+                "tachar": true
+               },
+               {
+                "t": " · ",
+                "color": "suma"
+               },
+               {
+                "frac": [
+                 {
+                  "t": "1",
+                  "color": "suma"
+                 },
+                 {
+                  "t": "7",
+                  "color": "suma",
+                  "tachar": true
+                 }
+                ],
+                "color": "suma"
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Multiplicar numerador y denominador por 1/7",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "abc",
+              {
+               "t": "49",
+               "color": "producto"
+              }
+             ]
+            }
+           ]
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "frac": [
+            "abc",
+            "49"
+           ]
+          },
+          " = ",
+          {
+           "frac": [
+            "abc",
+            "49"
+           ]
+          },
+          "  ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los dos miembros son iguales, por lo tanto ∗ es asociativa.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad conmutativa",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ A: x ∗ y = y ∗ x",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b ∈ ℚ: a ∗ b = b ∗ a",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a ∗ b"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              {
+               "t": "ab",
+               "color": "producto"
+              },
+              {
+               "t": "7",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "alLado": true,
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "b ∗ a"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              {
+               "t": "ba",
+               "color": "producto"
+              },
+              {
+               "t": "7",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              {
+               "t": "ab",
+               "color": "producto"
+              },
+              "7"
+             ]
+            }
+           ],
+           "nota": "Conmutatividad del producto",
+           "notaColor": "producto"
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "frac": [
+            "ab",
+            "7"
+           ]
+          },
+          " = ",
+          {
+           "frac": [
+            "ab",
+            "7"
+           ]
+          },
+          "  ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los dos miembros son iguales, por lo tanto ∗ es conmutativa.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la existencia de elemento neutro",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∃e ∈ A / ∀x ∈ A: x ∗ e = e ∗ x = x",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∃e ∈ ℚ / ∀a ∈ ℚ: a ∗ e = e ∗ a = a",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "seccion": "Elemento neutro por derecha",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "a ∗ e",
+           "rel": "=",
+           "der": "a"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "ae",
+              "7"
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": "a",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "ae",
+              {
+               "t": "7",
+               "tachar": true
+              }
+             ]
+            },
+            {
+             "t": " · 7",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           "rel": "=",
+           "der": [
+            "a",
+            {
+             "t": " · 7",
+             "color": "producto"
+            }
+           ],
+           "nota": "Multiplicar por 7 los dos miembros",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "ae",
+           "rel": "=",
+           "der": "7a"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              [
+               {
+                "t": "a",
+                "tachar": true
+               },
+               "e"
+              ],
+              {
+               "t": "a",
+               "color": "producto",
+               "tachar": true
+              }
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               "7",
+               {
+                "t": "a",
+                "tachar": true
+               }
+              ],
+              {
+               "t": "a",
+               "color": "producto",
+               "tachar": true
+              }
+             ]
+            }
+           ],
+           "nota": "Dividir por a los dos miembros (a ≠ 0)",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "e",
+           "rel": "=",
+           "der": "7"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Para a = 0 no se puede dividir por a, así que se verifica aparte que e = 7 también sirve:",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "0 ∗ 7",
+           "der": [
+            {
+             "frac": [
+              "0 · 7",
+              "7"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "0",
+              "7"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "0  ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "texto": "Elemento neutro por izquierda: como ∗ es conmutativa, por esa propiedad no hace falta analizarlo por izquierda.",
+       "color": "azul"
+      },
+      {
+       "texto": "El neutro es e = 7 ∈ ℚ. Se cumple.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la existencia de elemento inverso",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x ∈ A, ∃x' ∈ A / x ∗ x' = x' ∗ x = e",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a ∈ ℚ, ∃a' ∈ ℚ / a ∗ a' = a' ∗ a = 7",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "seccion": "Elemento inverso por derecha",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "a ∗ a'",
+           "rel": "=",
+           "der": "7"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "aa'",
+              "7"
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": "7",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "aa'",
+              {
+               "t": "7",
+               "tachar": true
+              }
+             ]
+            },
+            {
+             "t": " · 7",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           "rel": "=",
+           "der": [
+            "7",
+            {
+             "t": " · 7",
+             "color": "producto"
+            }
+           ],
+           "nota": "Multiplicar por 7 los dos miembros",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "aa'",
+           "rel": "=",
+           "der": "49"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              [
+               {
+                "t": "a",
+                "tachar": true
+               },
+               "a'"
+              ],
+              {
+               "t": "a",
+               "color": "producto",
+               "tachar": true
+              }
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "49",
+              {
+               "t": "a",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Dividir por a los dos miembros (a ≠ 0)",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "a'",
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "49",
+              "a"
+             ]
+            }
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Para a = 0 no se puede dividir por a. Se busca su inverso aparte:",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "0 ∗ a'",
+           "rel": "=",
+           "der": "7"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "0 · a'",
+              "7"
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": "7",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              {
+               "t": "0",
+               "color": "producto"
+              },
+              "7"
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": "7",
+           "nota": "Producto por 0",
+           "notaColor": "producto"
+          },
+          {
+           "izq": {
+            "t": "0",
+            "color": "producto"
+           },
+           "rel": "=",
+           "der": [
+            "7  ",
+            {
+             "marca": "mal"
+            }
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "0 = 7 es falso: ningún a' cumple 0 ∗ a' = 7, así que 0 no tiene inverso.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Elemento inverso por izquierda: como ∗ es asociativa, por esa propiedad no hace falta analizarlo por izquierda.",
+       "color": "azul"
+      },
+      {
+       "texto": "Todo a ≠ 0 tiene inverso 49/a ∈ ℚ, pero 0 no tiene inverso. Como no todo elemento de ℚ tiene inverso, no se cumple.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Resumen de propiedades:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "ok"
+        },
+        " Ley de composición interna"
+       ]
+      },
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "ok"
+        },
+        " Asociativa"
+       ]
+      },
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "ok"
+        },
+        " Conmutativa"
+       ]
+      },
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "ok"
+        },
+        " Existencia de elemento neutro (e = 7)"
+       ]
+      },
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "mal"
+        },
+        " Existencia de elemento inverso (0 no tiene inverso)"
+       ]
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "(ℚ, ∗) es un semigrupo",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Además ∗ es conmutativa y tiene neutro, pero (ℚ, ∗) no es grupo porque 0 no tiene inverso.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: si se saca el 0, (ℚ − {0}, ∗) cumple todas las propiedades: es un grupo abeliano, con neutro 7 y con inverso a' = 49/a.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "temas": [
+    "desigualdades"
+   ],
+   "marcador": "Ejercicio 7: Inecuaciones",
+   "enunciado": "Resuelva las siguientes inecuaciones:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "7.a: −1/(2 − x) < 0",
+     "enunciado": [
+      [
+       {
+        "frac": [
+         "−1",
+         "2 − x"
+        ]
+       },
+       " < 0"
+      ]
+     ],
+     "bloques": [
+      {
+       "generador": "racionales",
+       "op": {
+        "filas": [
+         {
+          "texto": "−1/(2 − x) < 0",
+          "color": "#1971c2"
+         }
+        ],
+        "notas": false,
+        "recta": true,
+        "estiloRecta": "lineas",
+        "colorLineas": true,
+        "tamTexto": "S",
+        "fuente": "normal"
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "S = (−∞, 2)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "(−∞, 2)",
+          "color": "#1971c2"
+         }
+        ],
+        "operacion": "union",
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       },
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "7.b: x² − 10x + 21 > 0",
+     "enunciado": "x² − 10x + 21 > 0",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: x² − 10x + 21 no es un trinomio cuadrado perfecto y no se puede descomponer con el caso 1 (−10 ≠ 1 + 21 y −10 ≠ −(1 + 21)), por eso se factoriza con la fórmula cuadrática.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
+      },
+      {
+       "generador": "inecuaciones2",
+       "op": {
+        "filas": [
+         {
+          "texto": "x² − 10x + 21 > 0",
+          "color": "#1971c2"
+         }
+        ],
+        "notas": false,
+        "recta": true,
+        "estiloRecta": "lineas",
+        "colorLineas": true,
+        "tamTexto": "S",
+        "fuente": "normal"
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "S = (−∞, 3) ∪ (7, ∞)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "(−∞, 3) ∪ (7, ∞)",
+          "color": "#1971c2"
+         }
+        ],
+        "operacion": "union",
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "temas": [
+    "naturales-y-enteros"
+   ],
+   "marcador": "Ejercicio 8: MCD, MCM y Bézout de 70 y 50",
+   "enunciado": "Halle el MCD y MCM de 70 y 50. Luego aplique la identidad de Bézout.",
+   "bloques": [
+    {
+     "seccion": "Máximo común divisor y mínimo común múltiplo",
+     "marcador": true,
+     "bloques": [
+      {
+       "generador": "mcm",
+       "op": {
+        "filas": [
+         {
+          "texto": "70, 50",
+          "color": "#1971c2"
+         }
+        ],
+        "mcm": true,
+        "mcd": true,
+        "tablas": true,
+        "regla": true,
+        "notacion": "mayus",
+        "producto": "punto",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "titulos": false,
+        "colorResultado": true,
+        "recuadro": true
+       }
+      }
+     ]
+    },
+    {
+     "seccion": "Identidad de Bézout",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: la identidad de Bézout escribe el MCD como 70 · x + 50 · y, con x e y enteros. Para hallarlos se usa el algoritmo de Euclides: se divide el mayor por el menor, después el divisor por el resto, y así hasta que el resto sea 0. El último resto distinto de 0 es el MCD.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Algoritmo de Euclides:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "70",
+         "rel": "=",
+         "der": "50 · 1 + 20"
+        },
+        {
+         "izq": "50",
+         "rel": "=",
+         "der": "20 · 2 + 10"
+        },
+        {
+         "izq": "20",
+         "rel": "=",
+         "der": "10 · 2 + 0"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "El último resto distinto de 0 es 10, que es el MCD."
+      },
+      {
+       "texto": "Se despeja el resto de cada división, de arriba hacia abajo:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "20",
+         "rel": "=",
+         "der": "70 − 50 · 1"
+        },
+        {
+         "izq": "10",
+         "rel": "=",
+         "der": "50 − 20 · 2"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Se parte del MCD y se reemplazan los restos, de abajo hacia arriba:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "10 = 50 − 20 · 2"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "50 − ",
+          {
+           "t": "(70 − 50 · 1)",
+           "color": "producto"
+          },
+          " · 2"
+         ],
+         "nota": "Reemplazar 20",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "50 − ",
+          {
+           "t": "(70 · 2 − 50 · 2)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "50 ",
+          {
+           "t": "− 70 · 2 + 50 · 2",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distribuir el signo −",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "50 ",
+          {
+           "t": "+ 50 · 2",
+           "color": "producto"
+          },
+          " − 70 · 2"
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "50 · (",
+           "color": "producto"
+          },
+          "1 ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " 2",
+          {
+           "t": ")",
+           "color": "producto"
+          },
+          " − 70 · 2"
+         ],
+         "nota": "Sacar factor común 50",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "50 · ",
+          {
+           "t": "3",
+           "color": "suma"
+          },
+          " − 70 · 2"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "70 · (−2)",
+           "color": "producto"
+          },
+          " + 50 · 3"
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": "10 = 70 · (−2) + 50 · 3",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Verificación: 70 · (−2) + 50 · 3 = −140 + 150 = 10."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "temas": [
+    "combinatoria"
+   ],
+   "marcador": "Ejercicio 9: Combinatoria",
+   "enunciado": "COMBINATORIA:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "9.a: Anagramas de AASSSDIK",
+     "enunciado": "¿Cuántos anagramas se puede formar con las letras AASSSDIK?",
+     "bloques": [
+      {
+       "seccion": "Análisis: ¿qué herramienta se usa?",
+       "bloques": [
+        {
+         "texto": "¿Importa el orden? Sí, porque al cambiar letras de lugar se forman anagramas distintos (AASSSDIK y SASASDIK son distintos).",
+         "color": "azul"
+        },
+        {
+         "texto": "¿Hay elementos repetidos? Sí, son 8 letras (A, A, S, S, S, D, I, K), la A se repite 2 veces y la S se repite 3 veces.",
+         "color": "azul"
+        },
+        {
+         "texto": "¿Se usan todos los elementos? Sí, cada anagrama usa las 8 letras.",
+         "color": "azul"
+        },
+        {
+         "texto": "Herramienta: permutación con repetición de 8 elementos, donde uno se repite 2 veces y otro 3 veces, porque importa el orden, hay repetidos y se usan todos los elementos. Por eso se divide 8! por 2! · 3!.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "frac": [
+           "8!",
+           "2! · 3!"
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           [
+            {
+             "t": "8 · 7 · 6 · 5 · 4 · ",
+             "color": "producto"
+            },
+            {
+             "t": "3!",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           [
+            "2! · ",
+            {
+             "t": "3!",
+             "tachar": true
+            }
+           ]
+          ]
+         },
+         "nota": "Desarrollar 8! hasta 3!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "8 · 7 · 6 · 5 · 4",
+           {
+            "t": "2!",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "Simplificar 3!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "8 · 7 · 6 · 5 · 4",
+           {
+            "t": "2 · 1",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "Desarrollar 2!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           {
+            "t": "6.720",
+            "color": "producto"
+           },
+           {
+            "t": "2",
+            "color": "producto"
+           }
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "3.360",
+          "color": "producto"
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "Anagramas de AASSSDIK = 3.360",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Se pueden formar 3.360 anagramas.",
+       "color": "azul",
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "9.b: Podios con 15 deportistas",
+     "enunciado": "¿Cuántos posibles podios existen en una competición de 15 deportistas?",
+     "bloques": [
+      {
+       "seccion": "Análisis: ¿qué herramienta se usa?",
+       "bloques": [
+        {
+         "texto": "¿Importa el orden? Sí, porque no es lo mismo salir 1º (oro) que 2º (plata) o 3º (bronce).",
+         "color": "azul"
+        },
+        {
+         "texto": "¿Hay elementos repetidos? No, porque un deportista no puede ocupar dos lugares del podio.",
+         "color": "azul"
+        },
+        {
+         "texto": "¿Se usan todos los elementos? No, el podio tiene 3 lugares para 15 deportistas.",
+         "color": "azul"
+        },
+        {
+         "texto": "Herramienta: arreglo sin repetición de 15 elementos tomados de a 3 (A₁₅,₃), porque importa el orden, no hay repetidos y se elige una parte de los elementos.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A₁₅,₃",
+         "der": {
+          "frac": [
+           "15!",
+           [
+            "(",
+            {
+             "t": "15 − 3",
+             "color": "suma"
+            },
+            ")!"
+           ]
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           "15!",
+           {
+            "t": "12!",
+            "color": "suma"
+           }
+          ]
+         }
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           [
+            {
+             "t": "15 · 14 · 13 · ",
+             "color": "producto"
+            },
+            {
+             "t": "12!",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           {
+            "t": "12!",
+            "tachar": true
+           }
+          ]
+         },
+         "nota": "Desarrollar 15! hasta 12!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "15 · 14 · 13",
+          "color": "producto"
+         },
+         "nota": "Simplificar 12!",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "210",
+           "color": "producto"
+          },
+          " · 13"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "2.730",
+          "color": "producto"
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "A₁₅,₃ = 2.730",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Hay 2.730 podios posibles.",
+       "color": "azul",
+       "alLado": "centro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "temas": [
+    "sucesiones"
+   ],
+   "marcador": "Ejercicio 10: Progresión aritmética con a₂ = 5 y a₄ = 27",
+   "enunciado": "En una progresión aritmética el segundo término es 5 y el cuarto es 27. Halle la distancia, el primer y tercer término y la sumatoria entre los primeros 5 términos.",
+   "bloques": [
+    {
+     "seccion": "Distancia",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: la distancia entre dos términos consecutivos de una progresión aritmética es la diferencia d (aₙ₊₁ − aₙ = d).",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Término general de una progresión aritmética, conociendo dos términos aₖ y aₙ:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₄",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₂",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "4",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 4 y k = 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₄",
+         "der": [
+          "a₂ + ",
+          {
+           "t": "2",
+           "color": "suma"
+          },
+          " · d"
+         ],
+         "nota": "Restar 4 − 2",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "27",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " + 2 · d"
+         ],
+         "nota": "Reemplazar a₄ = 27 y a₂ = 5",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "27 ",
+          {
+           "t": "− 5",
+           "color": "suma"
+          }
+         ],
+         "der": [
+          "5 + 2 · d ",
+          {
+           "t": "− 5",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 5 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "22",
+         "der": "2 · d"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "22",
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            [
+             {
+              "t": "2 ·",
+              "tachar": true
+             },
+             " d"
+            ],
+            {
+             "t": "2",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 2 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "11",
+         "der": "d"
+        },
+        {
+         "der": "d = 11",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Primer término",
+     "marcador": "Primer y tercer término",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₂",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 1 y k = 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₁",
+         "der": [
+          "a₂ + ",
+          {
+           "t": "(−1)",
+           "color": "suma"
+          },
+          " · d"
+         ],
+         "nota": "Restar 1 − 2",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "a₁",
+         "der": [
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " + (−1) · ",
+          {
+           "t": "11",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar a₂ = 5 y d = 11",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "5 ",
+          {
+           "t": "− 11",
+           "color": "producto"
+          }
+         ],
+         "nota": "Producto de signos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "−6",
+          "color": "suma"
+         }
+        },
+        {
+         "der": "a₁ = −6",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Tercer término",
+     "alLado": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₃",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₂",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 3 y k = 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₃",
+         "der": [
+          "a₂ + ",
+          {
+           "t": "1",
+           "color": "suma"
+          },
+          " · d"
+         ],
+         "nota": "Restar 3 − 2",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "a₃",
+         "der": [
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " + 1 · ",
+          {
+           "t": "11",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar a₂ = 5 y d = 11",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "5 + ",
+          {
+           "t": "11",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "16",
+          "color": "suma"
+         }
+        },
+        {
+         "der": "a₃ = 16",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Suma de los primeros 5 términos",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Para usar la fórmula de la suma hace falta a₅:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₅",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₄",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "5",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "4",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 5 y k = 4",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₅",
+         "der": [
+          "a₄ + ",
+          {
+           "t": "1",
+           "color": "suma"
+          },
+          " · d"
+         ],
+         "nota": "Restar 5 − 4",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "a₅",
+         "der": [
+          {
+           "t": "27",
+           "color": "producto"
+          },
+          " + 1 · ",
+          {
+           "t": "11",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar a₄ = 27 y d = 11",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "27 + ",
+          {
+           "t": "11",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "38",
+          "color": "suma"
+         }
+        },
+        {
+         "der": "a₅ = 38",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Suma de los n primeros términos de una progresión aritmética:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "Sₙ",
+         "der": [
+          {
+           "frac": [
+            "(a₁ + aₙ) · n",
+            "2"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "S₅",
+         "der": [
+          {
+           "frac": [
+            "(a₁ + a₅) · 5",
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             "(",
+             {
+              "t": "−6",
+              "color": "producto"
+             },
+             " + ",
+             {
+              "t": "38",
+              "color": "producto"
+             },
+             ") · 5"
+            ],
+            "2"
+           ]
+          }
+         ],
+         "nota": "Reemplazar a₁ = −6 y a₅ = 38",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             {
+              "t": "32",
+              "color": "suma"
+             },
+             " · 5"
+            ],
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "160",
+             "color": "producto"
+            },
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "80",
+          "color": "producto"
+         }
+        },
+        {
+         "der": "S₅ = 80",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Verificación: los primeros 5 términos son −6, 5, 16, 27, 38 (cada uno es el anterior más 11) y −6 + 5 + 16 + 27 + 38 = 80."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

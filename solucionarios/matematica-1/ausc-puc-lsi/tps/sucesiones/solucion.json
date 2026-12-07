@@ -3028,16 +3028,44 @@
       {
        "rel": "=",
        "der": [
-        "1 · ",
         {
          "frac": [
-          "2",
-          "1"
+          [
+           "1",
+           {
+            "t": " · ",
+            "color": "suma"
+           },
+           {
+            "t": "2",
+            "color": "suma"
+           }
+          ],
+          [
+           {
+            "frac": [
+             "1",
+             {
+              "t": "2",
+              "tachar": true
+             }
+            ]
+           },
+           {
+            "t": " · ",
+            "color": "suma"
+           },
+           {
+            "t": "2",
+            "color": "suma",
+            "tachar": true
+           }
+          ]
          ]
         }
        ],
-       "nota": "Dividir por una fracción es multiplicar por su inversa",
-       "notaColor": "producto"
+       "nota": "Multiplicar numerador y denominador por 2",
+       "notaColor": "suma"
       },
       {
        "rel": "=",
