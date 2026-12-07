@@ -665,6 +665,20 @@ complemento: q ∨ ¬q ≡ V»)
 - **Absorción siempre con su tipo**: (p ∨ q) ∧ p ≡ p es **absorción total**. Nunca
   «absorción» sola *(validador)*.
 
+**Reducir a negaciones, conjunciones y disyunciones**
+
+- **Sin variables auxiliares**: no se reemplaza una parte por una letra («se llama
+  X = p ⊻ q») para acortar los renglones *(validador)*. Se trabaja siempre la
+  expresión completa, un paso por renglón. Si es larga, el bloque va con
+  `"notas": "arriba"` y `"tam": "S"`: la ley arriba y la expresión entera en un
+  renglón debajo.
+- **Disyunción excluyente**: primero «Ley de la disyunción excluyente: a ⊻ b ≡ ¬(a ↔ b)»,
+  después «Ley del bicondicional: a ↔ b ≡ (a → b) ∧ (b → a)» y después la «Ley del
+  condicional» en cada condicional; con las leyes de De Morgan y de involución se
+  llega a la forma más simple con solo ¬, ∧ y ∨ (¬(p ↔ q) queda
+  (p ∧ ¬q) ∨ (q ∧ ¬p)). No se usan a ⊻ b ≡ (a ∧ ¬b) ∨ (¬a ∧ b) ni
+  a ↔ b ≡ (a ∧ b) ∨ (¬a ∧ ¬b) *(validador)*.
+
 **Circuitos con interruptores**
 
 - Con el generador `tabla` (`mostrarTabla: false`, `interruptores: true`). El

@@ -110,6 +110,12 @@ function reglas(sol, av) {
       if (!/^√(?:\[[^\]]+\])?(\((?:[^()]|\([^()]*\))*\)|[0-9]+(?:[.,][0-9]+)?|[A-Za-zΔπρ](?![A-Za-z]))/.test(resto))
         av(donde, `la raíz no se puede dibujar: el radicando tiene que ir entero en el mismo texto que «√», o usar { "raiz": [...] } (${JSON.stringify(t).slice(0, 40)})` + R("B1"));
     }
+    if (/⊻ ?[a-z] ?≡ ?\(/.test(t))
+      av(donde, "la disyunción excluyente se reemplaza con «a ⊻ b ≡ ¬(a ↔ b)», y después el bicondicional y el condicional" + R("D1"));
+    if (/↔ ?[a-z] ?≡ ?\([a-z] ∧/.test(t))
+      av(donde, "el bicondicional se reemplaza con «a ↔ b ≡ (a → b) ∧ (b → a)», y después cada condicional" + R("D1"));
+    if (/(se llama|llamamos|llamando) [A-Z] =/.test(t))
+      av(donde, "sin variables auxiliares: se trabaja la expresión completa (con notas arriba y tam S si es larga)" + R("D1"));
     if (conjuntos && /\.nota(\[\d+\])?$/.test(donde) && /(?<![Ll]ey(es)? de )De Morgan/.test(t))
       av(donde, "en la nota va «Ley de De Morgan», no «De Morgan» solo" + R("D2"));
   }
