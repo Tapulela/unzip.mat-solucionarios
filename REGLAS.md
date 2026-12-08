@@ -288,7 +288,11 @@ Antes de entregar, cada resolución cumple:
   término cuando la nota del paso dice «distributiva» (no «inversa distributiva»),
   en el color de la nota. El producto se escribe entero en el renglón de antes
   («(3 + 2i) · (−2 + 4i)», «(792 − 702) · 8») y en el renglón del paso ya no aparece.
-  Las flechas se dibujan solo sobre el producto que se distribuye. Si el producto está
+  Las flechas se dibujan solo sobre el producto que se distribuye. **Una distributiva
+  por paso**: en «[(1 + i) · (1 + i)] · (1 + i)» → «(1 + i + i + i²) · (1 + i)» se
+  distribuye solo el producto de adentro, y el corchete no lleva flechas a la suma de
+  afuera (la pizarra descarta el producto de afuera cuando su factor tiene adentro otro
+  que se distribuye en el mismo paso). Si el producto está
   en un numerador, todas las flechas van arriba (las del segundo término del factor,
   un escalón más altas): abajo está el denominador, y una flecha ahí haría creer que
   también se distribuye el denominador.
