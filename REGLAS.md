@@ -405,6 +405,13 @@ Antes de entregar, cada resolución cumple:
   paréntesis se escriben como texto, en la misma lista de items que la fracción
   (`["(", {"frac": ["1", "3"]}, " + 2)"]`), nunca dentro del numerador o del
   denominador para que la fracción parezca encerrada. El alto lo ajusta la pizarra (E).
+- **Las barras del valor absoluto abarcan toda la expresión de adentro**, del alto que
+  haga falta: en «|x − 1/2| = 3/2» con la fracción dibujada, las barras llegan del
+  numerador al denominador, nunca dos palitos del alto del renglón. **En el JSON:** se
+  escriben con «|» común, en la misma lista de items que lo de adentro
+  (`["|x − ", {"frac": ["1", "2"]}, "|"]`), con las dos barras en el mismo miembro;
+  la pizarra les da el alto (E). Un PDF generado antes de ese ajuste (8 de diciembre
+  de 2026) tiene las barras cortas: se regenera.
 
 ## B6. Resultados
 
