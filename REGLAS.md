@@ -610,6 +610,15 @@ Siempre:
   pasos con la factorización completa (sin `"entero"`: ocupa casi una hoja), y después
   el desarrollo sigue repitiendo el renglón cortado y «= …» con la nota «Reemplazar la
   factorización».
+- **Raíces irracionales en una inecuación** (12x² + 13x + 2 < 0, con √73): las raíces
+  se calculan y se reemplazan en la forma factorizada, con sus fracciones
+  («12(x − (−13 + √73)/24)(x − (−13 − √73)/24)»), nunca se las deja como x₁ y x₂ para
+  seguir trabajando. Si el generador `inecuaciones2` no entra a lo ancho, se hace a
+  mano como él: la inecuación factorizada con una llave y una rama por caso
+  (`"rama": true`, «+ · −: … ∧ …»), y en cada caso cada inecuación se resuelve, los
+  dos intervalos se dibujan en una recta (generador `recta` con
+  `"operacion": "interseccion"`) y se escribe la intersección. Que un caso da ∅ se
+  ve ahí, después de resolverlo, no se adelanta.
 - **Con un generador que factoriza solo** (`inecuaciones2` lo hace siempre con la
   fórmula cuadrática), la factorización por los métodos 1 o 2 se escribe antes en un
   bloque de pasos, en el mismo tamaño que el generador, y al generador se le pasa la
@@ -1075,13 +1084,19 @@ No hace falta hacerlo a mano, pero conviene saberlo para no pelear con el result
   renglón al que llega la flecha.
 - Los paréntesis (o corchetes) que encierran una fracción, una raíz u otro item más
   alto que el renglón se dibujan del alto del contenido, y el exponente pegado al
-  cierre («(7/3)²») queda arriba, a la altura de su borde.
+  cierre («(7/3)²») queda arriba, a la altura de su borde. Lo mismo las barras del
+  valor absoluto: «|−1/2 − 3|» con la fracción adentro lleva barras del alto de la
+  fracción (en el JSON se escriben con «|» común).
+- La raya de una fracción va en el color de la fracción: si el numerador y el
+  denominador están en el mismo color (la fracción verde que se resta en ambos
+  miembros), la raya también, no en el color del renglón.
 - En complejos, si el desarrollo al lado del gráfico no entra con las notas a la
   derecha, las pone arriba de cada renglón (la acción en un renglón y la expresión
   resultante en el de abajo).
 - Lo que va al lado (`alLado`) y no entra a lo ancho queda debajo, con un aviso.
 - El recuadro (`caja`) se mide con lo que se dibuja: abarca entera una raíz (√) o un
-  exponente al final del renglón, sin pisarlos.
+  exponente al final del renglón, sin pisarlos, y deja margen en los cuatro lados:
+  ni el gancho de una raíz ni un paréntesis alto tocan el borde.
 - Con las notas arriba (`"notas": "arriba"`), el espacio de la nota va pegado a la
   expresión que anuncia: las llaves de factor común y las flechas de la distributiva
   se dibujan entre la nota y su renglón, no entre el renglón anterior y la nota.

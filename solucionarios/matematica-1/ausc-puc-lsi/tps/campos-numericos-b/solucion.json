@@ -3669,11 +3669,6 @@
      "tam": "S"
     },
     {
-     "texto": "Nota para el estudiante: Las raíces tienen √73, y con ellas la regla de los signos no entra a lo ancho de la hoja: se las llama x₁ y x₂.",
-     "color": "gris",
-     "tam": "S"
-    },
-    {
      "seccion": "Factorización de 12x² + 13x + 2",
      "bloques": [
       {
@@ -3705,7 +3700,9 @@
             "24"
            ]
           }
-         ]
+         ],
+         "nota": "Resolver las operaciones",
+         "notaColor": "producto"
         },
         {
          "izq": "x₁,₂",
@@ -3717,18 +3714,28 @@
             "24"
            ]
           }
-         ]
+         ],
+         "nota": "Resolver la resta",
+         "notaColor": "suma",
+         "llave": true
         },
         {
+         "rama": "x₁",
          "der": [
-          "x₁ = ",
           {
            "frac": [
             "−13 + √73",
             "24"
            ]
           },
-          " ≈ −0,19      x₂ = ",
+          " ≈ −0,19"
+         ],
+         "nota": "√73 no es exacta",
+         "notaColor": "producto"
+        },
+        {
+         "rama": "x₂",
+         "der": [
           {
            "frac": [
             "−13 − √73",
@@ -3741,9 +3748,378 @@
         {
          "izq": "12x² + 13x + 2",
          "rel": "=",
-         "der": "12(x − x₁)(x − x₂)",
-         "nota": "a(x − x₁)(x − x₂)",
+         "der": [
+          "12(x − x₁)(x − x₂)"
+         ],
+         "seccion": true
+        },
+        {
+         "izq": "12x² + 13x + 2",
+         "rel": "=",
+         "der": [
+          "12(x − ",
+          {
+           "frac": [
+            "−13 + √73",
+            "24"
+           ]
+          },
+          ")(x − ",
+          {
+           "frac": [
+            "−13 − √73",
+            "24"
+           ]
+          },
+          ")"
+         ],
+         "nota": "Reemplazar x₁ y x₂",
          "notaColor": "producto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Reemplazando la factorización, la inecuación queda:"
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "12(x − ",
+        {
+         "frac": [
+          "−13 + √73",
+          "24"
+         ]
+        },
+        ")(x − ",
+        {
+         "frac": [
+          "−13 − √73",
+          "24"
+         ]
+        },
+        ") < 0"
+       ]
+      },
+      {
+       "der": [
+        "(x − ",
+        {
+         "frac": [
+          "−13 + √73",
+          "24"
+         ]
+        },
+        ")(x − ",
+        {
+         "frac": [
+          "−13 − √73",
+          "24"
+         ]
+        },
+        ") < 0"
+       ],
+       "nota": "Dividir ambos miembros por 12",
+       "notaColor": "producto",
+       "llave": true
+      },
+      {
+       "rama": true,
+       "der": [
+        "+ · −:   x − ",
+        {
+         "frac": [
+          "−13 + √73",
+          "24"
+         ]
+        },
+        " > 0  ∧  x − ",
+        {
+         "frac": [
+          "−13 − √73",
+          "24"
+         ]
+        },
+        " < 0"
+       ],
+       "nota": [
+        "Un producto es negativo cuando",
+        "los factores tienen distinto signo"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rama": true,
+       "der": [
+        "− · +:   x − ",
+        {
+         "frac": [
+          "−13 + √73",
+          "24"
+         ]
+        },
+        " < 0  ∧  x − ",
+        {
+         "frac": [
+          "−13 − √73",
+          "24"
+         ]
+        },
+        " > 0"
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Primer caso: + · −",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": [
+          "x − ",
+          {
+           "frac": [
+            "−13 + √73",
+            "24"
+           ]
+          },
+          " > 0"
+         ]
+        },
+        {
+         "der": [
+          "x > ",
+          {
+           "frac": [
+            "−13 + √73",
+            "24"
+           ]
+          }
+         ],
+         "nota": "Sumar (−13 + √73)/24 en ambos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "der": [
+          "x − ",
+          {
+           "frac": [
+            "−13 − √73",
+            "24"
+           ]
+          },
+          " < 0"
+         ],
+         "seccion": true
+        },
+        {
+         "der": [
+          "x < ",
+          {
+           "frac": [
+            "−13 − √73",
+            "24"
+           ]
+          }
+         ],
+         "nota": "Sumar (−13 − √73)/24 en ambos miembros",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "Se intersecan los dos intervalos:"
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "((−13 + √73)/24, ∞)",
+          "color": "#1971c2"
+         },
+         {
+          "texto": "(−∞, (−13 − √73)/24)",
+          "color": "#f08c00"
+         }
+        ],
+        "operacion": "interseccion",
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       }
+      },
+      {
+       "texto": "Los intervalos no tienen puntos en común: x tendría que ser mayor que (−13 + √73)/24 ≈ −0,19 y a la vez menor que (−13 − √73)/24 ≈ −0,90."
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "S₁ = ",
+          "(",
+          {
+           "frac": [
+            "−13 + √73",
+            "24"
+           ]
+          },
+          ", ∞)",
+          " ∩ ",
+          "(−∞, ",
+          {
+           "frac": [
+            "−13 − √73",
+            "24"
+           ]
+          },
+          ")",
+          " = ",
+          "∅"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Segundo caso: − · +",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": [
+          "x − ",
+          {
+           "frac": [
+            "−13 + √73",
+            "24"
+           ]
+          },
+          " < 0"
+         ]
+        },
+        {
+         "der": [
+          "x < ",
+          {
+           "frac": [
+            "−13 + √73",
+            "24"
+           ]
+          }
+         ],
+         "nota": "Sumar (−13 + √73)/24 en ambos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "der": [
+          "x − ",
+          {
+           "frac": [
+            "−13 − √73",
+            "24"
+           ]
+          },
+          " > 0"
+         ],
+         "seccion": true
+        },
+        {
+         "der": [
+          "x > ",
+          {
+           "frac": [
+            "−13 − √73",
+            "24"
+           ]
+          }
+         ],
+         "nota": "Sumar (−13 − √73)/24 en ambos miembros",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "Se intersecan los dos intervalos:"
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "(−∞, (−13 + √73)/24)",
+          "color": "#1971c2"
+         },
+         {
+          "texto": "((−13 − √73)/24, ∞)",
+          "color": "#f08c00"
+         }
+        ],
+        "operacion": "interseccion",
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       }
+      },
+      {
+       "texto": "Los intervalos se cortan entre (−13 − √73)/24 ≈ −0,90 y (−13 + √73)/24 ≈ −0,19."
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "S₂ = ",
+          "(−∞, ",
+          {
+           "frac": [
+            "−13 + √73",
+            "24"
+           ]
+          },
+          ")",
+          " ∩ ",
+          "(",
+          {
+           "frac": [
+            "−13 − √73",
+            "24"
+           ]
+          },
+          ", ∞)",
+          " = ",
+          "(",
+          {
+           "frac": [
+            "−13 − √73",
+            "24"
+           ]
+          },
+          ", ",
+          {
+           "frac": [
+            "−13 + √73",
+            "24"
+           ]
+          },
+          ")"
+         ]
         }
        ]
       }
@@ -3752,50 +4128,22 @@
     {
      "pasos": [
       {
-       "izq": "12(x − x₁)(x − x₂)",
-       "rel": "<",
-       "der": "0"
-      },
-      {
-       "izq": "(x − x₁)(x − x₂)",
-       "rel": "<",
-       "der": "0",
-       "nota": "Dividir ambos miembros por 12",
-       "notaColor": "producto"
-      }
-     ]
-    },
-    {
-     "texto": "Un producto es negativo cuando los factores tienen distinto signo:"
-    },
-    {
-     "seccion": "Primer caso: x − x₁ > 0  ∧  x − x₂ < 0",
-     "bloques": [
-      {
-       "pasos": [
+       "der": [
+        "S = S₁ ∪ S₂ = ∅ ∪ (",
         {
-         "der": "x > x₁  ∧  x < x₂"
+         "frac": [
+          "−13 − √73",
+          "24"
+         ]
         },
+        ", ",
         {
-         "der": "∅",
-         "nota": "x₂ < x₁: ningún x cumple las dos",
-         "notaColor": "producto"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "seccion": "Segundo caso: x − x₁ < 0  ∧  x − x₂ > 0",
-     "bloques": [
-      {
-       "pasos": [
-        {
-         "der": "x < x₁  ∧  x > x₂"
+         "frac": [
+          "−13 + √73",
+          "24"
+         ]
         },
-        {
-         "der": "x₂ < x < x₁"
-        }
+        ")"
        ]
       }
      ]
