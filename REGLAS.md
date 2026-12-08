@@ -524,16 +524,20 @@ de verdad, como el generador de propiedades de relaciones binarias:
    cada parte, su valor y el
    conector («V  →  F»); y debajo del conector principal, el resultado (F). **V siempre
    en verde y F siempre en rojo**, también en el renglón del resultado; el conector en
-   tinta. Con ∧ hay un renglón más (primero se resuelve el ∧). La alineación, con la
-   receta C3. **En el JSON:** un bloque de pasos con `"entero": true` por caso, colores
-   `"verde"` y `"rojo"`.
+   tinta. Con ∧ hay un renglón más (primero se resuelve el ∧). **En el JSON:** un
+   bloque de pasos con `"entero": true` por caso; el renglón del caso lleva
+   `"valores": ["V", "V", "F"]` (el valor de cada parte, en orden) y la pizarra dibuja
+   sola los renglones de V/F, centrados con la medida real de la fuente. **Nunca se
+   escriben los V/F a mano con espacios**: en una fuente proporcional quedan corridos
+   (pasó en el TP4 Ej 8, con los dos V pegados y sin el ∧) y el validador lo rechaza.
+   *(validador)*
 5. La conclusión: «Para x = 1 la implicación es falsa, por lo tanto no se cumple para
    todo x natural.» y el recuadro «∀x ∈ ℕ, x + 3 ≥ 7 es falsa».
 
 ## C3. Alinear con espacios (medidas de la fuente)
 
-Los valores V/F debajo de cada parte, y los reemplazos alineados (B5), se alinean con
-espacios medidos con el ancho real de la fuente. Medidas de referencia en Nunito M,
+Los reemplazos alineados (B5) se alinean con espacios medidos con el ancho real de la
+fuente (los V/F de un caso evaluado no: los alinea la pizarra, C2). Medidas de referencia en Nunito M,
 medidas en la pizarra: espacio 5,22; dígito 12; ∈ ≈ 13,7; → ≈ 20,8; ⇒ ≈ 17,5. Una
 raíz (`√2`) se dibuja con su trazo y ocupa más que el carácter (28 en vez de 23 para
 `√2`): lo que va después en el renglón de arriba queda más a la derecha.
@@ -717,6 +721,13 @@ nombre**, sin escribir la ley)
   complemento establece que A ∩ A′ = ∅. No hace falta demostración ni contraejemplo.
 - **El complemento se plantea también por comprensión**, negando la condición:
   Bᶜ = {x ∈ ℝ : ¬(1 ≤ x)} = {x ∈ ℝ : 1 > x}.
+
+**Conjuntos por comprensión en un texto**
+
+- **Un conjunto por comprensión no se corta entre dos renglones**: si
+  «B = {x ∈ ℕ : x ≤ 15, 5 | x}» no entra completo en lo que queda del renglón, empieza
+  en el renglón siguiente; si ocupa más de un renglón entero, se corta como cualquier
+  texto. La pizarra lo hace sola en los textos y las consignas (E).
 
 **Conjuntos por extensión en varios renglones**
 
@@ -1064,4 +1075,9 @@ No hace falta hacerlo a mano, pero conviene saberlo para no pelear con el result
   expresión que anuncia: las llaves de factor común y las flechas de la distributiva
   se dibujan entre la nota y su renglón, no entre el renglón anterior y la nota.
 - Un carácter seguido de U+0305 se dibuja con una raya encima, continua en todo el
-  tramo (B1).
+  tramo (B1), pegada a las mayúsculas de su renglón; un renglón de texto con barra se
+  separa un poco del de arriba, para que la barra no parezca subrayarlo.
+- Al partir un texto en renglones, un conjunto por comprensión (con su «B =») no se
+  corta: pasa entero al renglón siguiente si ahí entra (D2).
+- Debajo del renglón de un caso evaluado (`valores`) dibuja los V/F de cada parte y de
+  cada conector, centrados (C2).

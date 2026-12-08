@@ -187,29 +187,10 @@
        "pasos": [
         {
          "rel": "",
-         "der": "x = 1, y = 2  ⇒  1 ≤ 2 → 2 ≤ 1"
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                              V",
-           "color": "verde"
-          },
-          "    →",
-          {
-           "t": "    F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                                     F",
-           "color": "rojo"
-          }
+         "der": "x = 1, y = 2  ⇒  1 ≤ 2 → 2 ≤ 1",
+         "valores": [
+          "V",
+          "F"
          ]
         }
        ],
@@ -278,29 +259,10 @@
        "pasos": [
         {
          "rel": "",
-         "der": "x = 1, y = 1  ⇒  1 ≤ 1 → ¬(1 ≤ 1)"
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                              V",
-           "color": "verde"
-          },
-          "    →",
-          {
-           "t": "      F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                                     F",
-           "color": "rojo"
-          }
+         "der": "x = 1, y = 1  ⇒  1 ≤ 1 → ¬(1 ≤ 1)",
+         "valores": [
+          "V",
+          "F"
          ]
         }
        ],
@@ -888,48 +850,11 @@
        "pasos": [
         {
          "rel": "",
-         "der": "[(T₁, T₂) ∈ R ∧ (T₂, T₁) ∈ R] → T₁ = T₂"
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "         V",
-           "color": "verde"
-          },
-          "          ∧",
-          {
-           "t": "         V",
-           "color": "verde"
-          },
-          "          →",
-          {
-           "t": "      F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                     V",
-           "color": "verde"
-          },
-          "                      →",
-          {
-           "t": "     F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                                              F",
-           "color": "rojo"
-          }
+         "der": "[(T₁, T₂) ∈ R ∧ (T₂, T₁) ∈ R] → T₁ = T₂",
+         "valores": [
+          "V",
+          "V",
+          "F"
          ]
         }
        ],
@@ -1061,48 +986,11 @@
        "pasos": [
         {
          "rel": "",
-         "der": "[(T₁, T₂) ∈ R ∧ (T₂, T₃) ∈ R] → (T₁, T₃) ∈ R"
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "         V",
-           "color": "verde"
-          },
-          "          ∧",
-          {
-           "t": "         V",
-           "color": "verde"
-          },
-          "          →",
-          {
-           "t": "         F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                     V",
-           "color": "verde"
-          },
-          "                      →",
-          {
-           "t": "         F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                                              F",
-           "color": "rojo"
-          }
+         "der": "[(T₁, T₂) ∈ R ∧ (T₂, T₃) ∈ R] → (T₁, T₃) ∈ R",
+         "valores": [
+          "V",
+          "V",
+          "F"
          ]
         }
        ],
@@ -1189,48 +1077,11 @@
        "pasos": [
         {
          "rel": "",
-         "der": "[(T₁, T₂) ∈ R ∧ (T₂, T₃) ∈ R] → (T₁, T₃) ∉ R"
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "         V",
-           "color": "verde"
-          },
-          "          ∧",
-          {
-           "t": "         V",
-           "color": "verde"
-          },
-          "          →",
-          {
-           "t": "         F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                     V",
-           "color": "verde"
-          },
-          "                      →",
-          {
-           "t": "         F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                                              F",
-           "color": "rojo"
-          }
+         "der": "[(T₁, T₂) ∈ R ∧ (T₂, T₃) ∈ R] → (T₁, T₃) ∉ R",
+         "valores": [
+          "V",
+          "V",
+          "F"
          ]
         }
        ],
@@ -1361,29 +1212,10 @@
         },
         {
          "rel": "",
-         "der": "a = 0  ⇒  0 ∈ ℕ₀ → 0 = 2"
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                    V",
-           "color": "verde"
-          },
-          "     →",
-          {
-           "t": "    F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                            F",
-           "color": "rojo"
-          }
+         "der": "a = 0  ⇒  0 ∈ ℕ₀ → 0 = 2",
+         "valores": [
+          "V",
+          "F"
          ]
         }
        ],
@@ -2242,48 +2074,11 @@
        "pasos": [
         {
          "rel": "",
-         "der": "[(P₁, P₂) ∈ R ∧ (P₂, P₃) ∈ R] → (P₁, P₃) ∈ R"
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "          V",
-           "color": "verde"
-          },
-          "         ∧",
-          {
-           "t": "         V",
-           "color": "verde"
-          },
-          "           →",
-          {
-           "t": "         F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                     V",
-           "color": "verde"
-          },
-          "                       →",
-          {
-           "t": "         F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                                               F",
-           "color": "rojo"
-          }
+         "der": "[(P₁, P₂) ∈ R ∧ (P₂, P₃) ∈ R] → (P₁, P₃) ∈ R",
+         "valores": [
+          "V",
+          "V",
+          "F"
          ]
         }
        ],

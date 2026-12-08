@@ -8,6 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { formulaDeCaso, esRenglonDeValores, textoDeFormula } from "./caso-evaluado.mjs";
 
 const FORMATO = "unzip.mat/solucion@1";
 const GENERADORES = ["recta", "funcion", "tabla", "boole", "conjuntos", "venn", "relaciones", "estructuras", "combinatoria",
@@ -198,7 +199,7 @@ export function revisar(sol, opc = {}) {
     if (typeof l === "string" || Array.isArray(l)) l = { der: l };
     if (!l || typeof l !== "object") { err(r, "renglón inválido"); return; }
     for (const k of Object.keys(l)) {
-      if (!["izq", "rel", "der", "nota", "notaColor", "color", "caja", "llave", "rama", "marcar", "arriba", "seccion", "libre"].includes(k)) av(r, `campo desconocido «${k}» (se ignora)`);
+      if (!["izq", "rel", "der", "nota", "notaColor", "color", "caja", "llave", "rama", "marcar", "arriba", "seccion", "libre", "valores"].includes(k)) av(r, `campo desconocido «${k}» (se ignora)`);
     }
     const der = items(l.der, r + ".der");
     if (l.izq) typeof l.izq === "object" ? items(l.izq, r + ".izq") : texto(String(l.izq), r + ".izq");
@@ -208,6 +209,19 @@ export function revisar(sol, opc = {}) {
     if (l.rama && !(i > 0 && lista.slice(0, i).reverse().find((x) => !(x && x.rama))?.llave)) {
       av(r, "un renglón «rama» tiene que venir después de un renglón con «llave»");
     }
+    // caso evaluado (C2): la pizarra dibuja los V/F debajo de cada parte
+    if (l.valores !== undefined) {
+      const vals = Array.isArray(l.valores) ? l.valores.map(String) : [];
+      if (l.izq) err(r + ".valores", "el caso evaluado va sin «izq» (todo en «der», con \"rel\": \"\")");
+      else if (!vals.length || vals.some((v) => v !== "V" && v !== "F")) err(r + ".valores", "es una lista de \"V\" y \"F\", uno por parte");
+      else {
+        const f = formulaDeCaso(textoDeFormula(l.der));
+        if (!f.completa) err(r + ".valores", `no se entiende la fórmula «${textoDeFormula(l.der)}»`);
+        else if (f.atomos.length !== vals.length) err(r + ".valores", `la fórmula tiene ${f.atomos.length} partes (${f.atomos.map((a) => "«" + a.texto + "»").join(", ")}) y hay ${vals.length} valores`);
+      }
+    }
+    // los V/F alineados con espacios quedan corridos en una fuente proporcional
+    if (esRenglonDeValores(l.der)) err(r, "valores V/F alineados con espacios: poner \"valores\" en el renglón del caso evaluado (C2) y la pizarra los alinea sola");
     if (l.marcar) {
       const de = l.marcar.de | 0, a = l.marcar.a === undefined ? de : l.marcar.a | 0;
       if (!der[de] || !der[a] || der[de].t === undefined || der[a].t === undefined) err(r + ".marcar", "«de» y «a» tienen que ser índices de textos de «der»");

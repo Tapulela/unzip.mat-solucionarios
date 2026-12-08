@@ -322,48 +322,11 @@
            ]
           },
           " ∈ ℤ − {0}"
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                                  V",
-           "color": "verde"
-          },
-          "         ∧",
-          {
-           "t": "         V",
-           "color": "verde"
-          },
-          "         →",
-          {
-           "t": "          F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                                              V",
-           "color": "verde"
-          },
-          "                    →",
-          {
-           "t": "          F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                                                                     F",
-           "color": "rojo"
-          }
+         ],
+         "valores": [
+          "V",
+          "V",
+          "F"
          ]
         }
        ],
@@ -638,48 +601,11 @@
            ]
           },
           " ∈ ℤ"
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                              V",
-           "color": "verde"
-          },
-          "    ∧",
-          {
-           "t": "    V",
-           "color": "verde"
-          },
-          "    →",
-          {
-           "t": "       F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                                    V",
-           "color": "verde"
-          },
-          "           →",
-          {
-           "t": "       F",
-           "color": "rojo"
-          }
-         ]
-        },
-        {
-         "rel": "",
-         "der": [
-          {
-           "t": "                                                   F",
-           "color": "rojo"
-          }
+         ],
+         "valores": [
+          "V",
+          "V",
+          "F"
          ]
         }
        ],
@@ -759,48 +685,11 @@
           },
           {
            "rel": "",
-           "der": "a = 2, b = 2  ⇒  2 ∈ A ∧ 2 ∈ A → 4 ∈ A"
-          },
-          {
-           "rel": "",
-           "der": [
-            {
-             "t": "                              V",
-             "color": "verde"
-            },
-            "    ∧",
-            {
-             "t": "     V",
-             "color": "verde"
-            },
-            "    →",
-            {
-             "t": "     F",
-             "color": "rojo"
-            }
-           ]
-          },
-          {
-           "rel": "",
-           "der": [
-            {
-             "t": "                                     V",
-             "color": "verde"
-            },
-            "           →",
-            {
-             "t": "     F",
-             "color": "rojo"
-            }
-           ]
-          },
-          {
-           "rel": "",
-           "der": [
-            {
-             "t": "                                                    F",
-             "color": "rojo"
-            }
+           "der": "a = 2, b = 2  ⇒  2 ∈ A ∧ 2 ∈ A → 4 ∈ A",
+           "valores": [
+            "V",
+            "V",
+            "F"
            ]
           }
          ],
