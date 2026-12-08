@@ -295,7 +295,9 @@ Antes de entregar, cada resolución cumple:
   que se distribuye en el mismo paso). Si el producto está
   en un numerador, todas las flechas van arriba (las del segundo término del factor,
   un escalón más altas): abajo está el denominador, y una flecha ahí haría creer que
-  también se distribuye el denominador.
+  también se distribuye el denominador. Si el factor es alto («(−8 + 6i) · 3/2»), el
+  corchete va por encima del numerador (nunca tachándolo) y cada flecha baja hasta
+  su término: no hace falta escribir el factor como «1,5» ni cambiar el JSON.
 - **Definición y después reemplazo.** Si se usa una definición (A Δ B, A − B, Aᶜ),
   primero se escribe la definición y en el renglón siguiente se reemplaza.
 - **Las cuentas simples no llevan nota** (sumar o restar números, «Sumar 3 + 9 + 5»).
