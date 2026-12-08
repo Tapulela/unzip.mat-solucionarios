@@ -5455,51 +5455,55 @@
    "marcador": "Ejercicio 6: Potencias de i",
    "enunciado": [
     "Calcular las siguientes potencias sucesivas de i:",
-    "a) i¹²",
-    "b) i⁷⁷",
-    "c) i¹²⁵",
-    "d) i⁷²³",
-    "e) i²³⁴⁴",
-    [
-     "f) ",
-     {
-      "frac": [
-       "1",
-       "i"
-      ]
-     }
-    ],
-    [
-     "g) ",
-     {
-      "frac": [
-       "1",
-       "i²"
-      ]
-     }
-    ],
-    [
-     "h) ",
-     {
-      "frac": [
-       "1",
-       "i³"
-      ]
-     }
-    ],
-    "i) i⁻⁴",
-    [
-     "j) ",
-     {
-      "frac": [
-       "1",
-       "i⁵"
-      ]
-     }
-    ],
-    "k) i⁻⁶",
-    "l) i⁵⁴⁴",
-    "m) i⁶²⁵⁴"
+    {
+     "grilla": [
+      "a) i¹²",
+      "b) i⁷⁷",
+      "c) i¹²⁵",
+      "d) i⁷²³",
+      "e) i²³⁴⁴",
+      [
+       "f) ",
+       {
+        "frac": [
+         "1",
+         "i"
+        ]
+       }
+      ],
+      [
+       "g) ",
+       {
+        "frac": [
+         "1",
+         "i²"
+        ]
+       }
+      ],
+      [
+       "h) ",
+       {
+        "frac": [
+         "1",
+         "i³"
+        ]
+       }
+      ],
+      "i) i⁻⁴",
+      [
+       "j) ",
+       {
+        "frac": [
+         "1",
+         "i⁵"
+        ]
+       }
+      ],
+      "k) i⁻⁶",
+      "l) i⁵⁴⁴",
+      "m) i⁶²⁵⁴"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -10193,14 +10197,16 @@
          "der": "0"
         },
         {
-         "rel": "",
-         "der": [
+         "izq": [
           "x² + 3 ",
           {
            "t": "− 3",
            "color": "suma"
-          },
-          " = 0 ",
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "0 ",
           {
            "t": "− 3",
            "color": "suma"
@@ -11005,8 +11011,7 @@
          "notaColor": "producto"
         },
         {
-         "rel": "",
-         "der": [
+         "izq": [
           "[",
           {
            "t": "(x − 1) − 3i",
@@ -11017,8 +11022,10 @@
            "t": "(x − 1) + 3i",
            "color": "producto"
           },
-          "] = 0"
+          "]"
          ],
+         "rel": "=",
+         "der": "0",
          "nota": [
           "Escribir x − (1 ± 3i)",
           "como (x − 1) ∓ 3i"
@@ -11031,7 +11038,8 @@
            "Diferencia de cuadrados:",
            "(u − v)(u + v) = u² − v²"
           ],
-          "color": "producto"
+          "color": "producto",
+          "en": "izq"
          }
         },
         {
@@ -11102,8 +11110,7 @@
          "notaColor": "producto"
         },
         {
-         "rel": "",
-         "der": [
+         "izq": [
           "[",
           {
            "t": "(x − 5) − 2i",
@@ -11114,8 +11121,10 @@
            "t": "(x − 5) + 2i",
            "color": "producto"
           },
-          "] = 0"
+          "]"
          ],
+         "rel": "=",
+         "der": "0",
          "nota": [
           "Escribir x − (5 ± 2i)",
           "como (x − 5) ∓ 2i"
@@ -11128,7 +11137,8 @@
            "Diferencia de cuadrados:",
            "(u − v)(u + v) = u² − v²"
           ],
-          "color": "producto"
+          "color": "producto",
+          "en": "izq"
          }
         },
         {
@@ -11367,14 +11377,18 @@
    "marcador": "Ejercicio 10: Opuestos y conjugados",
    "enunciado": [
     "Representar los siguientes complejos, sus opuestos y sus conjugados:",
-    "a) z₁ = 3 + 4i",
-    "b) z₂ = 1 − i",
-    "c) z₃ = −3 + I",
-    "d) z₄ = −2 − 5i",
-    "e) z₅ = 7i",
-    "f) z₆ = −7",
-    "g) i",
-    "h) −2i"
+    {
+     "grilla": [
+      "a) z₁ = 3 + 4i",
+      "b) z₂ = 1 − i",
+      "c) z₃ = −3 + I",
+      "d) z₄ = −2 − 5i",
+      "e) z₅ = 7i",
+      "f) z₆ = −7",
+      "g) i",
+      "h) −2i"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -12086,28 +12100,32 @@
    "marcador": "Ejercicio 11: Pasaje a forma polar",
    "enunciado": [
     "Pasar a forma polar los siguientes complejos (se recomienda representarlos previamente, para así elegir correctamente su argumento)",
-    "a) 4 + 4√3i =",
-    "b) 3 − 3√3i =",
-    "c) −√2 + i =",
-    "d) −√2 − √2i =",
-    "e) √3 − i =",
-    "f) 1 + i",
-    "g) 1 − i",
-    "h) −1 − i",
-    "i) i",
-    "j) −i",
-    "k) 3 + 4i",
-    "l) 3 − 4i",
-    "m) −3 + 4i",
-    "n) −5 + 12i",
-    "o) −8i"
+    {
+     "grilla": [
+      "a) 4 + 4√3i =",
+      "b) 3 − 3√3i =",
+      "c) −√2 + i =",
+      "d) −√2 − √2i =",
+      "e) √3 − i =",
+      "f) 1 + i",
+      "g) 1 − i",
+      "h) −1 − i",
+      "i) i",
+      "j) −i",
+      "k) 3 + 4i",
+      "l) 3 − 4i",
+      "m) −3 + 4i",
+      "n) −5 + 12i",
+      "o) −8i"
+     ]
+    }
    ],
    "bloques": [
     {
      "texto": "Para z = a + bi: |z| = √(a² + b²) y α = arctg(|b| / |a|) es el ángulo con el eje real. Según el cuadrante, el argumento es φ = α (I), φ = 180° − α (II), φ = 180° + α (III) o φ = 360° − α (IV)."
     },
     {
-     "texto": "Nota para el estudiante: la forma polar se escribe [ρ; φ], con ρ = |z| y φ el argumento entre 0° y 360°. Es lo mismo que la notación ρ con subíndice φ del trabajo práctico: [8; 60°] = 8₆₀°.",
+     "texto": "Nota para el estudiante: la forma polar se escribe [ρ; φ], con ρ = |z| y φ el argumento entre 0° y 360°. Es lo mismo que la notación ρ con subíndice φ del trabajo práctico: [8; 60°] = 8_{60°}.",
      "color": "gris",
      "tam": "S"
     }
@@ -14073,20 +14091,24 @@
    "marcador": "Ejercicio 12: Pasaje a forma binómica",
    "enunciado": [
     "Pasar a forma binómica",
-    "a) 4₃₀°",
-    "b) 4₉₀°",
-    "c) 2₀°",
-    "d) 5π",
-    "e) 2₃π/₂",
-    "f) 1₉₀°",
-    "g) 1₃₀°"
+    {
+     "grilla": [
+      "a) 4_{30°}",
+      "b) 4_{90°}",
+      "c) 2_{0°}",
+      "d) 5_{π}",
+      "e) 2_{3π/2}",
+      "f) 1_{90°}",
+      "g) 1_{30°}"
+     ]
+    }
    ],
    "bloques": [
     {
      "texto": "Un complejo de módulo ρ y argumento φ es z = ρ · (cos φ + i sen φ). Se reemplazan el coseno y el seno y se aplica la distributiva."
     },
     {
-     "texto": "Nota para el estudiante: en 12.d, «5π» es el complejo de módulo 5 y argumento π (180°); en 12.e, el de módulo 2 y argumento 3π/2 (270°).",
+     "texto": "Nota para el estudiante: en 12.d, «5_{π}» es el complejo de módulo 5 y argumento π (180°); en 12.e, el de módulo 2 y argumento 3π/2 (270°).",
      "color": "gris",
      "tam": "S"
     }
@@ -14094,7 +14116,7 @@
    "items": [
     {
      "numero": "a",
-     "enunciado": "4₃₀°",
+     "enunciado": "4_{30°}",
      "bloques": [
       {
        "pasos": [
@@ -14183,7 +14205,7 @@
        "pasos": [
         {
          "der": [
-          "4₃₀° = 2√3 + 2i"
+          "4_{30°} = 2√3 + 2i"
          ],
          "color": "azul",
          "caja": "azul"
@@ -14195,7 +14217,7 @@
     },
     {
      "numero": "b",
-     "enunciado": "4₉₀°",
+     "enunciado": "4_{90°}",
      "bloques": [
       {
        "pasos": [
@@ -14247,7 +14269,7 @@
        "pasos": [
         {
          "der": [
-          "4₉₀° = 4i"
+          "4_{90°} = 4i"
          ],
          "color": "azul",
          "caja": "azul"
@@ -14259,7 +14281,7 @@
     },
     {
      "numero": "c",
-     "enunciado": "2₀°",
+     "enunciado": "2_{0°}",
      "bloques": [
       {
        "pasos": [
@@ -14311,7 +14333,7 @@
        "pasos": [
         {
          "der": [
-          "2₀° = 2"
+          "2_{0°} = 2"
          ],
          "color": "azul",
          "caja": "azul"
@@ -14323,7 +14345,7 @@
     },
     {
      "numero": "d",
-     "enunciado": "5π",
+     "enunciado": "5_{π}",
      "bloques": [
       {
        "pasos": [
@@ -14375,7 +14397,7 @@
        "pasos": [
         {
          "der": [
-          "5π = −5"
+          "5_{π} = −5"
          ],
          "color": "azul",
          "caja": "azul"
@@ -14387,7 +14409,7 @@
     },
     {
      "numero": "e",
-     "enunciado": "2₃π/₂",
+     "enunciado": "2_{3π/2}",
      "bloques": [
       {
        "pasos": [
@@ -14453,7 +14475,7 @@
        "pasos": [
         {
          "der": [
-          "2₃π/₂ = −2i"
+          "2_{3π/2} = −2i"
          ],
          "color": "azul",
          "caja": "azul"
@@ -14465,7 +14487,7 @@
     },
     {
      "numero": "f",
-     "enunciado": "1₉₀°",
+     "enunciado": "1_{90°}",
      "bloques": [
       {
        "pasos": [
@@ -14517,7 +14539,7 @@
        "pasos": [
         {
          "der": [
-          "1₉₀° = i"
+          "1_{90°} = i"
          ],
          "color": "azul",
          "caja": "azul"
@@ -14529,7 +14551,7 @@
     },
     {
      "numero": "g",
-     "enunciado": "1₃₀°",
+     "enunciado": "1_{30°}",
      "bloques": [
       {
        "pasos": [
@@ -14612,7 +14634,7 @@
        "pasos": [
         {
          "der": [
-          "1₃₀° = ",
+          "1_{30°} = ",
           {
            "frac": [
             "√3",
@@ -14648,7 +14670,7 @@
    ],
    "bloques": [
     {
-     "texto": "Nota para el estudiante: los dibujos de la consigna muestran cada hexágono inscripto en una circunferencia de radio 2. En la resolución se dibujan los vectores de los seis vértices; el contorno del hexágono no se dibuja.",
+     "texto": "Nota para el estudiante: los dibujos de la consigna muestran cada hexágono inscripto en una circunferencia de radio 2. En la resolución se dibuja cada hexágono con los vectores de sus seis vértices.",
      "color": "gris",
      "tam": "S"
     }
@@ -14710,7 +14732,8 @@
         "cuadriculaC": true,
         "tamGrafico": "chico",
         "posGrafico": "derecha",
-        "titulos": false
+        "titulos": false,
+        "poligono": true
        }
       },
       {
@@ -15209,7 +15232,8 @@
         "cuadriculaC": true,
         "tamGrafico": "chico",
         "posGrafico": "derecha",
-        "titulos": false
+        "titulos": false,
+        "poligono": true
        }
       },
       {
@@ -15659,12 +15683,16 @@
    "marcador": "Ejercicio 14: Producto y cociente en polar",
    "enunciado": [
     "Efectuar las siguientes operaciones en forma polar y pasar el resultado a binómica",
-    "a) 3₄₅° · 2₁₅°",
-    "b) 3₁₅₀° · 4₄₅°",
-    "c) 1₃₃° · 2₁₆° · 3₄₁°",
-    "d) 3₁₂° · 4₁₇° · 2₁°",
-    "e) 2₁₀₆° : 1₆₁°",
-    "f) 9₃₇° : 3₉₇°"
+    {
+     "grilla": [
+      "a) 3_{45°} · 2_{15°}",
+      "b) 3_{150°} · 4_{45°}",
+      "c) 1_{33°} · 2_{16°} · 3_{41°}",
+      "d) 3_{12°} · 4_{17°} · 2_{1°}",
+      "e) 2_{106°} : 1_{61°}",
+      "f) 9_{37°} : 3_{97°}"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -15674,12 +15702,12 @@
    "items": [
     {
      "numero": "a",
-     "enunciado": "3₄₅° · 2₁₅°",
+     "enunciado": "3_{45°} · 2_{15°}",
      "bloques": [
       {
        "pasos": [
         {
-         "izq": "3₄₅° · 2₁₅°",
+         "izq": "3_{45°} · 2_{15°}",
          "rel": "=",
          "der": [
           "[3; 45°] · [2; 15°]"
@@ -15766,7 +15794,7 @@
        "pasos": [
         {
          "der": [
-          "3₄₅° · 2₁₅° = 3 + 3√3i"
+          "3_{45°} · 2_{15°} = 3 + 3√3i"
          ],
          "color": "azul",
          "caja": "azul"
@@ -15778,12 +15806,12 @@
     },
     {
      "numero": "b",
-     "enunciado": "3₁₅₀° · 4₄₅°",
+     "enunciado": "3_{150°} · 4_{45°}",
      "bloques": [
       {
        "pasos": [
         {
-         "izq": "3₁₅₀° · 4₄₅°",
+         "izq": "3_{150°} · 4_{45°}",
          "rel": "=",
          "der": [
           "[3; 150°] · [4; 45°]"
@@ -15836,7 +15864,7 @@
        "pasos": [
         {
          "der": [
-          "3₁₅₀° · 4₄₅° ≈ −11,59 − 3,11i"
+          "3_{150°} · 4_{45°} ≈ −11,59 − 3,11i"
          ],
          "color": "azul",
          "caja": "azul"
@@ -15853,12 +15881,12 @@
     },
     {
      "numero": "c",
-     "enunciado": "1₃₃° · 2₁₆° · 3₄₁°",
+     "enunciado": "1_{33°} · 2_{16°} · 3_{41°}",
      "bloques": [
       {
        "pasos": [
         {
-         "izq": "1₃₃° · 2₁₆° · 3₄₁°",
+         "izq": "1_{33°} · 2_{16°} · 3_{41°}",
          "rel": "=",
          "der": [
           "[1; 33°] · [2; 16°] · [3; 41°]"
@@ -15921,7 +15949,7 @@
        "pasos": [
         {
          "der": [
-          "1₃₃° · 2₁₆° · 3₄₁° = 6i"
+          "1_{33°} · 2_{16°} · 3_{41°} = 6i"
          ],
          "color": "azul",
          "caja": "azul"
@@ -15933,12 +15961,12 @@
     },
     {
      "numero": "d",
-     "enunciado": "3₁₂° · 4₁₇° · 2₁°",
+     "enunciado": "3_{12°} · 4_{17°} · 2_{1°}",
      "bloques": [
       {
        "pasos": [
         {
-         "izq": "3₁₂° · 4₁₇° · 2₁°",
+         "izq": "3_{12°} · 4_{17°} · 2_{1°}",
          "rel": "=",
          "der": [
           "[3; 12°] · [4; 17°] · [2; 1°]"
@@ -16025,7 +16053,7 @@
        "pasos": [
         {
          "der": [
-          "3₁₂° · 4₁₇° · 2₁° = 12√3 + 12i"
+          "3_{12°} · 4_{17°} · 2_{1°} = 12√3 + 12i"
          ],
          "color": "azul",
          "caja": "azul"
@@ -16037,12 +16065,12 @@
     },
     {
      "numero": "e",
-     "enunciado": "2₁₀₆° : 1₆₁°",
+     "enunciado": "2_{106°} : 1_{61°}",
      "bloques": [
       {
        "pasos": [
         {
-         "izq": "2₁₀₆° : 1₆₁°",
+         "izq": "2_{106°} : 1_{61°}",
          "rel": "=",
          "der": [
           "[2; 106°] : [1; 61°]"
@@ -16129,7 +16157,7 @@
        "pasos": [
         {
          "der": [
-          "2₁₀₆° : 1₆₁° = √2 + √2i"
+          "2_{106°} : 1_{61°} = √2 + √2i"
          ],
          "color": "azul",
          "caja": "azul"
@@ -16141,12 +16169,12 @@
     },
     {
      "numero": "f",
-     "enunciado": "9₃₇° : 3₉₇°",
+     "enunciado": "9_{37°} : 3_{97°}",
      "bloques": [
       {
        "pasos": [
         {
-         "izq": "9₃₇° : 3₉₇°",
+         "izq": "9_{37°} : 3_{97°}",
          "rel": "=",
          "der": [
           "[9; 37°] : [3; 97°]"
@@ -16261,7 +16289,7 @@
        "pasos": [
         {
          "der": [
-          "9₃₇° : 3₉₇° = ",
+          "9_{37°} : 3_{97°} = ",
           {
            "frac": [
             "3",
@@ -16298,8 +16326,8 @@
       [
        {
         "frac": [
-         "2₁₅° · 4₁₃₅°",
-         "8₁₇₀°"
+         "2_{15°} · 4_{135°}",
+         "8_{170°}"
         ]
        }
       ]
@@ -16400,8 +16428,8 @@
          "der": [
           {
            "frac": [
-            "2₁₅° · 4₁₃₅°",
-            "8₁₇₀°"
+            "2_{15°} · 4_{135°}",
+            "8_{170°}"
            ]
           },
           " ≈ 0,94 − 0,34i"
@@ -16425,8 +16453,8 @@
       [
        {
         "frac": [
-         "2₁₅° · (1 + i)",
-         "2₋₁₅° · (1 − i)"
+         "2_{15°} · (1 + i)",
+         "2_{−15°} · (1 − i)"
         ]
        }
       ]
@@ -16438,8 +16466,8 @@
          "der": [
           {
            "frac": [
-            "2₁₅° · (1 + i)",
-            "2₋₁₅° · (1 − i)"
+            "2_{15°} · (1 + i)",
+            "2_{−15°} · (1 − i)"
            ]
           }
          ]
@@ -16595,8 +16623,8 @@
          "der": [
           {
            "frac": [
-            "2₁₅° · (1 + i)",
-            "2₋₁₅° · (1 − i)"
+            "2_{15°} · (1 + i)",
+            "2_{−15°} · (1 − i)"
            ]
           },
           " = − ",
@@ -19080,18 +19108,22 @@
    "marcador": "Ejercicio 17: Operaciones con z₁, z₂ y z₃",
    "enunciado": [
     "Dados los complejos\nz₁ = 3i\nz₂ = 3i\nz₃ = 1 + i\ncalcular las siguientes expresiones, dando el resultado en binómica",
-    [
-     "a) ",
-     {
-      "frac": [
-       "z₁ + z₂",
-       "z₃"
-      ]
-     }
-    ],
-    "b) z₁ · z₃",
-    "c) (z₁)⁴",
-    "d) z̄₂"
+    {
+     "grilla": [
+      [
+       "a) ",
+       {
+        "frac": [
+         "z₁ + z₂",
+         "z₃"
+        ]
+       }
+      ],
+      "b) z₁ · z₃",
+      "c) (z₁)⁴",
+      "d) z̄₂"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -19544,112 +19576,116 @@
    "marcador": "Ejercicio 18: Raíces n-ésimas",
    "enunciado": [
     "Calcular las siguientes raíces (dando el resultado en binómica en aquellos apartados marcados con (∗)), y representarlas en el plano complejo:",
-    [
-     "a) ",
-     {
-      "raiz": "1 + i",
-      "indice": "4"
-     }
-    ],
-    [
-     "b) ",
-     {
-      "raiz": "1 − i",
-      "indice": "3"
-     }
-    ],
-    [
-     "c) ",
-     {
-      "raiz": [
+    {
+     "grilla": [
+      [
+       "a) ",
        {
-        "frac": [
-         "−4",
-         "1 − √3i"
-        ]
+        "raiz": "1 + i",
+        "indice": "4"
        }
       ],
-      "indice": "4"
-     }
-    ],
-    [
-     "d) ",
-     {
-      "raiz": [
+      [
+       "b) ",
        {
-        "frac": [
-         "−1 + 3i",
-         "2 − i"
-        ]
+        "raiz": "1 − i",
+        "indice": "3"
        }
       ],
-      "indice": "3"
-     }
-    ],
-    [
-     "e) ",
-     {
-      "raiz": "−i",
-      "indice": "3"
-     }
-    ],
-    [
-     "f) ",
-     {
-      "raiz": [
-       "− ",
+      [
+       "c) ",
        {
-        "frac": [
-         "√2",
-         "2"
-        ]
-       },
-       " + ",
-       {
-        "frac": [
-         "√2",
-         "2"
-        ]
-       },
-       "i"
-      ],
-      "indice": "3"
-     }
-    ],
-    [
-     "g) ",
-     {
-      "raiz": "i"
-     }
-    ],
-    [
-     "h) ",
-     {
-      "raiz": [
-       {
-        "frac": [
-         "1 − i",
-         "√3 + i"
-        ]
+        "raiz": [
+         {
+          "frac": [
+           "−4",
+           "1 − √3i"
+          ]
+         }
+        ],
+        "indice": "4"
        }
       ],
-      "indice": "3"
-     }
-    ],
-    [
-     "i) ",
-     {
-      "raiz": "8i",
-      "indice": "3"
-     }
-    ],
-    [
-     "j) ",
-     {
-      "raiz": "−1",
-      "indice": "4"
-     }
-    ]
+      [
+       "d) ",
+       {
+        "raiz": [
+         {
+          "frac": [
+           "−1 + 3i",
+           "2 − i"
+          ]
+         }
+        ],
+        "indice": "3"
+       }
+      ],
+      [
+       "e) ",
+       {
+        "raiz": "−i",
+        "indice": "3"
+       }
+      ],
+      [
+       "f) ",
+       {
+        "raiz": [
+         "− ",
+         {
+          "frac": [
+           "√2",
+           "2"
+          ]
+         },
+         " + ",
+         {
+          "frac": [
+           "√2",
+           "2"
+          ]
+         },
+         "i"
+        ],
+        "indice": "3"
+       }
+      ],
+      [
+       "g) ",
+       {
+        "raiz": "i"
+       }
+      ],
+      [
+       "h) ",
+       {
+        "raiz": [
+         {
+          "frac": [
+           "1 − i",
+           "√3 + i"
+          ]
+         }
+        ],
+        "indice": "3"
+       }
+      ],
+      [
+       "i) ",
+       {
+        "raiz": "8i",
+        "indice": "3"
+       }
+      ],
+      [
+       "j) ",
+       {
+        "raiz": "−1",
+        "indice": "4"
+       }
+      ]
+     ]
+    }
    ],
    "bloques": [
     {

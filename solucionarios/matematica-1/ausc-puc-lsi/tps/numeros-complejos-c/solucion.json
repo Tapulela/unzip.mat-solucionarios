@@ -3345,24 +3345,13 @@
    "numero": "8 bis",
    "enunciado": [
     "Realiza las operaciones indicadas",
-    [
-     "z₁ = 5₀,  z₂ = 2",
-     "₇π/₆",
-     ",  z₃ = 4",
-     "₃π/₂",
-     ",  z₄ = 2",
-     "₅π/₃",
-     ",  z₅ = 1",
-     "π/₆",
-     ",  z₆ = √2",
-     "₄π/₃"
-    ],
+    "z₁ = 5_{0},  z₂ = 2_{7π/6},  z₃ = 4_{3π/2},  z₄ = 2_{5π/3},  z₅ = 1_{π/6},  z₆ = √2_{4π/3}",
     "a) z₁³   b) z₂⁴   c) z₃²   d) z₄²   e) z₅⁸   f) z₆⁴"
    ],
    "marcador": "Ejercicio «7» (bis): Potencias con De Moivre",
    "bloques": [
     {
-     "texto": "Nota para el estudiante: en la consigna este ejercicio también tiene el número 7 (está después del 8); acá queda como «8 bis» para no cambiar los números de los ejercicios que siguen. ρ_φ es el complejo de módulo ρ y argumento φ: [ρ; φ]. Fórmula de De Moivre: [ρ; φ]ⁿ = [ρⁿ; n · φ].",
+     "texto": "Nota para el estudiante: en la consigna este ejercicio también tiene el número 7 (está después del 8); acá queda como «8 bis» para no cambiar los números de los ejercicios que siguen. ρ_{φ} es el complejo de módulo ρ y argumento φ: [ρ; φ]. Fórmula de De Moivre: [ρ; φ]ⁿ = [ρⁿ; n · φ].",
      "color": "gris",
      "tam": "S"
     }
@@ -4458,9 +4447,13 @@
    "numero": 11,
    "enunciado": [
     "Calcular las raíces cúbicas de los siguientes números complejos",
-    "a) Z = 1 − i",
-    "b) Z = −1 − i",
-    "c) Z = √3 + i"
+    {
+     "grilla": [
+      "a) Z = 1 − i",
+      "b) Z = −1 − i",
+      "c) Z = √3 + i"
+     ]
+    }
    ],
    "marcador": "Ejercicio 11: Raíces cúbicas",
    "items": [

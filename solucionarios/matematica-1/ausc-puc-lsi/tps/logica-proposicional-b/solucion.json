@@ -1200,11 +1200,15 @@
    "marcador": true,
    "enunciado": [
     "Sean las proposiciones:\np: la computación es fácil\nq: los ASC deben saber computación\nEntonces, traduzca a lenguaje verbal las proposiciones siguientes y ¿Cuál(es) a su juicio representa(n) una expresión aceptable en el sentido cotidiano?",
-    "a) p ∧ q",
-    "b) ∼(p ∨ q)",
-    "c) ∼(q ∨ ∼p)",
-    "d) ∼(p ∨ ∼q)",
-    "e) p ⇒ q"
+    {
+     "grilla": [
+      "a) p ∧ q",
+      "b) ∼(p ∨ q)",
+      "c) ∼(q ∨ ∼p)",
+      "d) ∼(p ∨ ∼q)",
+      "e) p ⇒ q"
+     ]
+    }
    ],
    "bloques": [
     {

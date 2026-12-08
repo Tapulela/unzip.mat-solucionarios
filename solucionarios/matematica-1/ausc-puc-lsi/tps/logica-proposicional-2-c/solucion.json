@@ -2272,10 +2272,14 @@
    "numero": 8,
    "enunciado": [
     "Determinar el valor de verdad de las siguientes proposiciones:",
-    "a) ∀x ∈ N, x + 1 ≥ 2",
-    "b) ∃x ∈ N / x + 7 = 0",
-    "c) ∀x ∈ Q, x² ≥ 4",
-    "d) Si x ∈ ℜ, x² > 0"
+    {
+     "grilla": [
+      "a) ∀x ∈ N, x + 1 ≥ 2",
+      "b) ∃x ∈ N / x + 7 = 0",
+      "c) ∀x ∈ Q, x² ≥ 4",
+      "d) Si x ∈ ℜ, x² > 0"
+     ]
+    }
    ],
    "marcador": "Ejercicio 8: Cuantificadores",
    "items": [
@@ -2376,14 +2380,16 @@
          "der": "0"
         },
         {
-         "rel": "",
-         "der": [
+         "izq": [
           "x + 7 ",
           {
            "t": "− 7",
            "color": "suma"
-          },
-          " = 0 ",
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "0 ",
           {
            "t": "− 7",
            "color": "suma"
@@ -2538,9 +2544,13 @@
    "numero": 9,
    "enunciado": [
     "Sea A = {1; 2; 3; 4} el conjunto universal. Determinar el valor de verdad de cada enunciado:",
-    "a) ∀x : x + 3 < 6",
-    "b) ∀x : x² − 10 ≤ · 8",
-    "c) ∃x : 2x² + x = 15",
+    {
+     "grilla": [
+      "a) ∀x : x + 3 < 6",
+      "b) ∀x : x² − 10 ≤ · 8",
+      "c) ∃x : 2x² + x = 15"
+     ]
+    },
     "d) ∃x : x² > 1 → x + 2 = 0"
    ],
    "marcador": "Ejercicio 9: Cuantificadores en A = {1; 2; 3; 4}",
@@ -3269,10 +3279,14 @@
     "Consideremos la proposición abierta:",
     "p(x, y) : y − x = y + x²",
     "Donde el universo de cada una de las variables x, y abarca todos los enteros. Determine el valor de verdad para cada una de las siguientes proposiciones.",
-    "a) p(0, 0)",
-    "b) p(0, 1)",
-    "c) p(1, 1)",
-    "d) ∀x, y p(x, y)"
+    {
+     "grilla": [
+      "a) p(0, 0)",
+      "b) p(0, 1)",
+      "c) p(1, 1)",
+      "d) ∀x, y p(x, y)"
+     ]
+    }
    ],
    "marcador": "Ejercicio 12: p(x, y): y − x = y + x²",
    "items": [

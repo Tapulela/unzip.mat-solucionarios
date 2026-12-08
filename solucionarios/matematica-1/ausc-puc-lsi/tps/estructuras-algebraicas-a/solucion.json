@@ -4564,8 +4564,9 @@
            "nota": "xa = a para todo a"
           },
           {
-           "rel": "",
-           "der": "b + y = b",
+           "izq": "b + y",
+           "rel": "=",
+           "der": "b",
            "nota": "Reemplazar x = 1",
            "notaColor": "producto"
           },

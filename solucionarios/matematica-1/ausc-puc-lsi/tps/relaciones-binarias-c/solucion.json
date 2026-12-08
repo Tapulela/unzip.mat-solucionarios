@@ -910,10 +910,14 @@
    "numero": 5,
    "enunciado": [
     "Considérense los conjuntos\nA = {a, b, c},\nB = {2, 3, 4} y\nB = {3, 4, 5}. Hallar:",
-    "a) A × (B ∪ C)",
-    "b) (A × B) ∪ (A × C)",
-    "c) A × (B ∩ C)",
-    "d) (A × B) ∩ (A × C)"
+    {
+     "grilla": [
+      "a) A × (B ∪ C)",
+      "b) (A × B) ∪ (A × C)",
+      "c) A × (B ∩ C)",
+      "d) (A × B) ∩ (A × C)"
+     ]
+    }
    ],
    "marcador": "Ejercicio 5: producto cartesiano con unión e intersección",
    "bloques": [

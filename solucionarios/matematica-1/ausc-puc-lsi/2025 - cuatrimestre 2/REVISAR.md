@@ -121,7 +121,7 @@ Borrador armado a partir de los 16 PDF del cuadernillo. Todo está en `estado: b
 - [ ] 14.a: «B = (4)» leído como {4}.
 - [ ] 15.b: el codominio «ℝ × ℝ» está mal; se tomó ℝ.
 - [ ] 18: se dibujó v = 1/t con el generador.
-- [ ] 19: el gráfico NO se pudo armar con el generador: queda un `espacio` para pegar la imagen a mano. Las asíntotas (x = −2, 0, 4) se leyeron del dibujo: verificar.
+- [ ] 19: el gráfico se rearmó con el generador con una función ajustada al dibujo, f(x) = 1,25 − 1,59/(x + 2)² + 1,17/(x + 2) + 0,81/x² + 0,6/x − 0,64/(x − 4): mismas asíntotas (x = −2, 0, 4; y ≈ 1) y cortes con el eje x parecidos; la curva es aproximada (nota gris). Compararla con el original.
 - [ ] 20: la consigna está cortada («crecimiento,»). El gráfico se rearmó con cosenos por tramos (aproximado): comparar con el original.
 
 ## TP 10 (numeros-complejos-c) — nuevo, con partes copiadas

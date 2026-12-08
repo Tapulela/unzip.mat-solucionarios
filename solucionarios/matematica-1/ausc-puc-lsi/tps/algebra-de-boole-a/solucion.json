@@ -40,10 +40,14 @@
    "numero": 1,
    "enunciado": [
     "Calcula, en caso de que existan, los valores de la variable x que satisfacen las siguientes ecuaciones:",
-    "a) x·1 = 0",
-    "b) x + x = 0",
-    "c) x·1 = x",
-    "d) x·x' = 1"
+    {
+     "grilla": [
+      "a) x·1 = 0",
+      "b) x + x = 0",
+      "c) x·1 = x",
+      "d) x·x' = 1"
+     ]
+    }
    ],
    "bloques": [
     {

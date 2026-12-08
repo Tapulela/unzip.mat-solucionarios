@@ -84,6 +84,10 @@ se encarga la pizarra.
   ejemplo `[[{ "frac": ["4", "x − 3"] }, " < ", { "frac": ["1", "2"] }]]`, o
   `["Encontrar el dominio de:", ["h(x) = ", { "frac": ["x² + 5", "x − 1"] }]]`. Para
   los marcadores y el índice se escribe en una línea (4/(x − 3) < 1/2).
+- Un renglón del enunciado puede ser `{ "grilla": [celdas], "columnas": n }`: ítems
+  cortos de la consigna tabulados en columnas del mismo ancho (el de la celda más ancha
+  y un espacio), que se llenan por filas. Cada celda es un texto o una expresión, como
+  un renglón. Sin `columnas`, van tantas como entren a lo ancho.
 - Un ejercicio puede tener `bloques` propios, `items`, o las dos cosas (primero van sus
   bloques y después los ítems).
 
@@ -125,7 +129,7 @@ se encarga la pizarra.
 | `caja` | Recuadro redondeado alrededor de la expresión: `true` o un color. |
 | `llave` | Llave debajo del renglón, de la que salen los renglones `rama` que le siguen. |
 | `rama` | Etiqueta de una bifurcación: `"x₁"` dibuja `→ x₁ = …` colgando de la llave. Con `true`, la flecha y `der` sin etiqueta (los casos de una inecuación). |
-| `marcar` | `{ "de": 0, "a": 1, "texto": ["Aplicar diferencia de cuadrados:", "u² − v² = (u − v)(u + v)"], "color": "producto" }`: llave bajo los items `de`..`a` de `der` (índices desde 0; tienen que ser textos) y una flecha al renglón siguiente con la explicación. |
+| `marcar` | `{ "de": 0, "a": 1, "texto": ["Aplicar diferencia de cuadrados:", "u² − v² = (u − v)(u + v)"], "color": "producto" }`: llave bajo los items `de`..`a` de `der` (índices desde 0; tienen que ser textos) y una flecha al renglón siguiente con la explicación. Con `"en": "izq"` la llave va bajo los items del miembro izquierdo (`izq` como lista): así, en una igualdad, el renglón se parte en `izq`, `rel` y `der` y queda alineado con los demás, en vez de ir entera en `der` con `"rel": ""`. |
 | `arriba` | `[{ "de": 0, "a": 2, "texto": "k términos", "color": "suma" }, …]`: llaves por encima de los items `de`..`a` de `der` (índices desde 0; tienen que ser textos), con el texto arriba. En inducción, «k términos» y «término k + 1». |
 | `valores` | El renglón es un caso evaluado (REGLAS.md, C2): `["V", "V", "F"]`, el valor de cada parte de la fórmula, en orden. La fórmula es lo que sigue al último «⇒» (o todo `der`); sus partes son lo que queda entre los conectores ∧, ∨, → y ↔ (∧ y ∨ ligan más que → y ↔; los corchetes o paréntesis con un conector adentro agrupan). La pizarra agrega sola los renglones de abajo: el valor de cada parte centrado debajo de ella y cada conector debajo del suyo, y después, un renglón por nivel, el valor de cada conector resuelto debajo de él, hasta el resultado debajo del conector principal (V en verde, F en rojo). Va con `"rel": ""` y sin `izq`; `der` puede tener fracciones. **Nunca se alinean los V/F con espacios** (el validador lo rechaza). |
 | `libre` | En un renglón sin `izq` ni `rel`: no corre las notas de los demás renglones a la derecha (para un renglón largo, como la igualdad del paso 3 de una inducción). |

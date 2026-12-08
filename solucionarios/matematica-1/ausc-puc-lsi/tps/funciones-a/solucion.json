@@ -1514,14 +1514,16 @@
          "der": "x² + x − 2"
         },
         {
-         "rel": "",
-         "der": [
+         "izq": [
           "y ",
           {
            "t": "− y",
            "color": "suma"
-          },
-          " = x² + x − 2 ",
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "x² + x − 2 ",
           {
            "t": "− y",
            "color": "suma"
@@ -1536,8 +1538,9 @@
          "der": "x² + x − 2 − y"
         },
         {
-         "rel": "",
-         "der": "x² + x − 2 − y = 0",
+         "izq": "x² + x − 2 − y",
+         "rel": "=",
+         "der": "0",
          "nota": "Escribir la igualdad al revés",
          "notaColor": "producto"
         },

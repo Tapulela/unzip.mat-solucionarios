@@ -2731,10 +2731,14 @@
    "marcador": true,
    "enunciado": [
     "Describe por extensión el conjunto de partes de cada uno de los siguientes conjuntos y calcula su cardinal:",
-    "a) A = {1}",
-    "b) B = {a, b}",
-    "c) S = {1, 2, 3}",
-    "d) C = {1, a, x, w}"
+    {
+     "grilla": [
+      "a) A = {1}",
+      "b) B = {a, b}",
+      "c) S = {1, 2, 3}",
+      "d) C = {1, a, x, w}"
+     ]
+    }
    ],
    "bloques": [
     {

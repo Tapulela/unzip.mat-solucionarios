@@ -98,12 +98,16 @@
    "marcador": true,
    "enunciado": [
     "Describa el subconjunto de números reales representado por cada desigualdad y haga su representación gráfica, como en el ejemplo anterior.",
-    "a) x ≤ 5",
-    "b) x ≥ −2",
-    "c) −2 < x < 2",
-    "d) 0 ≤ x ≤ 5",
-    "e) −1 ≤ x < 0",
-    "f) 0 < x ≤ 6"
+    {
+     "grilla": [
+      "a) x ≤ 5",
+      "b) x ≥ −2",
+      "c) −2 < x < 2",
+      "d) 0 ≤ x ≤ 5",
+      "e) −1 ≤ x < 0",
+      "f) 0 < x ≤ 6"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -862,42 +866,46 @@
    "marcador": true,
    "enunciado": [
     "Evalúe cada una de las siguientes expresiones.",
-    "a) |25|",
-    [
-     "b) |− ",
-     {
-      "frac": [
-       "1",
-       "2"
-      ]
-     },
-     "|"
-    ],
-    "c) ||−6| − |−3||",
-    "d) |3 − |−5||",
-    "e) |15 · (−3)|",
-    "f) |−1| − 1",
-    [
-     "g) |",
-     {
-      "frac": [
-       "16 − 5",
-       "5 − 16"
-      ]
-     },
-     "|"
-    ],
-    [
-     "h) |",
-     {
-      "frac": [
-       "1",
-       "3"
-      ]
-     },
-     " · (−7)|"
-    ],
-    "i) −3 − |3 − |−3||"
+    {
+     "grilla": [
+      "a) |25|",
+      [
+       "b) |− ",
+       {
+        "frac": [
+         "1",
+         "2"
+        ]
+       },
+       "|"
+      ],
+      "c) ||−6| − |−3||",
+      "d) |3 − |−5||",
+      "e) |15 · (−3)|",
+      "f) |−1| − 1",
+      [
+       "g) |",
+       {
+        "frac": [
+         "16 − 5",
+         "5 − 16"
+        ]
+       },
+       "|"
+      ],
+      [
+       "h) |",
+       {
+        "frac": [
+         "1",
+         "3"
+        ]
+       },
+       " · (−7)|"
+      ],
+      "i) −3 − |3 − |−3||"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -4298,9 +4306,13 @@
    "marcador": true,
    "enunciado": [
     "Resolver las siguientes inecuaciones y representar la solución en la recta real:",
-    "1) x² − 6x + 8 ≥ 0",
-    "2) x² − 2x − 3 < 0",
-    "3) x² − 5x + 6 > 0"
+    {
+     "grilla": [
+      "1) x² − 6x + 8 ≥ 0",
+      "2) x² − 2x − 3 < 0",
+      "3) x² − 5x + 6 > 0"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -4597,56 +4609,60 @@
    "marcador": true,
    "enunciado": [
     "Resolver las siguientes inecuaciones con cocientes",
-    [
-     "a) ",
-     {
-      "frac": [
-       "x − 1",
-       "x − 4"
+    {
+     "grilla": [
+      [
+       "a) ",
+       {
+        "frac": [
+         "x − 1",
+         "x − 4"
+        ]
+       },
+       " > 0"
+      ],
+      [
+       "b) ",
+       {
+        "frac": [
+         "5",
+         "x + 3"
+        ]
+       },
+       " < 0"
+      ],
+      [
+       "c) ",
+       {
+        "frac": [
+         "5",
+         "x"
+        ]
+       },
+       " ≥ 0"
+      ],
+      [
+       "d) ",
+       {
+        "frac": [
+         "2x − 3",
+         "x + 1"
+        ]
+       },
+       " ≥ 1"
+      ],
+      [
+       "e) ",
+       {
+        "frac": [
+         "5x − 8",
+         "x − 3"
+        ]
+       },
+       " ≤ 4"
       ]
-     },
-     " > 0"
-    ],
-    [
-     "b) ",
-     {
-      "frac": [
-       "5",
-       "x + 3"
-      ]
-     },
-     " < 0"
-    ],
-    [
-     "c) ",
-     {
-      "frac": [
-       "5",
-       "x"
-      ]
-     },
-     " ≥ 0"
-    ],
-    [
-     "d) ",
-     {
-      "frac": [
-       "2x − 3",
-       "x + 1"
-      ]
-     },
-     " ≥ 1"
-    ],
-    [
-     "e) ",
-     {
-      "frac": [
-       "5x − 8",
-       "x − 3"
-      ]
-     },
-     " ≤ 4"
-    ]
+     ]
+    }
    ],
    "bloques": [
     {

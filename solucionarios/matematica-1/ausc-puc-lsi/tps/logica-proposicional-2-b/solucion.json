@@ -757,18 +757,22 @@
    "marcador": true,
    "enunciado": [
     "Confeccione la tabla de verdad de las siguientes proposiciones compuestas",
-    "a) (p → q) ∧ (q ↔ ¬p)",
-    "b) (p ∧ ¬q) ∨ (¬p ↔ q)",
-    "c) (p ∧ q) ↔ (¬p ∨ q)",
-    "d) p → ¬(q ⊻ ¬p)",
-    "e) p ⊻ (¬q → p)",
-    "f) (p ∧ q) ↔ ¬q",
-    "g) (p ∨ q) ↔ (¬p ∧ ¬q)",
-    "h) (p → q) ↔ (¬q ∧ p)",
-    "i) [p → (q ∨ ¬p)] → ¬q",
-    "j) ¬(p ∨ q) ↔ (p ∧ ¬q)",
-    "k) ¬(p → ¬q) ⊻ p",
-    "l) (p ∧ q) → q"
+    {
+     "grilla": [
+      "a) (p → q) ∧ (q ↔ ¬p)",
+      "b) (p ∧ ¬q) ∨ (¬p ↔ q)",
+      "c) (p ∧ q) ↔ (¬p ∨ q)",
+      "d) p → ¬(q ⊻ ¬p)",
+      "e) p ⊻ (¬q → p)",
+      "f) (p ∧ q) ↔ ¬q",
+      "g) (p ∨ q) ↔ (¬p ∧ ¬q)",
+      "h) (p → q) ↔ (¬q ∧ p)",
+      "i) [p → (q ∨ ¬p)] → ¬q",
+      "j) ¬(p ∨ q) ↔ (p ∧ ¬q)",
+      "k) ¬(p → ¬q) ⊻ p",
+      "l) (p ∧ q) → q"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -1361,9 +1365,13 @@
    "marcador": true,
    "enunciado": [
     "Niegue y transforme usando leyes lógicas la proposición compuesta ¬p ∧ (q → r)",
-    "a) (p ∨ q) → ¬r",
-    "b) (p ∧ q) → r",
-    "c) p ∨ ¬(q → r)"
+    {
+     "grilla": [
+      "a) (p ∨ q) → ¬r",
+      "b) (p ∧ q) → r",
+      "c) p ∨ ¬(q → r)"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -2518,19 +2526,23 @@
     "Determinar el valor de verdad de las siguientes proposiciones",
     "a) ∀x ∈ ℕ, x + 3 ≥ 7",
     "b) ∃x ∈ ℕ tal que x + 5 = 0",
-    "c) ∀x ∈ ℚ, x² ≥ 9",
-    "d) Si x ∈ ℝ, x² > 0",
-    "e) ∀x ∈ ℝ, x⁰ = 1",
-    [
-     "f) ∃x ∈ ℝ ∴ x⁻¹ = ",
-     {
-      "frac": [
-       "1",
-       "x"
-      ]
-     }
-    ],
-    "g) ∃x ∈ ℝ / x² − 9 = 0"
+    {
+     "grilla": [
+      "c) ∀x ∈ ℚ, x² ≥ 9",
+      "d) Si x ∈ ℝ, x² > 0",
+      "e) ∀x ∈ ℝ, x⁰ = 1",
+      [
+       "f) ∃x ∈ ℝ ∴ x⁻¹ = ",
+       {
+        "frac": [
+         "1",
+         "x"
+        ]
+       }
+      ],
+      "g) ∃x ∈ ℝ / x² − 9 = 0"
+     ]
+    }
    ],
    "bloques": [
     {

@@ -3338,11 +3338,15 @@
    "numero": 11,
    "enunciado": [
     "Dados los circuitos, escribir la fórmula lógica que los representa.",
-    "a) Circuito:",
-    "b) Circuito:",
-    "c) Circuito:",
-    "d) Circuito:",
-    "e) Circuito:"
+    {
+     "grilla": [
+      "a) Circuito:",
+      "b) Circuito:",
+      "c) Circuito:",
+      "d) Circuito:",
+      "e) Circuito:"
+     ]
+    }
    ],
    "bloques": [
     {

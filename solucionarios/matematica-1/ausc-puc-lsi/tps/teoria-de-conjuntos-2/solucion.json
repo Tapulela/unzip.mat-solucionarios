@@ -379,10 +379,14 @@
    "marcador": true,
    "enunciado": [
     "Dados los conjuntos:\nA = {x ∈ ℕ | x < 3},\nB = {x ∈ ℕ | x + 1 = 3}.\nEntonces ellos verifican que:",
-    "a) A ∩ B = 2",
-    "b) A ∩ B = {1, 2}",
-    "c) A ∪ B = {1, 2, 3}",
-    "d) A ∩ B = {2}"
+    {
+     "grilla": [
+      "a) A ∩ B = 2",
+      "b) A ∩ B = {1, 2}",
+      "c) A ∪ B = {1, 2, 3}",
+      "d) A ∩ B = {2}"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -2161,14 +2165,18 @@
    "marcador": "Ejercicio 12: Encuesta a 250 empleados",
    "enunciado": [
     "El departamento de estadística de una empresa realiza una encuesta entre 250 empleados con el fin de adoptar un plan de pensiones diseñado por el departamento. Los resultados se recogen en la siguiente tabla (abajo).\nUtilizando las siguientes notaciones:\nS: conjunto de empleados que contestaron a favor\nN: conjunto de empleados que contestaron en contra\nC: conjunto de capataces\nD: conjunto de trabajadores eventuales\nT: conjunto de trabajadores supernumerarios\nF: conjunto de trabajadores fijos\nDeterminar el número de empleados de:",
-    "a) S",
-    "b) C",
-    "c) D",
-    "d) T",
-    "e) C ∪ D",
-    "f) S ∩ D",
-    "g) (D ∪ T) ∩ N",
-    "h) N − (D ∪ T)"
+    {
+     "grilla": [
+      "a) S",
+      "b) C",
+      "c) D",
+      "d) T",
+      "e) C ∪ D",
+      "f) S ∩ D",
+      "g) (D ∪ T) ∩ N",
+      "h) N − (D ∪ T)"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -2590,12 +2598,16 @@
    "marcador": true,
    "enunciado": [
     "Sea U = {1, 2, 3, 4, 5, …, 12} el conjunto universal. Consideremos los subconjuntos\nA = {1, 3, 5, 7, 9, 11},\nB = {2, 3, 5, 7, 11},\nD = {2, 4, 8} y\nC = {2, 3, 6, 12}.\nDetermina los conjuntos:",
-    "a) A ∪ B",
-    "b) A ∩ C",
-    "c) (A ∪ B) ∩ Cᶜ",
-    "d) A − B",
-    "e) C − D",
-    "f) (B − D) ∪ (D − B)"
+    {
+     "grilla": [
+      "a) A ∪ B",
+      "b) A ∩ C",
+      "c) (A ∪ B) ∩ Cᶜ",
+      "d) A − B",
+      "e) C − D",
+      "f) (B − D) ∪ (D − B)"
+     ]
+    }
    ],
    "items": [
     {

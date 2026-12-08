@@ -27,7 +27,8 @@ const ESTILO = {
 
 // el enunciado de un ejercicio ya trae el de su ítem («a) …» o el mismo texto)
 const plano = (x) => typeof x === "string" ? x : Array.isArray(x) ? x.map(plano).join(" ")
-  : x && typeof x === "object" ? (x.t ?? (x.frac ? x.frac.map(plano).join("/") : x.raiz ? plano(x.raiz) : "")) : "";
+  : x && typeof x === "object" ? (x.t ?? (x.frac ? x.frac.map(plano).join("/") : x.raiz ? plano(x.raiz)
+    : Array.isArray(x.grilla) ? x.grilla.map(plano).join(" ") : "")) : "";
 const norm = (s) => s.replace(/\s+/g, " ").trim().toLowerCase();
 function incluyeItem(enunciado, it) {
   const en = norm(plano(enunciado)), n = String(it.numero ?? ""), txt = norm(plano(it.enunciado)).slice(0, 20);
@@ -57,6 +58,21 @@ function reglas(sol, av) {
     const falta = ej.items.filter((it) => !incluyeItem(ej.enunciado, it));
     if (falta.length) av(`ejercicios[${i}].enunciado`, `tiene bloques antes de los ítems: la consigna va completa al principio, también con ${falta.map((it) => `«${it.numero ?? "?"}»`).join(", ")}` + R("B1"));
   });
+
+  // B1: tres o más ítems cortos seguidos de la consigna («a) i¹²», «b) i⁷⁷») van en una grilla
+  const ITEM_CORTO = 22;
+  const consignaEnGrilla = (en, donde) => {
+    if (!Array.isArray(en)) return;
+    let seguidos = 0;
+    const cerrar = () => { if (seguidos >= 3) av(donde, `${seguidos} ítems cortos de la consigna van en un renglón { "grilla": [...] }, en columnas, no uno por renglón` + R("B1")); seguidos = 0; };
+    en.forEach((x) => {
+      const t = plano(x).trim();
+      if (!(x && x.grilla) && /^[a-zA-Z0-9]{1,3}\)\s/.test(t) && t.length <= ITEM_CORTO) seguidos++;
+      else cerrar();
+    });
+    cerrar();
+  };
+  (sol.ejercicios || []).forEach((ej, i) => consignaEnGrilla(ej.enunciado, `ejercicios[${i}].enunciado`));
 
   // D6: la inducción de divisibilidad o de desigualdades va en dos pasos (P(k) → P(k + 1))
   const induccionDosPasos = (x, en, donde) => {
@@ -226,7 +242,14 @@ export function revisar(sol, opc = {}) {
       if (!["izq", "rel", "der", "nota", "notaColor", "color", "caja", "llave", "rama", "marcar", "arriba", "seccion", "libre", "valores"].includes(k)) av(r, `campo desconocido «${k}» (se ignora)`);
     }
     const der = items(l.der, r + ".der");
-    if (l.izq) typeof l.izq === "object" ? items(l.izq, r + ".izq") : texto(String(l.izq), r + ".izq");
+    const izqIts = l.izq && typeof l.izq === "object" ? items(l.izq, r + ".izq") : null;
+    if (l.izq && !izqIts) texto(String(l.izq), r + ".izq");
+    // un renglón con toda la igualdad en «der» («[…] = 0» con "rel": "") arranca en
+    // la columna de los miembros derechos y queda corrido respecto de los otros
+    if (!l.izq && !l.rama && l.valores === undefined && l.rel !== undefined && l.rel !== null && !String(l.rel).trim()
+      && plano(l.der).split(" = ").length === 2 && lista.some((o) => o && o.izq && (o.rel === undefined || String(o.rel).trim()))) {
+      av(r, "la igualdad está entera en «der» y el renglón queda corrido respecto de los demás: partirla en «izq», «rel» y «der» (con la llave de «marcar» en el miembro izquierdo, \"en\": \"izq\")");
+    }
     if (l.nota) (Array.isArray(l.nota) ? l.nota : [l.nota]).forEach((n) => texto(String(n), r + ".nota"));
     color(l.notaColor, r + ".notaColor"); color(l.color, r + ".color");
     if (l.caja && l.caja !== true) color(l.caja, r + ".caja");
@@ -248,7 +271,9 @@ export function revisar(sol, opc = {}) {
     if (esRenglonDeValores(l.der)) err(r, "valores V/F alineados con espacios: poner \"valores\" en el renglón del caso evaluado (C2) y la pizarra los alinea sola");
     if (l.marcar) {
       const de = l.marcar.de | 0, a = l.marcar.a === undefined ? de : l.marcar.a | 0;
-      if (!der[de] || !der[a] || der[de].t === undefined || der[a].t === undefined) err(r + ".marcar", "«de» y «a» tienen que ser índices de textos de «der»");
+      const enIzq = l.marcar.en === "izq", lstM = enIzq ? izqIts || [] : der;
+      if (l.marcar.en !== undefined && !enIzq) err(r + ".marcar.en", "solo puede ser \"izq\" (sin «en», la llave va en «der»)");
+      else if (!lstM[de] || !lstM[a] || lstM[de].t === undefined || lstM[a].t === undefined) err(r + ".marcar", `«de» y «a» tienen que ser índices de textos de «${enIzq ? "izq" : "der"}»${enIzq && !izqIts ? " (que tiene que ser una lista)" : ""}`);
       color(l.marcar.color, r + ".marcar.color");
     }
     if (l.arriba !== undefined) {
@@ -373,7 +398,17 @@ export function revisar(sol, opc = {}) {
     if (e === undefined) return;
     if (typeof e === "string") { texto(e, r + ".enunciado"); return; }
     if (!Array.isArray(e)) { err(r + ".enunciado", "es un texto o una lista de renglones (textos y expresiones)"); return; }
-    e.forEach((x, k) => (typeof x === "string" ? texto(x, `${r}.enunciado[${k}]`) : items(x, `${r}.enunciado[${k}]`)));
+    e.forEach((x, k) => {
+      const rk = `${r}.enunciado[${k}]`;
+      if (x && typeof x === "object" && !Array.isArray(x) && x.grilla !== undefined) {
+        // { grilla: [celdas], columnas? }: ítems cortos en columnas, como tabulados
+        if (!Array.isArray(x.grilla) || !x.grilla.length) { err(rk + ".grilla", "es una lista de celdas (textos o expresiones)"); return; }
+        if (x.columnas !== undefined && !(Number.isInteger(x.columnas) && x.columnas > 0)) err(rk + ".columnas", "es un número entero positivo");
+        x.grilla.forEach((c, j) => (typeof c === "string" ? texto(c, `${rk}.grilla[${j}]`) : items(c, `${rk}.grilla[${j}]`)));
+        return;
+      }
+      typeof x === "string" ? texto(x, rk) : items(x, rk);
+    });
   };
   // bloques sueltos antes de los ejercicios (el texto de una introducción)
   if (sol.bloques !== undefined) bloques(sol.bloques, "raíz");
@@ -629,6 +664,7 @@ const textoPlano = (x) => {
   if (Array.isArray(x.frac)) return envolver(textoPlano(x.frac[0])) + "/" + envolver(textoPlano(x.frac[1]));
   if (x.raiz !== undefined) return "√" + envolver(textoPlano(x.raiz));
   if (Array.isArray(x.sistema)) return x.sistema.map(textoPlano).join("; ");
+  if (Array.isArray(x.grilla)) return x.grilla.map(textoPlano).join("   ");
   return "";
 };
 export const enunciadoPlano = (e) => (Array.isArray(e) ? e.map((r) => (typeof r === "string" ? r : textoPlano(r))).join("\n") : String(e || ""));

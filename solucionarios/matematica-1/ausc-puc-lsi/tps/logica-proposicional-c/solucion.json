@@ -827,12 +827,16 @@
    "marcador": true,
    "enunciado": [
     "Clasifique como tautología, contradicción y contingencia los siguientes esquemas compuestos utilizando las tablas de verdad:",
-    "a) [(p ∧ q) → q] ∨ p",
-    "b) ¬(p ∧ q) ∨ p",
-    "c) (p → q) ∧ p",
-    "d) [(p → ¬q) ∨ p] → q",
-    "e) p → (p ∨ q)",
-    "f) ¬p ∧ ¬(p ∧ q)"
+    {
+     "grilla": [
+      "a) [(p ∧ q) → q] ∨ p",
+      "b) ¬(p ∧ q) ∨ p",
+      "c) (p → q) ∧ p",
+      "d) [(p → ¬q) ∨ p] → q",
+      "e) p → (p ∨ q)",
+      "f) ¬p ∧ ¬(p ∧ q)"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -1113,9 +1117,13 @@
    "marcador": true,
    "enunciado": [
     "Si p y q son proposiciones falsa y verdadera respectivamente, halle el valor de verdad de las siguientes proposiciones:",
-    "a) p ∧ (p → q)",
-    "b) (p ∧ q) → p",
-    "c) p ∨ (p → q)",
+    {
+     "grilla": [
+      "a) p ∧ (p → q)",
+      "b) (p ∧ q) → p",
+      "c) p ∨ (p → q)"
+     ]
+    },
     "d) (p ∨ q) ↔ [p ∨ (p → q)]"
    ],
    "bloques": [

@@ -583,9 +583,13 @@
    "numero": 7,
    "enunciado": [
     "Determine cuál(es) de las siguientes proposiciones es (son) falsas:",
-    "a) ∅′ = U",
-    "b) A ∩ A′ = U",
-    "c) A ∪ A′ = U"
+    {
+     "grilla": [
+      "a) ∅′ = U",
+      "b) A ∩ A′ = U",
+      "c) A ∪ A′ = U"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -939,10 +943,14 @@
    "numero": 10,
    "enunciado": [
     "Si A ∪ B = U, entonces, es siempre verdadero que:",
-    "a) B = A′",
-    "b) B = A − B",
-    "c) A ∩ B = ∅",
-    "d) (A ∪ B)′ = ∅"
+    {
+     "grilla": [
+      "a) B = A′",
+      "b) B = A − B",
+      "c) A ∩ B = ∅",
+      "d) (A ∪ B)′ = ∅"
+     ]
+    }
    ],
    "bloques": [
     {

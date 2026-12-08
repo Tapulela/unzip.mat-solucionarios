@@ -94,6 +94,13 @@ Antes de entregar, cada resolución cumple:
   cada ítem repite el suyo. *(validador)*
 - El texto de la consigna se copia del trabajo práctico tal cual (es material del
   docente que pide el solucionario), salvo que sea muy largo.
+- **Ítems cortos de la consigna, en columnas**: si la consigna tiene tres o más ítems
+  seguidos que son cortos («a) i¹²», «b) i⁷⁷», «c) 1/i»), no va uno por renglón ni uno
+  detrás del otro: van tabulados, como en una grilla invisible, en columnas del mismo
+  ancho y llenando por filas. **En el JSON:** un renglón del enunciado
+  `{ "grilla": ["a) i¹²", "b) i⁷⁷", ["c) ", { "frac": ["1", "i"] }]] }`; la pizarra pone
+  tantas columnas como entren (o `"columnas": n`). Corto es hasta unas 20 letras
+  *(validador)*.
 - **La consigna se escribe expandida, como en el trabajo práctico**: las fracciones
   dibujadas (con su raya, en varios renglones), nunca en una línea con barras y
   paréntesis. «4/(x − 3) < 1/2 − 3/(3 − x)» se escribe con tres fracciones dibujadas;
@@ -257,6 +264,12 @@ Antes de entregar, cada resolución cumple:
   «(1 ∗ 1) ∗ 0 = 2 ∗ 0 = 4», ni dentro de un párrafo de texto. Cada igualdad del
   desarrollo va en su propio renglón, con su nota. En una evaluación con valores
   dados, cada paso hace una sola cosa (reemplazar, negar, resolver un paréntesis).
+- **Cada igualdad, partida en sus miembros**: un renglón con una igualdad lleva el
+  miembro izquierdo en `izq`, la relación en `rel` y el derecho en `der`, para que su
+  «=» quede alineado con los de los otros renglones. Nunca la igualdad entera en `der`
+  con `"rel": ""`: arranca en la columna de los miembros derechos y queda corrida. Si
+  la llave de `marcar` va en el miembro izquierdo, lleva `"en": "izq"`, y la flecha
+  llega al miembro izquierdo del renglón de abajo *(validador)*.
 - **Factor común en su propio renglón**: lo de adentro del paréntesis queda sin
   resolver («90 · (1 + 7) − 702») y se resuelve en el renglón siguiente
   («90 · 8 − 702»). Lo mismo con la distributiva, el signo − delante de un paréntesis
@@ -432,6 +445,10 @@ hojas en blanco**.
   cálculo largo de un generador lleva `"partir": true`.
 - Solo pasa entero a la hoja siguiente lo que no se puede partir (una consigna, un
   gráfico). Si un gráfico no entra al pie, antes se achica o se pone al lado del texto.
+- **Las llaves y las flechas de un paso van con su renglón**: las flechas de la
+  distributiva, las llaves del factor común o de una propiedad (`marcar`) nunca quedan
+  solas al pie de una hoja con la expresión arriba de la siguiente: si no entran juntas,
+  pasan todas a la hoja siguiente. *(La pizarra lo hace sola.)*
 - **Una nota gris que explica lo que viene abajo** (una tabla, un desarrollo) no queda
   sola al pie de una hoja. **En el JSON:** `"unir": true`.
 - **Aviso de continuación**: si un ejercicio o un ítem sigue en la hoja siguiente, se

@@ -117,8 +117,9 @@
          "der": "4"
         },
         {
-         "rel": "",
-         "der": "x = 4",
+         "izq": "x",
+         "rel": "=",
+         "der": "4",
          "caja": "azul",
          "color": "azul"
         }
@@ -262,8 +263,9 @@
          "der": "x"
         },
         {
-         "rel": "",
-         "der": "x = 10",
+         "izq": "x",
+         "rel": "=",
+         "der": "10",
          "caja": "azul",
          "color": "azul"
         }
@@ -552,8 +554,9 @@
          "der": "x"
         },
         {
-         "rel": "",
-         "der": "x = 40",
+         "izq": "x",
+         "rel": "=",
+         "der": "40",
          "caja": "azul",
          "color": "azul"
         }
@@ -1755,9 +1758,13 @@
    "marcador": "Ejercicio 7: Potencias de base 10",
    "enunciado": [
     "Expresa en forma de potencias de base 10:",
-    "a) 50000",
-    "b) 3200",
-    "c) 3000000"
+    {
+     "grilla": [
+      "a) 50000",
+      "b) 3200",
+      "c) 3000000"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -1926,9 +1933,13 @@
    "marcador": "Ejercicio 8: Descomposición en base 10",
    "enunciado": [
     "Utilizando potencias, haz la descomposición en base 10 de estos números:",
-    "a) 3257",
-    "b) 10256",
-    "c) 125368"
+    {
+     "grilla": [
+      "a) 3257",
+      "b) 10256",
+      "c) 125368"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -2263,9 +2274,13 @@
    "marcador": "Ejercicio 10: Descomposición en base 10 (repetido)",
    "enunciado": [
     "Utilizando potencias, haz la descomposición en base 10 de estos números:",
-    "a) 3257",
-    "b) 10 256",
-    "c) 125 368"
+    {
+     "grilla": [
+      "a) 3257",
+      "b) 10 256",
+      "c) 125 368"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -2394,12 +2409,16 @@
    "marcador": "Ejercicio 12: mcm y MCD",
    "enunciado": [
     "Calcula el mcm y el MCD de los siguientes números:",
-    "a) 9 y 12",
-    "b) 18 y 48",
-    "c) 8 y 15",
-    "d) 108 y 630",
-    "e) 140 y 300",
-    "f) 693 y 1485"
+    {
+     "grilla": [
+      "a) 9 y 12",
+      "b) 18 y 48",
+      "c) 8 y 15",
+      "d) 108 y 630",
+      "e) 140 y 300",
+      "f) 693 y 1485"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -3693,9 +3712,13 @@
    "marcador": "Ejercicio 23: Algoritmo de Euclides",
    "enunciado": [
     "Calcular por el algoritmo de Euclides, el MCD de:",
-    "a) 172 y 16",
-    "b) 2656 y 848",
-    "c) 31278 y 842"
+    {
+     "grilla": [
+      "a) 172 y 16",
+      "b) 2656 y 848",
+      "c) 31278 y 842"
+     ]
+    }
    ],
    "bloques": [
     {

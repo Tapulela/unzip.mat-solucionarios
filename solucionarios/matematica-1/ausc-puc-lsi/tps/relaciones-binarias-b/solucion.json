@@ -23258,9 +23258,13 @@
    "numero": 13,
    "enunciado": [
     "Dada la relación R definida por\nR = {(x, y) ∈ ℝ × ℝ | |x − y| ≤ 4}\nes cierto que:",
-    "a) R es reflexiva",
-    "b) R es simétrica",
-    "c) R es transitiva",
+    {
+     "grilla": [
+      "a) R es reflexiva",
+      "b) R es simétrica",
+      "c) R es transitiva"
+     ]
+    },
     "d) R es de equivalencia",
     "e) R no es de equivalencia"
    ],

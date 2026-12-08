@@ -2815,10 +2815,62 @@
    "marcador": "Ejercicio 19: Dominio desde el gráfico",
    "bloques": [
     {
-     "espacio": 8
+     "generador": "funcion",
+     "op": {
+      "filas": [
+       {
+        "nombre": "f",
+        "texto": "x => 1.25 - 1.59/(x+2)**2 + 1.17/(x+2) + 0.81/x**2 + 0.6/x - 0.64/(x-4)",
+        "color": "#1971c2",
+        "dominio": "x < -2"
+       },
+       {
+        "nombre": "f",
+        "texto": "x => 1.25 - 1.59/(x+2)**2 + 1.17/(x+2) + 0.81/x**2 + 0.6/x - 0.64/(x-4)",
+        "color": "#1971c2",
+        "dominio": "(-2, 0)"
+       },
+       {
+        "nombre": "f",
+        "texto": "x => 1.25 - 1.59/(x+2)**2 + 1.17/(x+2) + 0.81/x**2 + 0.6/x - 0.64/(x-4)",
+        "color": "#1971c2",
+        "dominio": "(0, 4)"
+       },
+       {
+        "nombre": "f",
+        "texto": "x => 1.25 - 1.59/(x+2)**2 + 1.17/(x+2) + 0.81/x**2 + 0.6/x - 0.64/(x-4)",
+        "color": "#1971c2",
+        "dominio": "[4.08, 4.4]"
+       },
+       {
+        "nombre": "f",
+        "texto": "x => 1.25 - 1.59/(x+2)**2 + 1.17/(x+2) + 0.81/x**2 + 0.6/x - 0.64/(x-4)",
+        "color": "#1971c2",
+        "dominio": "x > 4.4"
+       }
+      ],
+      "xMin": "-9",
+      "xMax": "9",
+      "yAuto": false,
+      "yMin": "-6",
+      "yMax": "6",
+      "tamano": "chico",
+      "escalaIgual": false,
+      "tamNumeros": "S",
+      "fuente": "normal",
+      "grosor": "normal",
+      "cuadricula": true,
+      "cuadrada": true,
+      "soloEnteros": true,
+      "ocultarNumeros": false,
+      "referencia": false,
+      "posReferencia": "arriba",
+      "marcarExtremos": false,
+      "titulos": false
+     }
     },
     {
-     "texto": "Nota para el estudiante: acá va el gráfico de la consigna (hay que pegarlo a mano en la pizarra: no se puede armar con el generador).",
+     "texto": "Nota para el estudiante: el gráfico se rearmó con el generador a partir del original (mismas asíntotas en x = −2, x = 0 y x = 4, y la horizontal cerca de y = 1); la curva es aproximada.",
      "color": "gris",
      "tam": "S"
     },
@@ -2833,11 +2885,6 @@
        "caja": "azul"
       }
      ]
-    },
-    {
-     "texto": "Nota para el estudiante: los valores de las asíntotas se leyeron del gráfico (cada cuadrado es una unidad): compararlos con el original.",
-     "color": "gris",
-     "tam": "S"
     }
    ]
   },

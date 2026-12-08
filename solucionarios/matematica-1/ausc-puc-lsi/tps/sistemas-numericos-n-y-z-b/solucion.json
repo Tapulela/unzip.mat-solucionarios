@@ -101,12 +101,16 @@
    "marcador": "Ejercicio 2: mcm y MCD",
    "enunciado": [
     "Calcula el mcm y el MCD de los siguientes números:",
-    "a) 9 y 12",
-    "b) 18 y 48",
-    "c) 8 y 15",
-    "d) 108 y 630",
-    "e) 140 y 300",
-    "f) 693 y 1485"
+    {
+     "grilla": [
+      "a) 9 y 12",
+      "b) 18 y 48",
+      "c) 8 y 15",
+      "d) 108 y 630",
+      "e) 140 y 300",
+      "f) 693 y 1485"
+     ]
+    }
    ],
    "bloques": [
     {

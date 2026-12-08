@@ -41,11 +41,15 @@
    "marcador": "Ejercicio 1: Teoremas básicos",
    "enunciado": [
     "Demostrar los siguientes teoremas básicos del álgebra Booleana. Considerar los dos valores posibles de A, 0 y 1:",
-    "a) A + 1 = 1",
-    "b) A·0 = 0",
-    "c) A + A = A",
-    "d) A = A",
-    "e) A·A = 0"
+    {
+     "grilla": [
+      "a) A + 1 = 1",
+      "b) A·0 = 0",
+      "c) A + A = A",
+      "d) A = A",
+      "e) A·A = 0"
+     ]
+    }
    ],
    "bloques": [
     {
@@ -2142,8 +2146,9 @@
            "notaColor": "producto"
           },
           {
-           "rel": "",
-           "der": "A = 5",
+           "izq": "A",
+           "rel": "=",
+           "der": "5",
            "caja": "azul",
            "color": "azul"
           }
@@ -2216,8 +2221,9 @@
            "notaColor": "producto"
           },
           {
-           "rel": "",
-           "der": "B = 70",
+           "izq": "B",
+           "rel": "=",
+           "der": "70",
            "caja": "azul",
            "color": "azul"
           }
@@ -4309,9 +4315,13 @@
    "marcador": "Ejercicio 15: Valor de expresiones",
    "enunciado": [
     "Calcule el valor de cada una de las expresiones Booleanas siguientes:",
-    "a) 1 + 0 + 0·1",
-    "b) 1·1·1",
-    "c) 1 + (1·0·1)"
+    {
+     "grilla": [
+      "a) 1 + 0 + 0·1",
+      "b) 1·1·1",
+      "c) 1 + (1·0·1)"
+     ]
+    }
    ],
    "items": [
     {
@@ -5025,8 +5035,9 @@
        "notaColor": "producto"
       },
       {
-       "rel": "",
-       "der": "F' = x·y' + x·z",
+       "izq": "F'",
+       "rel": "=",
+       "der": "x·y' + x·z",
        "caja": "azul",
        "color": "azul"
       }

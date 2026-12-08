@@ -1182,12 +1182,16 @@
    "numero": 6,
    "enunciado": [
     "Expresar el subconjunto de los números reales que satisface las condiciones siguientes como un intervalo o unión de intervalos:",
-    "a) x ≥ 4 y x < 5",
-    "b) x < 2 y x ≥ −3",
-    "c) x > −5 o x < −6",
-    "d) x ≠ −1",
-    "e) x > −2",
-    "f) x < 2 o x ≥ 4"
+    {
+     "grilla": [
+      "a) x ≥ 4 y x < 5",
+      "b) x < 2 y x ≥ −3",
+      "c) x > −5 o x < −6",
+      "d) x ≠ −1",
+      "e) x > −2",
+      "f) x < 2 o x ≥ 4"
+     ]
+    }
    ],
    "bloques": [
     {
