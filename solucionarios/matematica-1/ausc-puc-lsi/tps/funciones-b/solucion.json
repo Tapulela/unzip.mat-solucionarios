@@ -42,7 +42,7 @@
    "marcador": "Ejercicio 1: ¿Qué diagramas son funciones?",
    "bloques": [
     {
-     "texto": "f es función de A en B si cada elemento de A tiene una y solo una imagen en B: de cada elemento de A sale exactamente una flecha."
+     "texto": "f es función de A en B si cumple dos condiciones. Existencia: cada elemento de A tiene imagen en B (de cada elemento de A sale al menos una flecha). Unicidad: esa imagen es única (de ningún elemento de A salen dos flechas)."
     },
     {
      "seccion": "Diagrama I",
@@ -81,7 +81,7 @@
        }
       },
       {
-       "texto": "De cada elemento de A sale una sola flecha (que dos lleguen al 2 está permitido): es función.",
+       "texto": "De cada elemento de A sale una flecha y solo una (que dos lleguen al 2 está permitido): se cumplen la existencia y la unicidad, es función.",
        "color": "azul"
       }
      ],
@@ -124,7 +124,7 @@
        }
       },
       {
-       "texto": "Del −2 no sale ninguna flecha: −2 no tiene imagen, no es función.",
+       "texto": "Del −2 no sale ninguna flecha: −2 no tiene imagen. No se cumple la condición de existencia (la de unicidad sí: de ningún elemento salen dos flechas), así que no es función.",
        "color": "azul"
       }
      ],
@@ -167,7 +167,7 @@
        }
       },
       {
-       "texto": "Del 1 salen dos flechas (al −1 y al 1): 1 tiene dos imágenes, no es función.",
+       "texto": "Del 1 salen dos flechas (al −1 y al 1): 1 tiene dos imágenes. No se cumple la condición de unicidad (la de existencia sí: 0 y 1 tienen imagen), así que no es función.",
        "color": "azul"
       }
      ],
@@ -202,7 +202,7 @@
    "marcador": "Ejercicio 2: Pares ordenados que son función",
    "bloques": [
     {
-     "texto": "Nota para el estudiante: en la consigna los dos primeros conjuntos de pares se llaman A y B, igual que los conjuntos de partida y de llegada; acá se los llama por la letra del ítem para no confundirlos. Un conjunto de pares es función de A en B si cada elemento de A aparece como primer elemento de exactamente un par.",
+     "texto": "Nota para el estudiante: en la consigna los dos primeros conjuntos de pares se llaman A y B, igual que los conjuntos de partida y de llegada; acá se los llama por la letra del ítem para no confundirlos. Un conjunto de pares es función de A en B si cumple la existencia (cada elemento de A aparece como primer elemento de algún par) y la unicidad (no aparece como primer elemento de dos pares).",
      "color": "gris",
      "tam": "S"
     },
@@ -223,7 +223,7 @@
      "marcador": "2.a",
      "bloques": [
       {
-       "texto": "1, 2, 3, 4 y 5 aparecen una vez cada uno: es función.",
+       "texto": "1, 2, 3, 4 y 5 aparecen una vez cada uno como primer elemento: se cumplen la existencia y la unicidad, es función.",
        "color": "azul"
       }
      ]
@@ -234,7 +234,7 @@
      "marcador": "2.b",
      "bloques": [
       {
-       "texto": "1 y 5 no tienen imagen: no es función.",
+       "texto": "1 y 5 no tienen imagen. No se cumple la condición de existencia (la de unicidad sí: 2, 3 y 4 tienen una sola imagen cada uno), así que no es función.",
        "color": "azul"
       }
      ]
@@ -245,7 +245,7 @@
      "marcador": "2.c",
      "bloques": [
       {
-       "texto": "1 tiene cinco imágenes, y 2, 3, 4 y 5 ninguna: no es función.",
+       "texto": "1 tiene cinco imágenes, y 2, 3, 4 y 5 ninguna. No se cumple ninguna de las dos condiciones, ni la de existencia ni la de unicidad, así que no es función.",
        "color": "azul"
       }
      ]
@@ -256,7 +256,7 @@
      "marcador": "2.d",
      "bloques": [
       {
-       "texto": "r no es un elemento de A, y 4 y 5 no tienen imagen: no es función.",
+       "texto": "r no es un elemento de A (el par (r, e) no está en A × B), y 4 y 5 no tienen imagen. No se cumple la condición de existencia (la de unicidad sí: 1, 2 y 3 tienen una sola imagen cada uno), así que no es función.",
        "color": "azul"
       }
      ]
@@ -267,7 +267,7 @@
      "marcador": "2.e",
      "bloques": [
       {
-       "texto": "4 tiene dos imágenes (o y e), y 3 y 5 ninguna: no es función.",
+       "texto": "4 tiene dos imágenes (o y e), y 3 y 5 ninguna. No se cumple ninguna de las dos condiciones, ni la de unicidad ni la de existencia, así que no es función.",
        "color": "azul"
       }
      ]
@@ -347,7 +347,7 @@
      "marcador": "3.c",
      "bloques": [
       {
-       "texto": "A cada x ∈ ℝ le corresponde un único y = x + 1: sí es función. La afirmación es falsa.",
+       "texto": "A cada x ∈ ℝ le corresponde un y = x + 1 (existencia) y uno solo (unicidad): se cumplen las dos condiciones, sí es función. La afirmación es falsa.",
        "color": "azul"
       }
      ]

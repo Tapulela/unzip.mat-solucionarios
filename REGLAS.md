@@ -1027,6 +1027,13 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
 
 ## D8. Funciones
 
+- **¿Es función? Se nombra la condición que falla**: una relación de A en B es función
+  si cumple la existencia (todo elemento de A tiene imagen) y la unicidad (esa imagen
+  es única). Cuando no es función se dice explícitamente cuál no se cumple: «No se
+  cumple la condición de existencia (la de unicidad sí…)», «No se cumple la condición
+  de unicidad…» o «No se cumple ninguna de las dos condiciones…», con el elemento que
+  lo muestra (el que no tiene imagen o el que tiene dos). Cuando sí es función, «se
+  cumplen la existencia y la unicidad».
 - **Gráficos chicos**: el generador `funcion` va con `"tamano": "mini"` (unos 360 de
   ancho con los números), no a todo el ancho de la hoja. `"chico"` solo si la curva
   necesita más detalle. *(validador)*
