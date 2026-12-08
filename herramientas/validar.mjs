@@ -131,6 +131,25 @@ function reglas(sol, av) {
     if (typeof o.texto === "string" && o.color === "gris" && !/^Nota para el estudiante:/.test(o.texto)
       && !/^\(/.test(o.texto) && !/^[^.]{1,40}:$/.test(o.texto.trim()))
       av(donde, `un texto gris empieza con «Nota para el estudiante:» (${JSON.stringify(o.texto).slice(0, 40)})` + R("B1"));
+    // D6: en el paso k + 1 de una inducción, después de aplicar la hipótesis, se trabaja
+    // solo el miembro izquierdo: el derecho (el objetivo) se copia igual en cada renglón
+    if (Array.isArray(o.pasos)) {
+      const h = o.pasos.findIndex((p) => p && p.marcar && /hip[óo]tesis/i.test(plano(p.marcar.texto)));
+      if (h >= 0) {
+        const sinMarca = (d) => plano((Array.isArray(d) ? d : [d]).filter((x) => !(x && x.marca))).replace(/\s+/g, " ").trim();
+        let obj = null;
+        for (let j = h + 1; j < o.pasos.length; j++) {
+          const p = o.pasos[j];
+          if (!p || !p.izq || (p.rel ?? "=") !== "=") continue;
+          const d = sinMarca(p.der);
+          if (obj === null) obj = d;
+          else if (d !== obj) {
+            av(`${donde}.pasos[${j}].der`, `en el paso k + 1 se trabaja solo el miembro izquierdo: el derecho queda igual (${JSON.stringify(obj).slice(0, 40)})` + R("D6"));
+            break;
+          }
+        }
+      }
+    }
     // C2: el caso evaluado con algo para calcular (f(1), 1 ∗ 2, 1 + 3) lleva un renglón más
     // abajo, igual pero con los valores, antes de los V y F
     if (Array.isArray(o.pasos) && o.pasos.length > 1) {

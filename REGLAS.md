@@ -973,7 +973,9 @@ Las sumas (Σ) siguen el esquema de abajo.
    izquierdo (un paso por renglón, con su nota) y el derecho se copia igual, con los
    «=» alineados, hasta que los dos miembros son iguales y se marca ✓. Si hace falta,
    el último paso escribe lo que quedó en la forma del miembro derecho («Escribir
-   k + 2 = (k + 1) + 1»).
+   k + 2 = (k + 1) + 1»). **El miembro derecho no se toca nunca**: ni para
+   desarrollar el cuadrado ni para resolver «(k + 1) + 1»; es el miembro izquierdo el
+   que se lleva a la forma del derecho *(validador)*.
 5. Si aparece un polinomio de segundo grado para factorizar (2k² + 3k + 1,
    k² + 4k + 4…): receta C5, dentro del desarrollo.
 

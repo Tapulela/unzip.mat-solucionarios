@@ -1323,53 +1323,6 @@
           "2"
          ]
         },
-        " + (k + 1)"
-       ],
-       "rel": "=",
-       "der": [
-        {
-         "frac": [
-          "k² + 2k + 1 + k + 1 + 2",
-          "2"
-         ]
-        }
-       ],
-       "nota": [
-        "Cuadrado de un binomio:",
-        "(a + b)² = a² + 2ab + b²"
-       ],
-       "notaColor": "producto"
-      },
-      {
-       "izq": [
-        {
-         "frac": [
-          "k² + k + 2",
-          "2"
-         ]
-        },
-        " + (k + 1)"
-       ],
-       "rel": "=",
-       "der": [
-        {
-         "frac": [
-          "k² + 3k + 4",
-          "2"
-         ]
-        }
-       ],
-       "nota": "Sumar los términos semejantes",
-       "notaColor": "suma"
-      },
-      {
-       "izq": [
-        {
-         "frac": [
-          "k² + k + 2",
-          "2"
-         ]
-        },
         " + ",
         {
          "frac": [
@@ -1388,7 +1341,7 @@
        "der": [
         {
          "frac": [
-          "k² + 3k + 4",
+          "(k + 1)² + (k + 1) + 2",
           "2"
          ]
         }
@@ -1409,7 +1362,7 @@
        "der": [
         {
          "frac": [
-          "k² + 3k + 4",
+          "(k + 1)² + (k + 1) + 2",
           "2"
          ]
         }
@@ -1421,7 +1374,10 @@
        "izq": [
         {
          "frac": [
-          "k² + 3k + 4",
+          {
+           "t": "k² + 3k + 4",
+           "color": "suma"
+          },
           "2"
          ]
         }
@@ -1430,7 +1386,115 @@
        "der": [
         {
          "frac": [
-          "k² + 3k + 4",
+          "(k + 1)² + (k + 1) + 2",
+          "2"
+         ]
+        }
+       ],
+       "nota": "Sumar los términos semejantes",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "k² + ",
+           {
+            "t": "2k",
+            "color": "suma"
+           },
+           " + ",
+           {
+            "t": "1",
+            "color": "suma"
+           },
+           " + ",
+           {
+            "t": "k",
+            "color": "suma"
+           },
+           " + ",
+           {
+            "t": "1",
+            "color": "suma"
+           },
+           " + ",
+           {
+            "t": "2",
+            "color": "suma"
+           }
+          ],
+          "2"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)² + (k + 1) + 2",
+          "2"
+         ]
+        }
+       ],
+       "nota": [
+        "Escribir 3k = 2k + k",
+        "y 4 = 1 + 1 + 2"
+       ],
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           {
+            "t": "(k + 1)²",
+            "color": "producto"
+           },
+           " + k + 1 + 2"
+          ],
+          "2"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)² + (k + 1) + 2",
+          "2"
+         ]
+        }
+       ],
+       "nota": [
+        "Cuadrado de un binomio:",
+        "a² + 2ab + b² = (a + b)²"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)² + ",
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           " + 2"
+          ],
+          "2"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)² + (k + 1) + 2",
           "2"
          ]
         },
@@ -1439,8 +1503,8 @@
          "marca": "ok"
         }
        ],
-       "nota": "Sumar los términos semejantes",
-       "notaColor": "suma"
+       "nota": "Agrupar k + 1",
+       "notaColor": "producto"
       }
      ]
     },

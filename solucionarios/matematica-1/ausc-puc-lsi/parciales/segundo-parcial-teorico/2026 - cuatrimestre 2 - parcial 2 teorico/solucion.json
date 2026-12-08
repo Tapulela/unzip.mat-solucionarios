@@ -1687,16 +1687,7 @@
         " + (k + 1) · (k + 1)!"
        ],
        "rel": "=",
-       "der": [
-        "(",
-        {
-         "t": "k + 2",
-         "color": "suma"
-        },
-        ")! − 1"
-       ],
-       "nota": "Resolver la suma: k + 1 + 1 = k + 2",
-       "notaColor": "suma"
+       "der": "((k + 1) + 1)! − 1"
       },
       {
        "izq": [
@@ -1717,7 +1708,7 @@
         " − 1"
        ],
        "rel": "=",
-       "der": "(k + 2)! − 1",
+       "der": "((k + 1) + 1)! − 1",
        "nota": "Sacar factor común (k + 1)!",
        "notaColor": "producto"
       },
@@ -1731,7 +1722,7 @@
         " − 1"
        ],
        "rel": "=",
-       "der": "(k + 2)! − 1",
+       "der": "((k + 1) + 1)! − 1",
        "nota": "Resolver el paréntesis",
        "notaColor": "suma"
       },
@@ -1744,17 +1735,30 @@
         " − 1"
        ],
        "rel": "=",
-       "der": [
-        "(k + 2)! − 1 ",
-        {
-         "marca": "ok"
-        }
-       ],
+       "der": "((k + 1) + 1)! − 1",
        "nota": [
         "(k + 2) · (k + 1)! = (k + 2)!",
         "(definición de factorial)"
        ],
        "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "t": "((k + 1) + 1)!",
+         "color": "suma"
+        },
+        " − 1"
+       ],
+       "rel": "=",
+       "der": [
+        "((k + 1) + 1)! − 1 ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Escribir k + 2 = (k + 1) + 1",
+       "notaColor": "suma"
       }
      ]
     },
