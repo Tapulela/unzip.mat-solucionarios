@@ -5174,7 +5174,7 @@
        "unir": true
       },
       {
-       "texto": "Nota para el estudiante: la clase de un elemento a es [a] = {x ∈ A | (a, x) ∈ ℛ₂}, los elementos relacionados con a.",
+       "texto": "Nota para el estudiante: la clase de un elemento a es [a] = K_{a} = {x ∈ A | (a, x) ∈ ℛ₂}, los elementos relacionados con a.",
        "color": "gris",
        "tam": "S",
        "unir": true
@@ -5182,17 +5182,17 @@
       {
        "pasos": [
         {
-         "izq": "[1]",
+         "izq": "[1] = K_{1}",
          "der": "{1}",
          "color": "azul"
         },
         {
-         "izq": "[2]",
+         "izq": "[2] = K_{2}",
          "der": "{2}",
          "color": "azul"
         },
         {
-         "izq": "[3]",
+         "izq": "[3] = K_{3}",
          "der": "{3}",
          "color": "azul"
         }
@@ -5797,7 +5797,7 @@
        "unir": true
       },
       {
-       "texto": "Nota para el estudiante: la clase de un elemento a es [a] = {x ∈ A | (a, x) ∈ ℛ₃}, los elementos relacionados con a.",
+       "texto": "Nota para el estudiante: la clase de un elemento a es [a] = K_{a} = {x ∈ A | (a, x) ∈ ℛ₃}, los elementos relacionados con a.",
        "color": "gris",
        "tam": "S",
        "unir": true
@@ -5805,17 +5805,17 @@
       {
        "pasos": [
         {
-         "izq": "[1]",
+         "izq": "[1] = K_{1}",
          "der": "{1, 2}",
          "color": "azul"
         },
         {
-         "izq": "[2]",
+         "izq": "[2] = K_{2}",
          "der": "{1, 2}",
          "color": "azul"
         },
         {
-         "izq": "[3]",
+         "izq": "[3] = K_{3}",
          "der": "{3}",
          "color": "azul"
         }
@@ -7642,7 +7642,7 @@
        "unir": true
       },
       {
-       "texto": "Nota para el estudiante: la clase de un elemento a es [a] = {x ∈ A | (a, x) ∈ ℛ}, los elementos relacionados con a.",
+       "texto": "Nota para el estudiante: la clase de un elemento a es [a] = K_{a} = {x ∈ A | (a, x) ∈ ℛ}, los elementos relacionados con a.",
        "color": "gris",
        "tam": "S",
        "unir": true
@@ -7650,27 +7650,27 @@
       {
        "pasos": [
         {
-         "izq": "[a]",
+         "izq": "[a] = K_{a}",
          "der": "{a, b, c}",
          "color": "azul"
         },
         {
-         "izq": "[b]",
+         "izq": "[b] = K_{b}",
          "der": "{a, b, c}",
          "color": "azul"
         },
         {
-         "izq": "[c]",
+         "izq": "[c] = K_{c}",
          "der": "{a, b, c}",
          "color": "azul"
         },
         {
-         "izq": "[8]",
+         "izq": "[8] = K_{8}",
          "der": "{8, 13}",
          "color": "azul"
         },
         {
-         "izq": "[13]",
+         "izq": "[13] = K_{13}",
          "der": "{8, 13}",
          "color": "azul"
         }
@@ -16021,7 +16021,7 @@
        "unir": true
       },
       {
-       "texto": "Nota para el estudiante: la clase de un elemento a es [a] = {x ∈ X | (a, x) ∈ R}, los elementos relacionados con a.",
+       "texto": "Nota para el estudiante: la clase de un elemento a es [a] = K_{a} = {x ∈ X | (a, x) ∈ R}, los elementos relacionados con a.",
        "color": "gris",
        "tam": "S",
        "unir": true
@@ -16029,32 +16029,32 @@
       {
        "pasos": [
         {
-         "izq": "[1]",
+         "izq": "[1] = K_{1}",
          "der": "{1, 3, 5}",
          "color": "azul"
         },
         {
-         "izq": "[2]",
+         "izq": "[2] = K_{2}",
          "der": "{2, 6}",
          "color": "azul"
         },
         {
-         "izq": "[3]",
+         "izq": "[3] = K_{3}",
          "der": "{1, 3, 5}",
          "color": "azul"
         },
         {
-         "izq": "[4]",
+         "izq": "[4] = K_{4}",
          "der": "{4}",
          "color": "azul"
         },
         {
-         "izq": "[5]",
+         "izq": "[5] = K_{5}",
          "der": "{1, 3, 5}",
          "color": "azul"
         },
         {
-         "izq": "[6]",
+         "izq": "[6] = K_{6}",
          "der": "{2, 6}",
          "color": "azul"
         }
@@ -16703,7 +16703,7 @@
        "unir": true
       },
       {
-       "texto": "Nota para el estudiante: la clase de un elemento a es [a] = {x ∈ A | (a, x) ∈ R}, los elementos relacionados con a.",
+       "texto": "Nota para el estudiante: la clase de un elemento a es [a] = K_{a} = {x ∈ A | (a, x) ∈ R}, los elementos relacionados con a.",
        "color": "gris",
        "tam": "S",
        "unir": true
@@ -16711,22 +16711,22 @@
       {
        "pasos": [
         {
-         "izq": "[1]",
+         "izq": "[1] = K_{1}",
          "der": "{1, 2}",
          "color": "azul"
         },
         {
-         "izq": "[2]",
+         "izq": "[2] = K_{2}",
          "der": "{1, 2}",
          "color": "azul"
         },
         {
-         "izq": "[3]",
+         "izq": "[3] = K_{3}",
          "der": "{3, 4}",
          "color": "azul"
         },
         {
-         "izq": "[4]",
+         "izq": "[4] = K_{4}",
          "der": "{3, 4}",
          "color": "azul"
         }

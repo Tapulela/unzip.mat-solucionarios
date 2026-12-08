@@ -1039,7 +1039,7 @@
        "color": "azul"
       },
       {
-       "texto": "Nota para el estudiante: la clase de un real a ≠ 0 es [a] = {a · 3ᵏ / k ∈ ℤ} (…, a/9, a/3, a, 3a, 9a, …), y la del 0 es [0] = {0}.",
+       "texto": "Nota para el estudiante: la clase de un real a ≠ 0 es [a] = K_{a} = {a · 3ᵏ / k ∈ ℤ} (…, a/9, a/3, a, 3a, 9a, …), y la del 0 es [0] = K_{0} = {0}.",
        "color": "gris",
        "tam": "S"
       }

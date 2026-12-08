@@ -97,6 +97,11 @@ function reglas(sol, av) {
   for (const [t, r] of textos(raiz, "", [])) {
     const donde = r.replace(/^\./, "");
     if (/irreflexiv/i.test(t)) av(donde, "se dice «arreflexiva», nunca «irreflexiva»" + R("D3"));
+    // D3: la clase de equivalencia va con las dos notaciones, «[x] = K_{x}»
+    for (const m of t.matchAll(/(?<!√)\[(\([^()[\]]*\)|[A-Za-z0-9]+)\](?!\s*=\s*K_\{)/g)) {
+      if (m[1] === "premisas" || (t[m.index - 1] === "{" && /^\s*\//.test(t.slice(m.index + m[0].length)))) continue;
+      av(donde, `clase de equivalencia «${m[0]}» sin la otra notación: escribir «${m[0]} = K_{${m[1]}}»` + R("D3"));
+    }
     if (/absorci[óo]n(?! (total|parcial))/i.test(t)) av(donde, "la absorción lleva su tipo: «absorción total» o «absorción parcial»" + R("D1, D2"));
     if (/(es|son) (una )?relaci(ón|ones) de orden(?! (amplio|estricto))|\bes de orden(?! (amplio|estricto))/.test(t))
       av(donde, "toda relación de orden lleva su tipo: «de orden amplio» o «de orden estricto»" + R("D3"));

@@ -757,6 +757,13 @@ nombre**, sin escribir la ley)
   también en los recuadros: «R es una relación de orden amplio», nunca «de orden»
   solo. Si la consigna pregunta por «una relación de orden» sin decir cuál, se analizan
   los dos tipos.
+- **Clase de equivalencia: las dos notaciones** *(validador)*. Cada vez que se
+  escribe la clase de x, va con las dos notaciones de la bibliografía, unidas por «=»:
+  «[x] = Kₓ», con K y el elemento como subíndice. En el JSON el subíndice se escribe
+  `K_{x}`, porque la mayoría de las letras no tiene carácter Unicode de subíndice, y la
+  pizarra lo dibuja más chico y bajado: «[1] = K_{1} = {1, 2}»,
+  «[(a, b)] = K_{(a, b)}». Dentro de un conjunto por comprensión, se escribe el
+  conjunto con cada notación: «A/R = {[a] / a ∈ A} = {K_{a} / a ∈ A}».
 
 **Análisis de una propiedad**
 

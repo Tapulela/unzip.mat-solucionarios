@@ -1765,7 +1765,7 @@
        ]
       },
       {
-       "texto": "Nota para el estudiante: como R cumple las propiedades reflexiva, simétrica y transitiva, no se analizan la arreflexiva, la asimétrica ni la atransitiva. Cada clase de equivalencia tiene un solo elemento, [a] = {a}.",
+       "texto": "Nota para el estudiante: como R cumple las propiedades reflexiva, simétrica y transitiva, no se analizan la arreflexiva, la asimétrica ni la atransitiva. Cada clase de equivalencia tiene un solo elemento, [a] = K_{a} = {a}.",
        "color": "gris",
        "tam": "S"
       }
@@ -2467,7 +2467,7 @@
       {
        "pasos": [
         {
-         "izq": "[(a, b)]",
+         "izq": "[(a, b)] = K_{(a, b)}",
          "rel": "=",
          "der": "{(x, y) ∈ ℝ × ℝ | (x, y) V (a, b)}"
         },
@@ -2538,7 +2538,7 @@
       {
        "pasos": [
         {
-         "der": "Por ejemplo, [(1, 2)] es la recta y = 2",
+         "der": "Por ejemplo, [(1, 2)] = K_{(1, 2)} es la recta y = 2",
          "color": "azul"
         },
         {
@@ -2550,7 +2550,7 @@
          "color": "azul"
         },
         {
-         "der": "[(2, −1)] es la recta y = −1 (en rojo).",
+         "der": "[(2, −1)] = K_{(2, −1)} es la recta y = −1 (en rojo).",
          "color": "azul"
         }
        ],

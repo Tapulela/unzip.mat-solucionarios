@@ -1939,7 +1939,7 @@
       {
        "pasos": [
         {
-         "izq": "[a]",
+         "izq": "[a] = K_{a}",
          "der": "{a}",
          "color": "azul"
         }
@@ -1948,7 +1948,7 @@
       {
        "pasos": [
         {
-         "izq": "[b]",
+         "izq": "[b] = K_{b}",
          "der": "{b}",
          "color": "azul"
         }
@@ -1957,14 +1957,14 @@
       {
        "pasos": [
         {
-         "izq": "[c]",
+         "izq": "[c] = K_{c}",
          "der": "{c}",
          "color": "azul"
         }
        ]
       },
       {
-       "texto": "Nota para el estudiante: la clase de x, [x], son los elementos relacionados con x.",
+       "texto": "Nota para el estudiante: la clase de x, [x] = K_{x}, son los elementos relacionados con x.",
        "color": "gris",
        "tam": "S"
       },

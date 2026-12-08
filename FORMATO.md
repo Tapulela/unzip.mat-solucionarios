@@ -149,7 +149,9 @@ pizarra dibuja cada exponente (`x⁻¹`, `2ⁿ⁺¹`, `x²`) como un texto apart
 arriba, con los caracteres comunes («−1»), porque los superíndices de la fuente quedan
 desparejos (el ⁻ alto y el ¹ bajo). En el JSON se siguen escribiendo con Unicode. Un
 subíndice pegado a un superíndice (o al revés) se dibuja apilado, el superíndice justo
-encima del subíndice, como en combinatoria: `V₃⁴`, `V₃ᵏ⁺¹`, `x₁²`. Los
+encima del subíndice, como en combinatoria: `V₃⁴`, `V₃ᵏ⁺¹`, `x₁²`. Un subíndice
+sin carácter Unicode (letras como b o c, o un par) se escribe `_{…}` y se dibuja igual,
+más chico y bajado: `K_{b}`, `K_{(1, 2)}` (las clases de equivalencia, D3). Los
 signos van con sus caracteres: `−` (menos), `·`, `±`, `≤`, `≥`, `≠`, `∈`, `∪`, `∩`, `⇔`,
 `⇒`, `∞`, `π`, `Δ`.
 

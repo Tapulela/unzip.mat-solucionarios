@@ -23029,7 +23029,7 @@
      "color": "azul"
     },
     {
-     "texto": "Nota para el estudiante: como R es de equivalencia, separa a A en clases: [2] = [4] = {2, 4} y [6] = {6}. La partición de A es {{2, 4}, {6}}.",
+     "texto": "Nota para el estudiante: como R es de equivalencia, separa a A en clases: [2] = K_{2} = [4] = K_{4} = {2, 4} y [6] = K_{6} = {6}. La partición de A es {{2, 4}, {6}}.",
      "color": "gris",
      "tam": "S"
     }

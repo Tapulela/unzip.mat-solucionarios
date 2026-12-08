@@ -882,7 +882,7 @@
            "pasos": [
             {
              "rel": "",
-             "der": "[a] = {x ∈ A / (a, x) ∈ R}"
+             "der": "[a] = K_{a} = {x ∈ A / (a, x) ∈ R}"
             }
            ],
            "entero": true
@@ -896,7 +896,7 @@
            "pasos": [
             {
              "rel": "",
-             "der": "A/R = {[a] / a ∈ A}"
+             "der": "A/R = {[a] / a ∈ A} = {K_{a} / a ∈ A}"
             }
            ],
            "entero": true

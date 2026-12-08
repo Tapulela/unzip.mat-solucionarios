@@ -5375,7 +5375,7 @@
        ]
       },
       {
-       "texto": "Como es de equivalencia, sus clases son [1] = {1, 2} y [3] = {3}.",
+       "texto": "Como es de equivalencia, sus clases son [1] = K_{1} = {1, 2} y [3] = K_{3} = {3}.",
        "color": "azul"
       },
       {
