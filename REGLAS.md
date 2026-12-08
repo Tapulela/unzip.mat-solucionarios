@@ -1099,6 +1099,12 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
 No hace falta hacerlo a mano, pero conviene saberlo para no pelear con el resultado:
 
 - Una consigna no se corta entre dos hojas: la pasa entera a la hoja siguiente.
+- Antes de dibujar carga todas las fuentes con una muestra de símbolos (ℝ, →, ∈, ⇒…):
+  la fuente «Código» los toma de una segunda cara (DejaVu Sans) que el navegador
+  baja recién cuando los ve, y si se mide antes, todo lo que va después en el renglón
+  (un exponente, una fracción) queda corrido. Si alguna fuente no terminó de cargar,
+  el resultado lo avisa («No terminaron de cargar las fuentes…»): hay que volver a
+  dibujar. Un dibujo hecho antes de esta corrección queda mal hasta que se redibuja.
 - Al partir un dibujo de la regla de los signos (generadores `inecuaciones2` y
   `racionales`) entre un caso y el siguiente, repite arriba de la hoja nueva la
   cabecera (la inecuación con su llave y la regla, por ejemplo «+/+ ∨ −/−»), con el
