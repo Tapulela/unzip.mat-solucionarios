@@ -3951,7 +3951,7 @@
      ]
     },
     {
-     "texto": "Tengo 315 $.",
+     "texto": "Tengo $ 315.",
      "color": "azul"
     },
     {
@@ -4139,10 +4139,10 @@
     {
      "pasos": [
       {
-       "rel": "",
-       "der": "N = 729",
+       "der": "El menor número que, dividido por 15, 20, 36 y 48, da resto 9 en cada caso es 729",
        "caja": "azul",
-       "color": "azul"
+       "color": "azul",
+       "libre": true
       }
      ]
     },

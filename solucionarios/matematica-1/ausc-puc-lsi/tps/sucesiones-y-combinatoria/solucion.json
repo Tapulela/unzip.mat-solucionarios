@@ -2892,9 +2892,10 @@
          "notaColor": "producto"
         },
         {
-         "der": "Al quinto propietario le costó 65 500 $",
+         "der": "Al quinto propietario la máquina le costó $ 65.500",
          "color": "azul",
-         "caja": "azul"
+         "caja": "azul",
+         "libre": true
         }
        ]
       }
@@ -3075,9 +3076,10 @@
          "der": "2 079 625"
         },
         {
-         "der": "S₇ = 2 079 625 $",
+         "der": "Con 7 propietarios, la suma total pagada por la máquina es de $ 2.079.625",
          "color": "azul",
-         "caja": "azul"
+         "caja": "azul",
+         "libre": true
         }
        ]
       },
@@ -3153,9 +3155,10 @@
          "notaColor": "producto"
         },
         {
-         "der": "C₃ = 35 730,48 $",
+         "der": "Al cabo de 3 años tendremos $ 35.730,48",
          "color": "azul",
-         "caja": "azul"
+         "caja": "azul",
+         "libre": true
         }
        ]
       }
@@ -3207,9 +3210,10 @@
          "notaColor": "producto"
         },
         {
-         "der": "C₅ ≈ 40 146,77 $",
+         "der": "Al cabo de 5 años tendremos aproximadamente $ 40.146,77",
          "color": "azul",
-         "caja": "azul"
+         "caja": "azul",
+         "libre": true
         }
        ]
       }

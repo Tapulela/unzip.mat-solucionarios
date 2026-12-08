@@ -2234,9 +2234,10 @@
          "der": "50"
         },
         {
-         "der": "Té puro: 50 personas",
+         "der": "50 personas tomaban té puro",
          "color": "azul",
-         "caja": true
+         "caja": true,
+         "libre": true
         }
        ]
       }
@@ -2264,9 +2265,10 @@
          "der": "10"
         },
         {
-         "der": "Leche pura: 10 personas",
+         "der": "10 personas tomaban leche pura",
          "color": "azul",
-         "caja": true
+         "caja": true,
+         "libre": true
         }
        ]
       }
@@ -2335,9 +2337,10 @@
          "der": "70"
         },
         {
-         "der": "Café puro: 70 personas",
+         "der": "70 personas tomaban café puro",
          "color": "azul",
-         "caja": true
+         "caja": true,
+         "libre": true
         }
        ]
       }
@@ -2369,9 +2372,10 @@
          "der": "50"
         },
         {
-         "der": "Ninguna: 50 personas",
+         "der": "50 personas no tomaban ninguna de estas tres cosas al desayuno",
          "color": "azul",
-         "caja": true
+         "caja": true,
+         "libre": true
         }
        ],
        "tam": "S"

@@ -2377,9 +2377,10 @@
          "notaColor": "producto"
         },
         {
-         "der": "v(1) = 1 km/h",
+         "der": "En t = 1 hora, la velocidad del móvil es de 1 km/h",
          "color": "azul",
-         "caja": "azul"
+         "caja": "azul",
+         "libre": true
         }
        ]
       }
@@ -2396,9 +2397,10 @@
       {
        "pasos": [
         {
-         "der": "La velocidad tiende a 0 km/h",
+         "der": "Al aumentar el tiempo, la velocidad del móvil tiende a 0 km/h",
          "color": "azul",
-         "caja": "azul"
+         "caja": "azul",
+         "libre": true
         }
        ]
       }
@@ -2415,9 +2417,10 @@
       {
        "pasos": [
         {
-         "der": "Es decreciente",
+         "der": "Es una función decreciente: a medida que pasa el tiempo, el móvil va más despacio",
          "color": "azul",
-         "caja": "azul"
+         "caja": "azul",
+         "libre": true
         }
        ]
       }

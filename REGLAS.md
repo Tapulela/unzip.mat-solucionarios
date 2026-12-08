@@ -126,6 +126,14 @@ Antes de entregar, cada resolución cumple:
 - **Ejercicios en partes.** Si hay que probar o resolver dos cosas (por ejemplo
   «C ⊂ A y A ≠ C»), cada una lleva un título («Primera parte: C ⊆ A») y termina con su
   conclusión, de modo que se vea dónde empieza y dónde termina cada análisis.
+- **Un problema se responde con una oración, en el contexto de la consigna** (comprensión
+  de texto): no alcanza con el valor calculado («S₇ = 2 079 625 $»), se contesta la
+  pregunta con sus palabras: «Con 7 propietarios, la suma total pagada por la máquina
+  es de $ 2.079.625». Los montos van con el signo adelante y puntos de miles
+  («$ 65.500», «$ 1.610,51»). Vale para todo ejercicio con una pregunta sobre una
+  situación (dinero, personas, velocidad, el número que se busca). La cuenta puede
+  terminar en «= 2 079 625», y la oración va en el recuadro. **En el JSON:** el renglón
+  de la respuesta, sin `izq` ni `rel` y con `"libre": true` si el bloque tiene notas.
 - **Las respuestas van en azul**: los textos de respuesta, las proposiciones simples de
   una traducción y el resultado en recuadro. **En el JSON:** `"color": "azul"`.
 - **Las explicaciones de apoyo van en gris y chicas, y empiezan con «Nota para el
