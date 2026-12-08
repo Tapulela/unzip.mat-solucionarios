@@ -1027,6 +1027,14 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
 
 ## D8. Funciones
 
+- **Una propiedad que no se cumple se escribe y se refuta con un contraejemplo y su
+  tabla de verdad** (C2), como la paridad: «Definición general de función inyectiva:»
+  (∀a, b: a, b ∈ Dom f ∧ f(a) = f(b) → a = b), «Definición aplicada en el contexto de
+  este ejercicio:», las cuentas del contraejemplo, el caso evaluado con `valores`
+  («a = 1, b = −1 ⇒ 1, −1 ∈ ℝ ∧ 1 = 1 → 1 = −1», V ∧ V → F) y la conclusión. Para la
+  sobreyectividad, ∀y: y ∈ Codom f → ∃x ∈ Dom f: f(x) = y; se muestra antes por qué el
+  ∃ es falso para ese y (se despeja x y no queda en el dominio), y en el caso evaluado
+  el ∃ queda como está. Vale para par, impar, inyectiva, sobreyectiva y biyectiva.
 - **¿Es función? Se nombra la condición que falla**: una relación de A en B es función
   si cumple la existencia (todo elemento de A tiene imagen) y la unicidad (esa imagen
   es única). Cuando no es función se dice explícitamente cuál no se cumple: «No se

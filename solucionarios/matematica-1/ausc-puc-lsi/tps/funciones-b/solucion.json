@@ -308,24 +308,60 @@
      "marcador": "3.a",
      "bloques": [
       {
-       "texto": "Dos números distintos tienen la misma imagen:"
+       "texto": "Definición general de función inyectiva:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀a, b: a, b ∈ Dom f ∧ f(a) = f(b) → a = b",
+       "color": "azul"
+      },
+      {
+       "texto": "Definición aplicada en el contexto de este ejercicio:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀a, b: a, b ∈ ℝ ∧ a² = b² → a = b",
+       "color": "azul"
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
       },
       {
        "pasos": [
         {
          "izq": "f(1)",
-         "rel": "=",
          "der": "1² = 1"
         },
         {
          "izq": "f(−1)",
-         "rel": "=",
          "der": "(−1)² = 1"
         }
        ]
       },
       {
-       "texto": "f(1) = f(−1) con 1 ≠ −1: no es inyectiva. La afirmación es falsa.",
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a = 1, b = −1  ⇒  1, −1 ∈ ℝ ∧ f(1) = f(−1) → 1 = −1"
+        },
+        {
+         "rel": "",
+         "der": "a = 1, b = −1  ⇒  1, −1 ∈ ℝ ∧ 1 = 1 → 1 = −1",
+         "valores": [
+          "V",
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para a = 1 y b = −1 la proposición es falsa, por lo tanto f no es inyectiva. La afirmación es falsa.",
        "color": "azul"
       }
      ]
@@ -944,6 +980,83 @@
        "texto": "n = y − 2 ∈ ℕ solo si y − 2 ≥ 1, es decir, y ≥ 3. El 1 y el 2 no son imagen de ningún natural."
       },
       {
+       "texto": "Definición general de función sobreyectiva:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀y: y ∈ Codom f → ∃x ∈ Dom f: f(x) = y",
+       "color": "azul"
+      },
+      {
+       "texto": "Definición aplicada en el contexto de este ejercicio:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀y: y ∈ ℕ → ∃n ∈ ℕ: n + 2 = y",
+       "color": "azul"
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "n + 2",
+         "der": "1"
+        },
+        {
+         "izq": [
+          "n + 2 ",
+          {
+           "t": "− 2",
+           "color": "suma"
+          }
+         ],
+         "der": [
+          "1 ",
+          {
+           "t": "− 2",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "n",
+         "der": "−1"
+        }
+       ]
+      },
+      {
+       "texto": "−1 ∉ ℕ: ningún natural tiene imagen 1, así que «∃n ∈ ℕ: n + 2 = 1» es falsa."
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "y = 1  ⇒  1 ∈ ℕ → ∃n ∈ ℕ: f(n) = 1"
+        },
+        {
+         "rel": "",
+         "der": "y = 1  ⇒  1 ∈ ℕ → ∃n ∈ ℕ: n + 2 = 1",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para y = 1 la proposición es falsa, por lo tanto f no es sobreyectiva.",
+       "color": "azul"
+      },
+      {
        "pasos": [
         {
          "der": "Im f = {3, 4, 5, …} ≠ ℕ: inyectiva, no sobreyectiva",
@@ -1039,6 +1152,80 @@
        "texto": "z es entero solo si y + 2 es múltiplo de 3. Por ejemplo, y = 0 no es imagen: z = 2/3 ∉ ℤ."
       },
       {
+       "texto": "Definición general de función sobreyectiva:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀y: y ∈ Codom f → ∃x ∈ Dom f: f(x) = y",
+       "color": "azul"
+      },
+      {
+       "texto": "Definición aplicada en el contexto de este ejercicio:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀y: y ∈ ℤ → ∃z ∈ ℤ: 3z − 2 = y",
+       "color": "azul"
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "3z − 2",
+         "der": "0"
+        },
+        {
+         "izq": "3z",
+         "der": "2",
+         "nota": "Sumar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "z",
+         "der": [
+          {
+           "frac": [
+            "2",
+            "3"
+           ]
+          }
+         ],
+         "nota": "Dividir los dos miembros por 3",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "2/3 ∉ ℤ: ningún entero tiene imagen 0, así que «∃z ∈ ℤ: 3z − 2 = 0» es falsa."
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "y = 0  ⇒  0 ∈ ℤ → ∃z ∈ ℤ: g(z) = 0"
+        },
+        {
+         "rel": "",
+         "der": "y = 0  ⇒  0 ∈ ℤ → ∃z ∈ ℤ: 3z − 2 = 0",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para y = 0 la proposición es falsa, por lo tanto g no es sobreyectiva.",
+       "color": "azul"
+      },
+      {
        "pasos": [
         {
          "der": "Im g = {…, −5, −2, 1, 4, 7, …} ≠ ℤ: inyectiva, no sobreyectiva",
@@ -1056,7 +1243,61 @@
      "marcador": "8.c: b(x) = x² − 1",
      "bloques": [
       {
-       "texto": "No es inyectiva: b(1) = 1² − 1 = 0 y b(−1) = (−1)² − 1 = 0, con 1 ≠ −1."
+       "texto": "Definición general de función inyectiva:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀a, b: a, b ∈ Dom f ∧ f(a) = f(b) → a = b",
+       "color": "azul"
+      },
+      {
+       "texto": "Definición aplicada en el contexto de este ejercicio:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀a, b: a, b ∈ ℝ ∧ a² − 1 = b² − 1 → a = b",
+       "color": "azul"
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "b(1)",
+         "der": "1² − 1 = 0"
+        },
+        {
+         "izq": "b(−1)",
+         "der": "(−1)² − 1 = 0"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a = 1, b = −1  ⇒  1, −1 ∈ ℝ ∧ b(1) = b(−1) → 1 = −1"
+        },
+        {
+         "rel": "",
+         "der": "a = 1, b = −1  ⇒  1, −1 ∈ ℝ ∧ 0 = 0 → 1 = −1",
+         "valores": [
+          "V",
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para a = 1 y b = −1 la proposición es falsa, por lo tanto b no es inyectiva.",
+       "color": "azul"
       },
       {
        "texto": "Imagen: se despeja x de y = x² − 1:"
@@ -1086,6 +1327,67 @@
       },
       {
        "texto": "La raíz existe solo si y + 1 ≥ 0, es decir, y ≥ −1. Por ejemplo, y = −2 no es imagen."
+      },
+      {
+       "texto": "Definición general de función sobreyectiva:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀y: y ∈ Codom f → ∃x ∈ Dom f: f(x) = y",
+       "color": "azul"
+      },
+      {
+       "texto": "Definición aplicada en el contexto de este ejercicio:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀y: y ∈ ℝ → ∃x ∈ ℝ: x² − 1 = y",
+       "color": "azul"
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "x² − 1",
+         "der": "−2"
+        },
+        {
+         "izq": "x²",
+         "der": "−1",
+         "nota": "Sumar 1 en los dos miembros",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "Ningún número real elevado al cuadrado da negativo: ningún x real tiene imagen −2, así que «∃x ∈ ℝ: x² − 1 = −2» es falsa."
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "y = −2  ⇒  −2 ∈ ℝ → ∃x ∈ ℝ: b(x) = −2"
+        },
+        {
+         "rel": "",
+         "der": "y = −2  ⇒  −2 ∈ ℝ → ∃x ∈ ℝ: x² − 1 = −2",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para y = −2 la proposición es falsa, por lo tanto b no es sobreyectiva.",
+       "color": "azul"
       },
       {
        "pasos": [
@@ -1170,6 +1472,85 @@
       },
       {
        "texto": "Imagen: y = n² + 2n = (n + 1)² − 1, con n ∈ ℕ. La menor es f(1) = 3, y después 8, 15, 24, … (un cuadrado menos 1). Por ejemplo, 1 no es imagen."
+      },
+      {
+       "texto": "Definición general de función sobreyectiva:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀y: y ∈ Codom f → ∃x ∈ Dom f: f(x) = y",
+       "color": "azul"
+      },
+      {
+       "texto": "Definición aplicada en el contexto de este ejercicio:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": " ∀y: y ∈ ℕ → ∃n ∈ ℕ: n² + 2n = y",
+       "color": "azul"
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "n² + 2n",
+         "der": "1"
+        },
+        {
+         "izq": "n² + 2n + 1",
+         "der": "2",
+         "nota": "Sumar 1 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "(n + 1)²",
+         "der": "2",
+         "nota": "Trinomio cuadrado perfecto",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n + 1",
+         "der": "√2",
+         "nota": "Raíz cuadrada (n + 1 > 0)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n",
+         "der": "√2 − 1",
+         "nota": "Restar 1 en los dos miembros",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "√2 − 1 ≈ 0,41 ∉ ℕ: ningún natural tiene imagen 1, así que «∃n ∈ ℕ: n² + 2n = 1» es falsa."
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "y = 1  ⇒  1 ∈ ℕ → ∃n ∈ ℕ: f(n) = 1"
+        },
+        {
+         "rel": "",
+         "der": "y = 1  ⇒  1 ∈ ℕ → ∃n ∈ ℕ: n² + 2n = 1",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para y = 1 la proposición es falsa, por lo tanto f no es sobreyectiva.",
+       "color": "azul"
       },
       {
        "pasos": [
