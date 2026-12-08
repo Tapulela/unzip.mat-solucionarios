@@ -576,9 +576,11 @@ orden:
    «Trinomio cuadrado perfecto con a = k y b = 2: a² + 2ab + b² = (a + b)²» (o (a − b)²
    si el término del medio es negativo). a y b en los colores `a` y `b`. Nada más: sin
    buscar las bases ni verificar el doble producto aparte.
-2. **Descomposición, caso 1**: ax² + bx + c con b = a + c o b = −(a + c)
-   (2k² + 3k + 1, x² − 2x − 3). El nombre «caso 1» es el de la filmina de la cátedra
-   (y del generador de factorización de la pizarra), no de una bibliografía. Texto
+2. **Descomposición, caso ax² + (a + c)x + c**: ax² + bx + c con b = a + c o
+   b = −(a + c) (2k² + 3k + 1, x² − 2x − 3). Los casos de la descomposición se nombran
+   por su forma, nunca «caso 1, 2 o 3»: caso ax² + (a + c)x + c (b = a + c), caso
+   x² + bx + c (a = 1: p + q = b, p · q = c) y caso ax² + bx + c (p + q = b,
+   p · q = a · c), como el generador de factorización de la pizarra. Texto
    antes: «Para factorizar 2k² + 3k + 1 se aplica descomposición: el término lineal se
    arma con a y c (b = a + c, 3 = 2 + 1):». Pasos: el polinomio; reescribir el término
    lineal como suma o resta de a y c («= 2k² + (2 + 1)k + 1», nota «Escribir 3k como

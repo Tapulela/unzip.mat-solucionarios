@@ -3817,7 +3817,7 @@
           ]
         },
         {
-          "texto": "Nota para el estudiante: 4x² + 9x + 2 no es trinomio cuadrado perfecto ni sirve la descomposición caso 1 (a + c = 6 ≠ 9), así que se factoriza con la fórmula cuadrática.",
+          "texto": "Nota para el estudiante: 4x² + 9x + 2 no es trinomio cuadrado perfecto ni sirve la descomposición caso ax² + (a + c)x + c (a + c = 6 ≠ 9), así que se factoriza con la fórmula cuadrática.",
           "color": "gris",
           "tam": "S"
         },

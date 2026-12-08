@@ -1344,7 +1344,7 @@
      "enunciado": "x² − 10x + 21 > 0",
      "bloques": [
       {
-       "texto": "Nota para el estudiante: x² − 10x + 21 no es un trinomio cuadrado perfecto y no se puede descomponer con el caso 1 (−10 ≠ 1 + 21 y −10 ≠ −(1 + 21)), por eso se factoriza con la fórmula cuadrática.",
+       "texto": "Nota para el estudiante: x² − 10x + 21 no es un trinomio cuadrado perfecto y no se puede descomponer con el caso ax² + (a + c)x + c (−10 ≠ 1 + 21 y −10 ≠ −(1 + 21)), por eso se factoriza con la fórmula cuadrática.",
        "color": "gris",
        "tam": "S",
        "unir": true
