@@ -1,0 +1,87 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 31 de julio de 2024",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 31/07/2024",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2024,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 31/07/2024 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Modus ponens con tabla de verdad",
+   "enunciado": "Demostrar que el siguiente argumento es válido: A → B, A ⊢ B (modus ponendo ponens). Utilice la tabla de verdad.",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Impares entre 1 y 14 primos",
+   "enunciado": "Dar el valor de verdad de la siguiente proposición:\n¿Es cierto que ∀n ∈ ℕ con 1 < n < 14 y n impar, n es primo?",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: B − A = B ∩ Aᶜ",
+   "enunciado": "Demostrar B − A = B ∩ Aᶜ aplicando las propiedades.",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Propiedades de la cardinalidad",
+   "enunciado": "Escriba las propiedades de la cardinalidad.",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Inducción, suma de cubos",
+   "enunciado": [
+    "Demostrar por inducción",
+    [
+     {
+      "sumatoria": true,
+      "desde": "i = 1",
+      "hasta": "n"
+     },
+     "i³ = ",
+     {
+      "frac": [
+       "n²(n + 1)²",
+       "4"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  }
+ ]
+}

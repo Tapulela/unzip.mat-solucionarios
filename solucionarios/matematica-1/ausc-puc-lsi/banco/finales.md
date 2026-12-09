@@ -2,32 +2,62 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 1. Ejercicios: 10. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 2. Ejercicios: 15. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 1 |
+| [Lógica proposicional](#tema-logica-proposicional) | 3 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 2 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 1 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 1 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 1 |
-| [Inducción](#tema-induccion) | 1 |
+| [Números naturales y enteros](#tema-naturales-y-enteros) | 1 |
+| [Inducción](#tema-induccion) | 2 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 1 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 1 |
 | [Combinatoria](#tema-combinatoria) | 1 |
 | [Funciones](#tema-funciones) | 1 |
 | [Números complejos](#tema-numeros-complejos) | 1 |
 
-Todavía sin ejercicios: Teoría de conjuntos, Números naturales y enteros, Números racionales y reales.
+Todavía sin ejercicios: Números racionales y reales.
 
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final regular · 31 de julio de 2024 · Ejercicio 1
+
+Demostrar que el siguiente argumento es válido: A → B, A ⊢ B (modus ponendo ponens). Utilice la tabla de verdad.
+
+[Resolución](../finales/2024-07-31%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 31 de julio de 2024 · Ejercicio 2
+
+Dar el valor de verdad de la siguiente proposición: ¿Es cierto que ∀n ∈ ℕ con 1 \< n \< 14 y n impar, n es primo?
+
+También: Números naturales y enteros. [Resolución](../finales/2024-07-31%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 3
 
 Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a cada constante proposicional que uses, y escribiéndolos en forma condicional con la conclusión como consecuente: Aprobaré lógica, si Dios quiere. Aprobaré lógica si y sólo si estudio y hago todos los ejercicios. Sin embargo, no he hecho los ejercicios, así que Dios no quiere que apruebe lógica
 
 [Resolución](../finales/2023-08-01%20-%20final%20-%20libre/solucion.json)
+
+<a id="tema-teoria-de-conjuntos"></a>
+
+## Teoría de conjuntos
+
+### Examen final regular · 31 de julio de 2024 · Ejercicio 3
+
+Demostrar B − A = B ∩ Aᶜ aplicando las propiedades.
+
+[Resolución](../finales/2024-07-31%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 31 de julio de 2024 · Ejercicio 4
+
+Escriba las propiedades de la cardinalidad.
+
+[Resolución](../finales/2024-07-31%20-%20final%20-%20regular/solucion.json)
 
 <a id="tema-relaciones-binarias"></a>
 
@@ -59,9 +89,25 @@ Dado el siguiente esquema obtenga la función de salida (S) y simplifíquela
 
 [Resolución](../finales/2023-08-01%20-%20final%20-%20libre/solucion.json)
 
+<a id="tema-naturales-y-enteros"></a>
+
+## Números naturales y enteros
+
+### Examen final regular · 31 de julio de 2024 · Ejercicio 2
+
+Dar el valor de verdad de la siguiente proposición: ¿Es cierto que ∀n ∈ ℕ con 1 \< n \< 14 y n impar, n es primo?
+
+También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final%20-%20regular/solucion.json)
+
 <a id="tema-induccion"></a>
 
 ## Inducción
+
+### Examen final regular · 31 de julio de 2024 · Ejercicio 5
+
+Demostrar por inducción Σ(i = 1 → n) i³ = (n²(n + 1)²)/4
+
+[Resolución](../finales/2024-07-31%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 5
 

@@ -1,0 +1,900 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 31 de julio de 2024",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 31/07/2024",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2024,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 31/07/2024 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 1: Modus ponens con tabla de verdad",
+   "enunciado": "Demostrar que el siguiente argumento es válido: A → B, A ⊢ B (modus ponendo ponens). Utilice la tabla de verdad.",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": "Premisas:  A → B,   A",
+       "color": "azul"
+      },
+      {
+       "der": "Conclusión:  B",
+       "color": "azul"
+      },
+      {
+       "der": "Forma:  [(A → B) ∧ A] → B",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: se arma la tabla de verdad de la forma [premisas] → conclusión. El argumento es válido si es una tautología.",
+     "color": "gris",
+     "tam": "S",
+     "unir": true
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "A → B",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "(A → B) ∧ A",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "[(A → B) ∧ A] → B",
+        "color": "#1971c2"
+       }
+      ],
+      "nVars": 2,
+      "nombres": "A, B",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "[(A → B) ∧ A] → B: Tautología",
+     "color": "azul"
+    },
+    {
+     "texto": "En la única fila en la que las dos premisas son verdaderas (A = V, B = V), la conclusión B también es verdadera.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "Tautología: el argumento A → B, A ⊢ B es válido",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede probar con las leyes del álgebra proposicional, mostrando que [(A → B) ∧ A] → B ≡ V. Se eligió la tabla de verdad porque lo pide la consigna.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "logica-proposicional",
+    "naturales-y-enteros"
+   ],
+   "marcador": "Ejercicio 2: Impares entre 1 y 14 primos",
+   "enunciado": "Dar el valor de verdad de la siguiente proposición:\n¿Es cierto que ∀n ∈ ℕ con 1 < n < 14 y n impar, n es primo?",
+   "bloques": [
+    {
+     "texto": "Los naturales impares con 1 < n < 14 son 3, 5, 7, 9, 11 y 13. El 9 no es primo, porque 9 = 3 · 3: además de 1 y de 9, tiene al 3 como divisor.",
+     "color": "azul"
+    },
+    {
+     "texto": "La proposición es falsa. Se demuestra con un contraejemplo, un caso en el que la implicación es falsa.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "Como implicación:  ∀n: n ∈ ℕ ∧ 1 < n < 14 ∧ n es impar → n es primo",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Para n = 9: 9 ∈ ℕ es verdadera, 1 < 9 < 14 es verdadera, 9 es impar es verdadera, y 9 es primo es falsa porque 9 = 3 · 3.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "n = 9  ⇒  9 ∈ ℕ ∧ 1 < 9 < 14 ∧ 9 es impar → 9 es primo",
+       "valores": [
+        "V",
+        "V",
+        "V",
+        "F"
+       ]
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Para n = 9 la implicación es falsa, por lo tanto no se cumple para todo n natural impar con 1 < n < 14.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "«∀n ∈ ℕ con 1 < n < 14 y n impar, n es primo» es falsa",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 3: B − A = B ∩ Aᶜ",
+   "enunciado": "Demostrar B − A = B ∩ Aᶜ aplicando las propiedades.",
+   "bloques": [
+    {
+     "texto": "Se parte del miembro izquierdo y, con las definiciones de diferencia, de complemento y de intersección, se llega al miembro derecho.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "B − A",
+       "rel": "=",
+       "der": "{x ∈ U : x ∈ B ∧ x ∉ A}"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "{x ∈ U : x ∈ B ∧ ",
+        {
+         "t": "x ∈ Aᶜ",
+         "color": "producto"
+        },
+        "}"
+       ],
+       "nota": [
+        "Definición de complemento:",
+        "x ∉ A ⇔ x ∈ Aᶜ"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "B ∩ Aᶜ",
+         "color": "producto"
+        }
+       ],
+       "nota": [
+        "Definición de intersección:",
+        "x ∈ B ∧ x ∈ Aᶜ ⇔ x ∈ B ∩ Aᶜ"
+       ],
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: el primer renglón es la definición de diferencia: B − A tiene los elementos que están en B y no están en A. U es el conjunto universal.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "der": "B − A = B ∩ Aᶜ",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 4: Propiedades de la cardinalidad",
+   "enunciado": "Escriba las propiedades de la cardinalidad.",
+   "bloques": [
+    {
+     "texto": "La cardinalidad |A| de un conjunto finito A es la cantidad de elementos que tiene. Para A, B y C conjuntos finitos de un universal U:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "1) El conjunto vacío tiene cardinal 0:  |∅| = 0",
+       "color": "azul"
+      },
+      {
+       "der": "2) Si A ⊆ B, entonces  |A| ≤ |B|",
+       "color": "azul"
+      },
+      {
+       "der": "3) Unión:  |A ∪ B| = |A| + |B| − |A ∩ B|",
+       "color": "azul"
+      },
+      {
+       "der": "4) Si A y B son disjuntos (A ∩ B = ∅):  |A ∪ B| = |A| + |B|",
+       "color": "azul"
+      },
+      {
+       "der": "5) Unión de tres conjuntos:",
+       "color": "azul"
+      },
+      {
+       "der": "      |A ∪ B ∪ C| = |A| + |B| + |C| − |A ∩ B| − |A ∩ C|",
+       "color": "azul"
+      },
+      {
+       "der": "                          − |B ∩ C| + |A ∩ B ∩ C|",
+       "color": "azul"
+      },
+      {
+       "der": "6) Diferencia:  |A − B| = |A| − |A ∩ B|",
+       "color": "azul"
+      },
+      {
+       "der": "7) Complemento:  |Aᶜ| = |U| − |A|",
+       "color": "azul"
+      },
+      {
+       "der": "8) Diferencia simétrica:  |A Δ B| = |A| + |B| − 2 · |A ∩ B|",
+       "color": "azul"
+      },
+      {
+       "der": "9) Producto cartesiano:  |A × B| = |A| · |B|",
+       "color": "azul"
+      },
+      {
+       "der": "10) Conjunto de partes:  |P(A)| = 2ⁿ, si |A| = n",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: la propiedad 3 resta |A ∩ B| porque los elementos que están en A y en B se cuentan dos veces al sumar |A| + |B|. La 5 es la misma idea con tres conjuntos (principio de inclusión y exclusión).",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "induccion"
+   ],
+   "marcador": "Ejercicio 5: Inducción, suma de cubos",
+   "enunciado": [
+    "Demostrar por inducción",
+    [
+     {
+      "sumatoria": true,
+      "desde": "i = 1",
+      "hasta": "n"
+     },
+     "i³ = ",
+     {
+      "frac": [
+       "n²(n + 1)²",
+       "4"
+      ]
+     }
+    ]
+   ],
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": [
+        "1³ + 2³ + 3³ + … + n³ = ",
+        {
+         "frac": [
+          "n²(n + 1)²",
+          "4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 1: Probar para n = 1",
+        "color": "azul"
+       }
+      },
+      {
+       "izq": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        "³"
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "1",
+            "color": "producto"
+           },
+           "²(",
+           {
+            "t": "1",
+            "color": "producto"
+           },
+           " + 1)²"
+          ],
+          "4"
+         ]
+        }
+       ],
+       "nota": "Reemplazar n = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "1",
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "1 · ",
+           {
+            "t": "2",
+            "color": "suma"
+           },
+           "²"
+          ],
+          "4"
+         ]
+        }
+       ],
+       "nota": "Resolver el paréntesis",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "1",
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "1 · ",
+           {
+            "t": "4",
+            "color": "producto"
+           }
+          ],
+          "4"
+         ]
+        }
+       ],
+       "nota": "Resolver la potencia",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "1",
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "4",
+            "color": "producto"
+           }
+          ],
+          "4"
+         ]
+        }
+       ],
+       "nota": "Multiplicar",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "1",
+       "rel": "=",
+       "der": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Dividir",
+       "notaColor": "producto"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 2: Plantear para n = k (hipótesis de inducción)",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": [
+        "1³ + 2³ + 3³ + … + k³ = ",
+        {
+         "frac": [
+          "k²(k + 1)²",
+          "4"
+         ]
+        }
+       ],
+       "caja": "#e8590c"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 3: Probar para n = k + 1",
+        "color": "azul"
+       }
+      },
+      {
+       "der": [
+        "1³ + 2³ + … + k³",
+        " + ",
+        "(",
+        {
+         "t": "k + 1",
+         "color": "producto"
+        },
+        ")³",
+        " = ",
+        {
+         "frac": [
+          [
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           "²(",
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           " + 1)²"
+          ],
+          "4"
+         ]
+        }
+       ],
+       "libre": true,
+       "nota": "Reemplazar n = k + 1",
+       "notaColor": "producto",
+       "arriba": [
+        {
+         "de": 0,
+         "a": 0,
+         "texto": "k términos",
+         "color": "suma"
+        },
+        {
+         "de": 2,
+         "a": 4,
+         "texto": "término k + 1",
+         "color": "suma"
+        }
+       ],
+       "marcar": {
+        "de": 0,
+        "a": 0,
+        "texto": [
+         "Aplicar hipótesis de inducción"
+        ],
+        "color": "#e8590c"
+       }
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "k²(k + 1)²",
+          "4"
+         ],
+         "color": "#e8590c"
+        },
+        " + (k + 1)³"
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)²((k + 1) + 1)²",
+          "4"
+         ]
+        }
+       ]
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "k²(k + 1)²",
+          "4"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          [
+           {
+            "t": "4 · ",
+            "color": "producto"
+           },
+           "(k + 1)³"
+          ],
+          {
+           "t": "4",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)²((k + 1) + 1)²",
+          "4"
+         ]
+        }
+       ],
+       "nota": [
+        "Denominador común 4: multiplicar",
+        "numerador y denominador por 4"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "k²(k + 1)²",
+           {
+            "t": " + ",
+            "color": "suma"
+           },
+           "4(k + 1)³"
+          ],
+          "4"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)²((k + 1) + 1)²",
+          "4"
+         ]
+        }
+       ],
+       "nota": "Sumar las fracciones",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           {
+            "t": "(k + 1)²[",
+            "color": "producto"
+           },
+           "k²",
+           {
+            "t": " + ",
+            "color": "producto"
+           },
+           "4(k + 1)",
+           {
+            "t": "]",
+            "color": "producto"
+           }
+          ],
+          "4"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)²((k + 1) + 1)²",
+          "4"
+         ]
+        }
+       ],
+       "nota": "Sacar factor común (k + 1)²",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)²[k² + ",
+           {
+            "t": "4k + 4",
+            "color": "producto"
+           },
+           "]"
+          ],
+          "4"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)²((k + 1) + 1)²",
+          "4"
+         ]
+        }
+       ],
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "texto": "Para factorizar k² + 4k + 4 se aplica trinomio cuadrado perfecto:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "k² + 4k + 4"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "k",
+         "color": "a"
+        },
+        "² + 2 · ",
+        {
+         "t": "k",
+         "color": "a"
+        },
+        " · ",
+        {
+         "t": "2",
+         "color": "b"
+        },
+        " + ",
+        {
+         "t": "2",
+         "color": "b"
+        },
+        "²"
+       ],
+       "nota": "Reescribir como a² + 2ab + b²",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(",
+        {
+         "t": "k",
+         "color": "a"
+        },
+        " + ",
+        {
+         "t": "2",
+         "color": "b"
+        },
+        ")²"
+       ],
+       "nota": [
+        "Trinomio cuadrado perfecto con a = k y b = 2:",
+        "a² + 2ab + b² = (a + b)²"
+       ],
+       "notaColor": "producto",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "izq": [
+        {
+         "frac": [
+          "(k + 1)²[k² + 4k + 4]",
+          "4"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)²((k + 1) + 1)²",
+          "4"
+         ]
+        }
+       ]
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)²",
+           {
+            "t": "(k + 2)²",
+            "color": "producto"
+           }
+          ],
+          "4"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)²((k + 1) + 1)²",
+          "4"
+         ]
+        }
+       ],
+       "nota": "Reemplazar la factorización",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)²(",
+           {
+            "t": "(k + 1) + 1",
+            "color": "suma"
+           },
+           ")²"
+          ],
+          "4"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)²((k + 1) + 1)²",
+          "4"
+         ]
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Escribir k + 2 = (k + 1) + 1",
+       "notaColor": "suma"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "texto": "Los dos miembros son iguales: vale para n = k + 1. Como vale para n = 1 y P(k) → P(k + 1), por inducción vale para todo n ∈ ℕ:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        {
+         "sumatoria": true,
+         "desde": "i = 1",
+         "hasta": "n"
+        },
+        " i³ = ",
+        {
+         "frac": [
+          "n²(n + 1)²",
+          "4"
+         ]
+        },
+        ", para todo n ∈ ℕ"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
