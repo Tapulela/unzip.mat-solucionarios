@@ -1006,6 +1006,13 @@ alternativa del principio de inducción):
 
 Las sumas (Σ) siguen el esquema de abajo.
 
+**La sumatoria y la productoria se dibujan**: la Σ (o la Π) grande, del alto de una
+fracción, con «i = 1» abajo y «n» arriba, en la consigna y en la resolución; nunca
+«Σᵢ₌₁ⁿ» ni «Πᵢ₌₁ⁿ» con subíndices en un texto, que queda del tamaño de una letra.
+**En el JSON:** el item `{ "sumatoria": true, "desde": "i = 1", "hasta": "n" }` (o
+`{ "productoria": true, … }`) y después la expresión que se suma o se multiplica.
+*(validador)*
+
 **Inducción, paso 3**, como en el pizarrón:
 
 1. Título «Paso 3: Probar para n = k + 1» y, en la nota, «Reemplazar n = k + 1».

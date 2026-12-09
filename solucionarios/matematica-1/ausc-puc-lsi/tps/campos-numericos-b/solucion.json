@@ -876,12 +876,19 @@
    "numero": 4,
    "enunciado": [
     "Demostrar por inducción que para todo número natural n,",
-    "Σᵢ₌₁ⁿ (2i − 1) = 1 + 3 + 5 + 7 + … + (2n − 1) = n²"
+    [
+     {
+      "sumatoria": true,
+      "desde": "i = 1",
+      "hasta": "n"
+     },
+     "(2i − 1) = 1 + 3 + 5 + 7 + … + (2n − 1) = n²"
+    ]
    ],
    "marcador": "Ejercicio 4: 1 + 3 + … + (2n − 1) = n²",
    "bloques": [
     {
-     "texto": "Nota para el estudiante: en la consigna sobra un paréntesis después de (2i − 1). La suma Σᵢ₌₁ⁿ (2i − 1) es 1 + 3 + 5 + … + (2n − 1).",
+     "texto": "Nota para el estudiante: en la consigna sobra un paréntesis después de (2i − 1). La suma de los términos (2i − 1), desde i = 1 hasta n, es 1 + 3 + 5 + … + (2n − 1).",
      "color": "gris",
      "tam": "S"
     },

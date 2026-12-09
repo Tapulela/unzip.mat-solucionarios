@@ -144,6 +144,8 @@ se encarga la pizarra.
 | texto tachado | `{ "t": "3!", "color": "producto", "tachar": true }`: una raya en diagonal, como en los generadores, para lo que se cancela (numerador con denominador, suma con resta). `"tachar"` también puede ser un color. |
 | fracción | `{ "frac": [numerador, denominador] }`, donde cada uno es un item o una lista |
 | raíz dibujada | `{ "raiz": radicando }`, y con índice `{ "raiz": radicando, "indice": "n − 1" }` (más chico y arriba del gancho, para que no se lea como un producto). En textos, `√25`, `√(a + b)` y `√[3]8` también se dibujan. |
+| sumatoria | `{ "sumatoria": true, "desde": "i = 1", "hasta": "n" }`: la Σ dibujada del alto de una fracción, con los límites chicos abajo y arriba. La expresión que se suma va en los items que siguen (`" i³ = "`). Nunca «Σᵢ₌₁ⁿ» en un texto. |
+| productoria | `{ "productoria": true, "desde": "i = 1", "hasta": "n" }`: lo mismo con la Π, para un producto (`{ "frac": ["i", "i + 1"] }` después). Nunca «Πᵢ₌₁ⁿ» en un texto. |
 | marca dibujada | `{ "marca": "ok" }` (✓ verde) o `{ "marca": "mal" }` (✗ roja) |
 | sistema | `{ "sistema": [fila, fila] }`, con una llave a la izquierda |
 | tabla | `{ "tabla": [[celda, celda], [celda, celda]] }`. Con `"lineas": true` lleva marco y grilla (cada celda deja a lo sumo un carácter de margen a cada lado), con una línea más gruesa después de la primera fila y de la primera columna (tabla de doble entrada). Las celdas van alineadas a la derecha; `"alinear"` cambia eso: `"izq"`, `"centro"` o `"der"` para toda la tabla, o una lista con una por columna (`["der", "centro", "centro"]`). `"columnasFijas": 3` corre la línea gruesa vertical después de las tres primeras columnas (las de las variables en una tabla de verdad). |

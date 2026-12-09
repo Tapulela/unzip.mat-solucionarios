@@ -27,7 +27,7 @@ const ESTILO = {
 
 // el enunciado de un ejercicio ya trae el de su ítem («a) …» o el mismo texto)
 const plano = (x) => typeof x === "string" ? x : Array.isArray(x) ? x.map(plano).join(" ")
-  : x && typeof x === "object" ? (x.t ?? (x.frac ? x.frac.map(plano).join("/") : x.raiz ? plano(x.raiz)
+  : x && typeof x === "object" ? (x.t ?? (x.frac ? x.frac.map(plano).join("/") : x.raiz ? plano(x.raiz) : x.sumatoria !== undefined ? "Σ" : x.productoria !== undefined ? "Π"
     : Array.isArray(x.grilla) ? x.grilla.map(plano).join(" ") : "")) : "";
 const norm = (s) => s.replace(/\s+/g, " ").trim().toLowerCase();
 function incluyeItem(enunciado, it) {
@@ -197,6 +197,8 @@ export function revisar(sol, opc = {}) {
     if (/(^|[\s(=<>])-(?=\s*[\dA-Za-z(])/.test(s)) av(r, `«-» como signo menos: usar «−» (${JSON.stringify(s).slice(0, 50)})`);
     if (/\*/.test(s)) av(r, "«*» para multiplicar: usar «·»");
     if (/\^/.test(s)) av(r, "«^» para potencias: usar superíndices (x², x³, xⁿ)");
+    if (/Σ\s*[ᵢⱼₖ₀-₉]/.test(s)) av(r, `la sumatoria se dibuja: usar { "sumatoria": true, "desde": "i = 1", "hasta": "n" } y no «Σᵢ₌₁ⁿ» en un texto (${JSON.stringify(s).slice(0, 40)}) (REGLAS.md, D6)`);
+    if (/Π\s*[ᵢⱼₖ₀-₉]/.test(s)) av(r, `la productoria se dibuja: usar { "productoria": true, "desde": "i = 1", "hasta": "n" } y no «Πᵢ₌₁ⁿ» en un texto (${JSON.stringify(s).slice(0, 40)}) (REGLAS.md, D6)`);
   };
   const items = (x, r) => {
     if (x === undefined || x === null) return [];
@@ -214,6 +216,12 @@ export function revisar(sol, opc = {}) {
     if (x.raiz !== undefined) {
       items(x.raiz, r + ".raiz");
       if (x.indice !== undefined) texto(String(x.indice), r + ".indice");
+      return {};
+    }
+    for (const op of ["sumatoria", "productoria"]) {
+      if (x[op] === undefined) continue;
+      if (x[op] !== true) err(r, `«${op}» vale true (los límites van en «desde» y «hasta»)`);
+      items(x.desde, r + ".desde"); items(x.hasta, r + ".hasta");
       return {};
     }
     if (x.marca !== undefined) { if (!["ok", "mal"].includes(x.marca)) err(r, "«marca» es \"ok\" o \"mal\""); return {}; }
@@ -663,6 +671,8 @@ const textoPlano = (x) => {
   const envolver = (s) => (s = s.trim(), /^[\w.,²³¹⁰⁴-⁹₀-₉′]+$/.test(s) ? s : `(${s})`);
   if (Array.isArray(x.frac)) return envolver(textoPlano(x.frac[0])) + "/" + envolver(textoPlano(x.frac[1]));
   if (x.raiz !== undefined) return "√" + envolver(textoPlano(x.raiz));
+  if (x.sumatoria !== undefined || x.productoria !== undefined)
+    return (x.sumatoria !== undefined ? "Σ" : "Π") + "(" + textoPlano(x.desde) + " → " + textoPlano(x.hasta) + ") ";
   if (Array.isArray(x.sistema)) return x.sistema.map(textoPlano).join("; ");
   if (Array.isArray(x.grilla)) return x.grilla.map(textoPlano).join("   ");
   return "";
