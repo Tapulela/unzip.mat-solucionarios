@@ -212,9 +212,8 @@
      ]
     },
     {
-     "texto": "Nota para el estudiante: como R no es simétrica, se analiza si es asimétrica.",
-     "color": "gris",
-     "tam": "S",
+     "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+     "color": "azul",
      "unir": true
     },
     {
@@ -1012,9 +1011,8 @@
      ]
     },
     {
-     "texto": "Nota para el estudiante: como R no es transitiva, se analiza si es atransitiva.",
-     "color": "gris",
-     "tam": "S",
+     "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+     "color": "azul",
      "unir": true
     },
     {
@@ -2252,12 +2250,7 @@
          "pasos": [
           {
            "rel": "",
-           "der": "∀(x₁, y₁), (x₂, y₂) ∈ ℝ × ℝ:",
-           "color": "azul"
-          },
-          {
-           "rel": "",
-           "der": "      ((x₁, y₁), (x₂, y₂)) ∈ V → ((x₂, y₂), (x₁, y₁)) ∈ V",
+           "der": "∀(x₁, y₁), (x₂, y₂) ∈ ℝ × ℝ: ((x₁, y₁), (x₂, y₂)) ∈ V → ((x₂, y₂), (x₁, y₁)) ∈ V",
            "color": "azul"
           }
          ],
@@ -2354,12 +2347,7 @@
           },
           {
            "rel": "",
-           "der": "      [((x₁, y₁), (x₂, y₂)) ∈ V ∧ ((x₂, y₂), (x₃, y₃)) ∈ V]",
-           "color": "azul"
-          },
-          {
-           "rel": "",
-           "der": "             → ((x₁, y₁), (x₃, y₃)) ∈ V",
+           "der": "      [((x₁, y₁), (x₂, y₂)) ∈ V ∧ ((x₂, y₂), (x₃, y₃)) ∈ V] → ((x₁, y₁), (x₃, y₃)) ∈ V",
            "color": "azul"
           }
          ],
@@ -2374,12 +2362,7 @@
          "pasos": [
           {
            "rel": "",
-           "der": "∀(x₁, y₁), (x₂, y₂), (x₃, y₃) ∈ ℝ × ℝ:",
-           "color": "azul"
-          },
-          {
-           "rel": "",
-           "der": "      (y₁ = y₂ ∧ y₂ = y₃) → y₁ = y₃",
+           "der": "∀(x₁, y₁), (x₂, y₂), (x₃, y₃) ∈ ℝ × ℝ: (y₁ = y₂ ∧ y₂ = y₃) → y₁ = y₃",
            "color": "azul"
           }
          ],

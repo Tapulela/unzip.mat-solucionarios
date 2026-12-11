@@ -3892,8 +3892,9 @@
    "enunciado": "La suma de los 6 primeros términos de una es 9 veces la suma de los tres primeros términos, determine su razón. (a₁ ≠ 0, r ≠ 1)",
    "bloques": [
     {
-     "texto": "La consigna está incompleta: después de «una» falta decir de qué sucesión se trata. Por la razón r y la condición r ≠ 1, se interpreta que es una progresión geométrica (la fórmula de su suma no vale para r = 1).",
-     "color": "azul"
+     "texto": "Nota para el estudiante: la consigna está incompleta: después de «una» falta decir de qué sucesión se trata. Por la razón r y la condición r ≠ 1, se interpreta que es una progresión geométrica (la fórmula de su suma no vale para r = 1).",
+     "color": "gris",
+     "tam": "S"
     },
     {
      "seccion": "Primera forma: con la fórmula de la suma",

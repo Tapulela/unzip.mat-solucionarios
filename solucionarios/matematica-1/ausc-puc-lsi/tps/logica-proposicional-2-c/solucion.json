@@ -2618,8 +2618,9 @@
      "marcador": "9.b: ∀x : x² − 10 ≤ 8",
      "bloques": [
       {
-       "texto": "La consigna está mal escrita: «≤ · 8» tiene un punto de más entre ≤ y 8, que no es ningún operador. Se interpreta como x² − 10 ≤ 8.",
-       "color": "azul"
+       "texto": "Nota para el estudiante: la consigna está mal escrita: «≤ · 8» tiene un punto de más entre ≤ y 8, que no es ningún operador. Se interpreta como x² − 10 ≤ 8.",
+       "color": "gris",
+       "tam": "S"
       },
       {
        "texto": "Como A es finito, se verifica para cada elemento:",
@@ -3707,8 +3708,9 @@
    "marcador": "Ejercicio 15: Simplificar circuitos",
    "bloques": [
     {
-     "texto": "La consigna está mal escrita: dice «conjuntos», pero lo que se dibuja son circuitos lógicos. Se interpreta como «Simplificar los siguientes circuitos».",
-     "color": "azul"
+     "texto": "Nota para el estudiante: la consigna está mal escrita: dice «conjuntos», pero lo que se dibuja son circuitos lógicos. Se interpreta como «Simplificar los siguientes circuitos».",
+     "color": "gris",
+     "tam": "S"
     }
    ],
    "items": [

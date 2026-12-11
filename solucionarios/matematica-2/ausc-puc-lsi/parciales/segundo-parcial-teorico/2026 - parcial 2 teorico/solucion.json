@@ -1187,8 +1187,9 @@
      "enunciado": "Si F es una aplicación lineal, entonces F(x, y) = F(x) · F(y).",
      "bloques": [
       {
-       "texto": "La consigna está mal escrita: en F(x, y) la función se aplica a un par (su dominio sería ℝ²), y en F(x) y F(y) se aplica a un solo número (su dominio sería ℝ). Una función tiene un solo dominio, así que la igualdad, tal como está, no tiene sentido.",
-       "color": "azul"
+       "texto": "Nota para el estudiante: la consigna está mal escrita: en F(x, y) la función se aplica a un par (su dominio sería ℝ²), y en F(x) y F(y) se aplica a un solo número (su dominio sería ℝ). Una función tiene un solo dominio, así que la igualdad, tal como está, no tiene sentido.",
+       "color": "gris",
+       "tam": "S"
       },
       {
        "texto": "Se interpreta que compara con la propiedad de la suma de una aplicación lineal: F: ℝ → ℝ lineal y F(x + y) = F(x) · F(y). La afirmación es un «para todo»:",

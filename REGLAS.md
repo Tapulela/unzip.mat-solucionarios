@@ -194,8 +194,11 @@ Antes de entregar, cada resolución cumple:
   equivalencia, ya que no cumple la propiedad simétrica», o «no se puede probar que ∗
   es distributiva porque los dos miembros son distintos».
 - **Una consigna mal redactada se dice, antes de interpretarla.** Aunque la corrección
-  sea evidente, primero va en la respuesta (en azul, no como nota) que la consigna está
-  mal escrita y por qué, con la definición que no se respeta. Por ejemplo, en «x² ∈ 1»:
+  sea evidente, primero va una nota para el estudiante (en gris, no en la respuesta)
+  que dice que la consigna está mal escrita y por qué, con la definición que no se
+  respeta o lo que falta. Si se corrige un error de transcripción evidente (en la foto
+  del examen falta la i de (4 − 4√3i)³), en el enunciado va la consigna corregida y la
+  nota dice qué decía la foto. Por ejemplo, en «x² ∈ 1»:
   ∈ relaciona un elemento con un conjunto, y 1 es un número, así que la expresión no
   tiene sentido. Recién después se dice cómo se interpreta («x² = 1») y se resuelve.
 - **Consigna sin sentido o con información de menos: una nota para el estudiante y la
@@ -439,6 +442,11 @@ Antes de entregar, cada resolución cumple:
   5 por un entero, es decir, es múltiplo de 5». Se parte de la tesis solo si no hay
   otra forma razonable (por ejemplo, cuando la tesis es una existencia que se resuelve
   despejando, como en la propiedad reflexiva de una relación).
+- **Se dice de qué parte de la hipótesis se parte y se copia tal cual.** Si la hipótesis
+  tiene más de una ecuación, antes del desarrollo va «Partiendo de la segunda ecuación de
+  la hipótesis:» (o la primera), y el primer renglón es esa ecuación escrita igual que en
+  la hipótesis, con los miembros en el mismo orden: si la hipótesis dice «bᵐ = c», el
+  desarrollo empieza en «bᵐ = c», no en «c = bᵐ».
 - **Si hay varios métodos**, se elige uno y se aclara en gris que existen otros,
   nombrándolos: tabla de verdad, simplificación con las leyes del álgebra
   proposicional, razonamiento deductivo, mostrar que el bicondicional es una
@@ -531,8 +539,12 @@ Se usa para analizar una propiedad (relaciones, estructuras, paridad):
 
 **El mismo criterio en todas las propiedades de un ejercicio**: si una lleva el «Es
 decir:», lo llevan todas las que se analizan (reflexiva, simétrica, transitiva,
-antisimétrica…), aunque la propiedad no se cumpla. Si no entra en un renglón, se parte
-en dos, con el consecuente («→ …») en el segundo.
+antisimétrica…), aunque la propiedad no se cumpla.
+
+**La implicación va en un solo renglón siempre que entre a lo ancho**: no se parte
+«por las dudas». Solo si no entra (medida con la fuente, receta C3, o al dibujarla) se
+parte: primero el cuantificador va solo en su renglón y la implicación entera en el
+siguiente; y si aun así no entra, el consecuente («→ …») va en un tercer renglón.
 
 **En el JSON:** el rótulo lleva `"unir": true` y la fórmula, `"alLado": true`.
 
@@ -798,6 +810,13 @@ nombre**, sin escribir la ley)
   Arreflexiva, asimétrica y atransitiva se analizan solo si no se cumple la propiedad
   correspondiente (si R es reflexiva, no se analiza si es arreflexiva), salvo que la
   consigna la pida.
+- **Aviso antes de analizar la arreflexiva, la asimétrica o la atransitiva**: justo antes
+  del título del análisis va, en la respuesta (en azul), por qué corresponde analizarla:
+  «Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea
+  arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.» (y lo mismo con
+  simétrica y asimétrica, o transitiva y atransitiva). Si la consigna pregunta
+  directamente por esa propiedad («¿Es asimétrica?»), no va: se analiza porque se pide. **En el JSON:** un bloque de texto
+  con `"color": "azul", "unir": true` antes del bloque del título. *(validador)*
 - Se dice **arreflexiva**, nunca «irreflexiva» *(validador)*. Los nombres de las
   propiedades: reflexividad, arreflexividad, simetría, asimetría, antisimetría,
   transitividad, atransitividad.
@@ -806,6 +825,13 @@ nombre**, sin escribir la ley)
   también en los recuadros: «R es una relación de orden amplio», nunca «de orden»
   solo. Si la consigna pregunta por «una relación de orden» sin decir cuál, se analizan
   los dos tipos.
+- **Orden parcial o total: se nombra solo el que es.** Parcial es la negación de total:
+  si se escribe «parcial, no total» o «no es total (es parcial)», el estudiante puede creer
+  que son dos propiedades distintas que hay que estudiar por separado. La conclusión y el
+  recuadro dicen solo «R es una relación de orden amplio parcial» (o «… total»). Que una
+  es la negación de la otra se dice una sola vez, al definir: «Un orden es total cuando
+  todo par de elementos es comparable; si hay dos elementos que no se pueden comparar, el
+  orden es parcial.» *(validador)*
 - **Clase de equivalencia: las dos notaciones** *(validador)*. Cada vez que se
   escribe la clase de x, va con las dos notaciones de la bibliografía, unidas por «=»:
   «[x] = Kₓ», con K y el elemento como subíndice. En el JSON el subíndice se escribe
@@ -1159,6 +1185,12 @@ No hace falta hacerlo a mano, pero conviene saberlo para no pelear con el result
 - En complejos, si el desarrollo al lado del gráfico no entra con las notas a la
   derecha, las pone arriba de cada renglón (la acción en un renglón y la expresión
   resultante en el de abajo).
+- Las flechas de la distributiva van solo al producto que se distribuye en el paso,
+  también dentro de un corchete: en «(k + 1)[k(2k + 7) + 6(k + 3)]» → «(k + 1)[2k² + 7k
+  + 6(k + 3)]» salen solo de k hacia 2k y 7; el (k + 1) de afuera no lleva flechas
+  porque sigue multiplicando al corchete (aunque el corchete pase a paréntesis). Un PDF
+  generado antes de ese ajuste (11 de diciembre de 2026) tiene flechas de más: se
+  regenera.
 - Lo que va al lado (`alLado`) y no entra a lo ancho queda debajo, con un aviso.
 - El recuadro (`caja`) se mide con lo que se dibuja: abarca entera una raíz (√) o un
   exponente al final del renglón, sin pisarlos, y deja margen en los cuatro lados:

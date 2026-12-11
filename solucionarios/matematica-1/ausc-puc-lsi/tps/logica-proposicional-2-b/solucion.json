@@ -2844,8 +2844,9 @@
      ],
      "bloques": [
       {
-       "texto": "La consigna está mal escrita: ∴ significa «por lo tanto» y no «tal que». Se lee ∃x ∈ ℝ / x⁻¹ = 1/x.",
-       "color": "azul"
+       "texto": "Nota para el estudiante: la consigna está mal escrita: ∴ significa «por lo tanto» y no «tal que». Se lee ∃x ∈ ℝ / x⁻¹ = 1/x.",
+       "color": "gris",
+       "tam": "S"
       },
       {
        "texto": "La proposición es verdadera. Para probar que existe, alcanza con un valor de x que la cumpla:",

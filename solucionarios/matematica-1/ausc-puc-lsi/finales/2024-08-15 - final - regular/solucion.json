@@ -1,0 +1,2609 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 15 de agosto de 2024",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 15/08/2024",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2024,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 15/08/2024 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 1: Simplificar [(¬p ∧ q) → (q → p)] ∧ p",
+   "enunciado": "Simplifique el siguiente esquema indicando las propiedades utilizadas\n[(¬p ∧ q) → (q → p)] ∧ p",
+   "bloques": [
+    {
+     "notas": "arriba",
+     "pasos": [
+      {
+       "der": "[(¬p ∧ q) → (q → p)] ∧ p"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "[(¬p ∧ q) → ",
+        {
+         "t": "(¬q ∨ p)",
+         "color": "producto"
+        },
+        "] ∧ p"
+       ],
+       "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "[",
+        {
+         "t": "¬(¬p ∧ q) ∨",
+         "color": "producto"
+        },
+        " (¬q ∨ p)] ∧ p"
+       ],
+       "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "[",
+        {
+         "t": "(¬¬p ∨ ¬q)",
+         "color": "producto"
+        },
+        " ∨ (¬q ∨ p)] ∧ p"
+       ],
+       "nota": "Ley de De Morgan: ¬(a ∧ b) ≡ ¬a ∨ ¬b",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "[(",
+        {
+         "t": "p",
+         "color": "producto"
+        },
+        " ∨ ¬q) ∨ (¬q ∨ p)] ∧ p"
+       ],
+       "nota": "Ley de involución: ¬¬a ≡ a",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "[(p ∨ ¬q) ∨ ",
+        {
+         "t": "(p ∨ ¬q)",
+         "color": "producto"
+        },
+        "] ∧ p"
+       ],
+       "nota": "Propiedad conmutativa",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        {
+         "t": "(p ∨ ¬q)",
+         "color": "producto"
+        },
+        " ∧ p"
+       ],
+       "nota": "Ley de idempotencia: a ∨ a ≡ a",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        {
+         "t": "p",
+         "color": "producto"
+        }
+       ],
+       "nota": "Absorción total: (a ∨ b) ∧ a ≡ a",
+       "notaColor": "producto"
+      },
+      {
+       "der": "[(¬p ∧ q) → (q → p)] ∧ p ≡ p",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede comprobar con una tabla de verdad: la columna de [(¬p ∧ q) → (q → p)] ∧ p es igual a la de p. Se eligió la simplificación con las leyes del álgebra proposicional porque la consigna pide indicar las propiedades utilizadas.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 2: Formalizar y simplificar (paro docente)",
+   "enunciado": "Dado el siguiente argumento “Es falso que las clases se suspendan o la universidad se cierra, si se inicia el paro docente. Nos han comunicado falsamente que ni las clases se suspenden ni la universidad cierra”. Formalice la expresión a través de sus proposiciones simples, simplifique a su mínima expresión y redacte en lenguaje coloquial la misma",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la consigna lo llama argumento, pero no tiene conclusión: son dos afirmaciones. La expresión que se formaliza y se simplifica es la conjunción de las dos (las dos se afirman a la vez).",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Proposiciones simples:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "p: las clases se suspenden",
+       "color": "azul"
+      },
+      {
+       "der": "q: la universidad se cierra",
+       "color": "azul"
+      },
+      {
+       "der": "r: se inicia el paro docente",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Primera afirmación: «…, si se inicia el paro docente» es el antecedente del condicional, y el consecuente es la negación de «las clases se suspenden o la universidad se cierra».",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "r → ¬(p ∨ q)",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Segunda afirmación: «ni las clases se suspenden ni la universidad cierra» es ¬p ∧ ¬q, y «nos han comunicado falsamente» la niega.",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "¬(¬p ∧ ¬q)",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "La expresión completa es la conjunción de las dos afirmaciones:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "[r → ¬(p ∨ q)] ∧ ¬(¬p ∧ ¬q)",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Simplificación:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "notas": "arriba",
+     "pasos": [
+      {
+       "der": "[r → ¬(p ∨ q)] ∧ ¬(¬p ∧ ¬q)"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "[r → ¬(p ∨ q)] ∧ ",
+        {
+         "t": "(¬¬p ∨ ¬¬q)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Ley de De Morgan: ¬(a ∧ b) ≡ ¬a ∨ ¬b",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "[r → ¬(p ∨ q)] ∧ (",
+        {
+         "t": "p",
+         "color": "producto"
+        },
+        " ∨ ",
+        {
+         "t": "q",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Ley de involución: ¬¬a ≡ a",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "[",
+        {
+         "t": "¬r ∨ ¬(p ∨ q)",
+         "color": "producto"
+        },
+        "] ∧ (p ∨ q)"
+       ],
+       "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        {
+         "t": "(p ∨ q) ∧ [¬r ∨ ¬(p ∨ q)]",
+         "color": "producto"
+        }
+       ],
+       "nota": "Propiedad conmutativa",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "(p ∨ q) ∧ [",
+        {
+         "t": "¬(p ∨ q) ∨ ¬r",
+         "color": "producto"
+        },
+        "]"
+       ],
+       "nota": "Propiedad conmutativa",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        {
+         "t": "(p ∨ q) ∧ ¬r",
+         "color": "producto"
+        }
+       ],
+       "nota": "Absorción parcial: a ∧ (¬a ∨ b) ≡ a ∧ b",
+       "notaColor": "producto"
+      },
+      {
+       "der": "[r → ¬(p ∨ q)] ∧ ¬(¬p ∧ ¬q) ≡ (p ∨ q) ∧ ¬r",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "En lenguaje coloquial:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "Las clases se suspenden o la universidad se cierra, y no se inicia el paro docente.",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: en la absorción parcial, a es toda la disyunción p ∨ q y b es ¬r.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "estructuras-algebraicas"
+   ],
+   "marcador": "Ejercicio 3: a ∗ b = a + b² en ℤ",
+   "enunciado": "En ℤ se define la operación binaria interna ∗ tal que a ∗ b = a + b². Estudie la asociatividad, conmutatividad, elemento neutro y elemento inverso. Y determine su estructura.",
+   "bloques": [
+    {
+     "seccion": "Análisis de la ley de composición interna",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y: x ∈ A ∧ y ∈ A → x ∗ y ∈ A",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a ∈ ℤ ∧ b ∈ ℤ → a ∗ b ∈ ℤ",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a ∈ ℤ ∧ b ∈ ℤ → a + b² ∈ ℤ",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "Hipótesis:  a ∈ ℤ  y  b ∈ ℤ",
+           "color": "azul"
+          },
+          {
+           "der": "Tesis:  a + b² ∈ ℤ",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a ∗ b"
+          },
+          {
+           "rel": "=",
+           "der": "a + b²",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "der": "→ a y b son enteros, por hipótesis.",
+           "color": "azul"
+          },
+          {
+           "der": "→ b² = b · b va a ser entero, dado que el producto de enteros es entero.",
+           "color": "azul"
+          },
+          {
+           "der": "→ a + b² también será entero, porque la suma de enteros es entera.",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "Por lo tanto a ∗ b ∈ ℤ. Queda demostrado que ∗ es ley de composición interna en ℤ. Se cumple.",
+         "color": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la ley de composición interna",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la propiedad asociativa",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y, z ∈ A: x ∗ (y ∗ z) = (x ∗ y) ∗ z",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b, c ∈ ℤ: a ∗ (b ∗ c) = (a ∗ b) ∗ c",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a ∗ (b ∗ c)"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "a ∗ ",
+            {
+             "t": "(b + c²)",
+             "color": "producto"
+            }
+           ],
+           "nota": "Definición de ∗ en b ∗ c",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "a + ",
+            {
+             "t": "(b + c²)²",
+             "color": "producto"
+            }
+           ],
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "a + ",
+            {
+             "t": "b² + 2bc² + c⁴",
+             "color": "producto"
+            }
+           ],
+           "nota": "Cuadrado de un binomio",
+           "notaColor": "producto"
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "(a ∗ b) ∗ c"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "(a + b²)",
+             "color": "producto"
+            },
+            " ∗ c"
+           ],
+           "nota": "Definición de ∗ en a ∗ b",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "(a + b²) + ",
+            {
+             "t": "c²",
+             "color": "producto"
+            }
+           ],
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "a + b² + c²",
+           "nota": "Quitar el paréntesis"
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a + b² + 2bc² + c⁴ ≠ a + b² + c²"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los dos miembros son distintos, por lo tanto ∗ no es asociativa.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la propiedad asociativa",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la propiedad conmutativa",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ A: x ∗ y = y ∗ x",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b ∈ ℤ: a ∗ b = b ∗ a",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a ∗ b"
+          },
+          {
+           "rel": "=",
+           "der": "a + b²",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "b ∗ a"
+          },
+          {
+           "rel": "=",
+           "der": "b + a²",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "a² + b",
+           "nota": "Conmutatividad de la suma"
+          }
+         ],
+         "entero": true,
+         "notas": "arriba"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a + b² ≠ a² + b"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los dos miembros son distintos (en uno a está al cuadrado y en el otro b), por lo tanto ∗ no es conmutativa.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la propiedad conmutativa",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la existencia de elemento neutro",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∃e ∈ A / ∀x ∈ A: x ∗ e = e ∗ x = x",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∃e ∈ ℤ / ∀a ∈ ℤ: a ∗ e = e ∗ a = a",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "seccion": "Elemento neutro por derecha",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "a ∗ e",
+           "rel": "=",
+           "der": "a"
+          },
+          {
+           "izq": "a + e²",
+           "rel": "=",
+           "der": "a",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            "a + e²",
+            {
+             "t": " − a",
+             "color": "suma"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            "a",
+            {
+             "t": " − a",
+             "color": "suma"
+            }
+           ],
+           "nota": "Restar a en los dos miembros",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "e²",
+           "rel": "=",
+           "der": "0"
+          },
+          {
+           "izq": "e",
+           "rel": "=",
+           "der": "0",
+           "nota": "Raíz cuadrada"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "texto": "Elemento neutro por izquierda: ∗ no es conmutativa, así que se analiza en su propia sección.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Elemento neutro por izquierda",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "e ∗ a",
+           "rel": "=",
+           "der": "a"
+          },
+          {
+           "izq": "e + a²",
+           "rel": "=",
+           "der": "a",
+           "nota": "Definición de ∗",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            "e + a²",
+            {
+             "t": " − a²",
+             "color": "suma"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            "a",
+            {
+             "t": " − a²",
+             "color": "suma"
+            }
+           ],
+           "nota": "Restar a² en los dos miembros",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "e",
+           "rel": "=",
+           "der": "a − a²"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Por izquierda e depende de a, así que no hay neutro por izquierda. e = 0 solo es neutro por derecha, por lo tanto ∗ no tiene elemento neutro.",
+         "color": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la existencia de elemento neutro",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la existencia de elemento inverso",
+     "bloques": [
+      {
+       "texto": "Como no existe elemento neutro, el elemento inverso no está definido. No se cumple.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la existencia de elemento inverso",
+      "nivel": 2
+     }
+    },
+    {
+     "texto": "Resumen de propiedades:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "ok"
+        },
+        " Ley de composición interna"
+       ]
+      },
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "mal"
+        },
+        " Asociativa"
+       ]
+      },
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "mal"
+        },
+        " Conmutativa"
+       ]
+      },
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "mal"
+        },
+        " Existencia de elemento neutro"
+       ]
+      },
+      {
+       "rel": "",
+       "der": [
+        {
+         "marca": "mal"
+        },
+        " Existencia de elemento inverso"
+       ]
+      }
+     ],
+     "entero": true
+    },
+    {
+     "seccion": "Estructura",
+     "marcador": {
+      "titulo": "Estructura",
+      "nivel": 2
+     },
+     "bloques": [
+      {
+       "texto": "∗ es ley de composición interna en ℤ, así que (ℤ, ∗) es un monoide. No es asociativa, así que no llega a semigrupo (ni a grupo, que además pide neutro e inverso).",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "(ℤ, ∗) es un monoide",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "relaciones-binarias"
+   ],
+   "marcador": "Ejercicio 4: aTb ⇔ ∃n ∈ ℕ / aⁿ = b, orden",
+   "enunciado": "En ℕ definimos la relación T por aTb ↔ ∃n ∈ ℕ / aⁿ = b. Demuestre que T es una relación de orden ¿Cuál? ¿es de orden total?",
+   "bloques": [
+    {
+     "texto": "En palabras: a está relacionado con b cuando b es una potencia de a con exponente natural (b = a, a², a³, …).",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: se toma ℕ = {1, 2, 3, …}, como en el resto de la materia (la inducción empieza en n = 1).",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Análisis de la propiedad reflexiva",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x: x ∈ A → (x, x) ∈ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a: a ∈ ℕ → (a, a) ∈ T",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a: a ∈ ℕ → ∃n ∈ ℕ: aⁿ = a",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "Hipótesis:  a ∈ ℕ",
+           "color": "azul"
+          },
+          {
+           "der": "Tesis:  existe n ∈ ℕ tal que aⁿ = a",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "Analizando la tesis: toda potencia de exponente 1 es igual a su base,",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "a¹",
+           "rel": "=",
+           "der": "a"
+          }
+         ]
+        },
+        {
+         "texto": "y 1 ∈ ℕ. Existe un exponente natural, n = 1, que cumple la igualdad para cualquier a, así que (a, a) ∈ T.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "T es reflexiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la propiedad reflexiva",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la propiedad simétrica",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ A: (x, y) ∈ R → (y, x) ∈ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b ∈ ℕ: (a, b) ∈ T → (b, a) ∈ T",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b ∈ ℕ: (∃n ∈ ℕ: aⁿ = b) → (∃m ∈ ℕ: bᵐ = a)",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "(2, 4) ∈ T es verdadera porque 2² = 4, con n = 2 ∈ ℕ.",
+         "color": "azul"
+        },
+        {
+         "der": "(4, 2) ∈ T es falsa porque las potencias de 4 con exponente natural",
+         "color": "azul"
+        },
+        {
+         "der": "son 4, 16, 64, …, todas mayores o iguales que 4: ninguna es 2.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a = 2, b = 4  ⇒  (2, 4) ∈ T → (4, 2) ∈ T",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para a = 2 y b = 4 la proposición es falsa, por lo tanto T no es simétrica.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "T no es simétrica.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la propiedad simétrica",
+      "nivel": 2
+     }
+    },
+    {
+     "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "seccion": "Análisis de la propiedad asimétrica",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ A: (x, y) ∈ R → (y, x) ∉ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b ∈ ℕ: (a, b) ∈ T → (b, a) ∉ T",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b ∈ ℕ: (∃n ∈ ℕ: aⁿ = b) → ¬(∃m ∈ ℕ: bᵐ = a)",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "(1, 1) ∈ T es verdadera porque 1¹ = 1, con n = 1 ∈ ℕ,",
+         "color": "azul"
+        },
+        {
+         "der": "así que (1, 1) ∉ T es falsa.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a = 1, b = 1  ⇒  (1, 1) ∈ T → (1, 1) ∉ T",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para a = 1 y b = 1 la proposición es falsa, por lo tanto T no es asimétrica.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "T no es asimétrica.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la propiedad asimétrica",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la propiedad antisimétrica",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ A: [(x, y) ∈ R ∧ (y, x) ∈ R] → x = y",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b ∈ ℕ: [(a, b) ∈ T ∧ (b, a) ∈ T] → a = b",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "∀a, b ∈ ℕ: [(∃n ∈ ℕ: aⁿ = b) ∧ (∃m ∈ ℕ: bᵐ = a)] → a = b",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "Hipótesis:  aⁿ = b  y  bᵐ = a, con n, m ∈ ℕ",
+           "color": "azul"
+          },
+          {
+           "der": "Tesis:  a = b",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "Partiendo de la segunda ecuación de la hipótesis:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "bᵐ",
+           "rel": "=",
+           "der": "a"
+          },
+          {
+           "izq": [
+            {
+             "t": "(aⁿ)",
+             "color": "producto"
+            },
+            "ᵐ"
+           ],
+           "rel": "=",
+           "der": "a",
+           "nota": "Reemplazar b = aⁿ",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            "a",
+            {
+             "t": "ⁿᵐ",
+             "color": "producto"
+            }
+           ],
+           "rel": "=",
+           "der": "a",
+           "nota": "Potencia de una potencia",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "texto": "Se analizan dos casos, según a sea 1 o no.",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "seccion": "Caso a = 1",
+         "bloques": [
+          {
+           "texto": "Partiendo de la primera ecuación de la hipótesis:",
+           "color": "azul",
+           "unir": true
+          },
+          {
+           "pasos": [
+            {
+             "izq": "aⁿ",
+             "rel": "=",
+             "der": "b"
+            },
+            {
+             "izq": [
+              {
+               "t": "1",
+               "color": "producto"
+              },
+              "ⁿ"
+             ],
+             "rel": "=",
+             "der": "b",
+             "nota": "Reemplazar a = 1",
+             "notaColor": "producto"
+            },
+            {
+             "izq": {
+              "t": "1",
+              "color": "producto"
+             },
+             "rel": "=",
+             "der": "b",
+             "nota": "Toda potencia de 1 es 1",
+             "notaColor": "producto"
+            }
+           ],
+           "notas": "arriba"
+          },
+          {
+           "texto": "Entonces a = 1 = b.",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "seccion": "Caso a ≥ 2",
+         "alLado": true,
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "aⁿᵐ",
+             "rel": "=",
+             "der": "a"
+            },
+            {
+             "izq": "aⁿᵐ",
+             "rel": "=",
+             "der": [
+              "a",
+              {
+               "t": "¹",
+               "color": "producto"
+              }
+             ],
+             "nota": "Escribir a = a¹",
+             "notaColor": "producto"
+            },
+            {
+             "izq": [
+              {
+               "t": "logₐ(",
+               "color": "producto"
+              },
+              "aⁿᵐ",
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "rel": "=",
+             "der": [
+              {
+               "t": "logₐ(",
+               "color": "producto"
+              },
+              "a¹",
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "nota": [
+              "Logaritmo de base a en ambos",
+              "miembros (a ≥ 2)"
+             ],
+             "notaColor": "producto"
+            },
+            {
+             "izq": {
+              "t": "nm",
+              "color": "producto"
+             },
+             "rel": "=",
+             "der": {
+              "t": "1",
+              "color": "producto"
+             },
+             "nota": "logₐ(aᵏ) = k",
+             "notaColor": "producto"
+            }
+           ],
+           "notas": "arriba"
+          }
+         ]
+        },
+        {
+         "texto": "En el caso a ≥ 2: n y m son naturales y su producto es 1. Si alguno fuera mayor o igual que 2, el producto sería mayor o igual que 2; por lo tanto n = 1 y m = 1. Volviendo a la primera ecuación de la hipótesis:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "aⁿ",
+           "rel": "=",
+           "der": "b"
+          },
+          {
+           "izq": [
+            "a",
+            {
+             "t": "¹",
+             "color": "producto"
+            }
+           ],
+           "rel": "=",
+           "der": "b",
+           "nota": "Reemplazar n = 1",
+           "notaColor": "producto"
+          },
+          {
+           "izq": {
+            "t": "a",
+            "color": "producto"
+           },
+           "rel": "=",
+           "der": "b",
+           "nota": "a¹ = a",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "texto": "En los dos casos se llega a a = b, que es la tesis.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "T es antisimétrica.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la propiedad antisimétrica",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la propiedad transitiva",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y, z ∈ A: [(x, y) ∈ R ∧ (y, z) ∈ R] → (x, z) ∈ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b, c ∈ ℕ: [(a, b) ∈ T ∧ (b, c) ∈ T] → (a, c) ∈ T",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "∀a, b, c ∈ ℕ: [(∃n ∈ ℕ: aⁿ = b) ∧ (∃m ∈ ℕ: bᵐ = c)] → (∃p ∈ ℕ: aᵖ = c)",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "Hipótesis:  aⁿ = b  y  bᵐ = c, con n, m ∈ ℕ",
+           "color": "azul"
+          },
+          {
+           "der": "Tesis:  aᵖ = c, con p ∈ ℕ",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "Partiendo de la segunda ecuación de la hipótesis:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "bᵐ",
+           "rel": "=",
+           "der": "c"
+          },
+          {
+           "izq": [
+            {
+             "t": "(aⁿ)",
+             "color": "producto"
+            },
+            "ᵐ"
+           ],
+           "rel": "=",
+           "der": "c",
+           "nota": "Reemplazar b = aⁿ",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            "a",
+            {
+             "t": "ⁿᵐ",
+             "color": "producto"
+            }
+           ],
+           "rel": "=",
+           "der": "c",
+           "nota": "Potencia de una potencia",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "→ n y m son naturales, por hipótesis.",
+           "color": "azul"
+          },
+          {
+           "der": "→ nm es natural, porque el producto de naturales es natural.",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "c es una potencia de a con exponente natural (nm), es decir, (a, c) ∈ T.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "T es transitiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la propiedad transitiva",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Conclusión: tipo de orden",
+     "bloques": [
+      {
+       "texto": "T es reflexiva, antisimétrica y transitiva, así que es una relación de orden amplio.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "T es una relación de orden amplio en ℕ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "T no es de orden estricto: es reflexiva (no es arreflexiva) y no es asimétrica.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Conclusión: tipo de orden",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "¿Es de orden total?",
+     "bloques": [
+      {
+       "texto": "Un orden es total cuando todo par de elementos es comparable; si hay dos elementos que no se pueden comparar, el orden es parcial.",
+       "color": "azul"
+      },
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y: x ∈ A ∧ y ∈ A → (x, y) ∈ R ∨ (y, x) ∈ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a ∈ ℕ ∧ b ∈ ℕ → (a, b) ∈ T ∨ (b, a) ∈ T",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "∀a, b: a ∈ ℕ ∧ b ∈ ℕ → (∃n ∈ ℕ: aⁿ = b) ∨ (∃m ∈ ℕ: bᵐ = a)",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "2 ∈ ℕ y 3 ∈ ℕ son verdaderas.",
+         "color": "azul"
+        },
+        {
+         "der": "(2, 3) ∈ T es falsa: las potencias de 2 (2, 4, 8, …) son pares y 3 es impar.",
+         "color": "azul"
+        },
+        {
+         "der": "(3, 2) ∈ T es falsa: las potencias de 3 (3, 9, 27, …) son mayores que 2.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a = 2, b = 3  ⇒  2 ∈ ℕ ∧ 3 ∈ ℕ → (2, 3) ∈ T ∨ (3, 2) ∈ T",
+         "valores": [
+          "V",
+          "V",
+          "F",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para a = 2 y b = 3 la proposición es falsa: 2 y 3 no son comparables, por lo tanto el orden es parcial.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "T es una relación de orden amplio parcial",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": {
+      "titulo": "¿Es de orden total?",
+      "nivel": 2
+     }
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "induccion"
+   ],
+   "marcador": "Ejercicio 5: Inducción, 1 · 3 + 2 · 4 + … + n(n + 2)",
+   "enunciado": [
+    "Pruebe por inducción matemática para todo número Natural",
+    [
+     "1 · 3 + 2 · 4 + … + n · (n + 2) = ",
+     {
+      "frac": [
+       "n · (n + 1)(2n + 7)",
+       "6"
+      ]
+     }
+    ]
+   ],
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 1: Probar para n = 1",
+        "color": "azul"
+       }
+      },
+      {
+       "izq": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " · (",
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " + 2)"
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "1",
+            "color": "producto"
+           },
+           " · (",
+           {
+            "t": "1",
+            "color": "producto"
+           },
+           " + 1)(2 · ",
+           {
+            "t": "1",
+            "color": "producto"
+           },
+           " + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Reemplazar n = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "1 · ",
+        {
+         "t": "3",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "1 · ",
+           {
+            "t": "2",
+            "color": "suma"
+           },
+           "(2 · 1 + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Resolver las sumas 1 + 2 y 1 + 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "1 · 3",
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "1 · 2(",
+           {
+            "t": "2",
+            "color": "producto"
+           },
+           " + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Multiplicar 2 · 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "1 · 3",
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "1 · 2 · ",
+           {
+            "t": "9",
+            "color": "suma"
+           }
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sumar 2 + 7",
+       "notaColor": "suma"
+      },
+      {
+       "izq": {
+        "t": "3",
+        "color": "producto"
+       },
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          {
+           "t": "18",
+           "color": "producto"
+          },
+          "6"
+         ]
+        }
+       ],
+       "nota": "Multiplicar",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "3",
+       "rel": "=",
+       "der": [
+        {
+         "t": "3",
+         "color": "producto"
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Dividir",
+       "notaColor": "producto"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 2: Plantear para n = k (hipótesis de inducción)",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": [
+        "1 · 3 + 2 · 4 + … + k(k + 2) = ",
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ]
+        }
+       ],
+       "caja": "#e8590c"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 3: Probar para n = k + 1",
+        "color": "azul"
+       }
+      },
+      {
+       "der": [
+        "1 · 3 + 2 · 4 + … + k(k + 2)",
+        " + ",
+        "(",
+        {
+         "t": "k + 1",
+         "color": "producto"
+        },
+        ")(",
+        {
+         "t": "k + 1",
+         "color": "producto"
+        },
+        " + 2)",
+        " = ",
+        {
+         "frac": [
+          [
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           "(",
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           " + 1)(2",
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           " + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "libre": true,
+       "nota": "Reemplazar n = k + 1",
+       "notaColor": "producto",
+       "arriba": [
+        {
+         "de": 0,
+         "a": 0,
+         "texto": "k términos",
+         "color": "suma"
+        },
+        {
+         "de": 2,
+         "a": 6,
+         "texto": "término k + 1",
+         "color": "suma"
+        }
+       ],
+       "marcar": {
+        "de": 0,
+        "a": 0,
+        "texto": [
+         "Aplicar hipótesis de inducción"
+        ],
+        "color": "#e8590c"
+       }
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ],
+         "color": "#e8590c"
+        },
+        " + (k + 1)((k + 1) + 2)"
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ]
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ]
+        },
+        " + (k + 1)",
+        {
+         "t": "(k + 3)",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Resolver el paréntesis",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          [
+           {
+            "t": "6 · ",
+            "color": "producto"
+           },
+           "(k + 1)(k + 3)"
+          ],
+          {
+           "t": "6",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": [
+        "Denominador común 6: multiplicar",
+        "numerador y denominador por 6"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "k(k + 1)(2k + 7)",
+           {
+            "t": " + ",
+            "color": "suma"
+           },
+           "6(k + 1)(k + 3)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sumar las fracciones",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           {
+            "t": "(k + 1)[",
+            "color": "producto"
+           },
+           "k(2k + 7)",
+           {
+            "t": " + ",
+            "color": "producto"
+           },
+           "6(k + 3)",
+           {
+            "t": "]",
+            "color": "producto"
+           }
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sacar factor común (k + 1)",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)[",
+           {
+            "t": "2k² + 7k",
+            "color": "producto"
+           },
+           " + 6(k + 3)]"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)[2k² + 7k + ",
+           {
+            "t": "6k + 18",
+            "color": "producto"
+           },
+           "]"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)[2k² + ",
+           {
+            "t": "13k",
+            "color": "suma"
+           },
+           " + 18]"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sumar 7k + 6k",
+       "notaColor": "suma"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "texto": "Para factorizar 2k² + 13k + 18 se aplica descomposición, caso ax² + bx + c: se buscan dos números con p + q = 13 y p · q = 2 · 18 = 36, que son 4 y 9:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "2k² + 13k + 18"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2k² + ",
+        {
+         "t": "(4 + 9)",
+         "color": "b"
+        },
+        "k + 18"
+       ],
+       "nota": "Escribir 13k como (4 + 9)k",
+       "notaColor": "b"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2k² + ",
+        {
+         "t": "4k + 9k",
+         "color": "b"
+        },
+        " + 18"
+       ],
+       "nota": "Aplicar la distributiva",
+       "notaColor": "b"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "2k(",
+         "color": "caso"
+        },
+        "k ",
+        {
+         "t": "+",
+         "color": "caso"
+        },
+        " 2",
+        {
+         "t": ")",
+         "color": "caso"
+        },
+        " + 9k + 18"
+       ],
+       "nota": "Sacar factor común 2k en el primer grupo",
+       "notaColor": "caso"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2k(k + 2) ",
+        {
+         "t": "+ 9(",
+         "color": "b"
+        },
+        "k ",
+        {
+         "t": "+",
+         "color": "b"
+        },
+        " 2",
+        {
+         "t": ")",
+         "color": "b"
+        }
+       ],
+       "nota": "Sacar factor común 9 en el segundo",
+       "notaColor": "b"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "(k + 2)(",
+         "color": "producto"
+        },
+        "2k ",
+        {
+         "t": "+",
+         "color": "producto"
+        },
+        " 9",
+        {
+         "t": ")",
+         "color": "producto"
+        }
+       ],
+       "nota": "Sacar factor común (k + 2)",
+       "notaColor": "producto"
+      },
+      {
+       "der": "2k² + 13k + 18 = (k + 2)(2k + 9)",
+       "caja": true
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede factorizar con la fórmula cuadrática (raíces k₁ = −2 y k₂ = −9/2). Para verificar, se desarrolla (k + 2)(2k + 9) = 2k² + 9k + 4k + 18 = 2k² + 13k + 18.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "izq": [
+        {
+         "frac": [
+          "(k + 1)[2k² + 13k + 18]",
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ]
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)",
+           {
+            "t": "(k + 2)(2k + 9)",
+            "color": "producto"
+           }
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Reemplazar la factorización",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)(",
+           {
+            "t": "(k + 1) + 1",
+            "color": "suma"
+           },
+           ")(2k + 9)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Escribir k + 2 = (k + 1) + 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)((k + 1) + 1)(",
+           {
+            "t": "2(k + 1) + 7",
+            "color": "suma"
+           },
+           ")"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Escribir 2k + 9 = 2(k + 1) + 7",
+       "notaColor": "suma"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "texto": "Los dos miembros son iguales: vale para n = k + 1. Como vale para n = 1 y P(k) → P(k + 1), por inducción vale para todo n ∈ ℕ:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "1 · 3 + 2 · 4 + … + n · (n + 2) = ",
+        {
+         "frac": [
+          "n · (n + 1)(2n + 7)",
+          "6"
+         ]
+        },
+        ", para todo n ∈ ℕ"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

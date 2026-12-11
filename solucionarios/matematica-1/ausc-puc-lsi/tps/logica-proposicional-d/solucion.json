@@ -1094,8 +1094,9 @@
      "marcador": "10.a: (p ∧ q) ↔ ∼(p → ∼q)",
      "bloques": [
       {
-       "texto": "La consigna está mal escrita: los paréntesis no están balanceados (en «∼ (p )→ ( ∼q))» se cierran tres y se abren dos), así que la expresión, tal como está, no es una fórmula.",
-       "color": "azul"
+       "texto": "Nota para el estudiante: la consigna está mal escrita: los paréntesis no están balanceados (en «∼ (p )→ ( ∼q))» se cierran tres y se abren dos), así que la expresión, tal como está, no es una fórmula.",
+       "color": "gris",
+       "tam": "S"
       },
       {
        "texto": "Se interpreta que el lado derecho es la negación del condicional: ∼(p → ∼q). Queda (p ∧ q) ↔ ∼(p → ∼q).",
@@ -1164,8 +1165,9 @@
      "marcador": "10.b: [p → (q ∨ r)] ↔ [(p ∧ ∼q) → r]",
      "bloques": [
       {
-       "texto": "La consigna está mal escrita: en «[p ∧ (∼ q) ) → r]» hay un paréntesis que se cierra sin haberse abierto, así que la expresión, tal como está, no es una fórmula.",
-       "color": "azul"
+       "texto": "Nota para el estudiante: la consigna está mal escrita: en «[p ∧ (∼ q) ) → r]» hay un paréntesis que se cierra sin haberse abierto, así que la expresión, tal como está, no es una fórmula.",
+       "color": "gris",
+       "tam": "S"
       },
       {
        "texto": "Se interpreta que falta abrir ese paréntesis: [(p ∧ ∼q) → r]. Queda [p → (q ∨ r)] ↔ [(p ∧ ∼q) → r].",

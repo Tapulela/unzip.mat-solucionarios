@@ -1,0 +1,1940 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Resolución · 31 de julio de 2024",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 31/07/2024",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2024,
+  "tp": "Examen final libre",
+  "fuente": "Foto del examen final libre del 31/07/2024 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "desigualdades"
+   ],
+   "marcador": "Ejercicio 1: Inecuaciones en forma conjuntista y de intervalos",
+   "enunciado": [
+    "Resolver dando la solución en forma conjuntista y de intervalos",
+    {
+     "grilla": [
+      "c) 18x − 3x² > 0",
+      "b) |2x + 1| < 5"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "c",
+     "enunciado": "18x − 3x² > 0",
+     "marcador": "1.c: 18x − 3x² > 0",
+     "bloques": [
+      {
+       "texto": "El polinomio no tiene término independiente: se factoriza sacando factor común −3x.",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "18x − 3x²",
+         "rel": ">",
+         "der": "0"
+        },
+        {
+         "izq": [
+          {
+           "t": "−3x² + 18x",
+           "color": "producto"
+          }
+         ],
+         "rel": ">",
+         "der": "0",
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "−3x · (",
+           "color": "producto"
+          },
+          "x ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " 6",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "rel": ">",
+         "der": "0",
+         "nota": "Sacar factor común −3x",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "−3x · (x − 6)",
+          {
+           "t": " · ",
+           "color": "suma"
+          },
+          {
+           "t": "(",
+           "color": "suma"
+          },
+          {
+           "t": "− ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            "1",
+            "3"
+           ],
+           "color": "suma"
+          },
+          {
+           "t": ")",
+           "color": "suma"
+          }
+         ],
+         "rel": "<",
+         "der": [
+          "0",
+          {
+           "t": " · ",
+           "color": "suma"
+          },
+          {
+           "t": "(",
+           "color": "suma"
+          },
+          {
+           "t": "− ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            "1",
+            "3"
+           ],
+           "color": "suma"
+          },
+          {
+           "t": ")",
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Multiplicar ambos miembros por −1/3",
+          "(es negativo: la desigualdad cambia de sentido)"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x · (x − 6)",
+         "rel": "<",
+         "der": "0",
+         "nota": "Resolver: −3 · (−1/3) = 1 y 0 · (−1/3) = 0"
+        }
+       ]
+      },
+      {
+       "texto": "Un producto es negativo si los dos factores tienen distinto signo:",
+       "unir": true
+      },
+      {
+       "generador": "inecuaciones2",
+       "op": {
+        "filas": [
+         {
+          "texto": "(x)(x − 6) < 0",
+          "color": "#1971c2"
+         }
+        ],
+        "notas": false,
+        "recta": true,
+        "estiloRecta": "lineas",
+        "colorLineas": true,
+        "tamTexto": "S",
+        "fuente": "normal"
+       }
+      },
+      {
+       "seccion": "Forma conjuntista",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "S = {x ∈ ℝ / 0 < x < 6}",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Forma de intervalos",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "S = (0, 6)",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "(0, 6)",
+          "color": "#1971c2"
+         }
+        ],
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       }
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "|2x + 1| < 5",
+     "marcador": "1.b: |2x + 1| < 5",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|2x + 1|",
+         "rel": "<",
+         "der": "5"
+        },
+        {
+         "izq": [
+          {
+           "t": "−5",
+           "color": "producto"
+          }
+         ],
+         "rel": "<",
+         "der": [
+          "2x + 1 ",
+          {
+           "t": "< 5",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Propiedad del valor absoluto:",
+          "|u| < k ⇔ −k < u < k (k > 0)"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "−5",
+          {
+           "t": " − 1",
+           "color": "suma"
+          }
+         ],
+         "rel": "<",
+         "der": [
+          "2x + 1",
+          {
+           "t": " − 1",
+           "color": "suma"
+          },
+          " < 5",
+          {
+           "t": " − 1",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 1 en los tres miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "−6",
+         "rel": "<",
+         "der": "2x < 4"
+        },
+        {
+         "izq": [
+          "−6",
+          {
+           "t": " · ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            "1",
+            "2"
+           ],
+           "color": "suma"
+          }
+         ],
+         "rel": "<",
+         "der": [
+          {
+           "t": "2",
+           "tachar": true
+          },
+          "x",
+          {
+           "t": " · ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            "1",
+            {
+             "t": "2",
+             "tachar": true
+            }
+           ],
+           "color": "suma"
+          },
+          " < 4",
+          {
+           "t": " · ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            "1",
+            "2"
+           ],
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Multiplicar los tres miembros por 1/2",
+          "(1/2 > 0: la desigualdad no cambia)"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "−6",
+            "2"
+           ]
+          }
+         ],
+         "rel": "<",
+         "der": [
+          "x < ",
+          {
+           "frac": [
+            "4",
+            "2"
+           ]
+          }
+         ],
+         "nota": "Simplificar el 2"
+        },
+        {
+         "izq": "−3",
+         "rel": "<",
+         "der": "x < 2"
+        }
+       ]
+      },
+      {
+       "seccion": "Forma conjuntista",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "S = {x ∈ ℝ / −3 < x < 2}",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Forma de intervalos",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "S = (−3, 2)",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "(−3, 2)",
+          "color": "#1971c2"
+         }
+        ],
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "funciones"
+   ],
+   "marcador": "Ejercicio 2: f: ℚ → ℚ, f(x) = 3x − 2",
+   "enunciado": "Sea f: ℚ → ℚ dada por f(x) = 3x − 2 ¿es función? ¿es biyectiva? Hallar la inversa y verificarla",
+   "bloques": [
+    {
+     "seccion": "¿Es función?",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "f es función de ℚ en ℚ si cumple la existencia (todo x ∈ ℚ tiene imagen en ℚ) y la unicidad (esa imagen es única)."
+      },
+      {
+       "seccion": "Estudio de existencia",
+       "bloques": [
+        {
+         "texto": "Todo x ∈ ℚ tiene que tener imagen en ℚ. Sea x ∈ ℚ:",
+         "unir": true
+        },
+        {
+         "texto": "→ x es racional, por hipótesis.\n→ 3x es racional, porque el producto de racionales es racional.\n→ 3x − 2 es racional, porque la resta de racionales es racional."
+        },
+        {
+         "texto": "f(x) = 3x − 2 existe y es racional para todo x ∈ ℚ, por lo tanto se cumple la existencia.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Estudio de unicidad",
+       "bloques": [
+        {
+         "texto": "La imagen de cada x tiene que ser única. Para cada x, la cuenta 3x − 2 da un solo resultado: x tiene una sola imagen."
+        },
+        {
+         "texto": "Se cumple la unicidad.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Se cumplen la existencia y la unicidad, por lo tanto f es función.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la inyectividad",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición: f es inyectiva si ∀a, b ∈ ℚ: f(a) = f(b) → a = b."
+      },
+      {
+       "texto": "Sean a, b ∈ ℚ tales que f(a) = f(b):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(a)",
+         "rel": "=",
+         "der": "f(b)"
+        },
+        {
+         "izq": [
+          {
+           "t": "3a − 2",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "3b − 2",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar en f(x) = 3x − 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "3a ",
+          {
+           "t": "− 2",
+           "tachar": true
+          },
+          {
+           "t": " + 2",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "3b ",
+          {
+           "t": "− 2",
+           "tachar": true
+          },
+          {
+           "t": " + 2",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Sumar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "3a",
+         "rel": "=",
+         "der": "3b",
+         "nota": "Cancelar −2 + 2"
+        },
+        {
+         "izq": [
+          {
+           "t": "3",
+           "tachar": true
+          },
+          "a",
+          {
+           "t": " · ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            "1",
+            {
+             "t": "3",
+             "tachar": true
+            }
+           ],
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "3",
+           "tachar": true
+          },
+          "b",
+          {
+           "t": " · ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            "1",
+            {
+             "t": "3",
+             "tachar": true
+            }
+           ],
+           "color": "suma"
+          }
+         ],
+         "nota": "Multiplicar los dos miembros por 1/3",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "a",
+         "rel": "=",
+         "der": "b",
+         "nota": "Simplificar el 3"
+        }
+       ]
+      },
+      {
+       "texto": "Como f(a) = f(b) implica a = b, f es inyectiva.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la sobreyectividad",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición: f es sobreyectiva si ∀y ∈ ℚ, ∃x ∈ ℚ tal que f(x) = y."
+      },
+      {
+       "texto": "Sea y ∈ ℚ. Se busca x tal que f(x) = y:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(x)",
+         "rel": "=",
+         "der": "y"
+        },
+        {
+         "izq": [
+          {
+           "t": "3x − 2",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "y",
+         "nota": "Reemplazar en f(x) = 3x − 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "3x ",
+          {
+           "t": "− 2",
+           "tachar": true
+          },
+          {
+           "t": " + 2",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "y",
+          {
+           "t": " + 2",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "3x",
+         "rel": "=",
+         "der": "y + 2",
+         "nota": "Cancelar −2 + 2"
+        },
+        {
+         "izq": [
+          {
+           "t": "3",
+           "tachar": true
+          },
+          "x",
+          {
+           "t": " · ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            "1",
+            {
+             "t": "3",
+             "tachar": true
+            }
+           ],
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "(y + 2)",
+          {
+           "t": " · ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            "1",
+            "3"
+           ],
+           "color": "suma"
+          }
+         ],
+         "nota": "Multiplicar los dos miembros por 1/3",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "y + 2",
+            "3"
+           ]
+          }
+         ],
+         "nota": "Simplificar el 3 y multiplicar"
+        }
+       ]
+      },
+      {
+       "texto": "x es racional: y + 2 es racional, porque la suma de racionales es racional, y al dividirlo por 3 (racional distinto de 0) el cociente también es racional. Verificación:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": [
+          "f(",
+          {
+           "frac": [
+            "y + 2",
+            "3"
+           ]
+          },
+          ")"
+         ],
+         "rel": "=",
+         "der": [
+          "3 · ",
+          {
+           "frac": [
+            "y + 2",
+            "3"
+           ]
+          },
+          " − 2"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "y + 2 − 2"
+        },
+        {
+         "rel": "=",
+         "der": "y"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Todo y ∈ ℚ es imagen de algún x ∈ ℚ, entonces f es sobreyectiva.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "f es inyectiva y sobreyectiva, por lo tanto es biyectiva (y tiene inversa).",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "f(x) = 3x − 2 es biyectiva",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "seccion": "Cálculo de la inversa",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Se escribe y = f(x), se intercambian x e y, y se despeja y.",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "y",
+         "rel": "=",
+         "der": "3x − 2"
+        },
+        {
+         "izq": [
+          {
+           "t": "x",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "3",
+          {
+           "t": "y",
+           "color": "producto"
+          },
+          " − 2"
+         ],
+         "nota": "Intercambiar x e y",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "x",
+          {
+           "t": " + 2",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "3y ",
+          {
+           "t": "− 2",
+           "tachar": true
+          },
+          {
+           "t": " + 2",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Sumar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x + 2",
+         "rel": "=",
+         "der": "3y",
+         "nota": "Cancelar −2 + 2"
+        },
+        {
+         "izq": [
+          "(x + 2)",
+          {
+           "t": " · ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            "1",
+            "3"
+           ],
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "3",
+           "tachar": true
+          },
+          "y",
+          {
+           "t": " · ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            "1",
+            {
+             "t": "3",
+             "tachar": true
+            }
+           ],
+           "color": "suma"
+          }
+         ],
+         "nota": "Multiplicar los dos miembros por 1/3",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "x + 2",
+            "3"
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": "y",
+         "nota": "Simplificar el 3 y multiplicar"
+        },
+        {
+         "izq": "y",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "x + 2",
+            "3"
+           ]
+          }
+         ],
+         "nota": "Escribir la igualdad al revés"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "f⁻¹: ℚ → ℚ,  f⁻¹(x) = ",
+          {
+           "frac": [
+            "x + 2",
+            "3"
+           ]
+          }
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Verificación de la inversa",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Si f⁻¹ es la inversa de f, entonces (f ∘ f⁻¹)(x) = x y (f⁻¹ ∘ f)(x) = x."
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(f ∘ f⁻¹)(x)",
+         "der": "f(f⁻¹(x))"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "f(",
+          {
+           "frac": [
+            {
+             "t": "x + 2",
+             "color": "producto"
+            },
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          },
+          ")"
+         ],
+         "nota": "Reemplazar f⁻¹(x)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "3 · ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            "x + 2",
+            "3"
+           ]
+          },
+          {
+           "t": " − 2",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar en f(x) = 3x − 2",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "x + 2",
+           "color": "producto"
+          },
+          " − 2"
+         ],
+         "nota": "Simplificar el 3",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "x",
+          "color": "suma"
+         },
+         "nota": "Cancelar 2 − 2",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "(f ∘ f⁻¹)(x) = x",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(f⁻¹ ∘ f)(x)",
+         "der": "f⁻¹(f(x))"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "f⁻¹(",
+          {
+           "t": "3x − 2",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar f(x)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           [
+            {
+             "t": "3x − 2",
+             "color": "producto"
+            },
+            " + 2"
+           ],
+           "3"
+          ]
+         },
+         "nota": "Reemplazar en f⁻¹(x)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "frac": [
+           {
+            "t": "3x",
+            "color": "suma"
+           },
+           "3"
+          ]
+         },
+         "nota": "Cancelar −2 + 2",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": {
+          "t": "x",
+          "color": "producto"
+         },
+         "nota": "Simplificar el 3",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "(f⁻¹ ∘ f)(x) = x",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Las dos compuestas dan x, entonces la función hallada es la inversa de f.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 3: (4 − 4√3i)³",
+   "enunciado": [
+    "Calcular, aplicando el método más apropiado (es decir, operando en polar o en binómica); dar el resultado en forma binómica:",
+    "(4 − 4√3i)³"
+   ],
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en la foto del examen, la consigna está mal escrita: dice (4 − 4√3)³, sin la i. El segundo término es imaginario, así que la consigna es (4 − 4√3i)³.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Método: forma polar, porque con De Moivre la potencia sale en un paso: [ρ; φ]ⁿ = [ρⁿ; n · φ]."
+    },
+    {
+     "texto": "Primero se escribe 4 − 4√3i en forma polar:"
+    },
+    {
+     "texto": "a = 4 y b = −4√3. Como a > 0 y b < 0, z está en el cuarto cuadrante y φ = 360° − α."
+    },
+    {
+     "pasos": [
+      {
+       "izq": "|z|",
+       "rel": "=",
+       "der": [
+        {
+         "raiz": "a² + b²"
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "raiz": "4² + (−4√3)²"
+        }
+       ],
+       "nota": "Reemplazar a y b",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "raiz": "16 + 48"
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        "√64"
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        "8"
+       ]
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "izq": "α",
+       "rel": "=",
+       "der": [
+        "arctg ",
+        {
+         "frac": [
+          "|b|",
+          "|a|"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        "arctg ",
+        {
+         "frac": [
+          "4√3",
+          "4"
+         ]
+        }
+       ],
+       "nota": "Reemplazar a y b",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "arctg √3"
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        "60°"
+       ]
+      },
+      {
+       "izq": "φ",
+       "rel": "=",
+       "der": [
+        "360° − α"
+       ],
+       "seccion": true
+      },
+      {
+       "rel": "=",
+       "der": [
+        "360° − 60°"
+       ],
+       "nota": "Reemplazar α",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "300°"
+       ]
+      }
+     ],
+     "alLado": true
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "(4 − 4√3i)³"
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        "[8; 300°]³"
+       ],
+       "nota": "Reemplazar la forma polar",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "[8³; 3 · 300°]"
+       ],
+       "nota": "De Moivre: [ρ; φ]ⁿ = [ρⁿ; n · φ]",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "[512; 900°]"
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        "[512; 180°]"
+       ],
+       "nota": [
+        "Restar dos vueltas:",
+        "900° − 2 · 360° = 180°"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "512 · (cos 180° + i sen 180°)"
+       ],
+       "nota": "z = ρ · (cos φ + i sen φ)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "512 · (",
+        {
+         "t": "−1",
+         "color": "producto"
+        },
+        " + i · ",
+        {
+         "t": "0",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Reemplazar",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "−512"
+       ]
+      },
+      {
+       "der": [
+        "(4 − 4√3i)³ = −512"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 4: Circuito de ¬(p ∨ q) ∨ (∼p ∧ q)",
+   "enunciado": "Dibuje el circuito y Simplifique ¬(p ∨ q) ∨ (∼p ∧ q)",
+   "bloques": [
+    {
+     "seccion": "Circuito",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Por la ley de De Morgan, ¬(p ∨ q) ≡ ¬p ∧ ¬q: ¬p en serie con ¬q. Ese bloque va en paralelo con el bloque ¬p ∧ q (¬p en serie con q).",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Nota para el estudiante: el interruptor cerrado representa la variable y el abierto, la variable negada.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬(p ∨ q) ∨ (¬p ∧ q)",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "colorResultado": true,
+        "clasificar": false,
+        "mostrarTabla": false,
+        "simplificar": false,
+        "interruptores": true,
+        "diseno": "abierto",
+        "circuitoDe": "original",
+        "titulos": false
+       }
+      }
+     ]
+    },
+    {
+     "seccion": "Simplificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "¬(p ∨ q) ∨ (¬p ∧ q)"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(¬p ∧ ¬q)",
+           "color": "producto"
+          },
+          " ∨ (¬p ∧ q)"
+         ],
+         "nota": [
+          "Ley de De Morgan:",
+          "¬(p ∨ q) ≡ ¬p ∧ ¬q"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬p ∧ (¬q ∨ q)",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Inversa distributiva:",
+          "(a ∧ b) ∨ (a ∧ c) ≡ a ∧ (b ∨ c)"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬p ∧ ",
+          {
+           "t": "V",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Ley de complemento:",
+          "¬q ∨ q ≡ V"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "¬p",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Ley de identidad:",
+          "a ∧ V ≡ a"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "¬(p ∨ q) ∨ (¬p ∧ q) ≡ ¬p",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Circuito simplificado: un solo interruptor, ¬p.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 1,
+        "nombres": "p",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "colorResultado": true,
+        "clasificar": false,
+        "mostrarTabla": false,
+        "simplificar": false,
+        "interruptores": true,
+        "diseno": "abierto",
+        "circuitoDe": "original",
+        "titulos": false
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 5: Casadas y profesionales",
+   "enunciado": "En una empresa trabajan 20 personas de las cuales 13 son casadas y 11 son profesionales; de las profesionales 5 no son casadas. ¿Cuántas personas no son casadas ni profesionales, y cuántas son casadas y profesionales?",
+   "bloques": [
+    {
+     "texto": "Llamamos U al conjunto de las personas de la empresa, C al de las casadas y P al de las profesionales.\nDatos: |U| = 20, |C| = 13, |P| = 11 y |P − C| = 5 (las profesionales que no son casadas).",
+     "color": "azul"
+    },
+    {
+     "seccion": "Casadas y profesionales",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Las profesionales se dividen en las casadas (C ∩ P) y las que no son casadas (P − C):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|P|",
+         "rel": "=",
+         "der": "|C ∩ P| + |P − C|"
+        },
+        {
+         "izq": [
+          {
+           "t": "11",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "|C ∩ P| + ",
+          {
+           "t": "5",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "11",
+          {
+           "t": " − 5",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "|C ∩ P| ",
+          {
+           "t": "+ 5",
+           "tachar": true
+          },
+          {
+           "t": " − 5",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Restar 5 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "6",
+         "rel": "=",
+         "der": "|C ∩ P|"
+        },
+        {
+         "der": "6 personas son casadas y profesionales",
+         "color": "azul",
+         "caja": "azul",
+         "libre": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Ni casadas ni profesionales",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Primero las que son casadas o profesionales, con la cardinalidad de la unión:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|C ∪ P|",
+         "rel": "=",
+         "der": "|C| + |P| − |C ∩ P|"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "13",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "11",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "6",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "18"
+        }
+       ]
+      },
+      {
+       "texto": "Las que no son casadas ni profesionales están en el complemento de C ∪ P:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|(C ∪ P)ᶜ|",
+         "rel": "=",
+         "der": "|U| − |C ∪ P|"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "20",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "18",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "2"
+        },
+        {
+         "der": "2 personas no son casadas ni profesionales",
+         "color": "azul",
+         "caja": "azul",
+         "libre": true
+        }
+       ]
+      },
+      {
+       "texto": "Las casadas que no son profesionales son |C − P| = |C| − |C ∩ P| = 13 − 6 = 7. El diagrama de Venn queda así:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "generador": "venn",
+       "op": {
+        "nombres": "C, P",
+        "filas": [
+         {
+          "texto": "U = 20"
+         },
+         {
+          "texto": "solo C = 7"
+         },
+         {
+          "texto": "|C ∩ P| = 6"
+         },
+         {
+          "texto": "solo P = 5"
+         },
+         {
+          "texto": "ninguno = 2"
+         }
+        ],
+        "variables": "",
+        "mostrar": "planteo",
+        "tamano": "chico",
+        "tamTexto": "M",
+        "cardinales": "no",
+        "trazos": "distintos",
+        "colores": false,
+        "datos": false,
+        "referencias": false,
+        "ecuaciones": false,
+        "pasos": false,
+        "textos": "debajo",
+        "titulos": false
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "temas": [
+    "sucesiones"
+   ],
+   "marcador": "Ejercicio 6: Fotos compartidas hasta el 10.º grado",
+   "enunciado": "Mi prima Ángela ha vuelto encantada de sus vacaciones, y ha compartido con 30 amigos las fotos en una red social. Cada uno de ellos, a su vez, las ha compartido con otros 30, y así sucesivamente. ¿Cuántas personas pueden ver las fotos de las vacaciones de mi prima, si se han compartido hasta el 10.º grado de amistad?",
+   "bloques": [
+    {
+     "texto": "En el 1.er grado ven las fotos los 30 amigos de Ángela. En el 2.º, cada uno de ellos las comparte con 30: 30 · 30 = 30² personas. En el 3.º, 30³, y así sigue. Cada grado tiene 30 veces las personas del anterior: es una progresión geométrica con a₁ = 30 y r = 30."
+    },
+    {
+     "texto": "Término general (las personas del grado n):",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "aₙ",
+       "rel": "=",
+       "der": "aₖ · rⁿ⁻ᵏ"
+      },
+      {
+       "izq": "aₙ",
+       "rel": "=",
+       "der": [
+        "a",
+        {
+         "t": "₁",
+         "color": "producto"
+        },
+        " · rⁿ⁻",
+        {
+         "t": "¹",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar k = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "aₙ",
+       "rel": "=",
+       "der": [
+        {
+         "t": "30",
+         "color": "producto"
+        },
+        " · ",
+        {
+         "t": "30",
+         "color": "producto"
+        },
+        "ⁿ⁻¹"
+       ],
+       "nota": "Reemplazar a₁ = 30 y r = 30",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "aₙ",
+       "rel": "=",
+       "der": [
+        {
+         "t": "30ⁿ",
+         "color": "producto"
+        }
+       ],
+       "nota": [
+        "Producto de potencias de igual base:",
+        "30¹ · 30ⁿ⁻¹ = 30¹⁺⁽ⁿ⁻¹⁾"
+       ],
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "texto": "Lo que se pide es la suma de los 10 primeros términos (del grado 1 al grado 10). Suma de los n primeros términos de una progresión geométrica:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "Sₙ",
+       "rel": "=",
+       "der": [
+        "a₁ · ",
+        {
+         "frac": [
+          "rⁿ − 1",
+          "r − 1"
+         ]
+        }
+       ]
+      },
+      {
+       "izq": [
+        {
+         "t": "S₁₀",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "a₁ · ",
+        {
+         "frac": [
+          [
+           "r",
+           {
+            "t": "¹⁰",
+            "color": "producto"
+           },
+           " − 1"
+          ],
+          "r − 1"
+         ]
+        }
+       ],
+       "nota": "Reemplazar n = 10",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "S₁₀",
+       "rel": "=",
+       "der": [
+        {
+         "t": "30",
+         "color": "producto"
+        },
+        " · ",
+        {
+         "frac": [
+          [
+           {
+            "t": "30",
+            "color": "producto"
+           },
+           "¹⁰ − 1"
+          ],
+          [
+           {
+            "t": "30",
+            "color": "producto"
+           },
+           " − 1"
+          ]
+         ]
+        }
+       ],
+       "nota": "Reemplazar a₁ = 30 y r = 30",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "S₁₀",
+       "rel": "=",
+       "der": [
+        "30 · ",
+        {
+         "frac": [
+          [
+           {
+            "t": "590 490 000 000 000",
+            "color": "producto"
+           },
+           " − 1"
+          ],
+          {
+           "t": "29",
+           "color": "suma"
+          }
+         ]
+        }
+       ],
+       "nota": "Resolver la potencia y la resta",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "S₁₀",
+       "rel": "=",
+       "der": [
+        "30 · ",
+        {
+         "frac": [
+          {
+           "t": "590 489 999 999 999",
+           "color": "suma"
+          },
+          "29"
+         ]
+        }
+       ],
+       "nota": "Restar",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "S₁₀",
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          {
+           "t": "17 714 699 999 999 970",
+           "color": "producto"
+          },
+          "29"
+         ]
+        }
+       ],
+       "nota": "Multiplicar",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "S₁₀",
+       "rel": "=",
+       "der": [
+        {
+         "t": "610 851 724 137 930",
+         "color": "producto"
+        }
+       ],
+       "nota": "Dividir",
+       "notaColor": "producto"
+      },
+      {
+       "der": "Pueden ver las fotos 610.851.724.137.930 personas",
+       "color": "azul",
+       "caja": "azul",
+       "libre": true
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: la cuenta asume que cada amigo es distinto, es decir, que cada persona comparte las fotos con 30 personas que todavía no las recibieron, y no cuenta a Ángela. En la vida real seguramente habría amigos que se superponen (personas que reciben las fotos de más de un amigo), así que la cantidad de personas distintas sería menor.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  }
+ ]
+}

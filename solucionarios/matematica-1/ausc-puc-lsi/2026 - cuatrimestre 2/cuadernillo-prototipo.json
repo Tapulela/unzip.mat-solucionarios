@@ -2428,7 +2428,13 @@
      },
      {
       "numero": 8,
-      "enunciado": "Demostrar las siguientes equivalencias lógicas.",
+      "enunciado": [
+       "Demostrar las siguientes equivalencias lógicas.",
+       "1) ¬¬p ≡ p",
+       "2) p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r)",
+       "3) ¬(p ∧ q) ≡ ¬p ∨ ¬q",
+       "4) ¬(p ∨ q) ≡ ¬p ∧ ¬q"
+      ],
       "bloques": [
        {
         "texto": "Dos fórmulas son equivalentes (≡) si tienen el mismo valor de verdad en todas las filas de la tabla. Se arma la tabla de las dos y se comparan sus columnas (en azul).",
@@ -3466,7 +3472,18 @@
      },
      {
       "numero": 11,
-      "enunciado": "Dados los circuitos, escribir la fórmula lógica que los representa.",
+      "enunciado": [
+       "Dados los circuitos, escribir la fórmula lógica que los representa.",
+       {
+        "grilla": [
+         "a) Circuito:",
+         "b) Circuito:",
+         "c) Circuito:",
+         "d) Circuito:",
+         "e) Circuito:"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Interruptores en serie: conjunción (∧). Interruptores en paralelo: disyunción (∨). La lámpara se prende cuando la fórmula es V.",
@@ -4025,7 +4042,22 @@
      },
      {
       "numero": 4,
-      "enunciado": "Sea A = {1, 2, {3}, {1, 2}, −1}, decir si son verdaderas o falsas las siguientes relaciones. Justifique.",
+      "enunciado": [
+       "Sea A = {1, 2, {3}, {1, 2}, −1}, decir si son verdaderas o falsas las siguientes relaciones. Justifique.",
+       "a) 3 ∈ A",
+       "b) {1, 2} es subconjunto de A",
+       {
+        "grilla": [
+         "c) {1, 2} ∈ A",
+         "d) {3} ⊆ A",
+         "e) {{3}} ⊆ A",
+         "f) ∅ ∈ A",
+         "g) {−1, 2} ⊆ A",
+         "h) ∅ ⊆ A",
+         "i) {1, 2, −1} ∈ A"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: A tiene cinco elementos, que son 1, 2, {3}, {1, 2} y −1. El símbolo ∈ relaciona un elemento con un conjunto. El símbolo ⊆ relaciona dos conjuntos, y dice que todos los elementos del primero están en el segundo.",
@@ -4128,7 +4160,11 @@
      },
      {
       "numero": 5,
-      "enunciado": "Sean:\nA = {x ∈ ℤ : x es múltiplo de 3},\nB = {x ∈ ℤ : x es múltiplo de 7} y\nC = {x ∈ ℤ : x es múltiplo de 21}.\nProbar que:",
+      "enunciado": [
+       "Sean:\nA = {x ∈ ℤ : x es múltiplo de 3},\nB = {x ∈ ℤ : x es múltiplo de 7} y\nC = {x ∈ ℤ : x es múltiplo de 21}.\nProbar que:",
+       "a) C ⊂ A y A ≠ C",
+       "b) C ⊂ B y B ≠ C"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: C ⊂ A quiere decir que C ⊆ A y que C ≠ A. Por eso cada ítem tiene dos partes: primero se demuestra la inclusión y después que los conjuntos son distintos.",
@@ -4731,7 +4767,18 @@
      },
      {
       "numero": 10,
-      "enunciado": "Tomando los conjuntos:\n\nA = {1, 3, {4, 5, 6}, {7}}\n\nB = {3, 4, 5, b, c}\n\nC = {0, b, {c}, 2, 3, 4}\n\nD = {{1}, {2}, {7}, b, c}\n\nHallar:",
+      "enunciado": [
+       "Tomando los conjuntos:\nA = {1, 3, {4, 5, 6}, {7}}\nB = {3, 4, 5, b, c}\nC = {0, b, {c}, 2, 3, 4}\nD = {{1}, {2}, {7}, b, c}\nHallar:",
+       {
+        "grilla": [
+         "a) (A ∪ B) ∩ C",
+         "b) (A ∩ B) ∪ C",
+         "c) D ∩ C ∩ B",
+         "d) A ∪ (C ∪ B)",
+         "e) (A ∩ B) ∪ (C ∩ D)"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: {4, 5, 6}, {7}, {c}, {1} y {2} son elementos que a su vez son conjuntos, y son distintos de 4, 5, 6, 7, c, 1 y 2.",
@@ -4862,7 +4909,18 @@
      },
      {
       "numero": 11,
-      "enunciado": "Sean:\n\nA = {1, 2, 3}\n\nB = {3, 4, 1, b}\n\nC = {0, b, 2, 3}\n\nHallar:\n\nNota: De ser necesario, considerar para este ejercicio como universo al conjunto U = A ∪ B ∪ C.",
+      "enunciado": [
+       "Sean:\nA = {1, 2, 3}\nB = {3, 4, 1, b}\nC = {0, b, 2, 3}\nHallar:\n\nNota: De ser necesario, considerar para este ejercicio como universo al conjunto U = A ∪ B ∪ C.",
+       {
+        "grilla": [
+         "a) A − B",
+         "b) A − C",
+         "c) A − (C − B)",
+         "d) (A − B) − (A − C)",
+         "e) (A − B) − A"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: X − Y son los elementos de X que no están en Y.",
@@ -5203,7 +5261,11 @@
      },
      {
       "numero": 13,
-      "enunciado": "Hallar AΔB en los siguientes casos:",
+      "enunciado": [
+       "Hallar AΔB en los siguientes casos:",
+       "a) A = {x ∈ ℝ : x ≥ 1},\nB = {x ∈ ℝ : x ≤ 3}",
+       "b) A es el conjunto de los números enteros impares y\nB es el intervalo natural {n ∈ ℕ : 12 ≤ n ≤ 30}"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: A Δ B son los elementos que están en uno solo de los dos conjuntos.",
@@ -6346,7 +6408,11 @@
     "ejercicios": [
      {
       "numero": 1,
-      "enunciado": "Sean los siguientes conjuntos\nA = {1, 2, 3, 4}\nB = {1, 4, 9, 16, 25}\ny los siguientes conjuntos incluidos al producto cartesiano de A × B, decir si son relaciones binarias:",
+      "enunciado": [
+       "Sean los siguientes conjuntos\nA = {1, 2, 3, 4}\nB = {1, 4, 9, 16, 25}\ny los siguientes conjuntos incluidos al producto cartesiano de A × B, decir si son relaciones binarias:",
+       "1) R1 = {(x, y) ∈ A × B | x + y ≤ 12}",
+       "2) R2 = {(x, y) ∈ A × B | y = x²}"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: una relación binaria de A en B es cualquier subconjunto de A × B.",
@@ -7332,7 +7398,14 @@
      },
      {
       "numero": 8,
-      "enunciado": "Averiguar las propiedades de las relaciones binarias sobre el conjunto A = {1, 2, 3, 4}",
+      "enunciado": [
+       "Averiguar las propiedades de las relaciones binarias sobre el conjunto A = {1, 2, 3, 4}",
+       "1) R1 = {(1, 1), (2, 2), (3, 3), (4, 4)}",
+       "2) R2 = {(1, 1), (1, 2), (2, 1)}",
+       "3) R3 = {(2, 3), (3, 4), (2, 4)}",
+       "4) R4 = {(1, 1), (3, 1), (1, 2), (3, 2)}",
+       "5) R5 = {(1, 1), (1, 3), (3, 1), (2, 3), (3, 2)}"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: se analizan las propiedades reflexiva, simétrica, antisimétrica y transitiva. La arreflexiva, la asimétrica y la atransitiva se analizan solo cuando no se cumple la propiedad correspondiente.",
@@ -12576,7 +12649,20 @@
           "pasos": [
            {
             "rel": "",
-            "der": "x = 1, y = 2  ⇒  1 ∈ ℤ − {0} ∧ 2 ∈ ℤ − {0} → 1 ∗ 2 ∈ ℤ − {0}",
+            "der": "x = 1, y = 2  ⇒  1 ∈ ℤ − {0} ∧ 2 ∈ ℤ − {0} → 1 ∗ 2 ∈ ℤ − {0}"
+           },
+           {
+            "rel": "",
+            "der": [
+             "x = 1, y = 2  ⇒  1 ∈ ℤ − {0} ∧ 2 ∈ ℤ − {0} → ",
+             {
+              "frac": [
+               "11",
+               "2"
+              ]
+             },
+             " ∈ ℤ − {0}"
+            ],
             "valores": [
              "V",
              "V",
@@ -12840,7 +12926,20 @@
           "pasos": [
            {
             "rel": "",
-            "der": "a = 1, b = 0  ⇒  1 ∈ ℤ ∧ 0 ∈ ℤ → 1 ∗ 0 ∈ ℤ",
+            "der": "a = 1, b = 0  ⇒  1 ∈ ℤ ∧ 0 ∈ ℤ → 1 ∗ 0 ∈ ℤ"
+           },
+           {
+            "rel": "",
+            "der": [
+             "a = 1, b = 0  ⇒  1 ∈ ℤ ∧ 0 ∈ ℤ → −",
+             {
+              "frac": [
+               "1",
+               "3"
+              ]
+             },
+             " ∈ ℤ"
+            ],
             "valores": [
              "V",
              "V",
@@ -16806,8 +16905,9 @@
               "nota": "xa = a para todo a"
              },
              {
-              "rel": "",
-              "der": "b + y = b",
+              "izq": "b + y",
+              "rel": "=",
+              "der": "b",
               "nota": "Reemplazar x = 1",
               "notaColor": "producto"
              },
@@ -23181,7 +23281,17 @@
     "ejercicios": [
      {
       "numero": 1,
-      "enunciado": "Calcula, en caso de que existan, los valores de la variable x que satisfacen las siguientes ecuaciones:",
+      "enunciado": [
+       "Calcula, en caso de que existan, los valores de la variable x que satisfacen las siguientes ecuaciones:",
+       {
+        "grilla": [
+         "a) x·1 = 0",
+         "b) x + x = 0",
+         "c) x·1 = x",
+         "d) x·x' = 1"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: en todo el trabajo práctico, el complemento de A se escribe A' (en la consigna está con una barra arriba). La variable x toma los valores 0 o 1.",
@@ -26739,7 +26849,7 @@
                "decimal exacto"
               ],
               [
-               "∛8",
+               "√[3]8",
                "2",
                "natural"
               ],
@@ -27033,7 +27143,7 @@
                }
               ],
               [
-               "∛8",
+               "√[3]8",
                {
                 "t": "∈",
                 "color": "azul"
@@ -31505,6 +31615,10 @@
             "unir": true
            },
            {
+            "texto": "b = a + c,  3 = 2 + 1",
+            "unir": true
+           },
+           {
             "pasos": [
              {
               "der": "2k² + 3k + 1"
@@ -34554,7 +34668,11 @@
      {
       "numero": 1,
       "marcador": true,
-      "enunciado": "Describa el subconjunto de números reales representado por cada desigualdad.",
+      "enunciado": [
+       "Describa el subconjunto de números reales representado por cada desigualdad.",
+       "a) x ≤ 2",
+       "b) −2 < x ≤ 3"
+      ],
       "items": [
        {
         "numero": "a",
@@ -34606,7 +34724,19 @@
      {
       "numero": 2,
       "marcador": true,
-      "enunciado": "Describa el subconjunto de números reales representado por cada desigualdad y haga su representación gráfica, como en el ejemplo anterior.",
+      "enunciado": [
+       "Describa el subconjunto de números reales representado por cada desigualdad y haga su representación gráfica, como en el ejemplo anterior.",
+       {
+        "grilla": [
+         "a) x ≤ 5",
+         "b) x ≥ −2",
+         "c) −2 < x < 2",
+         "d) 0 ≤ x ≤ 5",
+         "e) −1 ≤ x < 0",
+         "f) 0 < x ≤ 6"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: en la recta, un punto lleno indica que el extremo está incluido y un punto vacío, que no lo está.",
@@ -35362,7 +35492,49 @@
      {
       "numero": 7,
       "marcador": true,
-      "enunciado": "Evalúe cada una de las siguientes expresiones.",
+      "enunciado": [
+       "Evalúe cada una de las siguientes expresiones.",
+       {
+        "grilla": [
+         "a) |25|",
+         [
+          "b) |− ",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          "|"
+         ],
+         "c) ||−6| − |−3||",
+         "d) |3 − |−5||",
+         "e) |15 · (−3)|",
+         "f) |−1| − 1",
+         [
+          "g) |",
+          {
+           "frac": [
+            "16 − 5",
+            "5 − 16"
+           ]
+          },
+          "|"
+         ],
+         [
+          "h) |",
+          {
+           "frac": [
+            "1",
+            "3"
+           ]
+          },
+          " · (−7)|"
+         ],
+         "i) −3 − |3 − |−3||"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: el valor absoluto de un número es su distancia al 0: |a| = a si a ≥ 0, y |a| = −a si a < 0. Nunca es negativo. Se resuelven primero las barras de adentro.",
@@ -35887,7 +36059,17 @@
      {
       "numero": 8,
       "marcador": true,
-      "enunciado": "Resolver las siguientes inecuaciones y representar la solución en la recta real:",
+      "enunciado": [
+       "Resolver las siguientes inecuaciones y representar la solución en la recta real:",
+       "a) 3x − 1 < −2x + 4",
+       "b) 2x + 9 > 3x + 5",
+       "c) 2(x − 3) + 5(x − 1) ≥ −4",
+       "d) 12(x + 2) + 5 < 3(4x + 1) + 3",
+       "e) 5(x − 2) − 4(2x + 1) < −3x + 3",
+       "f) x(x − 1) > x² + 3x + 1",
+       "g) (x + 2)(x + 3) < (x − 1)(x + 5)",
+       "h) 2(x + 3) + 3(x − 1) > 2(x + 2)"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: se despeja x como en una ecuación. Sumar o restar lo mismo en los dos miembros no cambia la desigualdad; multiplicar o dividir por un número positivo, tampoco; multiplicar o dividir por un número negativo la invierte (< pasa a >).",
@@ -36903,7 +37085,136 @@
      {
       "numero": 9,
       "marcador": true,
-      "enunciado": "Resolver las siguientes inecuaciones, quitando previamente los denominadores:",
+      "enunciado": [
+       "Resolver las siguientes inecuaciones, quitando previamente los denominadores:",
+       [
+        "a) ",
+        {
+         "frac": [
+          "x − 1",
+          "2"
+         ]
+        },
+        " − ",
+        {
+         "frac": [
+          "x − 4",
+          "3"
+         ]
+        },
+        " < 1"
+       ],
+       [
+        "b) ",
+        {
+         "frac": [
+          "x",
+          "3"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          "x",
+          "2"
+         ]
+        },
+        " > 5 − ",
+        {
+         "frac": [
+          "x",
+          "6"
+         ]
+        }
+       ],
+       [
+        "c) ",
+        {
+         "frac": [
+          "2x − 4",
+          "3"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          "3x + 1",
+          "3"
+         ]
+        },
+        " < ",
+        {
+         "frac": [
+          "2x − 5",
+          "12"
+         ]
+        }
+       ],
+       [
+        "d) ",
+        {
+         "frac": [
+          "x",
+          "2"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          "x + 1",
+          "7"
+         ]
+        },
+        " > x − 2"
+       ],
+       [
+        "e) ",
+        {
+         "frac": [
+          "5x − 2",
+          "3"
+         ]
+        },
+        " − ",
+        {
+         "frac": [
+          "x − 8",
+          "4"
+         ]
+        },
+        " > ",
+        {
+         "frac": [
+          "x + 14",
+          "2"
+         ]
+        },
+        " − 2"
+       ],
+       [
+        "f) ",
+        {
+         "frac": [
+          "x + 4",
+          "3"
+         ]
+        },
+        " − ",
+        {
+         "frac": [
+          "x − 4",
+          "5"
+         ]
+        },
+        " > 2 + ",
+        {
+         "frac": [
+          "3x − 1",
+          "15"
+         ]
+        }
+       ]
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: para quitar los denominadores se multiplican los dos miembros por el mínimo común múltiplo (m.c.m.) de los denominadores. Como es positivo, la desigualdad no cambia. Se multiplica cada término por separado y se simplifica.",
@@ -38621,7 +38932,16 @@
      {
       "numero": 12,
       "marcador": true,
-      "enunciado": "Resolver las siguientes inecuaciones y representar la solución en la recta real:",
+      "enunciado": [
+       "Resolver las siguientes inecuaciones y representar la solución en la recta real:",
+       {
+        "grilla": [
+         "1) x² − 6x + 8 ≥ 0",
+         "2) x² − 2x − 3 < 0",
+         "3) x² − 5x + 6 > 0"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: primero se factoriza el polinomio con sus raíces (por descomposición cuando se puede; si no, con la fórmula cuadrática) y después se usa la regla de los signos: un producto es positivo si los dos factores tienen el mismo signo y es negativo si tienen signos distintos.",
@@ -38689,6 +39009,11 @@
         "bloques": [
          {
           "texto": "Para factorizar x² − 2x − 3 se aplica descomposición: el término lineal se arma con a y c (b = a + c, −2 = 1 + (−3)):",
+          "unir": true,
+          "tam": "S"
+         },
+         {
+          "texto": "b = a + c,  −2 = 1 + (−3)",
           "unir": true,
           "tam": "S"
          },
@@ -38910,7 +39235,63 @@
      {
       "numero": 13,
       "marcador": true,
-      "enunciado": "Resolver las siguientes inecuaciones con cocientes",
+      "enunciado": [
+       "Resolver las siguientes inecuaciones con cocientes",
+       {
+        "grilla": [
+         [
+          "a) ",
+          {
+           "frac": [
+            "x − 1",
+            "x − 4"
+           ]
+          },
+          " > 0"
+         ],
+         [
+          "b) ",
+          {
+           "frac": [
+            "5",
+            "x + 3"
+           ]
+          },
+          " < 0"
+         ],
+         [
+          "c) ",
+          {
+           "frac": [
+            "5",
+            "x"
+           ]
+          },
+          " ≥ 0"
+         ],
+         [
+          "d) ",
+          {
+           "frac": [
+            "2x − 3",
+            "x + 1"
+           ]
+          },
+          " ≥ 1"
+         ],
+         [
+          "e) ",
+          {
+           "frac": [
+            "5x − 8",
+            "x − 3"
+           ]
+          },
+          " ≤ 4"
+         ]
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: un cociente es positivo si el numerador y el denominador tienen el mismo signo, y negativo si tienen signos distintos. El denominador nunca puede ser 0, así que sus raíces nunca entran en la solución. Si del otro lado no hay un 0, primero se pasa todo a un miembro y se hace una sola fracción.",
@@ -39288,7 +39669,18 @@
      {
       "numero": 1,
       "marcador": true,
-      "enunciado": "Decí si es aritmética, geométrica o ninguna, y hallá d o r:",
+      "enunciado": [
+       "Decí si es aritmética, geométrica o ninguna, y hallá d o r:",
+       {
+        "grilla": [
+         "a) 3, 7, 11, 15...",
+         "b) 5, 10, 20, 40...",
+         "c) 2, 4, 7, 11...",
+         "d) 81, 27, 9, 3...",
+         "e) 1, −3, −7, −11..."
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: una sucesión es aritmética (PA) si la diferencia d entre cada término y el anterior es siempre la misma, y es geométrica (PG) si el cociente r entre cada término y el anterior es siempre el mismo. Por eso en cada ítem se calculan las diferencias y los cocientes.",
@@ -39703,7 +40095,12 @@
      {
       "numero": 2,
       "marcador": true,
-      "enunciado": "Completá con la fórmula general:",
+      "enunciado": [
+       "Completá con la fórmula general:",
+       "a) a₁ = 4, d = 5 → Hallar a₁₀",
+       "b) a₁ = 2, r = 3 → Hallar a₆",
+       "c) a₁ = 100, r = 0.5 → Hallar a₄"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: fórmulas del término general, conociendo dos términos aₖ y aₙ. En una PA: aₙ = aₖ + (n − k) · d. En una PG: aₙ = aₖ · rⁿ⁻ᵏ. Se escribe la fórmula, en el renglón siguiente se reemplazan n y k, y después los datos.",
@@ -40004,7 +40401,11 @@
      {
       "numero": 3,
       "marcador": true,
-      "enunciado": "Hallá aₙ y S₁₀:",
+      "enunciado": [
+       "Hallá aₙ y S₁₀:",
+       "a) 2, 5, 8, 11...",
+       "b) 1, 2, 4, 8..."
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: fórmulas de la suma de los n primeros términos. En una PA: Sₙ = n · (a₁ + aₙ) / 2. En una PG (con r ≠ 1): Sₙ = a₁ · (rⁿ − 1) / (r − 1).",
@@ -41234,7 +41635,7 @@
         ]
        },
        {
-        "texto": "Al año 5 se tienen $1610,51.",
+        "texto": "Invirtiendo $ 1.000 al 10 % anual, al cabo de 5 años se tienen $ 1.610,51.",
         "color": "azul"
        },
        {
@@ -42035,7 +42436,17 @@
      {
       "numero": 1,
       "marcador": true,
-      "enunciado": "Calculá:",
+      "enunciado": [
+       "Calculá:",
+       {
+        "grilla": [
+         "a) 4! + 3!",
+         "b) 6! − 4!",
+         "c) 5! − (2! · 3!)",
+         "d) 0! + 1!"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: n! (n factorial) es el producto de todos los naturales desde n hasta 1. Por ejemplo, 4! = 4 · 3 · 2 · 1. En este ejercicio solo se calculan factoriales, por eso no se analiza el orden ni la repetición.",
@@ -42315,7 +42726,14 @@
      {
       "numero": 2,
       "marcador": true,
-      "enunciado": "Decí si es Permutación (P), Arreglo (A) o Combinación (C):",
+      "enunciado": [
+       "Decí si es Permutación (P), Arreglo (A) o Combinación (C):",
+       "a) Ordenar 5 fotos en la pared",
+       "b) Elegir 2 delegados de 20 alumnos",
+       "c) Formar número de 3 cifras con dígitos 1-6 sin repetir",
+       "d) Anagrama de la palabra SOL",
+       "e) Elegir 1º y 2º premio entre 10 rifas"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: para decidir se hacen tres preguntas. ¿Importa el orden? ¿Hay elementos repetidos? ¿Se usan todos los elementos? Si se usan todos y importa el orden es una permutación (P), y si además hay elementos repetidos es una permutación con repetición. Si se eligen algunos e importa el orden es un arreglo (A). Si se eligen algunos y no importa el orden es una combinación (C).",
@@ -42854,7 +43272,12 @@
      {
       "numero": 4,
       "marcador": "Ejercicio 4: Arreglos",
-      "enunciado": "Aplicar fórmula: resolver",
+      "enunciado": [
+       "Aplicar fórmula: resolver",
+       "a) ¿Cuántos números de 3 cifras sin repetir se pueden formar con 1, 2, 3, 4, 5?",
+       "b) Podio olímpico entre 8 corredores. ¿Cuántos podios posibles?",
+       "c) Contraseña de 4 letras distintas de 26 letras. ¿Cuántas contraseñas?"
+      ],
       "bloques": [
        {
         "texto": "Fórmula de los arreglos sin repetición de m elementos tomados de a n:",
@@ -43247,7 +43670,12 @@
      {
       "numero": 5,
       "marcador": "Ejercicio 5: Combinaciones",
-      "enunciado": "Aplicar fórmula: resolver",
+      "enunciado": [
+       "Aplicar fórmula: resolver",
+       "a) De 7 alumnos elegir 3 para un trabajo. ¿Cuántos grupos?",
+       "b) En un torneo de 6 equipos, cada uno juega contra todos 1 vez. ¿Cuántos partidos?",
+       "c) De 10 preguntas elegir 6 para examen. ¿Cuántas formas?"
+      ],
       "bloques": [
        {
         "texto": "Fórmula de las combinaciones sin repetición de m elementos tomados de a n:",
@@ -44342,7 +44770,11 @@
      {
       "numero": 7,
       "marcador": "Ejercicio 7: MISIONES",
-      "enunciado": "Con la palabra MISIONES:",
+      "enunciado": [
+       "Con la palabra MISIONES:",
+       "a) ¿Cuántos anagramas totales? (2 S)",
+       "b) ¿Cuántos empiezan con M?"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: la consigna marca que hay 2 S, pero también hay 2 I. Hay que dividir por las dos repeticiones.",
@@ -45154,7 +45586,7 @@
           ]
          },
          {
-          "texto": "Nota para el estudiante: en ℝ, la raíz cúbica de un número es única (no aparece ± como en la raíz cuadrada), por eso ∛(a³) = a para todo a ∈ ℝ.",
+          "texto": "Nota para el estudiante: en ℝ, la raíz cúbica de un número es única (no aparece ± como en la raíz cuadrada), por eso √[3](a³) = a para todo a ∈ ℝ.",
           "color": "gris",
           "tam": "S"
          },
@@ -45211,7 +45643,7 @@
           ]
          },
          {
-          "texto": "La raíz cúbica existe para todo y ∈ ℝ, también para los negativos (por ejemplo ∛(−8) = −2). Verificación:"
+          "texto": "La raíz cúbica existe para todo y ∈ ℝ, también para los negativos (por ejemplo √[3](−8) = −2). Verificación:"
          },
          {
           "pasos": [
@@ -45924,44 +46356,15 @@
             "pasos": [
              {
               "rel": "",
-              "der": {
-               "tabla": [
-                [
-                 "x = 1 ⇒ ",
-                 "1 ∈ ℝ",
-                 " → ",
-                 "f(−1) = f(1)"
-                ],
-                [
-                 "",
-                 "",
-                 "",
-                 "−2 = 0"
-                ],
-                [
-                 "",
-                 {
-                  "t": "V",
-                  "color": "verde"
-                 },
-                 "→",
-                 {
-                  "t": "F",
-                  "color": "rojo"
-                 }
-                ],
-                [
-                 "",
-                 "",
-                 {
-                  "t": "F",
-                  "color": "rojo"
-                 },
-                 ""
-                ]
-               ],
-               "alinear": "centro"
-              }
+              "der": "x = 1  ⇒  1 ∈ ℝ → f(−1) = f(1)"
+             },
+             {
+              "rel": "",
+              "der": "x = 1  ⇒  1 ∈ ℝ → −2 = 0",
+              "valores": [
+               "V",
+               "F"
+              ]
              }
             ],
             "entero": true
@@ -46084,44 +46487,15 @@
             "pasos": [
              {
               "rel": "",
-              "der": {
-               "tabla": [
-                [
-                 "x = 1 ⇒ ",
-                 "1 ∈ ℝ",
-                 " → ",
-                 "f(−1) = −f(1)"
-                ],
-                [
-                 "",
-                 "",
-                 "",
-                 "−2 = 0"
-                ],
-                [
-                 "",
-                 {
-                  "t": "V",
-                  "color": "verde"
-                 },
-                 "→",
-                 {
-                  "t": "F",
-                  "color": "rojo"
-                 }
-                ],
-                [
-                 "",
-                 "",
-                 {
-                  "t": "F",
-                  "color": "rojo"
-                 },
-                 ""
-                ]
-               ],
-               "alinear": "centro"
-              }
+              "der": "x = 1  ⇒  1 ∈ ℝ → f(−1) = −f(1)"
+             },
+             {
+              "rel": "",
+              "der": "x = 1  ⇒  1 ∈ ℝ → −2 = 0",
+              "valores": [
+               "V",
+               "F"
+              ]
              }
             ],
             "entero": true
@@ -46421,14 +46795,16 @@
             "der": "x² + x − 2"
            },
            {
-            "rel": "",
-            "der": [
+            "izq": [
              "y ",
              {
               "t": "− y",
               "color": "suma"
-             },
-             " = x² + x − 2 ",
+             }
+            ],
+            "rel": "=",
+            "der": [
+             "x² + x − 2 ",
              {
               "t": "− y",
               "color": "suma"
@@ -46443,8 +46819,9 @@
             "der": "x² + x − 2 − y"
            },
            {
-            "rel": "",
-            "der": "x² + x − 2 − y = 0",
+            "izq": "x² + x − 2 − y",
+            "rel": "=",
+            "der": "0",
             "nota": "Escribir la igualdad al revés",
             "notaColor": "producto"
            },
@@ -47845,7 +48222,28 @@
      {
       "numero": 9,
       "marcador": true,
-      "enunciado": "Determine si las siguientes funciones son par, impar o ninguna de las dos.",
+      "enunciado": [
+       "Determine si las siguientes funciones son par, impar o ninguna de las dos.",
+       "a) f(x) = x² − |x|",
+       [
+        "b) g(x) = ",
+        {
+         "frac": [
+          "3x",
+          "x² + 1"
+         ]
+        }
+       ],
+       [
+        "c) h(x) = ",
+        {
+         "frac": [
+          "x² + 2",
+          "x − 7"
+         ]
+        }
+       ]
+      ],
       "bloques": [
        {
         "texto": "f es par si f(−x) = f(x) para todo x del dominio, e impar si f(−x) = −f(x) para todo x del dominio."
@@ -48268,44 +48666,30 @@
             "pasos": [
              {
               "rel": "",
-              "der": {
-               "tabla": [
-                [
-                 "x = 1 ⇒ ",
-                 "1 ∈ ℝ − {7}",
-                 " → ",
-                 "h(−1) = h(1)"
-                ],
-                [
-                 "",
-                 "",
-                 "",
-                 "−3/8 = −1/2"
-                ],
-                [
-                 "",
-                 {
-                  "t": "V",
-                  "color": "verde"
-                 },
-                 "→",
-                 {
-                  "t": "F",
-                  "color": "rojo"
-                 }
-                ],
-                [
-                 "",
-                 "",
-                 {
-                  "t": "F",
-                  "color": "rojo"
-                 },
-                 ""
+              "der": "x = 1  ⇒  1 ∈ ℝ − {7} → h(−1) = h(1)"
+             },
+             {
+              "rel": "",
+              "der": [
+               "x = 1  ⇒  1 ∈ ℝ − {7} → −",
+               {
+                "frac": [
+                 "3",
+                 "8"
                 ]
-               ],
-               "alinear": "centro"
-              }
+               },
+               " = −",
+               {
+                "frac": [
+                 "1",
+                 "2"
+                ]
+               }
+              ],
+              "valores": [
+               "V",
+               "F"
+              ]
              }
             ],
             "entero": true
@@ -48449,44 +48833,30 @@
             "pasos": [
              {
               "rel": "",
-              "der": {
-               "tabla": [
-                [
-                 "x = 1 ⇒ ",
-                 "1 ∈ ℝ − {7}",
-                 " → ",
-                 "h(−1) = −h(1)"
-                ],
-                [
-                 "",
-                 "",
-                 "",
-                 "−3/8 = 1/2"
-                ],
-                [
-                 "",
-                 {
-                  "t": "V",
-                  "color": "verde"
-                 },
-                 "→",
-                 {
-                  "t": "F",
-                  "color": "rojo"
-                 }
-                ],
-                [
-                 "",
-                 "",
-                 {
-                  "t": "F",
-                  "color": "rojo"
-                 },
-                 ""
+              "der": "x = 1  ⇒  1 ∈ ℝ − {7} → h(−1) = −h(1)"
+             },
+             {
+              "rel": "",
+              "der": [
+               "x = 1  ⇒  1 ∈ ℝ − {7} → −",
+               {
+                "frac": [
+                 "3",
+                 "8"
                 ]
-               ],
-               "alinear": "centro"
-              }
+               },
+               " = ",
+               {
+                "frac": [
+                 "1",
+                 "2"
+                ]
+               }
+              ],
+              "valores": [
+               "V",
+               "F"
+              ]
              }
             ],
             "entero": true
@@ -49044,7 +49414,11 @@
      {
       "numero": 13,
       "marcador": true,
-      "enunciado": "Representa y define como función \"a trozos\" en cada caso, su dominio e imagen:",
+      "enunciado": [
+       "Representa y define como función \"a trozos\" en cada caso, su dominio e imagen:",
+       "a) y = |−2x − 2|",
+       "b) y = |x² − 9|"
+      ],
       "bloques": [
        {
         "texto": "Definición del valor absoluto: |u| = u si u ≥ 0, y |u| = −u si u < 0."
@@ -49957,7 +50331,21 @@
      {
       "numero": 2,
       "marcador": true,
-      "enunciado": "Dados los números complejos:\nz₁ = 4 + 5i\nz₂ = 3 − 2i\nz₃ = −2 + 3i\nz₄ = 1 + i\nRealiza y representa en el plano de Argand las siguientes operaciones:",
+      "enunciado": [
+       "Dados los números complejos:\nz₁ = 4 + 5i\nz₂ = 3 − 2i\nz₃ = −2 + 3i\nz₄ = 1 + i\nRealiza y representa en el plano de Argand las siguientes operaciones:",
+       {
+        "grilla": [
+         "a) z₁ + z₂",
+         "b) z₂ + z₃",
+         "c) z₁ − z₄",
+         "d) z₃ + z₄",
+         "e) z₁ − z₃",
+         "f) z₁ + z₂ − z₃",
+         "g) z₁ + z₄ − z₂",
+         "h) z₁ − (z₄ − z₂) + z₃"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: en cada gráfico, w es el resultado de la operación. En las sumas y restas de dos números se ve el paralelogramo: el resultado es su diagonal.",
@@ -51322,8 +51710,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -51336,14 +51724,18 @@
                 "−6 − 6i − 8i − 8i²"
                ],
                [
-                "(−1)² + 1²"
+                {
+                 "t": "(−1)² − i²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
             ],
             "notaColor": "producto"
            },
@@ -51363,12 +51755,104 @@
                  "color": "producto"
                 }
                ],
-               "2"
+               [
+                {
+                 "t": "(−1)² − (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
+            ],
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−6 − 6i − 8i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "1 − (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver las potencias",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−6 − 6i − 8i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "1 + 1",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "−(−1) = +1",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−6 − 6i − 8i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "2",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -51498,8 +51982,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -51512,14 +51996,69 @@
                 "−5 + 10i + 12i − 24i²"
                ],
                [
-                "(−1)² + (−2)²"
+                {
+                 "t": "(−1)² − (−2i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−5 + 10i + 12i − 24i²"
+               ],
+               [
+                {
+                 "t": "(−1)² − (−2)² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−5 + 10i + 12i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "(−1)² − (−2)² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -51539,12 +52078,73 @@
                  "color": "producto"
                 }
                ],
-               "5"
+               [
+                {
+                 "t": "1 − 4 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−5 + 10i + 12i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "1 + 4",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−5 + 10i + 12i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "5",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -51680,8 +52280,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -51694,14 +52294,18 @@
                 "−5 − 5i + 12i + 12i²"
                ],
                [
-                "(−1)² + 1²"
+                {
+                 "t": "(−1)² − i²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
             ],
             "notaColor": "producto"
            },
@@ -51721,12 +52325,104 @@
                  "color": "producto"
                 }
                ],
-               "2"
+               [
+                {
+                 "t": "(−1)² − (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
+            ],
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−5 − 5i + 12i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "12",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "1 − (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver las potencias",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−5 − 5i + 12i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "12",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "1 + 1",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "−(−1) = +1",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−5 − 5i + 12i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "12",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "2",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -51863,8 +52559,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -51877,14 +52573,69 @@
                 "−5 − 12i − 10i − 24i²"
                ],
                [
-                "5² + (−12)²"
+                {
+                 "t": "5² − (−12i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−5 − 12i − 10i − 24i²"
+               ],
+               [
+                {
+                 "t": "5² − (−12)² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−5 − 12i − 10i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "5² − (−12)² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -51904,12 +52655,73 @@
                  "color": "producto"
                 }
                ],
-               "169"
+               [
+                {
+                 "t": "25 − 144 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−5 − 12i − 10i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "25 + 144",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−5 − 12i − 10i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "169",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -52045,8 +52857,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -52059,14 +52871,69 @@
                 "−6 + 8i + 6i − 8i²"
                ],
                [
-                "6² + 8²"
+                {
+                 "t": "6² − (8i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−6 + 8i + 6i − 8i²"
+               ],
+               [
+                {
+                 "t": "6² − 8² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−6 + 8i + 6i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "6² − 8² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -52086,12 +52953,73 @@
                  "color": "producto"
                 }
                ],
-               "100"
+               [
+                {
+                 "t": "36 − 64 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−6 + 8i + 6i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "36 + 64",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−6 + 8i + 6i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "100",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -52312,8 +53240,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -52326,14 +53254,69 @@
                 "−70 − 168i − 10i − 24i²"
                ],
                [
-                "5² + (−12)²"
+                {
+                 "t": "5² − (−12i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−70 − 168i − 10i − 24i²"
+               ],
+               [
+                {
+                 "t": "5² − (−12)² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−70 − 168i − 10i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "5² − (−12)² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -52353,12 +53336,73 @@
                  "color": "producto"
                 }
                ],
-               "169"
+               [
+                {
+                 "t": "25 − 144 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−70 − 168i − 10i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "25 + 144",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−70 − 168i − 10i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "169",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -52504,8 +53548,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -52518,14 +53562,69 @@
                 "1 − 2i − i + 2i²"
                ],
                [
-                "(−1)² + (−2)²"
+                {
+                 "t": "(−1)² − (−2i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "1 − 2i − i + 2i²"
+               ],
+               [
+                {
+                 "t": "(−1)² − (−2)² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "1 − 2i − i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "2",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "(−1)² − (−2)² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -52545,12 +53644,73 @@
                  "color": "producto"
                 }
                ],
-               "5"
+               [
+                {
+                 "t": "1 − 4 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "1 − 2i − i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "2",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "1 + 4",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "1 − 2i − i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "2",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "5",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -52987,7 +54147,27 @@
      {
       "numero": 4,
       "marcador": true,
-      "enunciado": "Calcular:",
+      "enunciado": [
+       "Calcular:",
+       "a) (3 + 7i) · (−5 + 2i)",
+       [
+        "b) ",
+        {
+         "frac": [
+          "5 + 4i",
+          "5 + 6i"
+         ]
+        },
+        " − ",
+        {
+         "frac": [
+          "1",
+          "61"
+         ]
+        },
+        " i · (3 − 2i)"
+       ]
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: en el trabajo práctico hay dos ejercicios con el número 4; este es el segundo.",
@@ -53148,8 +54328,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -53162,14 +54342,69 @@
                 "25 − 30i + 20i − 24i²"
                ],
                [
-                "5² + 6²"
+                {
+                 "t": "5² − (6i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "25 − 30i + 20i − 24i²"
+               ],
+               [
+                {
+                 "t": "5² − 6² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "25 − 30i + 20i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "5² − 6² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -53189,12 +54424,73 @@
                  "color": "producto"
                 }
                ],
-               "61"
+               [
+                {
+                 "t": "25 − 36 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "25 − 30i + 20i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "25 + 36",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "25 − 30i + 20i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "24",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "61",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -53492,7 +54788,37 @@
         }
        ],
        "z₄ = 7i",
-       "Calcular las siguientes operaciones:"
+       "Calcular las siguientes operaciones:",
+       "a) (z₁ − z₂) · z₃",
+       "b) z₁ · z₄ + z₃ · z₄",
+       "c) conjugado de (z₁ + z₄ − 5z₂)",
+       "d) z₁ + z₃⁻¹",
+       "e) z₂⁻¹",
+       "f) conjugado de (z̄₁ · z̄₂)",
+       "g) (conjugado de (z₁ + z₂))⁻¹",
+       {
+        "grilla": [
+         "h) z₁⁻¹ · z₃",
+         [
+          "i) ",
+          {
+           "frac": [
+            "z₁",
+            "z₂"
+           ]
+          }
+         ],
+         [
+          "j) ",
+          {
+           "frac": [
+            "z₁",
+            "2 · z₃ + z₄"
+           ]
+          }
+         ]
+        ]
+       }
       ],
       "bloques": [
        {
@@ -53924,16 +55250,87 @@
             "der": [
              {
               "frac": [
+               [
+                "1",
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  [
+                   {
+                    "t": "2",
+                    "color": "suma"
+                   }
+                  ],
+                  [
+                   {
+                    "t": "3",
+                    "color": "suma"
+                   }
+                  ]
+                 ],
+                 "color": "suma"
+                }
+               ],
+               [
+                {
+                 "frac": [
+                  [
+                   {
+                    "t": "3",
+                    "tachar": true
+                   }
+                  ],
+                  [
+                   {
+                    "t": "2",
+                    "tachar": true
+                   }
+                  ]
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  [
+                   {
+                    "t": "2",
+                    "color": "suma",
+                    "tachar": true
+                   }
+                  ],
+                  [
+                   {
+                    "t": "3",
+                    "color": "suma",
+                    "tachar": true
+                   }
+                  ]
+                 ],
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Multiplicar numerador y denominador por 2/3",
+            "notaColor": "suma"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
                "2",
                "3"
               ]
              }
-            ],
-            "nota": [
-             "Dividir por una fracción es",
-             "multiplicar por su inversa"
-            ],
-            "notaColor": "producto"
+            ]
            }
           ]
          },
@@ -54093,8 +55490,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -54107,14 +55504,18 @@
                 "5 + 2i"
                ],
                [
-                "5² + (−2)²"
+                {
+                 "t": "5² − (−2i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
             ],
             "notaColor": "producto"
            },
@@ -54126,10 +55527,97 @@
                [
                 "5 + 2i"
                ],
-               "29"
+               [
+                {
+                 "t": "5² − (−2)² · i²",
+                 "color": "producto"
+                }
+               ]
               ]
              }
-            ]
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "5 + 2i"
+               ],
+               [
+                {
+                 "t": "5² − (−2)² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Reemplazar i² = (−1)",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "5 + 2i"
+               ],
+               [
+                {
+                 "t": "25 − 4 · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver las potencias",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "5 + 2i"
+               ],
+               [
+                {
+                 "t": "25 + 4",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "5 + 2i"
+               ],
+               [
+                {
+                 "t": "29",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -54395,8 +55883,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -54409,14 +55897,18 @@
                 "2 + 2i"
                ],
                [
-                "2² + (−2)²"
+                {
+                 "t": "2² − (−2i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
             ],
             "notaColor": "producto"
            },
@@ -54428,10 +55920,97 @@
                [
                 "2 + 2i"
                ],
-               "8"
+               [
+                {
+                 "t": "2² − (−2)² · i²",
+                 "color": "producto"
+                }
+               ]
               ]
              }
-            ]
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "2 + 2i"
+               ],
+               [
+                {
+                 "t": "2² − (−2)² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Reemplazar i² = (−1)",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "2 + 2i"
+               ],
+               [
+                {
+                 "t": "4 − 4 · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver las potencias",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "2 + 2i"
+               ],
+               [
+                {
+                 "t": "4 + 4",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "2 + 2i"
+               ],
+               [
+                {
+                 "t": "8",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -54558,8 +56137,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -54572,14 +56151,18 @@
                 "−3 − 4i"
                ],
                [
-                "(−3)² + 4²"
+                {
+                 "t": "(−3)² − (4i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
             ],
             "notaColor": "producto"
            },
@@ -54591,10 +56174,97 @@
                [
                 "−3 − 4i"
                ],
-               "25"
+               [
+                {
+                 "t": "(−3)² − 4² · i²",
+                 "color": "producto"
+                }
+               ]
               ]
              }
-            ]
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−3 − 4i"
+               ],
+               [
+                {
+                 "t": "(−3)² − 4² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Reemplazar i² = (−1)",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−3 − 4i"
+               ],
+               [
+                {
+                 "t": "9 − 16 · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver las potencias",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−3 − 4i"
+               ],
+               [
+                {
+                 "t": "9 + 16",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−3 − 4i"
+               ],
+               [
+                {
+                 "t": "25",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -54770,8 +56440,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -54784,14 +56454,69 @@
                 "−15 − 6i + 20i + 8i²"
                ],
                [
-                "5² + (−2)²"
+                {
+                 "t": "5² − (−2i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−15 − 6i + 20i + 8i²"
+               ],
+               [
+                {
+                 "t": "5² − (−2)² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−15 − 6i + 20i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "5² − (−2)² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -54811,12 +56536,73 @@
                  "color": "producto"
                 }
                ],
-               "29"
+               [
+                {
+                 "t": "25 − 4 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−15 − 6i + 20i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "25 + 4",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−15 − 6i + 20i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "29",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -55015,8 +56801,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -55029,14 +56815,69 @@
                 "−9 + 21i + 12i − 28i²"
                ],
                [
-                "3² + 7²"
+                {
+                 "t": "3² − (7i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−9 + 21i + 12i − 28i²"
+               ],
+               [
+                {
+                 "t": "3² − 7² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−9 + 21i + 12i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "28",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "3² − 7² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -55056,12 +56897,73 @@
                  "color": "producto"
                 }
                ],
-               "58"
+               [
+                {
+                 "t": "9 − 49 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−9 + 21i + 12i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "28",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "9 + 49",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−9 + 21i + 12i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "28",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "58",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -55174,8 +57076,7 @@
           "notaColor": "producto"
          },
          {
-          "rel": "",
-          "der": [
+          "izq": [
            "(x − 3)(",
            {
             "t": "(x − 2) − i",
@@ -55186,8 +57087,10 @@
             "t": "(x − 2) + i",
             "color": "producto"
            },
-           ") = 0"
+           ")"
           ],
+          "rel": "=",
+          "der": "0",
           "nota": [
            "Escribir x − (2 ± i)",
            "como (x − 2) ∓ i"
@@ -55200,7 +57103,8 @@
             "Diferencia de cuadrados:",
             "(u − v)(u + v) = u² − v²"
            ],
-           "color": "producto"
+           "color": "producto",
+           "en": "izq"
           }
          },
          {
@@ -56069,7 +57973,29 @@
      {
       "numero": 8,
       "marcador": true,
-      "enunciado": "Determinar el módulo, el argumento, la forma polar y la forma trigonométrica de los siguientes números complejos:",
+      "enunciado": [
+       "Determinar el módulo, el argumento, la forma polar y la forma trigonométrica de los siguientes números complejos:",
+       {
+        "grilla": [
+         "a) 2 + 2i",
+         "b) −2 + 2i",
+         "c) 2 − 2i",
+         "d) −√5",
+         "e) −2 − 2i",
+         [
+          "f) ",
+          {
+           "frac": [
+            "5",
+            "3"
+           ]
+          },
+          " i"
+         ],
+         "g) √3 + i"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: la forma polar [ρ; φ] es la que el trabajo práctico escribe como ρ con subíndice φ (por ejemplo, 4π en el ejercicio 14). Los argumentos se dan entre 0 y 2π.",
@@ -57781,7 +59707,21 @@
      {
       "numero": 10,
       "marcador": true,
-      "enunciado": "Consideren los números complejos:\nz₁ = −2 + i\nz₂ = 3 + 5i\nz₃ = 4 − i\ny resuelvan las siguientes operaciones:",
+      "enunciado": [
+       "Consideren los números complejos:\nz₁ = −2 + i\nz₂ = 3 + 5i\nz₃ = 4 − i\ny resuelvan las siguientes operaciones:",
+       {
+        "grilla": [
+         "a) z₁ + z₂ − z₃",
+         "b) z₁ + z̄₂ − z₃",
+         "c) z̄₁ − z̄₃",
+         "d) 5 · z₃",
+         "e) (z₁ + z₂) · z₃"
+        ]
+       },
+       "f) (−z₁ + z̄₂) · (z̄₁ − z₃)",
+       "g) z₁ · z₂ − z₃",
+       "h) (z₃)²"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: z̄ es el conjugado de z: si z = a + bi, z̄ = a − bi.",
@@ -58441,7 +60381,67 @@
      {
       "numero": 12,
       "marcador": true,
-      "enunciado": "Consideren los complejos:\nz₁ = 3 − i\nz₂ = −4i\nz₃ = 7 + 2i\ny resuelvan las siguientes divisiones:",
+      "enunciado": [
+       "Consideren los complejos:\nz₁ = 3 − i\nz₂ = −4i\nz₃ = 7 + 2i\ny resuelvan las siguientes divisiones:",
+       {
+        "grilla": [
+         [
+          "a) ",
+          {
+           "frac": [
+            "z₂",
+            "z₁"
+           ]
+          }
+         ],
+         [
+          "b) ",
+          {
+           "frac": [
+            "z₁",
+            "z₃"
+           ]
+          }
+         ],
+         [
+          "c) ",
+          {
+           "frac": [
+            "z₃",
+            "z₂"
+           ]
+          }
+         ],
+         [
+          "d) ",
+          {
+           "frac": [
+            "z₂",
+            "z₃"
+           ]
+          }
+         ],
+         [
+          "e) ",
+          {
+           "frac": [
+            "z̄₃",
+            "z̄₂"
+           ]
+          }
+         ],
+         [
+          "f) ",
+          {
+           "frac": [
+            "1",
+            "z₁"
+           ]
+          }
+         ]
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: en el trabajo práctico no hay ejercicio 11: después del 10 sigue el 12.",
@@ -58518,8 +60518,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -58532,14 +60532,18 @@
                 "−12i − 4i²"
                ],
                [
-                "3² + (−1)²"
+                {
+                 "t": "3² − i²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
             ],
             "notaColor": "producto"
            },
@@ -58559,12 +60563,104 @@
                  "color": "producto"
                 }
                ],
-               "10"
+               [
+                {
+                 "t": "3² − (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
+            ],
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−12i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "4",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "9 − (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver las potencias",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−12i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "4",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "9 + 1",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "−(−1) = +1",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−12i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "4",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "10",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -58710,8 +60806,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -58724,14 +60820,69 @@
                 "21 − 6i − 7i + 2i²"
                ],
                [
-                "7² + 2²"
+                {
+                 "t": "7² − (2i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "21 − 6i − 7i + 2i²"
+               ],
+               [
+                {
+                 "t": "7² − 2² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "21 − 6i − 7i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "2",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "7² − 2² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -58751,12 +60902,73 @@
                  "color": "producto"
                 }
                ],
-               "53"
+               [
+                {
+                 "t": "49 − 4 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "21 − 6i − 7i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "2",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "49 + 4",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "21 − 6i − 7i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "2",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "53",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -58912,8 +61124,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -58926,14 +61138,69 @@
                 "28i + 8i²"
                ],
                [
-                "(−4)²"
+                {
+                 "t": "−(−4i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: multiplicar",
+             "(di) · (−di) = −(di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "28i + 8i²"
+               ],
+               [
+                {
+                 "t": "−(−4)² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "28i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "−(−4)² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -58953,11 +61220,44 @@
                  "color": "producto"
                 }
                ],
-               "16"
+               [
+                {
+                 "t": "−16 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "28i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "16",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
             "notaColor": "producto"
            },
            {
@@ -59106,8 +61406,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -59120,14 +61420,69 @@
                 "−28i + 8i²"
                ],
                [
-                "7² + 2²"
+                {
+                 "t": "7² − (2i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−28i + 8i²"
+               ],
+               [
+                {
+                 "t": "7² − 2² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−28i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "7² − 2² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -59147,12 +61502,73 @@
                  "color": "producto"
                 }
                ],
-               "53"
+               [
+                {
+                 "t": "49 − 4 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−28i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "49 + 4",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−28i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "53",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -59297,8 +61713,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -59311,14 +61727,69 @@
                 "−28i + 8i²"
                ],
                [
-                "4²"
+                {
+                 "t": "−(4i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: multiplicar",
+             "(di) · (−di) = −(di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−28i + 8i²"
+               ],
+               [
+                {
+                 "t": "−4² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−28i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "−4² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -59338,11 +61809,44 @@
                  "color": "producto"
                 }
                ],
-               "16"
+               [
+                {
+                 "t": "−16 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−28i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "8",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "16",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
             "notaColor": "producto"
            },
            {
@@ -59491,8 +61995,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -59505,14 +62009,18 @@
                 "3 + i"
                ],
                [
-                "3² + (−1)²"
+                {
+                 "t": "3² − i²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
             ],
             "notaColor": "producto"
            },
@@ -59524,10 +62032,77 @@
                [
                 "3 + i"
                ],
-               "10"
+               [
+                {
+                 "t": "3² − (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
-            ]
+            ],
+            "nota": "Reemplazar i² = (−1)",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "3 + i"
+               ],
+               [
+                {
+                 "t": "9 − (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver las potencias",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "3 + i"
+               ],
+               [
+                {
+                 "t": "9 + 1",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "−(−1) = +1",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "3 + i"
+               ],
+               [
+                {
+                 "t": "10",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -60171,7 +62746,33 @@
         }
        ],
        "z₄ = 1 − √3",
-       "realizar las operaciones que se indican a continuación expresando los resultados en forma binómica:"
+       "realizar las operaciones que se indican a continuación expresando los resultados en forma binómica:",
+       {
+        "grilla": [
+         "a) z₁ · z₂",
+         "b) z₁ + z₃",
+         "c) z₄³",
+         "d) z₁ · z₃",
+         [
+          "e) ",
+          {
+           "frac": [
+            "z₂",
+            "z₃"
+           ]
+          }
+         ],
+         "f) √z₂",
+         "g) z₂⁴",
+         [
+          "h) ",
+          {
+           "raiz": "z₃",
+           "indice": "3"
+          }
+         ]
+        ]
+       }
       ],
       "bloques": [
        {
@@ -61030,7 +63631,7 @@
         ],
         "bloques": [
          {
-          "texto": "Por De Moivre, las raíces cúbicas de z₃ = [1; π/4] tienen módulo ∛1 = 1 y argumentos (π/4 + 2kπ) / 3, con k = 0, 1 y 2."
+          "texto": "Por De Moivre, las raíces cúbicas de z₃ = [1; π/4] tienen módulo √[3]1 = 1 y argumentos (π/4 + 2kπ) / 3, con k = 0, 1 y 2."
          },
          {
           "pasos": [
@@ -61323,7 +63924,35 @@
          ]
         },
         " i"
-       ]
+       ],
+       {
+        "grilla": [
+         "a) z₁ + z₂",
+         "b) z₄ − z₃",
+         "c) 3z₁ − z₃",
+         "d) z₂ · z₄",
+         [
+          "e) ",
+          {
+           "frac": [
+            "z₁",
+            "z₃"
+           ]
+          }
+         ],
+         [
+          "f) ",
+          {
+           "frac": [
+            "z₃",
+            "z₄"
+           ]
+          },
+          " + z₁"
+         ],
+         "g) (z₁ · z₃) − z₂"
+        ]
+       }
       ],
       "bloques": [
        {
@@ -61741,6 +64370,76 @@
             ],
             "nota": "Reemplazar",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             "arctg ",
+             {
+              "frac": [
+               [
+                {
+                 "frac": [
+                  "53",
+                  "7"
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "3",
+                   "color": "suma"
+                  },
+                  {
+                   "t": "7",
+                   "color": "suma"
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ],
+               [
+                {
+                 "frac": [
+                  {
+                   "t": "7",
+                   "tachar": true
+                  },
+                  {
+                   "t": "3",
+                   "tachar": true
+                  }
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "3",
+                   "color": "suma",
+                   "tachar": true
+                  },
+                  {
+                   "t": "7",
+                   "color": "suma",
+                   "tachar": true
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Multiplicar numerador y denominador por 3/7",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -62270,6 +64969,76 @@
              "arctg ",
              {
               "frac": [
+               [
+                {
+                 "frac": [
+                  "9",
+                  "7"
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "21",
+                   "color": "suma"
+                  },
+                  {
+                   "t": "64",
+                   "color": "suma"
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ],
+               [
+                {
+                 "frac": [
+                  {
+                   "t": "64",
+                   "tachar": true
+                  },
+                  {
+                   "t": "21",
+                   "tachar": true
+                  }
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "21",
+                   "color": "suma",
+                   "tachar": true
+                  },
+                  {
+                   "t": "64",
+                   "color": "suma",
+                   "tachar": true
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Multiplicar numerador y denominador por 21/64",
+            "notaColor": "suma"
+           },
+           {
+            "rel": "=",
+            "der": [
+             "arctg ",
+             {
+              "frac": [
                "27",
                "64"
               ]
@@ -62379,8 +65148,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -62393,14 +65162,69 @@
                 "−6 + 21i − 4i + 14i²"
                ],
                [
-                "(−2)² + (−7)²"
+                {
+                 "t": "(−2)² − (−7i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−6 + 21i − 4i + 14i²"
+               ],
+               [
+                {
+                 "t": "(−2)² − (−7)² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−6 + 21i − 4i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "14",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "(−2)² − (−7)² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -62420,12 +65244,73 @@
                  "color": "producto"
                 }
                ],
-               "53"
+               [
+                {
+                 "t": "4 − 49 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−6 + 21i − 4i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "14",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "4 + 49",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−6 + 21i − 4i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "14",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "53",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -62611,6 +65496,76 @@
              "arctg ",
              {
               "frac": [
+               [
+                {
+                 "frac": [
+                  "17",
+                  "53"
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "53",
+                   "color": "suma"
+                  },
+                  {
+                   "t": "20",
+                   "color": "suma"
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ],
+               [
+                {
+                 "frac": [
+                  {
+                   "t": "20",
+                   "tachar": true
+                  },
+                  {
+                   "t": "53",
+                   "tachar": true
+                  }
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "53",
+                   "color": "suma",
+                   "tachar": true
+                  },
+                  {
+                   "t": "20",
+                   "color": "suma",
+                   "tachar": true
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Multiplicar numerador y denominador por 53/20",
+            "notaColor": "suma"
+           },
+           {
+            "rel": "=",
+            "der": [
+             "arctg ",
+             {
+              "frac": [
                "17",
                "20"
               ]
@@ -62754,7 +65709,7 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por 21",
+             "Multiplicar numerador y denominador por 21",
              "para sacar las fracciones"
             ],
             "notaColor": "producto"
@@ -62819,8 +65774,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -62833,14 +65788,69 @@
                 "−294 + 504i − 1029i + 1764i²"
                ],
                [
-                "7² + 12²"
+                {
+                 "t": "7² − (12i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−294 + 504i − 1029i + 1764i²"
+               ],
+               [
+                {
+                 "t": "7² − 12² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−294 + 504i − 1029i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "1764",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "7² − 12² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -62860,12 +65870,73 @@
                  "color": "producto"
                 }
                ],
-               "193"
+               [
+                {
+                 "t": "49 − 144 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−294 + 504i − 1029i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "1764",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "49 + 144",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−294 + 504i − 1029i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "1764",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "193",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -63182,6 +66253,76 @@
              "arctg ",
              {
               "frac": [
+               [
+                {
+                 "frac": [
+                  "139",
+                  "193"
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "193",
+                   "color": "suma"
+                  },
+                  {
+                   "t": "1479",
+                   "color": "suma"
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ],
+               [
+                {
+                 "frac": [
+                  {
+                   "t": "1479",
+                   "tachar": true
+                  },
+                  {
+                   "t": "193",
+                   "tachar": true
+                  }
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "193",
+                   "color": "suma",
+                   "tachar": true
+                  },
+                  {
+                   "t": "1479",
+                   "color": "suma",
+                   "tachar": true
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Multiplicar numerador y denominador por 193/1479",
+            "notaColor": "suma"
+           },
+           {
+            "rel": "=",
+            "der": [
+             "arctg ",
+             {
+              "frac": [
                "139",
                "1479"
               ]
@@ -63469,7 +66610,34 @@
          ]
         },
         " + 3i"
-       ]
+       ],
+       {
+        "grilla": [
+         [
+          "a) ",
+          {
+           "frac": [
+            "z₁",
+            "z₃"
+           ]
+          }
+         ],
+         "b) z₂ + z₄",
+         "c) −z₆ − z₂",
+         "d) z₂ + z₃",
+         "e) z₄ · z₆",
+         "f) z₁ · z₅",
+         [
+          "g) ",
+          {
+           "frac": [
+            "z₆",
+            "z₄"
+           ]
+          }
+         ]
+        ]
+       }
       ],
       "bloques": [
        {
@@ -63547,8 +66715,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -63561,14 +66729,69 @@
                 "18 − 6i − 12i + 4i²"
                ],
                [
-                "6² + 2²"
+                {
+                 "t": "6² − (2i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "18 − 6i − 12i + 4i²"
+               ],
+               [
+                {
+                 "t": "6² − 2² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "18 − 6i − 12i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "4",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "6² − 2² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -63588,12 +66811,73 @@
                  "color": "producto"
                 }
                ],
-               "40"
+               [
+                {
+                 "t": "36 − 4 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "18 − 6i − 12i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "4",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "36 + 4",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "18 − 6i − 12i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "4",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "40",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -63792,6 +67076,76 @@
             ],
             "nota": "Reemplazar",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             "arctg ",
+             {
+              "frac": [
+               [
+                {
+                 "frac": [
+                  "9",
+                  "20"
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "20",
+                   "color": "suma"
+                  },
+                  {
+                   "t": "7",
+                   "color": "suma"
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ],
+               [
+                {
+                 "frac": [
+                  {
+                   "t": "7",
+                   "tachar": true
+                  },
+                  {
+                   "t": "20",
+                   "tachar": true
+                  }
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "20",
+                   "color": "suma",
+                   "tachar": true
+                  },
+                  {
+                   "t": "7",
+                   "color": "suma",
+                   "tachar": true
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Multiplicar numerador y denominador por 20/7",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -64152,6 +67506,71 @@
             ],
             "nota": "Reemplazar",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             "arctg ",
+             {
+              "frac": [
+               [
+                "8",
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "8",
+                   "color": "suma"
+                  },
+                  {
+                   "t": "31",
+                   "color": "suma"
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ],
+               [
+                {
+                 "frac": [
+                  {
+                   "t": "31",
+                   "tachar": true
+                  },
+                  {
+                   "t": "8",
+                   "tachar": true
+                  }
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "8",
+                   "color": "suma",
+                   "tachar": true
+                  },
+                  {
+                   "t": "31",
+                   "color": "suma",
+                   "tachar": true
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Multiplicar numerador y denominador por 8/31",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -64636,6 +68055,76 @@
              "arctg ",
              {
               "frac": [
+               [
+                {
+                 "frac": [
+                  "29",
+                  "8"
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "8",
+                   "color": "suma"
+                  },
+                  {
+                   "t": "119",
+                   "color": "suma"
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ],
+               [
+                {
+                 "frac": [
+                  {
+                   "t": "119",
+                   "tachar": true
+                  },
+                  {
+                   "t": "8",
+                   "tachar": true
+                  }
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "8",
+                   "color": "suma",
+                   "tachar": true
+                  },
+                  {
+                   "t": "119",
+                   "color": "suma",
+                   "tachar": true
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Multiplicar numerador y denominador por 8/119",
+            "notaColor": "suma"
+           },
+           {
+            "rel": "=",
+            "der": [
+             "arctg ",
+             {
+              "frac": [
                "29",
                "119"
               ]
@@ -64920,7 +68409,7 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por 8",
+             "Multiplicar numerador y denominador por 8",
              "para sacar la fracción"
             ],
             "notaColor": "producto"
@@ -64985,8 +68474,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -64999,14 +68488,69 @@
                 "−8 − 40i + 192i + 960i²"
                ],
                [
-                "8² + (−40)²"
+                {
+                 "t": "8² − (−40i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−8 − 40i + 192i + 960i²"
+               ],
+               [
+                {
+                 "t": "8² − (−40)² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−8 − 40i + 192i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "960",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "8² − (−40)² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -65026,12 +68570,73 @@
                  "color": "producto"
                 }
                ],
-               "1664"
+               [
+                {
+                 "t": "64 − 1600 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−8 − 40i + 192i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "960",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "64 + 1600",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "−8 − 40i + 192i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "960",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "1664",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -65232,6 +68837,76 @@
             ],
             "nota": "Reemplazar",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             "arctg ",
+             {
+              "frac": [
+               [
+                {
+                 "frac": [
+                  "19",
+                  "208"
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "208",
+                   "color": "suma"
+                  },
+                  {
+                   "t": "121",
+                   "color": "suma"
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ],
+               [
+                {
+                 "frac": [
+                  {
+                   "t": "121",
+                   "tachar": true
+                  },
+                  {
+                   "t": "208",
+                   "tachar": true
+                  }
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "208",
+                   "color": "suma",
+                   "tachar": true
+                  },
+                  {
+                   "t": "121",
+                   "color": "suma",
+                   "tachar": true
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Multiplicar numerador y denominador por 208/121",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -65637,16 +69312,81 @@
              "arctg ",
              {
               "frac": [
+               [
+                {
+                 "frac": [
+                  "4",
+                  "9"
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "7",
+                   "color": "suma"
+                  },
+                  {
+                   "t": "4",
+                   "color": "suma"
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ],
+               [
+                {
+                 "frac": [
+                  {
+                   "t": "4",
+                   "tachar": true
+                  },
+                  {
+                   "t": "7",
+                   "tachar": true
+                  }
+                 ]
+                },
+                {
+                 "t": " · ",
+                 "color": "suma"
+                },
+                {
+                 "frac": [
+                  {
+                   "t": "7",
+                   "color": "suma",
+                   "tachar": true
+                  },
+                  {
+                   "t": "4",
+                   "color": "suma",
+                   "tachar": true
+                  }
+                 ],
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Multiplicar numerador y denominador por 7/4",
+            "notaColor": "suma"
+           },
+           {
+            "rel": "=",
+            "der": [
+             "arctg ",
+             {
+              "frac": [
                "7",
                "9"
               ]
              }
-            ],
-            "nota": [
-             "Dividir por una fracción es",
-             "multiplicar por su inversa"
-            ],
-            "notaColor": "producto"
+            ]
            },
            {
             "rel": "≈",
@@ -66031,8 +69771,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -66045,14 +69785,69 @@
                 "10 + 15i − 2i − 3i²"
                ],
                [
-                "2² + (−3)²"
+                {
+                 "t": "2² − (−3i)²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
+            ],
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "10 + 15i − 2i − 3i²"
+               ],
+               [
+                {
+                 "t": "2² − (−3)² · i²",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Distribuir la potencia: (di)² = d² · i²",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "10 + 15i − 2i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "3",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "2² − (−3)² · (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
             ],
             "notaColor": "producto"
            },
@@ -66072,12 +69867,73 @@
                  "color": "producto"
                 }
                ],
-               "13"
+               [
+                {
+                 "t": "4 − 9 · (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": "Resolver las potencias",
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "10 + 15i − 2i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "3",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "4 + 9",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver el producto",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "10 + 15i − 2i",
+                {
+                 "t": " + ",
+                 "color": "producto"
+                },
+                {
+                 "t": "3",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "13",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -66635,8 +70491,8 @@
              }
             ],
             "nota": [
-             "Multiplicar arriba y abajo por",
-             "el conjugado del denominador"
+             "Multiplicar numerador y denominador",
+             "por el conjugado del denominador"
             ],
             "notaColor": "producto"
            },
@@ -66649,14 +70505,18 @@
                 "1 − i − i + i²"
                ],
                [
-                "(−1)² + (−1)²"
+                {
+                 "t": "(−1)² − i²",
+                 "color": "producto"
+                }
                ]
               ]
              }
             ],
             "nota": [
-             "Arriba: distributiva",
-             "Abajo: (c + di)(c − di) = c² + d²"
+             "Numerador: distributiva",
+             "Denominador: diferencia de cuadrados",
+             "(c + di)(c − di) = c² − (di)²"
             ],
             "notaColor": "producto"
            },
@@ -66676,12 +70536,104 @@
                  "color": "producto"
                 }
                ],
-               "2"
+               [
+                {
+                 "t": "(−1)² − (−1)",
+                 "color": "producto"
+                }
+               ]
               ]
              }
             ],
-            "nota": "Reemplazar i² = −1",
+            "nota": [
+             "Reemplazar i² = (−1)",
+             "en el numerador y en el denominador"
+            ],
             "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "1 − i − i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "1",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "1 − (−1)",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver las potencias",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "1 − i − i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "1",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "1 + 1",
+                 "color": "producto"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "−(−1) = +1",
+            "notaColor": "producto"
+           },
+           {
+            "rel": "=",
+            "der": [
+             {
+              "frac": [
+               [
+                "1 − i − i",
+                {
+                 "t": " − ",
+                 "color": "producto"
+                },
+                {
+                 "t": "1",
+                 "color": "producto"
+                }
+               ],
+               [
+                {
+                 "t": "2",
+                 "color": "suma"
+                }
+               ]
+              ]
+             }
+            ],
+            "nota": "Resolver la suma",
+            "notaColor": "suma"
            },
            {
             "rel": "=",
@@ -66826,7 +70778,22 @@
     "ejercicios": [
      {
       "numero": 1,
-      "enunciado": "Enumera cinco elementos de cada uno de los siguientes conjuntos:",
+      "enunciado": [
+       "Enumera cinco elementos de cada uno de los siguientes conjuntos:",
+       "a) {n | n es natural y n es divisible por 5}",
+       [
+        "b) {",
+        {
+         "frac": [
+          "1",
+          "n"
+         ]
+        },
+        " | n es primo}"
+       ],
+       "c) {2ⁿ | n es natural}",
+       "d) {r | r es racional y 0 < r < 1}"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: en la materia ℕ = {1, 2, 3, …}. Cada conjunto tiene infinitos elementos; se dan cinco de ellos.",
@@ -67163,7 +71130,13 @@
      },
      {
       "numero": 4,
-      "enunciado": "Si X = {1, 2, 3, 4} liste los elementos de cada uno de los siguientes conjuntos:",
+      "enunciado": [
+       "Si X = {1, 2, 3, 4} liste los elementos de cada uno de los siguientes conjuntos:",
+       "a) {A | A ⊆ X y A tiene 2 elementos}",
+       "b) {A | A ⊆ X y A tiene 1 elemento}",
+       "c) {A | A es subconjunto propio de X}",
+       "d) {A | A ⊆ X y 1 ∈ A}"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: los elementos de estos conjuntos son subconjuntos de X. Se ordenan por cantidad de elementos y, a igual cantidad, de menor a mayor.",
@@ -67348,7 +71321,16 @@
      },
      {
       "numero": 7,
-      "enunciado": "Determine cuál(es) de las siguientes proposiciones es (son) falsas:",
+      "enunciado": [
+       "Determine cuál(es) de las siguientes proposiciones es (son) falsas:",
+       {
+        "grilla": [
+         "a) ∅′ = U",
+         "b) A ∩ A′ = U",
+         "c) A ∪ A′ = U"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: U es el conjunto universal y A′ es el complemento de A respecto de U.",
@@ -67497,7 +71479,12 @@
      },
      {
       "numero": 9,
-      "enunciado": "Si M y N son dos conjuntos con tres elementos cada uno. ¿Cuál de las siguientes afirmaciones es (son) siempre verdadera(s)?",
+      "enunciado": [
+       "Si M y N son dos conjuntos con tres elementos cada uno. ¿Cuál de las siguientes afirmaciones es (son) siempre verdadera(s)?",
+       "a) M = N",
+       "b) M ∪ N tiene 6 elementos",
+       "c) M − N = ∅"
+      ],
       "bloques": [
        {
         "texto": "«Siempre verdadera» es un «para todo»: la afirmación tiene que valer para cualquier par de conjuntos de tres elementos, ∀M, N: |M| = 3 ∧ |N| = 3 → afirmación.",
@@ -67538,7 +71525,11 @@
           "pasos": [
            {
             "rel": "",
-            "der": "M = {1, 2, 3}, N = {4, 5, 6}  ⇒  |M| = 3 ∧ |N| = 3 → M = N",
+            "der": "M = {1, 2, 3}, N = {4, 5, 6}  ⇒  |M| = 3 ∧ |N| = 3 → M = N"
+           },
+           {
+            "rel": "",
+            "der": "M = {1, 2, 3}, N = {4, 5, 6}  ⇒  3 = 3 ∧ 3 = 3 → {1, 2, 3} = {4, 5, 6}",
             "valores": [
              "V",
              "V",
@@ -67591,7 +71582,11 @@
           "pasos": [
            {
             "rel": "",
-            "der": "M = N = {1, 2, 3}  ⇒  |M| = 3 ∧ |N| = 3 → |M ∪ N| = 6",
+            "der": "M = N = {1, 2, 3}  ⇒  |M| = 3 ∧ |N| = 3 → |M ∪ N| = 6"
+           },
+           {
+            "rel": "",
+            "der": "M = N = {1, 2, 3}  ⇒  3 = 3 ∧ 3 = 3 → 3 = 6",
             "valores": [
              "V",
              "V",
@@ -67644,7 +71639,11 @@
           "pasos": [
            {
             "rel": "",
-            "der": "M = {1, 2, 3}, N = {4, 5, 6}  ⇒  |M| = 3 ∧ |N| = 3 → M − N = ∅",
+            "der": "M = {1, 2, 3}, N = {4, 5, 6}  ⇒  |M| = 3 ∧ |N| = 3 → M − N = ∅"
+           },
+           {
+            "rel": "",
+            "der": "M = {1, 2, 3}, N = {4, 5, 6}  ⇒  3 = 3 ∧ 3 = 3 → {1, 2, 3} = ∅",
             "valores": [
              "V",
              "V",
@@ -67682,7 +71681,17 @@
      },
      {
       "numero": 10,
-      "enunciado": "Si A ∪ B = U, entonces, es siempre verdadero que:",
+      "enunciado": [
+       "Si A ∪ B = U, entonces, es siempre verdadero que:",
+       {
+        "grilla": [
+         "a) B = A′",
+         "b) B = A − B",
+         "c) A ∩ B = ∅",
+         "d) (A ∪ B)′ = ∅"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "«Es siempre verdadero» es un «para todo»: ∀A, B: A ∪ B = U → afirmación. Para los contraejemplos de a), b) y c) usamos U = {1, 2} y A = B = U, que cumplen la hipótesis porque A ∪ B = {1, 2} = U.",
@@ -67718,7 +71727,11 @@
           "pasos": [
            {
             "rel": "",
-            "der": "A = B = U = {1, 2}  ⇒  A ∪ B = U → B = A′",
+            "der": "A = B = U = {1, 2}  ⇒  A ∪ B = U → B = A′"
+           },
+           {
+            "rel": "",
+            "der": "A = B = U = {1, 2}  ⇒  {1, 2} = {1, 2} → {1, 2} = ∅",
             "valores": [
              "V",
              "F"
@@ -67770,7 +71783,11 @@
           "pasos": [
            {
             "rel": "",
-            "der": "A = B = U = {1, 2}  ⇒  A ∪ B = U → B = A − B",
+            "der": "A = B = U = {1, 2}  ⇒  A ∪ B = U → B = A − B"
+           },
+           {
+            "rel": "",
+            "der": "A = B = U = {1, 2}  ⇒  {1, 2} = {1, 2} → {1, 2} = ∅",
             "valores": [
              "V",
              "F"
@@ -67822,7 +71839,11 @@
           "pasos": [
            {
             "rel": "",
-            "der": "A = B = U = {1, 2}  ⇒  A ∪ B = U → A ∩ B = ∅",
+            "der": "A = B = U = {1, 2}  ⇒  A ∪ B = U → A ∩ B = ∅"
+           },
+           {
+            "rel": "",
+            "der": "A = B = U = {1, 2}  ⇒  {1, 2} = {1, 2} → {1, 2} = ∅",
             "valores": [
              "V",
              "F"
@@ -67899,7 +71920,11 @@
      },
      {
       "numero": 11,
-      "enunciado": "Mostrar que los siguientes conjuntos son vacíos",
+      "enunciado": [
+       "Mostrar que los siguientes conjuntos son vacíos",
+       "a) (A ∪ B)′ ∩ (C ∪ B′)′",
+       "b) A ∩ [B′ ∪ (C ∩ A′)′]′"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: en cada paso se aplica una sola ley; lo que cambia va en violeta.",
@@ -68173,7 +72198,14 @@
      },
      {
       "numero": 12,
-      "enunciado": "Utilizando las propiedades de asociatividad, conmutatividad y distributividad de la unión y la intersección, y las Leyes de Morgan, compruebe las siguientes identidades. Ilustre cada caso con un diagrama de Venn. Recuerde que A − B = A ∩ Bᶜ.",
+      "enunciado": [
+       "Utilizando las propiedades de asociatividad, conmutatividad y distributividad de la unión y la intersección, y las Leyes de Morgan, compruebe las siguientes identidades. Ilustre cada caso con un diagrama de Venn. Recuerde que A − B = A ∩ Bᶜ.",
+       "a) (Aᶜ ∩ B)ᶜ = A ∪ Bᶜ",
+       "b) A ∩ (B ∪ A)ᶜ = ∅",
+       "c) (A − B) − C = (A − C) − (B − C)",
+       "d) (A ∩ B) ∪ (A ∩ Bᶜ) = A",
+       "e) (A ∪ B) ∩ (A ∪ Bᶜ) = A"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: en cada ítem se parte de un miembro y se aplica una ley por paso hasta llegar al otro. En el diagrama de Venn las regiones se numeran (R₁, R₂, …) y cada conjunto se escribe como la unión de las regiones que ocupa: si los dos miembros ocupan las mismas regiones, la identidad se ve en el dibujo.",
@@ -68887,7 +72919,11 @@
      },
      {
       "numero": 13,
-      "enunciado": "Simplifique la expresión de modo que A, B y C aparezcan a lo sumo una vez:",
+      "enunciado": [
+       "Simplifique la expresión de modo que A, B y C aparezcan a lo sumo una vez:",
+       "a) ((Aᶜ ∪ Cᶜ) ∩ B)ᶜ ∪ (A ∪ (C ∩ B)ᶜ ∪ C)ᶜ",
+       "b) (A ∪ (B ∪ C)ᶜ)ᶜ ∩ (Aᶜ ∪ (B ∩ C)ᶜ)ᶜ"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: se trabaja sobre la expresión completa, con una ley por paso.",
@@ -69205,7 +73241,13 @@
      },
      {
       "numero": 14,
-      "enunciado": "Demostrar las siguientes igualdades e ilustrarlas con diagramas de Venn:",
+      "enunciado": [
+       "Demostrar las siguientes igualdades e ilustrarlas con diagramas de Venn:",
+       "a) (A − C) ∪ (B − C) = (A ∪ B) − C",
+       "b) (A − B) ∩ (A − C) = A − (B ∪ C)",
+       "c) (A − C) − (B − C) = (A − B) − C",
+       "d) (A − B) ∩ B = ∅"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: se usa A − B = A ∩ Bᶜ y las mismas leyes del ejercicio 12. Las regiones del diagrama se numeran como allí.",
@@ -71035,7 +75077,13 @@
      {
       "numero": 3,
       "marcador": true,
-      "enunciado": "Sea la relación binaria definida en ℕ₀ = {0, 1, 2, 3, …} por\na R b ⇔ a + b = 2\nRazonar la veracidad o falsedad de los siguientes enunciados y justificar.",
+      "enunciado": [
+       "Sea la relación binaria definida en ℕ₀ = {0, 1, 2, 3, …} por\na R b ⇔ a + b = 2\nRazonar la veracidad o falsedad de los siguientes enunciados y justificar.",
+       "a) El conjunto cociente tiene un único elemento.",
+       "b) El conjunto cociente solo tiene 2 elementos.",
+       "c) El conjunto cociente solo tiene 3 elementos.",
+       "d) La relación no es de equivalencia."
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: la consigna llama N al conjunto {0, 1, 2, 3, …}, que incluye el 0. Acá se lo escribe ℕ₀.",
@@ -71103,7 +75151,11 @@
           "pasos": [
            {
             "rel": "",
-            "der": "a = 0  ⇒  0 ∈ ℕ₀ → 0 + 0 = 2",
+            "der": "a = 0  ⇒  0 ∈ ℕ₀ → 0 + 0 = 2"
+           },
+           {
+            "rel": "",
+            "der": "a = 0  ⇒  0 ∈ ℕ₀ → 0 = 2",
             "valores": [
              "V",
              "F"
@@ -72013,7 +76065,12 @@
      {
       "numero": 6,
       "marcador": true,
-      "enunciado": "En el plano real ℝ × ℝ se considera la relación binaria V definida así: dados (x₁, y₁), (x₂, y₂) ∈ ℝ × ℝ,\n(x₁, y₁) V (x₂, y₂) ⇔ y₁ = y₂\nSe pide:",
+      "enunciado": [
+       "En el plano real ℝ × ℝ se considera la relación binaria V definida así: dados (x₁, y₁), (x₂, y₂) ∈ ℝ × ℝ,\n(x₁, y₁) V (x₂, y₂) ⇔ y₁ = y₂\nSe pide:",
+       "1) Probar que V es una relación de equivalencia en ℝ × ℝ.",
+       "2) Describir cómo son las clases de equivalencia.",
+       "3) Interpretar el conjunto cociente (ℝ × ℝ)/V."
+      ],
       "bloques": [
        {
         "texto": "V está formada por todos los pares de puntos del plano que tienen la misma segunda coordenada, es decir, que están a la misma altura.",
@@ -72671,7 +76728,13 @@
      {
       "numero": 8,
       "marcador": true,
-      "enunciado": "Explicar por qué las siguientes relaciones son de equivalencia.",
+      "enunciado": [
+       "Explicar por qué las siguientes relaciones son de equivalencia.",
+       "1) La relación de igualdad.",
+       "2) La relación de congruencia entre figuras geométricas.",
+       "3) La relación de semejanza entre triángulos.",
+       "4) La relación de equivalencia entre figuras geométricas."
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: una relación es de equivalencia si es reflexiva, simétrica y transitiva. En cada ítem se define la relación y se explica por qué cumple cada propiedad. En las definiciones aplicadas se escribe directamente la condición de la relación en lugar de «∈ R».",
@@ -75979,7 +80042,11 @@
      },
      {
       "numero": 5,
-      "enunciado": "En el grupo conmutativo (G, ∗) con elemento neutro e definimos la operación: a ∗ b + e",
+      "enunciado": [
+       "En el grupo conmutativo (G, ∗) con elemento neutro e definimos la operación: a ∗ b + e",
+       "a) Demostrar si (G, +, ∗) es un anillo conmutativo con divisores de 0",
+       "b) Si G = {e, a, b} hacer las tablas de las operaciones + y ∗"
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: la consigna está incompleta: un grupo (G, ∗) tiene una sola operación, y para hablar del anillo (G, +, ∗) hacen falta dos. Se toma la versión del libro de Armando Rojo (Álgebra I) de la que sale el ejercicio: (G, +) es el grupo conmutativo con neutro e, y en G se define la operación ∗ por a ∗ b = e.",
@@ -79375,7 +83442,11 @@
             "pasos": [
              {
               "rel": "",
-              "der": "a = 1, b = 4  ⇒  1 ∈ S₁ ∧ 4 ∈ S₁ → 1 ∘ 4 ∈ S₁",
+              "der": "a = 1, b = 4  ⇒  1 ∈ S₁ ∧ 4 ∈ S₁ → 1 ∘ 4 ∈ S₁"
+             },
+             {
+              "rel": "",
+              "der": "a = 1, b = 4  ⇒  1 ∈ S₁ ∧ 4 ∈ S₁ → 6 ∈ S₁",
               "valores": [
                "V",
                "V",
@@ -79955,7 +84026,11 @@
           "pasos": [
            {
             "rel": "",
-            "der": "a = 3, b = 5  ⇒  3 ∈ ℕ ∧ 5 ∈ ℕ → 3 − 5 ∈ ℕ",
+            "der": "a = 3, b = 5  ⇒  3 ∈ ℕ ∧ 5 ∈ ℕ → 3 − 5 ∈ ℕ"
+           },
+           {
+            "rel": "",
+            "der": "a = 3, b = 5  ⇒  3 ∈ ℕ ∧ 5 ∈ ℕ → −2 ∈ ℕ",
             "valores": [
              "V",
              "V",
@@ -80003,7 +84078,15 @@
      },
      {
       "numero": 5,
-      "enunciado": "Determinar el valor de verdad de las afirmaciones siguientes:",
+      "enunciado": [
+       "Determinar el valor de verdad de las afirmaciones siguientes:",
+       "a) 0 es el menor de los enteros positivos.",
+       "b) 1 es el menor de los racionales positivos.",
+       "c) El conjunto de racionales negativos tiene un elemento máximo.",
+       "d) 0 es el menor de los enteros no negativos.",
+       "e) 0 es el mayor de los racionales que no son positivos.",
+       "f) Entre 5 y 6 no hay números enteros."
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: positivo significa mayor que 0 y negativo, menor que 0. El 0 no es positivo ni negativo.",
@@ -80471,7 +84554,11 @@
           "pasos": [
            {
             "rel": "",
-            "der": "a = 2, b = 3  ⇒  2 ∈ ℤ ∧ 3 ∈ ℤ → (−2) · (−3) = −(2 · 3)",
+            "der": "a = 2, b = 3  ⇒  2 ∈ ℤ ∧ 3 ∈ ℤ → (−2) · (−3) = −(2 · 3)"
+           },
+           {
+            "rel": "",
+            "der": "a = 2, b = 3  ⇒  2 ∈ ℤ ∧ 3 ∈ ℤ → 6 = −6",
             "valores": [
              "V",
              "V",
@@ -81887,7 +85974,19 @@
      },
      {
       "numero": 6,
-      "enunciado": "Expresar el subconjunto de los números reales que satisface las condiciones siguientes como un intervalo o unión de intervalos:",
+      "enunciado": [
+       "Expresar el subconjunto de los números reales que satisface las condiciones siguientes como un intervalo o unión de intervalos:",
+       {
+        "grilla": [
+         "a) x ≥ 4 y x < 5",
+         "b) x < 2 y x ≥ −3",
+         "c) x > −5 o x < −6",
+         "d) x ≠ −1",
+         "e) x > −2",
+         "f) x < 2 o x ≥ 4"
+        ]
+       }
+      ],
       "bloques": [
        {
         "texto": "Nota para el estudiante: una «y» es una conjunción: se toman los x que cumplen las dos condiciones, es decir, la intersección de los intervalos. Una «o» es una disyunción: se toman los x que cumplen al menos una, es decir, la unión.",

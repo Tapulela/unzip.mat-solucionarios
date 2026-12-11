@@ -769,8 +769,9 @@
      "enunciado": "Roberto estudia o trabaja pero si no estudia entonces trabaja. En consecuencia, Roberto no trabaja hoy no es lunes.",
      "bloques": [
       {
-       "texto": "La consigna está mal escrita: en la conclusión «Roberto no trabaja hoy no es lunes» falta un conector entre «Roberto no trabaja» y «hoy no es lunes», así que no es una oración. Se interpreta como «Roberto no trabaja si hoy no es lunes».",
-       "color": "azul"
+       "texto": "Nota para el estudiante: la consigna está mal escrita: en la conclusión «Roberto no trabaja hoy no es lunes» falta un conector entre «Roberto no trabaja» y «hoy no es lunes», así que no es una oración. Se interpreta como «Roberto no trabaja si hoy no es lunes».",
+       "color": "gris",
+       "tam": "S"
       },
       {
        "texto": "Es un argumento: la conclusión viene después de «en consecuencia».",
@@ -3481,8 +3482,9 @@
      "enunciado": "[(p ∨ q) r] ⇔ [(∼p ⇔ ∼q) ∨ ∼r]",
      "bloques": [
       {
-       "texto": "La consigna está mal escrita: en [(p ∨ q) r] falta el conector entre (p ∨ q) y r.",
-       "color": "azul"
+       "texto": "Nota para el estudiante: la consigna está mal escrita: en [(p ∨ q) r] falta el conector entre (p ∨ q) y r.",
+       "color": "gris",
+       "tam": "S"
       },
       {
        "texto": "Dos proposiciones solo forman una proposición compuesta si están unidas por un conector (∧, ∨, ⊻, →, ↔). Sin él, [(p ∨ q) r] no es una fórmula de la lógica proposicional y no tiene valor de verdad, así que no se puede armar la tabla de verdad ni clasificar la proposición.",

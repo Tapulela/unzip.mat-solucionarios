@@ -1,0 +1,82 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 15 de agosto de 2024",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 15/08/2024",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2024,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 15/08/2024 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Simplificar [(¬p ∧ q) → (q → p)] ∧ p",
+   "enunciado": "Simplifique el siguiente esquema indicando las propiedades utilizadas\n[(¬p ∧ q) → (q → p)] ∧ p",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Formalizar y simplificar (paro docente)",
+   "enunciado": "Dado el siguiente argumento “Es falso que las clases se suspendan o la universidad se cierra, si se inicia el paro docente. Nos han comunicado falsamente que ni las clases se suspenden ni la universidad cierra”. Formalice la expresión a través de sus proposiciones simples, simplifique a su mínima expresión y redacte en lenguaje coloquial la misma",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: a ∗ b = a + b² en ℤ",
+   "enunciado": "En ℤ se define la operación binaria interna ∗ tal que a ∗ b = a + b². Estudie la asociatividad, conmutatividad, elemento neutro y elemento inverso. Y determine su estructura.",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: aTb ⇔ ∃n ∈ ℕ / aⁿ = b, orden",
+   "enunciado": "En ℕ definimos la relación T por aTb ↔ ∃n ∈ ℕ / aⁿ = b. Demuestre que T es una relación de orden ¿Cuál? ¿es de orden total?",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Inducción, 1 · 3 + 2 · 4 + … + n(n + 2)",
+   "enunciado": [
+    "Pruebe por inducción matemática para todo número Natural",
+    [
+     "1 · 3 + 2 · 4 + … + n · (n + 2) = ",
+     {
+      "frac": [
+       "n · (n + 1)(2n + 7)",
+       "6"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  }
+ ]
+}

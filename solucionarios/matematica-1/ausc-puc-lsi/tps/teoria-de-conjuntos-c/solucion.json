@@ -3116,8 +3116,9 @@
    ],
    "bloques": [
     {
-     "texto": "La consigna está mal redactada. En «x² ∈ 1» se usa el símbolo ∈ (pertenece) entre dos elementos, x² y 1. Pero ∈ está definido solo para relacionar un elemento con un conjunto, y 1 no es un conjunto sino un número. Por eso, así escrito, «x² ∈ 1» no tiene sentido.",
-     "color": "azul"
+     "texto": "Nota para el estudiante: la consigna está mal redactada. En «x² ∈ 1» se usa el símbolo ∈ (pertenece) entre dos elementos, x² y 1. Pero ∈ está definido solo para relacionar un elemento con un conjunto, y 1 no es un conjunto sino un número. Por eso, así escrito, «x² ∈ 1» no tiene sentido.",
+     "color": "gris",
+     "tam": "S"
     },
     {
      "texto": "Para poder resolver el ejercicio, se interpreta «x² ∈ 1» como x² = 1 (que es lo mismo que x² ∈ {1}), y cada conjunto escrito con una ecuación es el de los valores de x que la cumplen. Así, «x toma el valor −1 o 1» son las soluciones de x² = 1.",

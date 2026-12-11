@@ -1686,9 +1686,10 @@
    "enunciado": "Sea ∗ ley de composición interna en E tal que ∗ es asociativa y con elemento neutro e tal que a; b ∈ E tienen elemento inverso a′; b′, entonces demuestre para la ley ∗ se cumple (̅a̅ ̅⊗̅ ̅b̅)̅ = b̅ ⊗ a̅",
    "bloques": [
     {
-     "texto": "La consigna está mal escrita: a la ley la llama ∗ y a los inversos de a y b los llama a′ y b′, pero en la igualdad usa ⊗ para la ley y una barra arriba de a ⊗ b, de b y de a para los inversos. Se interpreta ⊗ como ∗ y la barra como el inverso, así que hay que demostrar:",
-     "color": "azul",
-     "unir": true
+     "texto": "Nota para el estudiante: la consigna está mal escrita: a la ley la llama ∗ y a los inversos de a y b los llama a′ y b′, pero en la igualdad usa ⊗ para la ley y una barra arriba de a ⊗ b, de b y de a para los inversos. Se interpreta ⊗ como ∗ y la barra como el inverso, así que hay que demostrar:",
+     "color": "gris",
+     "unir": true,
+     "tam": "S"
     },
     {
      "pasos": [

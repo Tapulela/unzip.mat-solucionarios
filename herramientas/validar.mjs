@@ -97,6 +97,30 @@ function reglas(sol, av) {
     if (m) av(`ejercicios[${i}]`, `«${m[0]}»: la prima se confunde con el inverso o el complemento; usar otra letra (p, q, r…)` + R("B2"));
   });
 
+  // D3: antes de analizar la arreflexiva, la asimétrica o la atransitiva va el aviso de que
+  // la propiedad correspondiente no se cumple y por eso se analiza (salvo que la consigna
+  // pregunte directamente por esa propiedad)
+  const PAR = { arreflexiva: "reflexiva", "asimétrica": "simétrica", atransitiva: "transitiva" };
+  const avisoPrevio = (bloques, consigna, donde) => {
+    if (!Array.isArray(bloques)) return;
+    bloques.forEach((b, i) => {
+      if (!b || typeof b !== "object") return;
+      const t = b.seccion ?? b.texto;
+      const m = typeof t === "string" && t.match(/^Análisis de la propiedad (arreflexiva|asimétrica|atransitiva)/);
+      if (m && !new RegExp(m[1], "i").test(consigna)) {
+        const prev = bloques[i - 1], pt = prev && typeof prev === "object" ? prev.texto : prev;
+        const aviso = `Como la propiedad ${PAR[m[1]]} no se cumple, cabe la posibilidad de que la relación sea ${m[1]}`;
+        if (typeof pt !== "string" || !pt.startsWith(aviso))
+          av(`${donde}[${i}]`, `antes del análisis de la ${m[1]} va el aviso «${aviso}, por lo tanto corresponde un análisis de dicha propiedad.»` + R("D3"));
+      }
+      avisoPrevio(b.bloques, consigna, `${donde}[${i}].bloques`);
+    });
+  };
+  (sol.ejercicios || []).forEach((ej, i) => {
+    avisoPrevio(ej.bloques, plano(ej.enunciado), `ejercicios[${i}].bloques`);
+    (ej.items || []).forEach((it, j) => avisoPrevio(it.bloques, plano(ej.enunciado) + " " + plano(it.enunciado), `ejercicios[${i}].items[${j}].bloques`));
+  });
+
   // los textos de la resolución (no los enunciados ni los marcadores, que copian la consigna)
   const conjuntos = /conjuntos/i.test(`${sol.tema || ""} ${sol.titulo || ""} ${sol.meta?.tp || ""}`);
   const textos = (x, r, out) => {
@@ -121,6 +145,8 @@ function reglas(sol, av) {
     if (/absorci[óo]n(?! (total|parcial))/i.test(t)) av(donde, "la absorción lleva su tipo: «absorción total» o «absorción parcial»" + R("D1, D2"));
     if (/(es|son) (una )?relaci(ón|ones) de orden(?! (amplio|estricto))|\bes de orden(?! (amplio|estricto))/.test(t))
       av(donde, "toda relación de orden lleva su tipo: «de orden amplio» o «de orden estricto»" + R("D3"));
+    if (/parcial,? (y )?no (es )?(de orden |un orden )?total|no es (de orden |un orden )?total|no es total \(|total,? (y )?no (es )?(de orden |un orden )?parcial/i.test(t))
+      av(donde, `parcial es la negación de total: se nombra solo el que es («orden amplio parcial»), sin «no total» (${JSON.stringify(t).slice(0, 50)})` + R("D3"));
     if (/\barriba y abajo\b|(^|\.\s|[(,]\s?)(arriba|abajo)\s*:|\b(distributiva|calcular|restar|sumar|simplificar|multiplicar|dividir) (arriba|abajo)\b/i.test(t))
       av(donde, `en una fracción se dice «numerador» y «denominador», no «arriba» y «abajo» (${JSON.stringify(t).slice(0, 50)})` + R("B2"));
     if (/\(c \+ di\) ?·? ?\(c − di\) = c² \+ d²/.test(t))
@@ -147,6 +173,10 @@ function reglas(sol, av) {
     if (typeof o.texto === "string" && o.color === "gris" && !/^Nota para el estudiante:/.test(o.texto)
       && !/^\(/.test(o.texto) && !/^[^.]{1,40}:$/.test(o.texto.trim()))
       av(donde, `un texto gris empieza con «Nota para el estudiante:» (${JSON.stringify(o.texto).slice(0, 40)})` + R("B1"));
+    // B3: el aviso de que la consigna está mal escrita va en una nota para el estudiante
+    if (typeof o.texto === "string" && /consigna (está|esta) (mal escrita|mal redactada|incompleta)/i.test(o.texto)
+      && !(o.color === "gris" && /^Nota para el estudiante:/.test(o.texto)))
+      av(donde, `que la consigna está mal escrita se dice en una nota para el estudiante, en gris (${JSON.stringify(o.texto).slice(0, 40)})` + R("B3"));
     // D6: en el paso k + 1 de una inducción, después de aplicar la hipótesis, se trabaja
     // solo el miembro izquierdo: el derecho (el objetivo) se copia igual en cada renglón
     if (Array.isArray(o.pasos)) {

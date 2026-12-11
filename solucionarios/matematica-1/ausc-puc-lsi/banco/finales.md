@@ -2,28 +2,40 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 2. Ejercicios: 15. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 4. Ejercicios: 26. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 3 |
-| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 2 |
-| [Relaciones binarias](#tema-relaciones-binarias) | 1 |
-| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 1 |
+| [Lógica proposicional](#tema-logica-proposicional) | 6 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 3 |
+| [Relaciones binarias](#tema-relaciones-binarias) | 2 |
+| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 2 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 1 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 1 |
-| [Inducción](#tema-induccion) | 2 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 1 |
-| [Sucesiones y progresiones](#tema-sucesiones) | 1 |
+| [Inducción](#tema-induccion) | 3 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 2 |
+| [Sucesiones y progresiones](#tema-sucesiones) | 2 |
 | [Combinatoria](#tema-combinatoria) | 1 |
-| [Funciones](#tema-funciones) | 1 |
-| [Números complejos](#tema-numeros-complejos) | 1 |
+| [Funciones](#tema-funciones) | 2 |
+| [Números complejos](#tema-numeros-complejos) | 2 |
 
 Todavía sin ejercicios: Números racionales y reales.
 
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final regular · 15 de agosto de 2024 · Ejercicio 1
+
+Simplifique el siguiente esquema indicando las propiedades utilizadas \[(¬p ∧ q) → (q → p)\] ∧ p
+
+[Resolución](../finales/2024-08-15%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 15 de agosto de 2024 · Ejercicio 2
+
+Dado el siguiente argumento “Es falso que las clases se suspendan o la universidad se cierra, si se inicia el paro docente. Nos han comunicado falsamente que ni las clases se suspenden ni la universidad cierra”. Formalice la expresión a través de sus proposiciones simples, simplifique a su mínima expresión y redacte en lenguaje coloquial la misma
+
+[Resolución](../finales/2024-08-15%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 31 de julio de 2024 · Ejercicio 1
 
@@ -36,6 +48,12 @@ Demostrar que el siguiente argumento es válido: A → B, A ⊢ B (modus ponendo
 Dar el valor de verdad de la siguiente proposición: ¿Es cierto que ∀n ∈ ℕ con 1 \< n \< 14 y n impar, n es primo?
 
 También: Números naturales y enteros. [Resolución](../finales/2024-07-31%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 31 de julio de 2024 · Ejercicio 4
+
+Dibuje el circuito y Simplifique ¬(p ∨ q) ∨ (∼p ∧ q)
+
+[Resolución](../finales/2024-07-31%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 3
 
@@ -59,9 +77,21 @@ Escriba las propiedades de la cardinalidad.
 
 [Resolución](../finales/2024-07-31%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 31 de julio de 2024 · Ejercicio 5
+
+En una empresa trabajan 20 personas de las cuales 13 son casadas y 11 son profesionales; de las profesionales 5 no son casadas. ¿Cuántas personas no son casadas ni profesionales, y cuántas son casadas y profesionales?
+
+[Resolución](../finales/2024-07-31%20-%20final%20-%20libre/solucion.json)
+
 <a id="tema-relaciones-binarias"></a>
 
 ## Relaciones binarias
+
+### Examen final regular · 15 de agosto de 2024 · Ejercicio 4
+
+En ℕ definimos la relación T por aTb ↔ ∃n ∈ ℕ / aⁿ = b. Demuestre que T es una relación de orden ¿Cuál? ¿es de orden total?
+
+[Resolución](../finales/2024-08-15%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 4
 
@@ -72,6 +102,12 @@ En el conjunto de los números reales ℝ definimos la relación S por: aSb ⇔ 
 <a id="tema-estructuras-algebraicas"></a>
 
 ## Estructuras algebraicas
+
+### Examen final regular · 15 de agosto de 2024 · Ejercicio 3
+
+En ℤ se define la operación binaria interna ∗ tal que a ∗ b = a + b². Estudie la asociatividad, conmutatividad, elemento neutro y elemento inverso. Y determine su estructura.
+
+[Resolución](../finales/2024-08-15%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 8
 
@@ -103,6 +139,12 @@ También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final
 
 ## Inducción
 
+### Examen final regular · 15 de agosto de 2024 · Ejercicio 5
+
+Pruebe por inducción matemática para todo número Natural 1 · 3 + 2 · 4 + … + n · (n + 2) = (n · (n + 1)(2n + 7))/6
+
+[Resolución](../finales/2024-08-15%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 31 de julio de 2024 · Ejercicio 5
 
 Demostrar por inducción Σ(i = 1 → n) i³ = (n²(n + 1)²)/4
@@ -119,6 +161,15 @@ Demostrar por inducción matemática que 7 · 16ⁿ⁻¹ + 3 es divisible entre 
 
 ## Desigualdades e inecuaciones
 
+### Examen final libre · 31 de julio de 2024 · Ejercicio 1
+
+Resolver dando la solución en forma conjuntista y de intervalos c) 18x − 3x² \> 0 b) \|2x + 1\| \< 5
+
+- **1.c** 18x − 3x² \> 0
+- **1.b** \|2x + 1\| \< 5
+
+[Resolución](../finales/2024-07-31%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 6
 
 Resolver la siguiente desigualdad: x² − x − 2 \> 0 y graficar el conjunto solución
@@ -128,6 +179,12 @@ Resolver la siguiente desigualdad: x² − x − 2 \> 0 y graficar el conjunto s
 <a id="tema-sucesiones"></a>
 
 ## Sucesiones y progresiones
+
+### Examen final libre · 31 de julio de 2024 · Ejercicio 6
+
+Mi prima Ángela ha vuelto encantada de sus vacaciones, y ha compartido con 30 amigos las fotos en una red social. Cada uno de ellos, a su vez, las ha compartido con otros 30, y así sucesivamente. ¿Cuántas personas pueden ver las fotos de las vacaciones de mi prima, si se han compartido hasta el 10.º grado de amistad?
+
+[Resolución](../finales/2024-07-31%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 10
 
@@ -149,6 +206,12 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 
 ## Funciones
 
+### Examen final libre · 31 de julio de 2024 · Ejercicio 2
+
+Sea f: ℚ → ℚ dada por f(x) = 3x − 2 ¿es función? ¿es biyectiva? Hallar la inversa y verificarla
+
+[Resolución](../finales/2024-07-31%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 9
 
 Dadas las funciones: a) determine el dominio de definición, b) la composición de fog, c) la función inversa si es posible, e) analice la paridad. a) y = 1/(3x − x²) b) y = √(x² − 1)
@@ -163,6 +226,12 @@ Dadas las funciones: a) determine el dominio de definición, b) la composición 
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final libre · 31 de julio de 2024 · Ejercicio 3
+
+Calcular, aplicando el método más apropiado (es decir, operando en polar o en binómica); dar el resultado en forma binómica: (4 − 4√3i)³
+
+[Resolución](../finales/2024-07-31%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 7
 

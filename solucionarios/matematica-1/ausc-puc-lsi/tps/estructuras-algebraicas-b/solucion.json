@@ -10738,12 +10738,7 @@
          "pasos": [
           {
            "rel": "",
-           "der": "∀(a, b), (c, d): (a, b) ∈ C ∧ (c, d) ∈ C",
-           "color": "azul"
-          },
-          {
-           "rel": "",
-           "der": "      → (a, b) · (c, d) ∈ C",
+           "der": "∀(a, b), (c, d): (a, b) ∈ C ∧ (c, d) ∈ C → (a, b) · (c, d) ∈ C",
            "color": "azul"
           }
          ],
@@ -10758,12 +10753,7 @@
          "pasos": [
           {
            "rel": "",
-           "der": "∀(a, b), (c, d): (a, b) ∈ C ∧ (c, d) ∈ C",
-           "color": "azul"
-          },
-          {
-           "rel": "",
-           "der": "      → (ac − bd, ad + bc) ∈ C",
+           "der": "∀(a, b), (c, d): (a, b) ∈ C ∧ (c, d) ∈ C → (ac − bd, ad + bc) ∈ C",
            "color": "azul"
           }
          ],

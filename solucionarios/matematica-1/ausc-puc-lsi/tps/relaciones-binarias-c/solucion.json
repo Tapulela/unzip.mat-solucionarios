@@ -3940,6 +3940,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad arreflexiva",
        "color": "azul",
        "unir": true
@@ -4158,6 +4163,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad asimétrica",
@@ -6114,6 +6124,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad asimétrica",
        "color": "azul",
        "unir": true
@@ -6695,6 +6710,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad arreflexiva",
@@ -7961,6 +7981,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad asimétrica",
@@ -13286,6 +13311,11 @@
          ]
         },
         {
+         "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+         "color": "azul",
+         "unir": true
+        },
+        {
          "texto": "Análisis de la propiedad arreflexiva",
          "color": "azul",
          "unir": true
@@ -14317,6 +14347,11 @@
          ]
         },
         {
+         "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+         "color": "azul",
+         "unir": true
+        },
+        {
          "texto": "Análisis de la propiedad arreflexiva",
          "color": "azul",
          "unir": true
@@ -14665,6 +14700,11 @@
            "caja": "azul"
           }
          ]
+        },
+        {
+         "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+         "color": "azul",
+         "unir": true
         },
         {
          "texto": "Análisis de la propiedad asimétrica",

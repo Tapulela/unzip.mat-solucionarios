@@ -2599,8 +2599,9 @@
    "enunciado": "Demuestre que si a y b son elementos de un álgebra Booleana y si a ∈ b entonces:\na + b·c = b·(a + c)",
    "bloques": [
     {
-     "texto": "La consigna está mal escrita: el símbolo ∈ relaciona un elemento con un conjunto, y en «a ∈ b» los dos, a y b, son elementos del álgebra, no conjuntos. Así escrita, la expresión no tiene sentido.",
-     "color": "azul"
+     "texto": "Nota para el estudiante: la consigna está mal escrita: el símbolo ∈ relaciona un elemento con un conjunto, y en «a ∈ b» los dos, a y b, son elementos del álgebra, no conjuntos. Así escrita, la expresión no tiene sentido.",
+     "color": "gris",
+     "tam": "S"
     },
     {
      "texto": "Se interpreta como a ≤ b, la relación de orden del álgebra de Boole, que se define así:",

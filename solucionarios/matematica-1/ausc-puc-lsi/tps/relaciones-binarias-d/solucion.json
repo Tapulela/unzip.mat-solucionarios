@@ -1193,6 +1193,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad arreflexiva",
        "color": "azul",
        "unir": true
@@ -1303,6 +1308,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad asimétrica",
@@ -1471,6 +1481,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad atransitiva",
@@ -1982,7 +1997,7 @@
        "color": "azul"
       },
       {
-       "texto": "No es total: a y b no se pueden comparar, porque (a, b) ∉ R y (b, a) ∉ R.",
+       "texto": "Es parcial: a y b no se pueden comparar, porque (a, b) ∉ R y (b, a) ∉ R.",
        "color": "azul"
       },
       {
@@ -2181,6 +2196,11 @@
        "caja": "azul"
       }
      ]
+    },
+    {
+     "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+     "color": "azul",
+     "unir": true
     },
     {
      "texto": "Análisis de la propiedad asimétrica",
@@ -2420,7 +2440,7 @@
        "color": "azul"
       },
       {
-       "texto": "No es total: 1 y 2 no se pueden comparar, porque (1, 2) ∉ R y (2, 1) ∉ R.",
+       "texto": "Es parcial: 1 y 2 no se pueden comparar, porque (1, 2) ∉ R y (2, 1) ∉ R.",
        "color": "azul"
       },
       {
@@ -2631,6 +2651,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad asimétrica",
@@ -2981,6 +3006,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad arreflexiva",
        "color": "azul",
        "unir": true
@@ -3234,6 +3264,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad atransitiva",
        "color": "azul",
        "unir": true
@@ -3404,6 +3439,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad arreflexiva",
        "color": "azul",
        "unir": true
@@ -3543,6 +3583,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad asimétrica",
@@ -3773,6 +3818,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad atransitiva",
        "color": "azul",
        "unir": true
@@ -3974,6 +4024,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad arreflexiva",
        "color": "azul",
        "unir": true
@@ -4084,6 +4139,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad asimétrica",
@@ -4285,6 +4345,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad atransitiva",
        "color": "azul",
        "unir": true
@@ -4475,6 +4540,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad arreflexiva",
@@ -4729,6 +4799,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad atransitiva",
        "color": "azul",
        "unir": true
@@ -4902,6 +4977,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad arreflexiva",
@@ -5156,6 +5236,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad atransitiva",
        "color": "azul",
        "unir": true
@@ -5324,6 +5409,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad arreflexiva",
@@ -5754,6 +5844,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad arreflexiva",
        "color": "azul",
        "unir": true
@@ -5863,6 +5958,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad asimétrica",
@@ -6208,6 +6308,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad arreflexiva",
        "color": "azul",
        "unir": true
@@ -6460,6 +6565,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad atransitiva",
        "color": "azul",
        "unir": true
@@ -6635,6 +6745,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad arreflexiva",
        "color": "azul",
        "unir": true
@@ -6773,6 +6888,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad asimétrica",
@@ -7002,6 +7122,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad atransitiva",
        "color": "azul",
        "unir": true
@@ -7177,6 +7302,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad arreflexiva",
        "color": "azul",
        "unir": true
@@ -7286,6 +7416,11 @@
          "caja": "azul"
         }
        ]
+      },
+      {
+       "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
       },
       {
        "texto": "Análisis de la propiedad asimétrica",
@@ -7486,6 +7621,11 @@
        ]
       },
       {
+       "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+       "color": "azul",
+       "unir": true
+      },
+      {
        "texto": "Análisis de la propiedad atransitiva",
        "color": "azul",
        "unir": true
@@ -7668,6 +7808,11 @@
      ]
     },
     {
+     "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+     "color": "azul",
+     "unir": true
+    },
+    {
      "texto": "Análisis de la propiedad arreflexiva",
      "color": "azul",
      "unir": true
@@ -7778,6 +7923,11 @@
        "caja": "azul"
       }
      ]
+    },
+    {
+     "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+     "color": "azul",
+     "unir": true
     },
     {
      "texto": "Análisis de la propiedad asimétrica",
@@ -7946,6 +8096,11 @@
        "caja": "azul"
       }
      ]
+    },
+    {
+     "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+     "color": "azul",
+     "unir": true
     },
     {
      "texto": "Análisis de la propiedad atransitiva",

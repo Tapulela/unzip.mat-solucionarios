@@ -1,0 +1,93 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Consignas · 31 de julio de 2024",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 31/07/2024",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2024,
+  "tp": "Examen final libre",
+  "fuente": "Foto del examen final libre del 31/07/2024 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Inecuaciones en forma conjuntista y de intervalos",
+   "enunciado": "Resolver dando la solución en forma conjuntista y de intervalos",
+   "items": [
+    {
+     "numero": "c",
+     "marcador": "1.c: 18x − 3x² > 0",
+     "enunciado": "18x − 3x² > 0",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: |2x + 1| < 5",
+     "enunciado": "|2x + 1| < 5",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: f: ℚ → ℚ, f(x) = 3x − 2",
+   "enunciado": "Sea f: ℚ → ℚ dada por f(x) = 3x − 2 ¿es función? ¿es biyectiva? Hallar la inversa y verificarla",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: (4 − 4√3i)³",
+   "enunciado": [
+    "Calcular, aplicando el método más apropiado (es decir, operando en polar o en binómica); dar el resultado en forma binómica:",
+    "(4 − 4√3i)³"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Circuito de ¬(p ∨ q) ∨ (∼p ∧ q)",
+   "enunciado": "Dibuje el circuito y Simplifique ¬(p ∨ q) ∨ (∼p ∧ q)",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Casadas y profesionales",
+   "enunciado": "En una empresa trabajan 20 personas de las cuales 13 son casadas y 11 son profesionales; de las profesionales 5 no son casadas. ¿Cuántas personas no son casadas ni profesionales, y cuántas son casadas y profesionales?",
+   "bloques": []
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: Fotos compartidas hasta el 10.º grado",
+   "enunciado": "Mi prima Ángela ha vuelto encantada de sus vacaciones, y ha compartido con 30 amigos las fotos en una red social. Cada uno de ellos, a su vez, las ha compartido con otros 30, y así sucesivamente. ¿Cuántas personas pueden ver las fotos de las vacaciones de mi prima, si se han compartido hasta el 10.º grado de amistad?",
+   "bloques": []
+  }
+ ]
+}

@@ -824,8 +824,9 @@
      "enunciado": "Roberto estudia o trabaja pero si no estudia entonces trabaja. En consecuencia, Roberto no trabaja hoy no es lunes.",
      "bloques": [
       {
-       "texto": "La consigna está mal escrita: en la conclusión «Roberto no trabaja hoy no es lunes» falta un conector entre «Roberto no trabaja» y «hoy no es lunes», así que no es una oración. Se interpreta como «Roberto no trabaja si hoy no es lunes».",
-       "color": "azul"
+       "texto": "Nota para el estudiante: la consigna está mal escrita: en la conclusión «Roberto no trabaja hoy no es lunes» falta un conector entre «Roberto no trabaja» y «hoy no es lunes», así que no es una oración. Se interpreta como «Roberto no trabaja si hoy no es lunes».",
+       "color": "gris",
+       "tam": "S"
       },
       {
        "texto": "Es un argumento: la conclusión viene después de «en consecuencia».",
@@ -1044,8 +1045,9 @@
      "enunciado": "O Roberto tiene celos de Caro no está de buen humor hoy.",
      "bloques": [
       {
-       "texto": "La consigna está mal escrita: empieza con «O» y falta el segundo «o» antes de «no está», así que no es una oración. Se interpreta como «O Roberto tiene celos de Caro o no está de buen humor hoy».",
-       "color": "azul"
+       "texto": "Nota para el estudiante: la consigna está mal escrita: empieza con «O» y falta el segundo «o» antes de «no está», así que no es una oración. Se interpreta como «O Roberto tiene celos de Caro o no está de buen humor hoy».",
+       "color": "gris",
+       "tam": "S"
       },
       {
        "pasos": [
