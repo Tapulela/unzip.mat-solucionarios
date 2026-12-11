@@ -152,7 +152,8 @@
              "t": "9",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           " + b² + ",
           {
@@ -165,7 +166,8 @@
              "t": "16",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "rel": "=",
@@ -202,7 +204,8 @@
              "t": "9",
              "color": "suma"
             }
-           ]
+           ],
+           "color": "suma"
           },
           {
            "t": " − ",
@@ -218,7 +221,8 @@
              "t": "16",
              "color": "suma"
             }
-           ]
+           ],
+           "color": "suma"
           }
          ],
          "rel": "=",
@@ -238,7 +242,8 @@
              "t": "9",
              "color": "suma"
             }
-           ]
+           ],
+           "color": "suma"
           },
           {
            "t": " − ",
@@ -254,7 +259,8 @@
              "t": "16",
              "color": "suma"
             }
-           ]
+           ],
+           "color": "suma"
           }
          ],
          "nota": [
@@ -297,7 +303,8 @@
              "t": "144",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           " − ",
           {
@@ -310,7 +317,8 @@
              "t": "144",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           " − ",
           {
@@ -323,7 +331,8 @@
              "t": "144",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": "Denominador común 144",
@@ -358,7 +367,8 @@
              "t": "144",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          },
          "nota": [
@@ -380,7 +390,8 @@
             "t": "√144",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          },
          "nota": [
           "Raíz del numerador",
@@ -682,7 +693,8 @@
              "t": "4",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           {
            "t": " · 1) i",
@@ -712,7 +724,8 @@
              "t": "3",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           {
            "t": " · 0 − ",
@@ -728,7 +741,8 @@
              "t": "4",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           {
            "t": " · (−3)) j",
@@ -753,7 +767,8 @@
              "t": "3",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           {
            "t": " · 1 − b · (−3)) k",
@@ -927,7 +942,8 @@
                "t": "4",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             }
            ],
            "nota": "Simplificar 3 con 12",
@@ -946,7 +962,8 @@
                "t": "12",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             },
             " + ",
             {
@@ -959,7 +976,8 @@
                "t": "12",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             }
            ],
            "nota": "Denominador común 12",
@@ -1025,7 +1043,8 @@
                "t": "4",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             }
            ],
            "nota": "Simplificar 3 con 12",
@@ -1044,7 +1063,8 @@
                "t": "12",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             },
             " − ",
             {
@@ -1057,7 +1077,8 @@
                "t": "12",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             }
            ],
            "nota": "Denominador común 12",
@@ -1181,7 +1202,8 @@
              "t": "3",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           {
            "t": " · (−3) + b · 1 + ",
@@ -1197,7 +1219,8 @@
              "t": "4",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           {
            "t": " · 0",
@@ -1290,7 +1313,8 @@
                "t": "12",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             }
            ],
            "nota": "Denominador común 12",
@@ -1351,7 +1375,8 @@
                "t": "12",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             }
            ],
            "nota": "Denominador común 12",

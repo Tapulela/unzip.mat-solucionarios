@@ -127,7 +127,8 @@
              "t": "2",
              "color": "suma"
             }
-           ]
+           ],
+           "color": "suma"
           }
          ],
          "rel": "<",
@@ -142,7 +143,8 @@
              "t": "2",
              "color": "suma"
             }
-           ]
+           ],
+           "color": "suma"
           },
           {
            "t": " + ",
@@ -178,7 +180,8 @@
              "t": "2",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "rel": "<",
@@ -423,7 +426,8 @@
            "t": "5",
            "color": "suma"
           }
-         ]
+         ],
+         "color": "suma"
         },
         {
          "t": " + ",
@@ -443,7 +447,8 @@
            "t": "5",
            "color": "suma"
           }
-         ]
+         ],
+         "color": "suma"
         },
         {
          "t": " + ",
@@ -466,7 +471,8 @@
            "t": "5",
            "color": "suma"
           }
-         ]
+         ],
+         "color": "suma"
         },
         {
          "t": " + ",
@@ -753,7 +759,8 @@
              "t": "π",
              "color": "suma"
             }
-           ]
+           ],
+           "color": "suma"
           },
           {
            "t": ")",
@@ -777,7 +784,8 @@
              "t": "π",
              "color": "suma"
             }
-           ]
+           ],
+           "color": "suma"
           },
           {
            "t": ")",
@@ -1031,7 +1039,8 @@
              "t": "n",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "rel": "≤",
@@ -1046,7 +1055,8 @@
              "t": "3",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [

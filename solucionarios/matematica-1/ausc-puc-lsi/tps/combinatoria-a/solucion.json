@@ -744,7 +744,8 @@
               "t": "2 · 1 · 2 · 1",
               "color": "producto"
              }
-            ]
+            ],
+            "color": "producto"
            },
            "nota": "Desarrollar los factoriales",
            "notaColor": "producto"
@@ -761,7 +762,8 @@
               "t": "4",
               "color": "producto"
              }
-            ]
+            ],
+            "color": "producto"
            }
           },
           {
@@ -1418,7 +1420,8 @@
             "t": "6",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          }
         },
         {
@@ -1560,7 +1563,8 @@
             "t": "2",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          }
         },
         {
@@ -1702,7 +1706,8 @@
             "t": "24",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          }
         },
         {
@@ -1851,7 +1856,8 @@
             "t": "6",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          }
         },
         {
@@ -1997,7 +2003,8 @@
             "t": "2",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          }
         },
         {
@@ -2288,7 +2295,8 @@
             "t": "6",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          }
         },
         {
@@ -2435,7 +2443,8 @@
             "t": "2 · 1 · 2 · 1",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          },
          "nota": "Desarrollar los factoriales",
          "notaColor": "producto"
@@ -2452,7 +2461,8 @@
             "t": "4",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          }
         },
         {
@@ -2530,7 +2540,8 @@
             "t": "2 · 1 · 2 · 1",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          },
          "nota": "Desarrollar los factoriales",
          "notaColor": "producto"
@@ -2547,7 +2558,8 @@
             "t": "4",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          }
         },
         {
@@ -2846,7 +2858,8 @@
           "t": "6",
           "color": "producto"
          }
-        ]
+        ],
+        "color": "producto"
        }
       },
       {

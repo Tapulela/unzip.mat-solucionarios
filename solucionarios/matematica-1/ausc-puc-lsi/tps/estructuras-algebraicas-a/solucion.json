@@ -278,7 +278,8 @@
              "t": "2",
              "color": "suma"
             }
-           ]
+           ],
+           "color": "suma"
           }
          ],
          "nota": "Denominador común 2",
@@ -3608,7 +3609,8 @@
                "t": "a − 1",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             }
            ],
            "nota": "Multiplicar numerador y denominador por −1",

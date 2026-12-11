@@ -989,7 +989,8 @@
             "t": "2",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          },
          "nota": "Negativo: se le cambia el signo",
          "notaColor": "producto"
@@ -1336,7 +1337,8 @@
             "t": "3",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          },
          "nota": "Negativo: se le cambia el signo",
          "notaColor": "producto"

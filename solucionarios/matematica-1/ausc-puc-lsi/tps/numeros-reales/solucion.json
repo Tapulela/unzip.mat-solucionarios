@@ -555,7 +555,8 @@
                           "t": "3",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "rel": "=",
@@ -575,7 +576,8 @@
                           "t": "3",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "nota": [
@@ -630,7 +632,8 @@
                           "t": "6",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": ")²",
@@ -661,7 +664,8 @@
                           "t": "6",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": ")²",
@@ -1082,7 +1086,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "rel": "=",
@@ -1102,7 +1107,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "nota": [
@@ -1140,7 +1146,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": ")²",
@@ -1170,7 +1177,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": ")²",
@@ -1452,7 +1460,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": ")²",
@@ -1476,7 +1485,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": ")²",
@@ -1733,7 +1743,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": ")²",
@@ -1757,7 +1768,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": ")²",
@@ -2072,7 +2084,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "rel": "=",
@@ -2092,7 +2105,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "nota": [
@@ -2146,7 +2160,8 @@
                           "t": "4",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": ")²",
@@ -2176,7 +2191,8 @@
                           "t": "4",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": ")²",
@@ -3304,7 +3320,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "rel": "<",
@@ -3330,7 +3347,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "nota": "Restar 1/2 en ambos miembros",
@@ -5325,7 +5343,8 @@
                           "t": "x − 3",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "rel": "<",
@@ -5358,7 +5377,8 @@
                           "t": "x − 3",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "nota": [
@@ -5430,7 +5450,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "rel": "<",
@@ -5456,7 +5477,8 @@
                           "t": "2",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "nota": "Restar 1/2 en ambos miembros",
@@ -5653,7 +5675,8 @@
                           "t": "x − 3",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "rel": "<",
@@ -5679,7 +5702,8 @@
                           "t": "x − 3",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "nota": [
@@ -5908,7 +5932,8 @@
                           "t": "x",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "rel": "<",
@@ -5934,7 +5959,8 @@
                           "t": "x",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     }
                   ],
                   "nota": "Restar 2/x en ambos miembros",
@@ -6381,7 +6407,8 @@
                           "t": "3",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": "x",
@@ -6411,7 +6438,8 @@
                           "t": "3",
                           "color": "suma"
                         }
-                      ]
+                      ],
+                      "color": "suma"
                     },
                     {
                       "t": "x",
@@ -6493,7 +6521,8 @@
                           "t": "7",
                           "color": "producto"
                         }
-                      ]
+                      ],
+                      "color": "producto"
                     }
                   ],
                   "rel": "=",
@@ -6519,7 +6548,8 @@
                           "t": "7",
                           "color": "producto"
                         }
-                      ]
+                      ],
+                      "color": "producto"
                     }
                   ],
                   "nota": "Multiplicar ambos miembros por 12/7",

@@ -975,7 +975,8 @@
              "t": "3",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           ")"
          ],

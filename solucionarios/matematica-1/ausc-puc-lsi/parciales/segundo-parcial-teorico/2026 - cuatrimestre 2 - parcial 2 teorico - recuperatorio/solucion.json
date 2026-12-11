@@ -99,7 +99,8 @@
            "t": "k + i",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         }
        ],
        "nota": [
@@ -124,7 +125,8 @@
            "color": "producto"
           }
          ]
-        ]
+        ],
+        "color": "producto"
        },
        "nota": "Multiplicar las fracciones",
        "notaColor": "producto"
@@ -143,7 +145,8 @@
            "color": "producto"
           }
          ]
-        ]
+        ],
+        "color": "producto"
        },
        "nota": [
         "Numerador: distributiva",
@@ -765,7 +768,8 @@
              "color": "producto",
              "tachar": true
             }
-           ]
+           ],
+           "color": "producto"
           },
           {
            "t": ")",
@@ -789,7 +793,8 @@
              "t": "3",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           {
            "t": ")",
@@ -888,7 +893,8 @@
             "t": "1",
             "color": "suma"
            }
-          ]
+          ],
+          "color": "suma"
          },
          "nota": "Resolver",
          "notaColor": "suma"

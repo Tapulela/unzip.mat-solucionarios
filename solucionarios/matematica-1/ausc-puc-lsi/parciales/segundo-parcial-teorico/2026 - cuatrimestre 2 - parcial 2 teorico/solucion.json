@@ -649,7 +649,8 @@
              "t": "2",
              "color": "suma"
             }
-           ]
+           ],
+           "color": "suma"
           }
          ],
          "nota": "Resolver las restas",
@@ -764,7 +765,8 @@
             "t": "3",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          },
          "nota": "Simplificar",
          "notaColor": "producto"
@@ -1003,7 +1005,8 @@
                "t": "1",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             },
             " + 3 · ",
             {
@@ -1016,7 +1019,8 @@
                "t": "2",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             }
            ],
            "nota": "Resolver los factoriales",
@@ -1100,7 +1104,8 @@
               "t": "2",
               "color": "producto"
              }
-            ]
+            ],
+            "color": "producto"
            },
            "nota": "Resolver los factoriales",
            "notaColor": "producto"
@@ -1979,7 +1984,8 @@
               "t": "b · d",
               "color": "producto"
              }
-            ]
+            ],
+            "color": "producto"
            },
            "nota": "Sumar con denominador común b · d",
            "notaColor": "producto"
@@ -2049,7 +2055,8 @@
              "t": "6",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           " + ",
           {
@@ -2062,7 +2069,8 @@
              "t": "6",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": "Denominador común 6",

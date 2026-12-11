@@ -1,0 +1,145 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Consignas · 15 de agosto de 2024",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 15/08/2024",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2024,
+  "tp": "Examen final libre",
+  "fuente": "Foto del examen final libre del 15/08/2024 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Neutro e inversos de a Δ b = a + b − √5",
+   "enunciado": "Sea el grupo (ℝ, ∗), donde a Δ b = a + b − √5 ∀a, b ∈ ℝ. Obtener el elemento idéntico del grupo y los elementos inversos.",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Inecuación con a ∗ b = a + b + 2ab",
+   "enunciado": [
+    "Considere la operación ∗ definida en ℝ por a ∗ b = a + b + 2ab tal que es asociativa, con neutro e = 0 y",
+    [
+     "a' = ",
+     {
+      "frac": [
+       "−a",
+       "2a + 1"
+      ]
+     },
+     " con a ≠ − ",
+     {
+      "frac": [
+       "1",
+       "2"
+      ]
+     },
+     ". Resuelva la inecuación ",
+     "(̅−̅2̅ ̅⊗̅ ̅x̅̅)̅ ≤ 2"
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Equivalencia con tabla de verdad",
+   "enunciado": "Demuestre la equivalencia utilizando las tablas de verdad\n[(¬p ∧ q) → (q → p)] ∧ p",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Palco de 6 asientos",
+   "enunciado": "Hemos alquilado un palco en el teatro con 6 asientos.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: Nosotros cuatro en 6 asientos",
+     "enunciado": "¿De cuántas formas podemos sentarnos mis padres, mi hermana y yo?",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: Con dos amigos más",
+     "enunciado": "Además de nosotros, vienen al palco dos amigos más. ¿Cuántas agrupaciones distintas podemos hacer?",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: w = i/(1 + i) − 2/(i(i − 1)) en forma cartesiana",
+   "enunciado": [
+    "Expresar en forma cartesiana el siguiente complejo",
+    [
+     "w = ",
+     {
+      "frac": [
+       "i",
+       "1 + i"
+      ]
+     },
+     " − ",
+     {
+      "frac": [
+       "2",
+       "i(i − 1)"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: Formalizar y simplificar (paro docente)",
+   "enunciado": "Dado el siguiente argumento “Es falso que las clases se suspendan o la universidad se cierra, si se inicia el paro docente. Nos han comunicado falsamente que ni las clases se suspenden ni la universidad cierra”. Formalice la expresión a través de sus proposiciones simples, simplifique a su mínima expresión y redacte en lenguaje coloquial la misma",
+   "bloques": []
+  },
+  {
+   "numero": 7,
+   "marcador": "Ejercicio 7: Inducción, 1 · 3 + 2 · 4 + … + n(n + 2)",
+   "enunciado": [
+    "Pruebe por inducción matemática para todo número Natural",
+    [
+     "1 · 3 + 2 · 4 + … + n · (n + 2) = ",
+     {
+      "frac": [
+       "n · (n + 1)(2n + 7)",
+       "6"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  }
+ ]
+}

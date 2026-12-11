@@ -1483,7 +1483,8 @@
              "t": "3 + 5i",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -1707,7 +1708,8 @@
              "t": "−6i",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -2360,7 +2362,8 @@
              "t": "−3 − 5i",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [

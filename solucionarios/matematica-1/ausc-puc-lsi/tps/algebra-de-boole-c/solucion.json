@@ -2080,7 +2080,8 @@
                "t": "7",
                "color": "producto"
               }
-             ]
+             ],
+             "color": "producto"
             },
             ")"
            ],

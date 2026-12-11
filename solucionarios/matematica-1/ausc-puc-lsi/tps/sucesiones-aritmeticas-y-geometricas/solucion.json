@@ -1144,7 +1144,8 @@
                "t": "1",
                "color": "suma"
               }
-             ]
+             ],
+             "color": "suma"
             }
            ]
           },
@@ -1446,7 +1447,8 @@
             "t": "3",
             "color": "producto"
            }
-          ]
+          ],
+          "color": "producto"
          },
          "nota": "Reemplazar a₂ = 9 y a₁ = 3",
          "notaColor": "producto"
@@ -1646,7 +1648,8 @@
              "t": "2",
              "color": "suma"
             }
-           ]
+           ],
+           "color": "suma"
           }
          ]
         },

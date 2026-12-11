@@ -1734,7 +1734,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -2006,7 +2007,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -2304,7 +2306,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -2583,7 +2586,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -2881,7 +2885,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -3264,7 +3269,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -3572,7 +3578,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -4352,7 +4359,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -4671,7 +4679,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -5264,7 +5273,8 @@
                  "color": "producto"
                 }
                ]
-              ]
+              ],
+              "color": "producto"
              }
             ]
            ]
@@ -5514,7 +5524,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -5907,7 +5918,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -6161,7 +6173,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -6464,7 +6477,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -6825,7 +6839,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -10542,7 +10557,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -10830,7 +10846,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -11148,7 +11165,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -11430,7 +11448,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -11737,7 +11756,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -12019,7 +12039,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -12256,7 +12277,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           },
           " + i · ",
           {
@@ -12273,7 +12295,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           },
           ")"
          ],
@@ -12509,7 +12532,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           },
           " + i · ",
           {
@@ -12526,7 +12550,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           },
           ")"
          ],
@@ -12652,7 +12677,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           },
           " + i · ",
           {
@@ -12669,7 +12695,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           },
           ")"
          ],
@@ -12881,7 +12908,8 @@
             "color": "producto"
            }
           ]
-         ]
+         ],
+         "color": "producto"
         },
         " + ",
         {
@@ -12898,7 +12926,8 @@
             "color": "producto"
            }
           ]
-         ]
+         ],
+         "color": "producto"
         },
         "i"
        ],
@@ -13193,7 +13222,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": "Reemplazar i² = −1",
@@ -13382,7 +13412,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           },
           " + i · ",
           {
@@ -13399,7 +13430,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           },
           ")"
          ],
@@ -14776,7 +14808,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": "Reemplazar i² = −1",
@@ -15172,7 +15205,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -15798,7 +15832,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -16739,7 +16774,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -18498,7 +18534,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -19795,7 +19832,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [
@@ -20515,7 +20553,8 @@
               "color": "producto"
              }
             ]
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": [

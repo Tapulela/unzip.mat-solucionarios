@@ -231,7 +231,8 @@
            "t": "2",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         }
        ],
        "nota": "Reemplazar a₁₁ = 12 y d = 1/2",
@@ -406,7 +407,8 @@
            "t": "3",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         }
        ],
        "nota": "Denominador común 3",
@@ -467,7 +469,8 @@
            "t": "3",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         }
        ],
        "der": [
@@ -490,7 +493,8 @@
            "t": "3",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         },
         ")"
        ],
@@ -549,7 +553,8 @@
            "t": "3",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         }
        ],
        "der": [
@@ -1272,7 +1277,8 @@
           "t": "16",
           "color": "producto"
          }
-        ]
+        ],
+        "color": "producto"
        },
        "der": [
         "a₁ · (",
@@ -1286,7 +1292,8 @@
            "t": "2",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         },
         ")⁴"
        ],
@@ -1314,7 +1321,8 @@
            "t": "16",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         }
        ],
        "nota": "Calcular la potencia (1/2)⁴",
@@ -1442,7 +1450,8 @@
               "t": "2",
               "color": "producto"
              }
-            ]
+            ],
+            "color": "producto"
            },
            ")¹⁰ − 1"
           ],
@@ -1457,7 +1466,8 @@
               "t": "2",
               "color": "producto"
              }
-            ]
+            ],
+            "color": "producto"
            },
            " − 1"
           ]
@@ -1484,7 +1494,8 @@
               "t": "1024",
               "color": "producto"
              }
-            ]
+            ],
+            "color": "producto"
            },
            " − 1"
           ],
@@ -1521,7 +1532,8 @@
               "t": "1024",
               "color": "suma"
              }
-            ]
+            ],
+            "color": "suma"
            }
           ],
           [
@@ -1536,7 +1548,8 @@
               "t": "2",
               "color": "suma"
              }
-            ]
+            ],
+            "color": "suma"
            }
           ]
          ]
@@ -2858,7 +2871,8 @@
              "t": "2",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           },
           ")⁴"
          ],
@@ -2879,7 +2893,8 @@
              "t": "16",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": "Calcular la potencia (1/2)⁴",
@@ -2946,7 +2961,8 @@
                 "t": "2",
                 "color": "producto"
                }
-              ]
+              ],
+              "color": "producto"
              },
              ")⁷ − 1"
             ],
@@ -2961,7 +2977,8 @@
                 "t": "2",
                 "color": "producto"
                }
-              ]
+              ],
+              "color": "producto"
              },
              " − 1"
             ]
@@ -2988,7 +3005,8 @@
                 "t": "128",
                 "color": "producto"
                }
-              ]
+              ],
+              "color": "producto"
              },
              " − 1"
             ],
@@ -3025,7 +3043,8 @@
                 "t": "128",
                 "color": "suma"
                }
-              ]
+              ],
+              "color": "suma"
              }
             ],
             [
@@ -3040,7 +3059,8 @@
                 "t": "2",
                 "color": "suma"
                }
-              ]
+              ],
+              "color": "suma"
              }
             ]
            ]

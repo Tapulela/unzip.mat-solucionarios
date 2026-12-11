@@ -1628,7 +1628,8 @@
            "t": "√2",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         },
         {
          "t": " cis (0° − 315°)",
@@ -1752,7 +1753,8 @@
            "t": "2",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         },
         " + ",
         {
@@ -1765,7 +1767,8 @@
            "t": "2",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         },
         "i)"
        ],
@@ -1822,7 +1825,8 @@
            "t": "4",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         },
         " + ",
         {
@@ -1835,7 +1839,8 @@
            "t": "4",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         },
         "i"
        ],
@@ -1856,7 +1861,8 @@
            "t": "2",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         },
         " + ",
         {
@@ -1869,7 +1875,8 @@
            "t": "2",
            "color": "producto"
           }
-         ]
+         ],
+         "color": "producto"
         },
         "i"
        ],
@@ -3942,7 +3949,8 @@
              "t": "r − 1",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "rel": "=",
@@ -3962,7 +3970,8 @@
              "t": "r − 1",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "nota": "Reemplazar la fórmula con n = 6 y n = 3",

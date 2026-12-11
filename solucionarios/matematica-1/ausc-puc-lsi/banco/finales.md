@@ -2,22 +2,22 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 4. Ejercicios: 26. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 5. Ejercicios: 33. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 6 |
+| [Lógica proposicional](#tema-logica-proposicional) | 8 |
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 3 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 2 |
-| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 2 |
+| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 4 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 1 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 1 |
-| [Inducción](#tema-induccion) | 3 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 2 |
+| [Inducción](#tema-induccion) | 4 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 3 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 2 |
-| [Combinatoria](#tema-combinatoria) | 1 |
+| [Combinatoria](#tema-combinatoria) | 2 |
 | [Funciones](#tema-funciones) | 2 |
-| [Números complejos](#tema-numeros-complejos) | 2 |
+| [Números complejos](#tema-numeros-complejos) | 3 |
 
 Todavía sin ejercicios: Números racionales y reales.
 
@@ -36,6 +36,18 @@ Simplifique el siguiente esquema indicando las propiedades utilizadas \[(¬p ∧
 Dado el siguiente argumento “Es falso que las clases se suspendan o la universidad se cierra, si se inicia el paro docente. Nos han comunicado falsamente que ni las clases se suspenden ni la universidad cierra”. Formalice la expresión a través de sus proposiciones simples, simplifique a su mínima expresión y redacte en lenguaje coloquial la misma
 
 [Resolución](../finales/2024-08-15%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 15 de agosto de 2024 · Ejercicio 3
+
+Demuestre la equivalencia utilizando las tablas de verdad \[(¬p ∧ q) → (q → p)\] ∧ p
+
+[Resolución](../finales/2024-08-15%20-%20final%20-%20libre/solucion.json)
+
+### Examen final libre · 15 de agosto de 2024 · Ejercicio 6
+
+Dado el siguiente argumento “Es falso que las clases se suspendan o la universidad se cierra, si se inicia el paro docente. Nos han comunicado falsamente que ni las clases se suspenden ni la universidad cierra”. Formalice la expresión a través de sus proposiciones simples, simplifique a su mínima expresión y redacte en lenguaje coloquial la misma
+
+[Resolución](../finales/2024-08-15%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 31 de julio de 2024 · Ejercicio 1
 
@@ -109,6 +121,18 @@ En ℤ se define la operación binaria interna ∗ tal que a ∗ b = a + b². Es
 
 [Resolución](../finales/2024-08-15%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 15 de agosto de 2024 · Ejercicio 1
+
+Sea el grupo (ℝ, ∗), donde a Δ b = a + b − √5 ∀a, b ∈ ℝ. Obtener el elemento idéntico del grupo y los elementos inversos.
+
+[Resolución](../finales/2024-08-15%20-%20final%20-%20libre/solucion.json)
+
+### Examen final libre · 15 de agosto de 2024 · Ejercicio 2
+
+Considere la operación ∗ definida en ℝ por a ∗ b = a + b + 2ab tal que es asociativa, con neutro e = 0 y a' = (−a)/(2a + 1) con a ≠ − 1/2. Resuelva la inecuación (̅−̅2̅ ̅⊗̅ ̅x̅̅)̅ ≤ 2
+
+También: Desigualdades e inecuaciones. [Resolución](../finales/2024-08-15%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 8
 
 Sean S = {a + b · √2 / a, b ∈ ℚ} y las operaciones de adición y multiplicación definidas en ℝ. Analizar la estructura de la terna (S, +, ·)
@@ -145,6 +169,12 @@ Pruebe por inducción matemática para todo número Natural 1 · 3 + 2 · 4 + �
 
 [Resolución](../finales/2024-08-15%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 15 de agosto de 2024 · Ejercicio 7
+
+Pruebe por inducción matemática para todo número Natural 1 · 3 + 2 · 4 + … + n · (n + 2) = (n · (n + 1)(2n + 7))/6
+
+[Resolución](../finales/2024-08-15%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 31 de julio de 2024 · Ejercicio 5
 
 Demostrar por inducción Σ(i = 1 → n) i³ = (n²(n + 1)²)/4
@@ -160,6 +190,12 @@ Demostrar por inducción matemática que 7 · 16ⁿ⁻¹ + 3 es divisible entre 
 <a id="tema-desigualdades"></a>
 
 ## Desigualdades e inecuaciones
+
+### Examen final libre · 15 de agosto de 2024 · Ejercicio 2
+
+Considere la operación ∗ definida en ℝ por a ∗ b = a + b + 2ab tal que es asociativa, con neutro e = 0 y a' = (−a)/(2a + 1) con a ≠ − 1/2. Resuelva la inecuación (̅−̅2̅ ̅⊗̅ ̅x̅̅)̅ ≤ 2
+
+También: Estructuras algebraicas. [Resolución](../finales/2024-08-15%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 31 de julio de 2024 · Ejercicio 1
 
@@ -196,6 +232,15 @@ La suma de los 6 primeros términos de una es 9 veces la suma de los tres primer
 
 ## Combinatoria
 
+### Examen final libre · 15 de agosto de 2024 · Ejercicio 4
+
+Hemos alquilado un palco en el teatro con 6 asientos.
+
+- **4.a** ¿De cuántas formas podemos sentarnos mis padres, mi hermana y yo?
+- **4.b** Además de nosotros, vienen al palco dos amigos más. ¿Cuántas agrupaciones distintas podemos hacer?
+
+[Resolución](../finales/2024-08-15%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 2
 
 Dado el siguiente programa de ordenador, calcular el número de veces que ejecuta la instrucción WRITE: FOR I = 1 TO 10 DO FOR J = 16 DOWNTO 7 STEP 2 DO FOR K = 6 TO 15 DO WRITE ((I − K)ᴶ)
@@ -226,6 +271,12 @@ Dadas las funciones: a) determine el dominio de definición, b) la composición 
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final libre · 15 de agosto de 2024 · Ejercicio 5
+
+Expresar en forma cartesiana el siguiente complejo w = i/(1 + i) − 2/(i(i − 1))
+
+[Resolución](../finales/2024-08-15%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 31 de julio de 2024 · Ejercicio 3
 

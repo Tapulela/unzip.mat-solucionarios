@@ -215,6 +215,26 @@ function reglas(sol, av) {
 }
 
 // opc.parte: es una parte de texto de un cuadernillo (no se pide «meta» ni «ejercicios»)
+// El color de una parte de una fracción si todo lo que tiene está en un solo color
+// (los espacios sueltos no cuentan); si no, null.
+function colorUnico(x) {
+  const cs = new Set();
+  let sinColor = false;
+  const ver = (y) => {
+    if (y === undefined || y === null) return;
+    if (Array.isArray(y)) return y.forEach(ver);
+    if (typeof y === "string" || typeof y === "number") { if (String(y).trim()) sinColor = true; return; }
+    if (typeof y !== "object") return;
+    if (typeof y.t === "string") { if (!y.t.trim()) return; if (y.color) cs.add(y.color); else sinColor = true; return; }
+    if (y.color) { cs.add(y.color); return; }
+    if (y.frac) return ver(y.frac);
+    if (y.raiz !== undefined) return ver(y.raiz);
+    sinColor = true;
+  };
+  ver(x);
+  return !sinColor && cs.size === 1 ? [...cs][0] : null;
+}
+
 export function revisar(sol, opc = {}) {
   const errores = [], avisos = [];
   const err = (r, m) => errores.push(`${r}: ${m}`), av = (r, m) => avisos.push(`${r}: ${m}`);
@@ -241,7 +261,11 @@ export function revisar(sol, opc = {}) {
     if (typeof x.t === "string") { texto(x.t, r); return { t: x.t }; }
     if (x.frac !== undefined) {
       if (!Array.isArray(x.frac) || x.frac.length !== 2) { err(r, "«frac» tiene que ser [numerador, denominador]"); return {}; }
-      items(x.frac[0], r + ".frac[0]"); items(x.frac[1], r + ".frac[1]"); return {};
+      items(x.frac[0], r + ".frac[0]"); items(x.frac[1], r + ".frac[1]");
+      const cn = colorUnico(x.frac[0]), cd = colorUnico(x.frac[1]);
+      if (cn && cn === cd && (x.color ?? "").toLowerCase() !== cn.toLowerCase())
+        av(r, `el numerador y el denominador van en «${cn}»: la raya también, con "color": "${cn}" en la fracción (REGLAS.md, B5)`);
+      return {};
     }
     if (x.raiz !== undefined) {
       items(x.raiz, r + ".raiz");

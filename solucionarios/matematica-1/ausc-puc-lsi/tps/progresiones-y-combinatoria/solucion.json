@@ -1622,7 +1622,8 @@
                           "t": "2",
                           "color": "producto"
                         }
-                      ]
+                      ],
+                      "color": "producto"
                     }
                   ],
                   "der": [
@@ -1643,7 +1644,8 @@
                           "t": "2",
                           "color": "producto"
                         }
-                      ]
+                      ],
+                      "color": "producto"
                     }
                   ],
                   "nota": [
@@ -2972,7 +2974,8 @@
                             "t": "2",
                             "color": "producto"
                           }
-                        ]
+                        ],
+                        "color": "producto"
                       }
                     ]
                   ]

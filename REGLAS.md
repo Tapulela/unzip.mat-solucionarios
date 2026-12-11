@@ -404,6 +404,12 @@ Antes de entregar, cada resolución cumple:
 
 - **Un signo delante de una fracción dibujada lleva un espacio** (`"− "` antes del
   item `frac`): pegado a la raya de fracción queda feo.
+- **Una fracción reescrita en color lleva la raya del mismo color**: si el numerador y
+  el denominador van en un color (la fracción que se reemplaza, «(−2/3)» en violeta;
+  la que se suma en los dos miembros, en verde), la raya también, nunca negra entre dos
+  números de color. **En el JSON:** `"color"` en el item `frac`, el mismo de sus partes
+  (`{ "frac": [{ "t": "2", "color": "producto" }, { "t": "3", "color": "producto" }], "color": "producto" }`);
+  sin eso, la pizarra dibuja la raya en el color del renglón. *(validador)*
 - **Todo paréntesis abarca toda la expresión que encierra.** **En el JSON:** los
   paréntesis se escriben como texto, en la misma lista de items que la fracción
   (`["(", {"frac": ["1", "3"]}, " + 2)"]`), nunca dentro del numerador o del
@@ -1179,9 +1185,9 @@ No hace falta hacerlo a mano, pero conviene saberlo para no pelear con el result
   cierre («(7/3)²») queda arriba, a la altura de su borde. Lo mismo las barras del
   valor absoluto: «|−1/2 − 3|» con la fracción adentro lleva barras del alto de la
   fracción (en el JSON se escriben con «|» común).
-- La raya de una fracción va en el color de la fracción: si el numerador y el
-  denominador están en el mismo color (la fracción verde que se resta en ambos
-  miembros), la raya también, no en el color del renglón.
+- La raya de una fracción va en el color de la fracción (su `"color"`), no en el del
+  renglón. Que la fracción lleve el color de sus partes no lo hace sola: va en el JSON
+  (B5).
 - En complejos, si el desarrollo al lado del gráfico no entra con las notas a la
   derecha, las pone arriba de cada renglón (la acción en un renglón y la expresión
   resultante en el de abajo).
