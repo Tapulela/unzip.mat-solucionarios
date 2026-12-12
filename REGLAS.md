@@ -387,6 +387,14 @@ Antes de entregar, cada resolución cumple:
   («7/x», con la condición x ≠ 0, a la derecha de cada miembro), y a la izquierda se
   tachan las dos. Así no aparece
   una fracción de fracciones.
+- **Si un miembro ya es una fracción, no se divide: se multiplica por la inversa.** Para
+  sacar un factor k de una igualdad donde algún miembro es una fracción, los dos
+  miembros se multiplican por 1/k (en color, a la derecha de cada miembro, con la raya
+  también en color), y se tacha lo que se cancela: «(n + 5)(n + 4)(n + 3)!/(6 · 5) ·
+  1/(n + 3)! = 7 · (n + 3)! · 1/(n + 3)!», con la nota «Multiplicar los dos miembros por
+  1/(n + 3)!». Nunca «Dividir los dos miembros por (n + 3)!», que deja una fracción
+  dentro de otra. Si ningún miembro es una fracción («3a = 45»), se puede dividir.
+  *(validador)*
 - **Nunca se multiplica en cruz.** Para sacar los denominadores de una igualdad entre
   fracciones se aplica la propiedad uniforme una vez por cada denominador: se
   multiplican los dos miembros por el primer denominador (en color en los dos), se
@@ -1185,6 +1193,10 @@ No hace falta hacerlo a mano, pero conviene saberlo para no pelear con el result
   cierre («(7/3)²») queda arriba, a la altura de su borde. Lo mismo las barras del
   valor absoluto: «|−1/2 − 3|» con la fracción adentro lleva barras del alto de la
   fracción (en el JSON se escriben con «|» común).
+- El exponente pegado al cierre de un paréntesis alto cuenta en el alto del renglón:
+  la raya de una raíz que lo encierra («√((a/b)² + (c/d)²)») pasa por encima del
+  «²», sin pisarlo. Un PDF generado antes de ese ajuste (12 de diciembre de 2026)
+  tiene la raya sobre los exponentes: se regenera.
 - La raya de una fracción va en el color de la fracción (su `"color"`), no en el del
   renglón. Que la fracción lleve el color de sus partes no lo hace sola: va en el JSON
   (B5).

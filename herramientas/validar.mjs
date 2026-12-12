@@ -384,6 +384,16 @@ export function revisar(sol, opc = {}) {
         if (r0 && typeof r0 === "object" && !Array.isArray(r0) && r0.nota)
           av(`${rb}.pasos[0].nota`, "el primer renglón no se anuncia: escribí primero la expresión sola y la acción en el renglón donde se hace");
         b.pasos.forEach((l, j) => renglon(l, `${rb}.pasos[${j}]`, j, b.pasos));
+        // B5: si un miembro ya es una fracción, no se divide los dos miembros por k:
+        // se multiplican por 1/k (la fracción inversa), así no queda una fracción de fracciones
+        const tieneFrac = (x) => x && typeof x === "object" && (x.frac !== undefined || Object.values(x).some(tieneFrac));
+        b.pasos.forEach((l, j) => {
+          if (!j || !l || typeof l !== "object" || !l.nota) return;
+          const n = (Array.isArray(l.nota) ? l.nota : [l.nota]).join(" ");
+          const ant = b.pasos[j - 1];
+          if (/^Dividir\b.*\b(los dos|ambos) miembros|^Dividir (los dos|ambos) miembros/.test(n) && ant && typeof ant === "object" && (tieneFrac(ant.izq) || tieneFrac(ant.der)))
+            av(`${rb}.pasos[${j}].nota`, "un miembro es una fracción: en vez de dividir los dos miembros, se multiplican por la fracción inversa (1/k) (REGLAS.md, B5)");
+        });
         return;
       }
       if (b.generador) {

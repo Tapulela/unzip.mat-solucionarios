@@ -170,6 +170,11 @@
         },
         {
          "izq": [
+          "1",
+          {
+           "t": " · ",
+           "color": "producto"
+          },
           {
            "frac": [
             {
@@ -186,25 +191,33 @@
          ],
          "rel": "<",
          "der": [
+          "(",
           {
            "frac": [
-            [
-             {
-              "frac": [
-               "1",
-               "2"
-              ]
-             },
-             " + q"
-            ],
+            "1",
+            "2"
+           ]
+          },
+          " + q)",
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
             {
              "t": "2",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
-         "nota": "Dividir por 2 los dos miembros",
+         "nota": "Multiplicar por ½ los dos miembros",
          "notaColor": "producto"
         },
         {
@@ -218,7 +231,10 @@
          ],
          "rel": "<",
          "der": "m",
-         "nota": "Reemplazar por m",
+         "nota": [
+          "Resolver 1 · ½ y reemplazar",
+          "(½ + q) · ½ = m"
+         ],
          "notaColor": "producto"
         }
        ]
@@ -283,44 +299,69 @@
         },
         {
          "izq": [
+          "(",
           {
            "frac": [
-            [
-             {
-              "frac": [
-               "1",
-               "2"
-              ]
-             },
-             " + q"
-            ],
+            "1",
+            "2"
+           ]
+          },
+          " + q)",
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
             {
              "t": "2",
              "color": "producto"
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "rel": "<",
          "der": [
           {
+           "t": "2",
+           "tachar": true
+          },
+          "q",
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          {
            "frac": [
-            "2q",
+            {
+             "t": "1",
+             "color": "producto"
+            },
             {
              "t": "2",
-             "color": "producto"
+             "color": "producto",
+             "tachar": true
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
-         "nota": "Dividir por 2 los dos miembros",
+         "nota": "Multiplicar por ½ los dos miembros",
          "notaColor": "producto"
         },
         {
          "izq": "m",
          "rel": "<",
          "der": "q",
-         "nota": "Reemplazar por m y simplificar",
+         "nota": [
+          "Reemplazar (½ + q) · ½ = m",
+          "y simplificar 2"
+         ],
          "notaColor": "producto"
         }
        ]

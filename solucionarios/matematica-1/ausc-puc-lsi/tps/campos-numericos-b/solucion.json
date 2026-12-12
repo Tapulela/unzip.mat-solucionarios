@@ -3376,28 +3376,77 @@
         {
          "izq": [
           {
+           "t": "5",
+           "tachar": true
+          },
+          "x",
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          {
            "frac": [
-            "5x",
+            {
+             "t": "1",
+             "color": "producto"
+            },
             {
              "t": "5",
-             "color": "producto"
+             "color": "producto",
+             "tachar": true
             }
-           ]
+           ],
+           "color": "producto"
           }
          ],
          "rel": "<",
          "der": [
           {
            "frac": [
-            "1/6",
+            "1",
+            "6"
+           ]
+          },
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
             {
              "t": "5",
              "color": "producto"
             }
+           ],
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar ambos miembros por 1/5",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "x",
+         "rel": "<",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "6"
+           ]
+          },
+          " · ",
+          {
+           "frac": [
+            "1",
+            "5"
            ]
           }
          ],
-         "nota": "Dividir ambos miembros por 5",
+         "nota": "Simplificar 5",
          "notaColor": "producto"
         },
         {
@@ -3411,10 +3460,7 @@
            ]
           }
          ],
-         "nota": [
-          "Dividir por 5 es multiplicar",
-          "por 1/5: 1/6 · 1/5 = 1/30"
-         ],
+         "nota": "Multiplicar las fracciones",
          "notaColor": "producto"
         }
        ]
@@ -3820,6 +3866,67 @@
       },
       {
        "der": [
+        {
+         "t": "12",
+         "tachar": true
+        },
+        "(x − ",
+        {
+         "frac": [
+          "−13 + √73",
+          "24"
+         ]
+        },
+        ")(x − ",
+        {
+         "frac": [
+          "−13 − √73",
+          "24"
+         ]
+        },
+        ")",
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "12",
+           "color": "producto",
+           "tachar": true
+          }
+         ],
+         "color": "producto"
+        },
+        " < 0",
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "12",
+           "color": "producto"
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar ambos miembros por 1/12",
+       "notaColor": "producto"
+      },
+      {
+       "der": [
         "(x − ",
         {
          "frac": [
@@ -3836,7 +3943,7 @@
         },
         ") < 0"
        ],
-       "nota": "Dividir ambos miembros por 12",
+       "nota": "Simplificar 12 y resolver 0 · 1/12 = 0",
        "notaColor": "producto",
        "llave": true
       },

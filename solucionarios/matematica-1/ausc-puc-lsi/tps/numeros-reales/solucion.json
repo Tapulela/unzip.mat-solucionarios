@@ -3410,28 +3410,79 @@
                 {
                   "izq": [
                     {
+                      "t": "7",
+                      "tachar": true
+                    },
+                    "x",
+                    {
+                      "t": " · ",
+                      "color": "producto"
+                    },
+                    {
                       "frac": [
-                        "7x",
+                        {
+                          "t": "1",
+                          "color": "producto"
+                        },
                         {
                           "t": "7",
-                          "color": "producto"
+                          "color": "producto",
+                          "tachar": true
                         }
-                      ]
+                      ],
+                      "color": "producto"
                     }
                   ],
                   "rel": "<",
                   "der": [
+                    "−",
                     {
                       "frac": [
-                        "−1/6",
+                        "1",
+                        "6"
+                      ]
+                    },
+                    {
+                      "t": " · ",
+                      "color": "producto"
+                    },
+                    {
+                      "frac": [
+                        {
+                          "t": "1",
+                          "color": "producto"
+                        },
                         {
                           "t": "7",
                           "color": "producto"
                         }
+                      ],
+                      "color": "producto"
+                    }
+                  ],
+                  "nota": "Multiplicar ambos miembros por 1/7",
+                  "notaColor": "producto"
+                },
+                {
+                  "izq": "x",
+                  "rel": "<",
+                  "der": [
+                    "−",
+                    {
+                      "frac": [
+                        "1",
+                        "6"
+                      ]
+                    },
+                    " · ",
+                    {
+                      "frac": [
+                        "1",
+                        "7"
                       ]
                     }
                   ],
-                  "nota": "Dividir ambos miembros por 7",
+                  "nota": "Simplificar 7",
                   "notaColor": "producto"
                 },
                 {
@@ -3446,10 +3497,7 @@
                       ]
                     }
                   ],
-                  "nota": [
-                    "Dividir por 7 es multiplicar",
-                    "por 1/7: −1/6 · 1/7 = −1/42"
-                  ],
+                  "nota": "Multiplicar las fracciones",
                   "notaColor": "producto"
                 }
               ]

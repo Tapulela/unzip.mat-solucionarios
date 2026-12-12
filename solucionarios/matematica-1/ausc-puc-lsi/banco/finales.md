@@ -2,7 +2,7 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 5. Ejercicios: 33. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 6. Ejercicios: 38. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
@@ -10,14 +10,14 @@ Exámenes: 5. Ejercicios: 33. Un ejercicio que junta varios temas aparece en cad
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 3 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 2 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 4 |
-| [Álgebra de Boole](#tema-algebra-de-boole) | 1 |
+| [Álgebra de Boole](#tema-algebra-de-boole) | 2 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 1 |
 | [Inducción](#tema-induccion) | 4 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 3 |
-| [Sucesiones y progresiones](#tema-sucesiones) | 2 |
-| [Combinatoria](#tema-combinatoria) | 2 |
-| [Funciones](#tema-funciones) | 2 |
-| [Números complejos](#tema-numeros-complejos) | 3 |
+| [Sucesiones y progresiones](#tema-sucesiones) | 3 |
+| [Combinatoria](#tema-combinatoria) | 3 |
+| [Funciones](#tema-funciones) | 3 |
+| [Números complejos](#tema-numeros-complejos) | 4 |
 
 Todavía sin ejercicios: Números racionales y reales.
 
@@ -143,6 +143,12 @@ Sean S = {a + b · √2 / a, b ∈ ℚ} y las operaciones de adición y multipli
 
 ## Álgebra de Boole
 
+### Examen final regular · 28 de agosto de 2024 · Ejercicio 3
+
+Simplifique por algebra de Boole (A + B)(A̅ + C)(B + C)
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 1
 
 Dado el siguiente esquema obtenga la función de salida (S) y simplifíquela
@@ -216,6 +222,12 @@ Resolver la siguiente desigualdad: x² − x − 2 \> 0 y graficar el conjunto s
 
 ## Sucesiones y progresiones
 
+### Examen final regular · 28 de agosto de 2024 · Ejercicio 2
+
+La suma de tres números de una progresión aritmética es 45 y su producto es 2640 ¿Cuál es la razón positiva de la progresión?
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final libre · 31 de julio de 2024 · Ejercicio 6
 
 Mi prima Ángela ha vuelto encantada de sus vacaciones, y ha compartido con 30 amigos las fotos en una red social. Cada uno de ellos, a su vez, las ha compartido con otros 30, y así sucesivamente. ¿Cuántas personas pueden ver las fotos de las vacaciones de mi prima, si se han compartido hasta el 10.º grado de amistad?
@@ -231,6 +243,12 @@ La suma de los 6 primeros términos de una es 9 veces la suma de los tres primer
 <a id="tema-combinatoria"></a>
 
 ## Combinatoria
+
+### Examen final regular · 28 de agosto de 2024 · Ejercicio 1
+
+Hallar n en: Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 15 de agosto de 2024 · Ejercicio 4
 
@@ -250,6 +268,12 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 <a id="tema-funciones"></a>
 
 ## Funciones
+
+### Examen final regular · 28 de agosto de 2024 · Ejercicio 4
+
+Si la función f : ℝ → B ⊆ ℝ tal que f(x) = \|x − 2\| − x es sobreyectiva, determine el conjunto B
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 31 de julio de 2024 · Ejercicio 2
 
@@ -271,6 +295,12 @@ Dadas las funciones: a) determine el dominio de definición, b) la composición 
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final regular · 28 de agosto de 2024 · Ejercicio 5
+
+Si z, w ∈ ℂ demostrar \|z/w\| = (\|z\|)/(\|w\|) con w ≠ 0 + 0i
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 15 de agosto de 2024 · Ejercicio 5
 

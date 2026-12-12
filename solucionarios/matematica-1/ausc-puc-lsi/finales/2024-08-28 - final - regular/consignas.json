@@ -1,0 +1,89 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 28 de agosto de 2024",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 28/08/2024",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2024,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 28/08/2024 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Hallar n en Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³",
+   "enunciado": "Hallar n en: Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Progresión aritmética con suma 45 y producto 2640",
+   "enunciado": "La suma de tres números de una progresión aritmética es 45 y su producto es 2640 ¿Cuál es la razón positiva de la progresión?",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Simplificar (A + B)(A̅ + C)(B + C)",
+   "enunciado": "Simplifique por algebra de Boole (A + B)(A̅ + C)(B + C)",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Codominio B de f(x) = |x − 2| − x sobreyectiva",
+   "enunciado": "Si la función f : ℝ → B ⊆ ℝ tal que f(x) = |x − 2| − x es sobreyectiva, determine el conjunto B",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Demostrar |z/w| = |z|/|w|",
+   "enunciado": [
+    [
+     "Si z, w ∈ ℂ demostrar |",
+     {
+      "frac": [
+       "z",
+       "w"
+      ]
+     },
+     "| = ",
+     {
+      "frac": [
+       "|z|",
+       "|w|"
+      ]
+     },
+     " con w ≠ 0 + 0i"
+    ]
+   ],
+   "bloques": []
+  }
+ ]
+}
