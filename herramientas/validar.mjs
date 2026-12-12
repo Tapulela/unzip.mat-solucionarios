@@ -301,7 +301,7 @@ export function revisar(sol, opc = {}) {
     if (typeof l === "string" || Array.isArray(l)) l = { der: l };
     if (!l || typeof l !== "object") { err(r, "renglón inválido"); return; }
     for (const k of Object.keys(l)) {
-      if (!["izq", "rel", "der", "nota", "notaColor", "color", "caja", "llave", "rama", "marcar", "arriba", "seccion", "libre", "valores"].includes(k)) av(r, `campo desconocido «${k}» (se ignora)`);
+      if (!["izq", "rel", "der", "nota", "notaColor", "color", "caja", "llave", "rama", "marcar", "arriba", "seccion", "libre", "valores", "reemplazos"].includes(k)) av(r, `campo desconocido «${k}» (se ignora)`);
     }
     const der = items(l.der, r + ".der");
     const izqIts = l.izq && typeof l.izq === "object" ? items(l.izq, r + ".izq") : null;
@@ -331,6 +331,20 @@ export function revisar(sol, opc = {}) {
     }
     // los V/F alineados con espacios quedan corridos en una fuente proporcional
     if (esRenglonDeValores(l.der)) err(r, "valores V/F alineados con espacios: poner \"valores\" en el renglón del caso evaluado (C2) y la pizarra los alinea sola");
+    // reemplazos: lo que se reemplaza (este renglón) y su reemplazo (el siguiente), textos de izq o der
+    if (l.reemplazos !== undefined) {
+      const lst = (o, enIzq) => { o = typeof o === "string" || Array.isArray(o) ? { der: o } : o || {}; const x = enIzq ? o.izq : o.der; return Array.isArray(x) ? x : x !== undefined ? [x] : []; };
+      const esTexto = (x) => typeof x === "string" || (x && typeof x.t === "string");
+      if (!Array.isArray(l.reemplazos)) err(r + ".reemplazos", "es una lista de { de, a, hacia: { de, a } }");
+      else l.reemplazos.forEach((z, k) => {
+        const rz = `${r}.reemplazos[${k}]`, sg = lista[i + 1];
+        if (!sg) { err(rz, "un reemplazo va al renglón siguiente y este es el último del bloque"); return; }
+        const L1 = lst(l, z.en === "izq"), L2 = lst(sg, z.hacia && z.hacia.en === "izq");
+        const ok = (L, o) => o && [o.de | 0, o.a === undefined ? o.de | 0 : o.a | 0].every((j) => esTexto(L[j]));
+        if (!ok(L1, z)) err(rz, "«de» y «a» tienen que ser índices de textos de este renglón");
+        if (!ok(L2, z.hacia)) err(rz + ".hacia", "«de» y «a» tienen que ser índices de textos del renglón siguiente");
+      });
+    }
     if (l.marcar) {
       const de = l.marcar.de | 0, a = l.marcar.a === undefined ? de : l.marcar.a | 0;
       const enIzq = l.marcar.en === "izq", lstM = enIzq ? izqIts || [] : der;

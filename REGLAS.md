@@ -1101,6 +1101,12 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
   sale de reemplazar k = 1 en la fórmula general.
 - Si los dos términos conocidos no son el primero (a₂ = 6 y a₅ = 48), la misma fórmula
   general se usa con k = 2 y n = 5 para despejar la razón (o la diferencia).
+- **Tres términos seguidos con suma o producto dados**: se escriben con su notación,
+  a₁, a₂ y a₃ (nunca «a − d, a, a + d» con una letra suelta). Primero se sacan a₁ y a₃
+  con la fórmula general y k = 2 (a₁ = a₂ − d, a₃ = a₂ + d). Después se escribe la
+  condición tal cual, «a₁ + a₂ + a₃ = 45», y en el renglón siguiente se reemplaza,
+  «(a₂ − d) + a₂ + (a₂ + d) = 45», con `reemplazos` desde a₁ y a₃ hasta lo que los
+  reemplaza. Lo mismo al reemplazar a₂ = 15: una línea desde cada a₂ hasta su 15.
 
 ## D8. Funciones
 

@@ -796,32 +796,181 @@
    "enunciado": "La suma de tres números de una progresión aritmética es 45 y su producto es 2640 ¿Cuál es la razón positiva de la progresión?",
    "bloques": [
     {
-     "texto": "Tres números seguidos de una progresión aritmética se pueden escribir como a − d, a y a + d (a es el del medio y d, la razón o diferencia)."
+     "texto": "Los tres números son tres términos seguidos de la progresión: a₁, a₂ y a₃, con razón (diferencia) d. Con la fórmula general, a₁ y a₃ se escriben con el término del medio, a₂, y la diferencia:",
+     "unir": true
     },
     {
-     "texto": "Nota para el estudiante: sale de la fórmula general aₙ = aₖ + (n − k) · d con k = 2 (el del medio): a₁ = a₂ + (1 − 2) · d = a₂ − d y a₃ = a₂ + (3 − 2) · d = a₂ + d.",
-     "color": "gris",
-     "tam": "S"
+     "seccion": "Término a₁",
+     "bloques": [
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₂",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 1 y k = 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₁",
+         "der": [
+          "a₂ ",
+          {
+           "t": "− d",
+           "color": "suma"
+          }
+         ],
+         "nota": "Resolver (1 − 2) · d",
+         "notaColor": "suma"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Término a₃",
+     "bloques": [
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₃",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₂",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 3 y k = 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₃",
+         "der": [
+          "a₂ ",
+          {
+           "t": "+ d",
+           "color": "suma"
+          }
+         ],
+         "nota": "Resolver (3 − 2) · d",
+         "notaColor": "suma"
+        }
+       ]
+      }
+     ],
+     "alLado": true
     },
     {
      "seccion": "La suma es 45",
      "marcador": true,
      "bloques": [
       {
+       "texto": "La suma de los tres números es 45:",
+       "unir": true
+      },
+      {
        "pasos": [
         {
-         "izq": "(a − d) + a + (a + d)",
-         "der": "45"
+         "izq": [
+          "a₁",
+          " + a₂ + ",
+          "a₃"
+         ],
+         "der": "45",
+         "reemplazos": [
+          {
+           "de": 0,
+           "hacia": {
+            "de": 0,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 2,
+           "hacia": {
+            "de": 2,
+            "en": "izq"
+           },
+           "en": "izq"
+          }
+         ]
         },
         {
          "izq": [
-          "a ",
+          {
+           "t": "(a₂ − d)",
+           "color": "producto"
+          },
+          " + a₂ + ",
+          {
+           "t": "(a₂ + d)",
+           "color": "producto"
+          }
+         ],
+         "der": "45",
+         "nota": "Reemplazar a₁ = a₂ − d y a₃ = a₂ + d",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "a₂ ",
           {
            "t": "− d",
            "color": "suma",
            "tachar": true
           },
-          " + a + a ",
+          " + a₂ + a₂ ",
           {
            "t": "+ d",
            "color": "suma",
@@ -832,7 +981,7 @@
          "nota": "Quitar los paréntesis"
         },
         {
-         "izq": "a + a + a",
+         "izq": "a₂ + a₂ + a₂",
          "der": "45",
          "nota": "Cancelar − d + d",
          "notaColor": "suma"
@@ -840,12 +989,12 @@
         {
          "izq": [
           {
-           "t": "3a",
+           "t": "3a₂",
            "color": "suma"
           }
          ],
          "der": "45",
-         "nota": "Sumar a + a + a",
+         "nota": "Sumar a₂ + a₂ + a₂",
          "notaColor": "suma"
         },
         {
@@ -857,7 +1006,7 @@
               "t": "3",
               "tachar": true
              },
-             "a"
+             "a₂"
             ],
             {
              "t": "3",
@@ -882,7 +1031,7 @@
          "notaColor": "producto"
         },
         {
-         "izq": "a",
+         "izq": "a₂",
          "der": "15"
         }
        ]
@@ -894,10 +1043,96 @@
      "marcador": true,
      "bloques": [
       {
+       "texto": "El producto de los tres números es 2640:",
+       "unir": true
+      },
+      {
        "pasos": [
         {
-         "izq": "(a − d) · a · (a + d)",
-         "der": "2640"
+         "izq": [
+          "a₁",
+          " · a₂ · ",
+          "a₃"
+         ],
+         "der": "2640",
+         "reemplazos": [
+          {
+           "de": 0,
+           "hacia": {
+            "de": 0,
+            "a": 2,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 2,
+           "hacia": {
+            "de": 4,
+            "a": 6,
+            "en": "izq"
+           },
+           "en": "izq"
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          {
+           "t": "a₂",
+           "color": "producto"
+          },
+          {
+           "t": " − d)",
+           "color": "producto"
+          },
+          " · a₂ · ",
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          {
+           "t": "a₂",
+           "color": "producto"
+          },
+          {
+           "t": " + d)",
+           "color": "producto"
+          }
+         ],
+         "der": "2640",
+         "nota": "Reemplazar a₁ = a₂ − d y a₃ = a₂ + d",
+         "notaColor": "producto",
+         "reemplazos": [
+          {
+           "de": 1,
+           "hacia": {
+            "de": 1,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 3,
+           "hacia": {
+            "de": 3,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 5,
+           "hacia": {
+            "de": 5,
+            "en": "izq"
+           },
+           "en": "izq"
+          }
+         ]
         },
         {
          "izq": [
@@ -919,7 +1154,7 @@
           " + d)"
          ],
          "der": "2640",
-         "nota": "Reemplazar a = 15",
+         "nota": "Reemplazar a₂ = 15",
          "notaColor": "producto"
         },
         {
@@ -1076,8 +1311,66 @@
      ]
     },
     {
-     "texto": "La consigna pide la razón positiva, así que d = 7. Con a = 15 y d = 7, los tres números son 15 − 7 = 8, 15 y 15 + 7 = 22.",
-     "color": "azul"
+     "texto": "La consigna pide la razón positiva, así que d = 7. Con a₂ = 15 y d = 7:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "a₁",
+       "der": "a₂ − d"
+      },
+      {
+       "izq": "a₁",
+       "der": [
+        {
+         "t": "15",
+         "color": "producto"
+        },
+        " − ",
+        {
+         "t": "7",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar a₂ = 15 y d = 7",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a₁",
+       "der": "8"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "izq": "a₃",
+       "der": "a₂ + d"
+      },
+      {
+       "izq": "a₃",
+       "der": [
+        {
+         "t": "15",
+         "color": "producto"
+        },
+        " + ",
+        {
+         "t": "7",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar a₂ = 15 y d = 7",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a₃",
+       "der": "22"
+      }
+     ],
+     "alLado": true
     },
     {
      "texto": "Nota para el estudiante: con d = −7 salen los mismos números en el orden inverso: 22, 15 y 8.",
@@ -1113,7 +1406,7 @@
     {
      "pasos": [
       {
-       "der": "La razón positiva de la progresión es d = 7 (los números son 8, 15 y 22).",
+       "der": "La razón positiva de la progresión es d = 7 (los números son a₁ = 8, a₂ = 15 y a₃ = 22).",
        "color": "azul",
        "caja": "azul"
       }
