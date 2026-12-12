@@ -1,0 +1,2411 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 12 de febrero de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 12/02/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 12/02/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "combinatoria"
+   ],
+   "marcador": "Ejercicio 1: Hallar n en Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³",
+   "enunciado": "Hallar n en: Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³",
+   "bloques": [
+    {
+     "texto": "Fórmula de las combinaciones sin repetición de m elementos tomados de a k:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "Cₖᵐ",
+       "der": {
+        "frac": [
+         "m!",
+         "k! · (m − k)!"
+        ]
+       }
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: en la consigna, arriba de la C va la cantidad de elementos (m) y abajo, de a cuántos se toman (k). En los dos miembros k = n − 1, y m vale n + 5 a la izquierda y n + 3 a la derecha.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Para que las combinaciones tengan sentido, n − 1 tiene que ser un natural o 0, así que n ∈ ℕ (n ≥ 1).",
+     "color": "azul"
+    },
+    {
+     "texto": "Se reemplaza la fórmula en los dos miembros y se despeja n:",
+     "unir": true
+    },
+    {
+     "notas": "arriba",
+     "pasos": [
+      {
+       "izq": "Cₙ₋₁ⁿ⁺⁵",
+       "rel": "=",
+       "der": "7 · Cₙ₋₁ⁿ⁺³"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          {
+           "t": "(n + 5)!",
+           "color": "producto"
+          },
+          {
+           "t": "(n − 1)! · (n + 5 − (n − 1))!",
+           "color": "producto"
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "frac": [
+          {
+           "t": "(n + 3)!",
+           "color": "producto"
+          },
+          {
+           "t": "(n − 1)! · (n + 3 − (n − 1))!",
+           "color": "producto"
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar la fórmula de Cₖᵐ en los dos miembros",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5)!",
+          [
+           "(n − 1)! · ",
+           {
+            "t": "6",
+            "color": "suma"
+           },
+           "!"
+          ]
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "frac": [
+          "(n + 3)!",
+          [
+           "(n − 1)! · ",
+           {
+            "t": "4",
+            "color": "suma"
+           },
+           "!"
+          ]
+         ]
+        }
+       ],
+       "nota": "Resolver n + 5 − (n − 1) = 6 y n + 3 − (n − 1) = 4",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           {
+            "t": "(n + 5) · (n + 4) · (n + 3)!",
+            "color": "producto"
+           }
+          ],
+          "(n − 1)! · 6!"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "frac": [
+          "(n + 3)!",
+          "(n − 1)! · 4!"
+         ]
+        }
+       ],
+       "nota": "Escribir (n + 5)! = (n + 5) · (n + 4) · (n + 3)!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4) · (n + 3)!",
+          [
+           "(n − 1)! · ",
+           {
+            "t": "6 · 5 · 4!",
+            "color": "producto"
+           }
+          ]
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "frac": [
+          "(n + 3)!",
+          "(n − 1)! · 4!"
+         ]
+        }
+       ],
+       "nota": "Escribir 6! = 6 · 5 · 4!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4) · (n + 3)!",
+          [
+           {
+            "t": "(n − 1)!",
+            "tachar": true
+           },
+           " · 6 · 5 · ",
+           {
+            "t": "4!",
+            "tachar": true
+           }
+          ]
+         ]
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "t": "(n − 1)!",
+         "color": "producto",
+         "tachar": true
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "t": "4!",
+         "color": "producto",
+         "tachar": true
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "frac": [
+          "(n + 3)!",
+          [
+           {
+            "t": "(n − 1)!",
+            "tachar": true
+           },
+           " · ",
+           {
+            "t": "4!",
+            "tachar": true
+           }
+          ]
+         ]
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "t": "(n − 1)!",
+         "color": "producto",
+         "tachar": true
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "t": "4!",
+         "color": "producto",
+         "tachar": true
+        }
+       ],
+       "nota": "Multiplicar los dos miembros por (n − 1)! · 4!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4) · (n + 3)!",
+          "6 · 5"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": "7 · (n + 3)!",
+       "nota": "Simplificar (n − 1)! y 4!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(n + 5) · (n + 4) · ",
+           {
+            "t": "(n + 3)!",
+            "tachar": true
+           }
+          ],
+          "6 · 5"
+         ]
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "(n + 3)!",
+           "color": "producto",
+           "tachar": true
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "t": "(n + 3)!",
+         "tachar": true
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "(n + 3)!",
+           "color": "producto",
+           "tachar": true
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar los dos miembros por 1/(n + 3)!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4)",
+          "6 · 5"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": "7",
+       "nota": "Simplificar (n + 3)!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4)",
+          "30"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": "7"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4)",
+          {
+           "t": "30",
+           "tachar": true
+          }
+         ]
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "t": "30",
+         "color": "producto",
+         "tachar": true
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7",
+        {
+         "t": " · 30",
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar los dos miembros por 30",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "(n + 5) · (n + 4)",
+       "rel": "=",
+       "der": "210",
+       "nota": "Simplificar 30",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "t": "n² + 4n + 5n + 20",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": "210",
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "n² + ",
+        {
+         "t": "9n",
+         "color": "suma"
+        },
+        " + 20"
+       ],
+       "rel": "=",
+       "der": "210",
+       "nota": "Sumar 4n + 5n",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        "n² + 9n + 20 ",
+        {
+         "t": "− 210",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "210 ",
+        {
+         "t": "− 210",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 210 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "n² + 9n − 190",
+       "rel": "=",
+       "der": "0"
+      }
+     ]
+    },
+    {
+     "texto": "Es una ecuación cuadrática con a = 1, b = 9 y c = −190. Se resuelve con la fórmula cuadrática:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−b ± ",
+          {
+           "raiz": "b² − 4ac"
+          }
+         ],
+         "2a"
+        ]
+       }
+      },
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−",
+          {
+           "t": "9",
+           "color": "b"
+          },
+          " ± ",
+          {
+           "raiz": [
+            {
+             "t": "9",
+             "color": "b"
+            },
+            "² − 4 · ",
+            {
+             "t": "1",
+             "color": "a"
+            },
+            " · ",
+            {
+             "t": "(−190)",
+             "color": "c"
+            }
+           ]
+          }
+         ],
+         [
+          "2 · ",
+          {
+           "t": "1",
+           "color": "a"
+          }
+         ]
+        ]
+       },
+       "nota": "Reemplazar a = 1, b = 9 y c = −190",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−9 ± ",
+          {
+           "raiz": [
+            {
+             "t": "81",
+             "color": "producto"
+            },
+            " − 4 · 1 · (−190)"
+           ]
+          }
+         ],
+         "2 · 1"
+        ]
+       },
+       "nota": "Resolver la potencia",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−9 ± ",
+          {
+           "raiz": [
+            "81 ",
+            {
+             "t": "+ 760",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         {
+          "t": "2",
+          "color": "producto"
+         }
+        ]
+       },
+       "nota": "Resolver los productos",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−9 ± ",
+          {
+           "raiz": {
+            "t": "841",
+            "color": "suma"
+           }
+          }
+         ],
+         "2"
+        ]
+       },
+       "nota": "Resolver la suma",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−9 ± ",
+          {
+           "t": "29",
+           "color": "producto"
+          }
+         ],
+         "2"
+        ]
+       },
+       "nota": "√841 = 29",
+       "notaColor": "producto",
+       "llave": true
+      },
+      {
+       "rama": "n₁",
+       "der": [
+        {
+         "frac": [
+          "−9 + 29",
+          "2"
+         ]
+        },
+        " = ",
+        {
+         "frac": [
+          "20",
+          "2"
+         ]
+        },
+        " = 10"
+       ],
+       "nota": "Calcular las dos raíces",
+       "notaColor": "suma"
+      },
+      {
+       "rama": "n₂",
+       "der": [
+        {
+         "frac": [
+          "−9 − 29",
+          "2"
+         ]
+        },
+        " = ",
+        {
+         "frac": [
+          "−38",
+          "2"
+         ]
+        },
+        " = −19"
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "n₂ = −19 no sirve, porque n − 1 = −20 no es un natural ni 0: no se puede tomar de a −20 elementos. Queda n = 10.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "n = 10",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "seccion": "Verificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Con n = 10, la ecuación queda C₉¹⁵ = 7C₉¹³.",
+       "unir": true
+      },
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "C₉¹⁵",
+           "der": {
+            "frac": [
+             "15!",
+             "9! · 6!"
+            ]
+           }
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              {
+               "t": "15 · 14 · 13 · 12 · 11 · 10 · 9!",
+               "color": "producto"
+              }
+             ],
+             [
+              "9! · ",
+              {
+               "t": "6 · 5 · 4 · 3 · 2 · 1",
+               "color": "producto"
+              }
+             ]
+            ]
+           },
+           "nota": "Desarrollar 15! y 6!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              "15 · 14 · 13 · 12 · 11 · 10 · ",
+              {
+               "t": "9!",
+               "color": "producto",
+               "tachar": true
+              }
+             ],
+             [
+              {
+               "t": "9!",
+               "color": "producto",
+               "tachar": true
+              },
+              " · 6 · 5 · 4 · 3 · 2 · 1"
+             ]
+            ]
+           }
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             "15 · 14 · 13 · 12 · 11 · 10",
+             "6 · 5 · 4 · 3 · 2 · 1"
+            ]
+           },
+           "nota": "Simplificar 9!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "5005",
+             "color": "producto"
+            }
+           ],
+           "nota": "Resolver",
+           "notaColor": "producto"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "alLado": true,
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "7C₉¹³",
+           "der": [
+            "7 · ",
+            {
+             "frac": [
+              "13!",
+              "9! · 4!"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "7 · ",
+            {
+             "frac": [
+              [
+               {
+                "t": "13 · 12 · 11 · 10 · 9!",
+                "color": "producto"
+               }
+              ],
+              [
+               "9! · ",
+               {
+                "t": "4 · 3 · 2 · 1",
+                "color": "producto"
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Desarrollar 13! y 4!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "7 · ",
+            {
+             "frac": [
+              [
+               "13 · 12 · 11 · 10 · ",
+               {
+                "t": "9!",
+                "color": "producto",
+                "tachar": true
+               }
+              ],
+              [
+               {
+                "t": "9!",
+                "color": "producto",
+                "tachar": true
+               },
+               " · 4 · 3 · 2 · 1"
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "7 · ",
+            {
+             "frac": [
+              "13 · 12 · 11 · 10",
+              "4 · 3 · 2 · 1"
+             ]
+            }
+           ],
+           "nota": "Simplificar 9!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "7 · ",
+            {
+             "t": "715",
+             "color": "producto"
+            }
+           ],
+           "nota": "Resolver la fracción",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "5005",
+             "color": "producto"
+            }
+           ],
+           "nota": "Multiplicar",
+           "notaColor": "producto"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "5005",
+         "rel": "=",
+         "der": [
+          "5005 ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 2: (a + bi) · (a′ + b′i) = (1, 1), hallar a′ + b′i",
+   "enunciado": "Dado (a + bi) · (a′ + b′i) = (1, 1) hallar a′ + b′i",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: (1, 1) es el número complejo 1 + i escrito como par ordenado. La primera componente es la parte real y la segunda, la parte imaginaria.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "El producto da 1 + i, que no es 0, así que a + bi no es 0 (si lo fuera, el producto daría 0). Entonces a y b no son los dos 0, a² + b² ≠ 0 y a + bi tiene inverso.",
+     "color": "azul"
+    },
+    {
+     "texto": "Se despeja a′ + b′i:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "(a + bi) · (a′ + b′i)",
+       "rel": "=",
+       "der": "(1, 1)"
+      },
+      {
+       "izq": "(a + bi) · (a′ + b′i)",
+       "rel": "=",
+       "der": [
+        {
+         "t": "1 + i",
+         "color": "producto"
+        }
+       ],
+       "nota": "Escribir (1, 1) en forma binómica",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "t": "(a + bi)",
+         "tachar": true
+        },
+        " · (a′ + b′i)",
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "a + bi",
+           "color": "producto",
+           "tachar": true
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "(1 + i)",
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "a + bi",
+           "color": "producto"
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar los dos miembros por 1/(a + bi)",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a′ + b′i",
+       "rel": "=",
+       "der": [
+        "(1 + i) · ",
+        {
+         "frac": [
+          "1",
+          "a + bi"
+         ]
+        }
+       ],
+       "nota": "Simplificar a + bi",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          {
+           "t": "1 + i",
+           "color": "producto"
+          },
+          {
+           "t": "a + bi",
+           "color": "producto"
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "1 + i",
+          "a + bi"
+         ]
+        },
+        " · ",
+        {
+         "frac": [
+          {
+           "t": "a − bi",
+           "color": "producto"
+          },
+          {
+           "t": "a − bi",
+           "color": "producto"
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "nota": [
+        "Multiplicar numerador y denominador",
+        "por el conjugado del denominador"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          {
+           "t": "a − bi + ai − bi²",
+           "color": "producto"
+          },
+          {
+           "t": "a² − (bi)²",
+           "color": "producto"
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "nota": [
+        "Numerador: distributiva",
+        "Denominador: diferencia de cuadrados,",
+        "(c + di)(c − di) = c² − (di)²"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "a − bi + ai − bi²",
+          [
+           "a² − ",
+           {
+            "t": "b²i²",
+            "color": "producto"
+           }
+          ]
+         ]
+        }
+       ],
+       "nota": "Denominador: distribuir la potencia",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "a − bi + ai − b · ",
+           {
+            "t": "(−1)",
+            "color": "producto"
+           }
+          ],
+          [
+           "a² − b² · ",
+           {
+            "t": "(−1)",
+            "color": "producto"
+           }
+          ]
+         ]
+        }
+       ],
+       "nota": [
+        "Reemplazar i² = (−1) en el",
+        "numerador y en el denominador"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "a − bi + ai ",
+           {
+            "t": "+ b",
+            "color": "producto"
+           }
+          ],
+          [
+           "a² ",
+           {
+            "t": "+ b²",
+            "color": "producto"
+           }
+          ]
+         ]
+        }
+       ],
+       "nota": "Resolver los productos",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "a + b + ai − bi",
+            "color": "producto"
+           }
+          ],
+          "a² + b²"
+         ]
+        }
+       ],
+       "nota": "Propiedad conmutativa",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "a + b + ",
+           {
+            "t": "(",
+            "color": "producto"
+           },
+           "a ",
+           {
+            "t": "−",
+            "color": "producto"
+           },
+           " b",
+           {
+            "t": ")i",
+            "color": "producto"
+           }
+          ],
+          "a² + b²"
+         ]
+        }
+       ],
+       "nota": "Sacar factor común i",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "a + b",
+          "a² + b²"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          "a − b",
+          "a² + b²"
+         ]
+        },
+        "i"
+       ],
+       "nota": "Separar parte real e imaginaria",
+       "notaColor": "producto"
+      },
+      {
+       "der": [
+        "a′ + b′i = ",
+        {
+         "frac": [
+          "a + b",
+          "a² + b²"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          "a − b",
+          "a² + b²"
+         ]
+        },
+        "i"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Verificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Se multiplica a + bi por el resultado y tiene que dar 1 + i:",
+       "unir": true
+      },
+      {
+       "tam": "S",
+       "pasos": [
+        {
+         "izq": "(a + bi) · (a′ + b′i)",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "(a + bi) · [(a + b) + (a − b)i]",
+            "a² + b²"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             {
+              "t": "(a + bi) · ",
+              "color": "producto"
+             },
+             "(a + b) + ",
+             {
+              "t": "(a + bi) · ",
+              "color": "producto"
+             },
+             "[(a − b)i]"
+            ],
+            "a² + b²"
+           ]
+          }
+         ],
+         "nota": "Distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             {
+              "t": "(a + bi) · ",
+              "color": "producto"
+             },
+             "a + ",
+             {
+              "t": "(a + bi) · ",
+              "color": "producto"
+             },
+             "b + ",
+             {
+              "t": "(a + bi) · ",
+              "color": "producto"
+             },
+             "ai − ",
+             {
+              "t": "(a + bi) · ",
+              "color": "producto"
+             },
+             "bi"
+            ],
+            "a² + b²"
+           ]
+          }
+         ],
+         "nota": "Distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             "a",
+             {
+              "t": " · a",
+              "color": "producto"
+             },
+             " + bi",
+             {
+              "t": " · a",
+              "color": "producto"
+             },
+             " + a",
+             {
+              "t": " · b",
+              "color": "producto"
+             },
+             " + bi",
+             {
+              "t": " · b",
+              "color": "producto"
+             },
+             " + a",
+             {
+              "t": " · ai",
+              "color": "producto"
+             },
+             " + bi",
+             {
+              "t": " · ai",
+              "color": "producto"
+             },
+             " − a",
+             {
+              "t": " · bi",
+              "color": "producto"
+             },
+             " − bi",
+             {
+              "t": " · bi",
+              "color": "producto"
+             }
+            ],
+            "a² + b²"
+           ]
+          }
+         ],
+         "nota": "Distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             {
+              "t": "a²",
+              "color": "producto"
+             },
+             " + ",
+             {
+              "t": "abi",
+              "color": "producto"
+             },
+             " + ",
+             {
+              "t": "ab",
+              "color": "producto"
+             },
+             " + ",
+             {
+              "t": "b²i",
+              "color": "producto"
+             },
+             " + ",
+             {
+              "t": "a²i",
+              "color": "producto"
+             },
+             " + ",
+             {
+              "t": "abi²",
+              "color": "producto"
+             },
+             " − ",
+             {
+              "t": "abi",
+              "color": "producto"
+             },
+             " − ",
+             {
+              "t": "b²i²",
+              "color": "producto"
+             }
+            ],
+            "a² + b²"
+           ]
+          }
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             "a² + abi + ab + b²i + a²i + ab · ",
+             {
+              "t": "(−1)",
+              "color": "producto"
+             },
+             " − abi − b² · ",
+             {
+              "t": "(−1)",
+              "color": "producto"
+             }
+            ],
+            "a² + b²"
+           ]
+          }
+         ],
+         "nota": "Reemplazar i² = (−1)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             "a² ",
+             {
+              "t": "+ abi",
+              "tachar": true
+             },
+             " ",
+             {
+              "t": "+ ab",
+              "tachar": true
+             },
+             " + b²i + a²i ",
+             {
+              "t": "− ab",
+              "color": "producto",
+              "tachar": true
+             },
+             " ",
+             {
+              "t": "− abi",
+              "tachar": true
+             },
+             " ",
+             {
+              "t": "+ b²",
+              "color": "producto"
+             }
+            ],
+            "a² + b²"
+           ]
+          }
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "a² + b²i + a²i + b²",
+            "a² + b²"
+           ]
+          }
+         ],
+         "nota": "Simplificar abi con −abi y ab con −ab",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             "a² ",
+             {
+              "t": "+ b²",
+              "color": "producto"
+             },
+             " + ",
+             {
+              "t": "a²i + b²i",
+              "color": "producto"
+             }
+            ],
+            "a² + b²"
+           ]
+          }
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             "a² + b² + ",
+             {
+              "t": "(",
+              "color": "producto"
+             },
+             "a² ",
+             {
+              "t": "+",
+              "color": "producto"
+             },
+             " b²",
+             {
+              "t": ")i",
+              "color": "producto"
+             }
+            ],
+            "a² + b²"
+           ]
+          }
+         ],
+         "nota": "Sacar factor común i",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             {
+              "t": "(a² + b²)",
+              "color": "producto",
+              "tachar": true
+             },
+             {
+              "t": " · (",
+              "color": "producto"
+             },
+             "1 ",
+             {
+              "t": "+",
+              "color": "producto"
+             },
+             " i",
+             {
+              "t": ")",
+              "color": "producto"
+             }
+            ],
+            [
+             {
+              "t": "a² + b²",
+              "tachar": true
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Sacar factor común a² + b²",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 + i ",
+          {
+           "marca": "ok"
+          }
+         ],
+         "nota": "Simplificar a² + b²",
+         "notaColor": "producto"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "naturales-y-enteros",
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 3: Del 1 al 360, divisibles por 3 y no por 9",
+   "enunciado": "Del 1 al 360 ¿Cuántos números son divisibles por 3, pero no por 9?",
+   "bloques": [
+    {
+     "texto": "Se llaman A y B a los conjuntos de los números del 1 al 360 divisibles por 3 y por 9:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "A = {n ∈ ℕ : 1 ≤ n ≤ 360 ∧ n es divisible por 3}"
+      },
+      {
+       "der": "B = {n ∈ ℕ : 1 ≤ n ≤ 360 ∧ n es divisible por 9}"
+      }
+     ]
+    },
+    {
+     "texto": "Todo número divisible por 9 es divisible por 3, porque si n = 9k, entonces n = 3 · (3k). Por eso B ⊆ A, y los números que se buscan son los de A − B (están en A y no en B).",
+     "color": "azul"
+    },
+    {
+     "texto": "Como B ⊆ A, el cardinal de la diferencia es la resta de los cardinales:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "|A − B|",
+       "rel": "=",
+       "der": "|A| − |B|"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "seccion": "Cardinal de A",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Los múltiplos de 3 son los números de la forma n = 3k, con k ∈ ℕ. Se busca para qué valores de k el número queda entre 1 y 360:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "1",
+         "rel": "≤",
+         "der": "3k ≤ 360"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "≤",
+         "der": [
+          {
+           "frac": [
+            [
+             "",
+             {
+              "t": "3",
+              "tachar": true
+             },
+             "k"
+            ],
+            {
+             "t": "3",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          },
+          " ≤ ",
+          {
+           "frac": [
+            "360",
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir los tres miembros por 3",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "3"
+           ]
+          }
+         ],
+         "rel": "≤",
+         "der": [
+          "k ≤ ",
+          {
+           "frac": [
+            "360",
+            "3"
+           ]
+          }
+         ],
+         "nota": "Simplificar 3",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "3"
+           ]
+          }
+         ],
+         "rel": "≤",
+         "der": "k ≤ 120"
+        }
+       ]
+      },
+      {
+       "texto": "Como k es natural, el menor valor posible es 1 y el mayor es 120, así que k ∈ {1, 2, …, 120}: hay 120 múltiplos de 3.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "|A| = 120",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Cardinal de B",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Los múltiplos de 9 son los números de la forma n = 9k, con k ∈ ℕ. Se busca para qué valores de k el número queda entre 1 y 360:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "1",
+         "rel": "≤",
+         "der": "9k ≤ 360"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            {
+             "t": "9",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "≤",
+         "der": [
+          {
+           "frac": [
+            [
+             "",
+             {
+              "t": "9",
+              "tachar": true
+             },
+             "k"
+            ],
+            {
+             "t": "9",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          },
+          " ≤ ",
+          {
+           "frac": [
+            "360",
+            {
+             "t": "9",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir los tres miembros por 9",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "9"
+           ]
+          }
+         ],
+         "rel": "≤",
+         "der": [
+          "k ≤ ",
+          {
+           "frac": [
+            "360",
+            "9"
+           ]
+          }
+         ],
+         "nota": "Simplificar 9",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "9"
+           ]
+          }
+         ],
+         "rel": "≤",
+         "der": "k ≤ 40"
+        }
+       ]
+      },
+      {
+       "texto": "Como k es natural, el menor valor posible es 1 y el mayor es 40, así que k ∈ {1, 2, …, 40}: hay 40 múltiplos de 9.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "|B| = 40",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Cardinal de A − B",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|A − B|",
+         "rel": "=",
+         "der": "|A| − |B|"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "120",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "40",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar |A| = 120 y |B| = 40",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "80"
+        },
+        {
+         "der": "Del 1 al 360 hay 80 números divisibles por 3 pero no por 9.",
+         "color": "azul",
+         "caja": "azul",
+         "libre": true
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: también se puede pensar que, de cada tres múltiplos de 3 seguidos (por ejemplo 3, 6 y 9), uno solo es múltiplo de 9. Quedan dos de cada tres, y 120 dividido 3 es 40, así que son 40 · 2 = 80.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 4: A con 1024 subconjuntos y 3 elementos más que B",
+   "enunciado": "Si el conjunto A tiene 1024 subconjuntos y tiene 3 elementos más que B, determinar:\na) el número de subconjuntos de B,\nb) el número de subconjuntos propios de B.",
+   "bloques": [
+    {
+     "texto": "Un conjunto con n elementos tiene 2ⁿ subconjuntos, o sea, |P(A)| = 2ⁿ si |A| = n. Se llama n a la cantidad de elementos de A. Como A tiene 1024 subconjuntos:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "2ⁿ",
+       "rel": "=",
+       "der": "1024"
+      },
+      {
+       "izq": "2ⁿ",
+       "rel": "=",
+       "der": [
+        {
+         "t": "2¹⁰",
+         "color": "producto"
+        }
+       ],
+       "nota": "Escribir 1024 = 2¹⁰",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "t": "log₂",
+         "color": "producto"
+        },
+        "(2ⁿ)"
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "t": "log₂",
+         "color": "producto"
+        },
+        "(2¹⁰)"
+       ],
+       "nota": "Aplicar log₂ en los dos miembros",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "n",
+       "rel": "=",
+       "der": "10",
+       "nota": "log₂(2ˣ) = x",
+       "notaColor": "producto"
+      },
+      {
+       "der": "|A| = 10",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "A tiene 3 elementos más que B:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "|A|",
+       "rel": "=",
+       "der": "|B| + 3"
+      },
+      {
+       "izq": [
+        {
+         "t": "10",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": "|B| + 3",
+       "nota": "Reemplazar |A| = 10",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "10 ",
+        {
+         "t": "− 3",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "|B| ",
+        {
+         "t": "+ 3",
+         "tachar": true
+        },
+        " ",
+        {
+         "t": "− 3",
+         "color": "suma",
+         "tachar": true
+        }
+       ],
+       "nota": "Restar 3 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "10 − 3",
+       "rel": "=",
+       "der": "|B|",
+       "nota": "Simplificar 3",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "7",
+       "rel": "=",
+       "der": "|B|"
+      },
+      {
+       "der": "|B| = 7",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: Subconjuntos de B",
+     "enunciado": "El número de subconjuntos de B.",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "|P(B)|",
+         "rel": "=",
+         "der": "2⁷"
+        },
+        {
+         "rel": "=",
+         "der": "128"
+        },
+        {
+         "der": "B tiene 128 subconjuntos.",
+         "color": "azul",
+         "caja": "azul",
+         "libre": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: Subconjuntos propios de B",
+     "enunciado": "El número de subconjuntos propios de B.",
+     "bloques": [
+      {
+       "texto": "X es un subconjunto propio de B si X ⊆ B y X ≠ B. Son todos los subconjuntos de B salvo el mismo B:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|P(B)| − 1",
+         "rel": "=",
+         "der": [
+          {
+           "t": "128",
+           "color": "producto"
+          },
+          " − 1"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "127"
+        },
+        {
+         "der": "B tiene 127 subconjuntos propios.",
+         "color": "azul",
+         "caja": "azul",
+         "libre": true
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: ∅ es un subconjunto propio de B, porque ∅ ⊆ B y ∅ ≠ B (B tiene 7 elementos). El único subconjunto de B que no es propio es B.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "teoria-de-conjuntos",
+    "funciones"
+   ],
+   "marcador": "Ejercicio 5: Conjunto numerable como función",
+   "enunciado": "Defina Conjunto Numerable como función",
+   "bloques": [
+    {
+     "texto": "Un conjunto A es numerable si existe una función f: ℕ → A biyectiva, es decir, inyectiva y sobreyectiva. En ese caso se dice que A es coordinable con ℕ y que A tiene el mismo cardinal que ℕ.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "A es numerable ⇔ ∃f: ℕ → A biyectiva",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Que f sea biyectiva quiere decir que cumple las dos condiciones:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "Inyectiva:  ∀n, m: n, m ∈ ℕ ∧ f(n) = f(m) → n = m",
+       "color": "azul"
+      },
+      {
+       "der": "Sobreyectiva:  ∀a: a ∈ A → ∃n ∈ ℕ: f(n) = a",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Así, la función numera los elementos de A: f(1) es el primero, f(2) el segundo, f(3) el tercero, y así sucesivamente, sin repetir ninguno (porque f es inyectiva) y sin dejar ninguno afuera (porque f es sobreyectiva).",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: por ejemplo, el conjunto de los números pares positivos, P = {2, 4, 6, …}, es numerable, porque la función f: ℕ → P, f(n) = 2n, es biyectiva. ℤ también es numerable, aunque ℕ ⊂ ℤ. En cambio, ℝ no es numerable: no hay ninguna función biyectiva de ℕ en ℝ.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 6: Seis amigos en el cine",
+   "enunciado": "Seis amigos, Angel, Beto, Carlos, Dante, Enrique y Fernando se sientan en seis asientos contiguos en el cine, se sabe que: Angel se sienta junto y a la izquierda de Beto; Carlos está a la derecha de Angel y entre Beto y Dante; Dante está justo a la izquierda de Enrique, Fernando está a la izquierda de Beto. Indicar si es verdadero o Falso:\nI) Fernando se sienta al lado de Beto\nII) Dante está a la derecha de Carlos\nIII) Enrique está a la derecha de todos los demás",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: los asientos se numeran del 1 al 6, de izquierda a derecha. «A la izquierda de» quiere decir en un asiento de número menor, no necesariamente el de al lado; «junto» o «justo a la izquierda», en el asiento de al lado.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Se llama A, B, C, D, E y F al número de asiento de Angel, Beto, Carlos, Dante, Enrique y Fernando. Cada dato, escrito con los números de asiento:",
+     "unir": true
+    },
+    {
+     "tam": "S",
+     "pasos": [
+      {
+       "der": {
+        "tabla": [
+         [
+          "Dato",
+          "Con los asientos"
+         ],
+         [
+          "Angel se sienta junto y a la izquierda de Beto",
+          "B = A + 1"
+         ],
+         [
+          "Carlos está a la derecha de Angel",
+          "C > A"
+         ],
+         [
+          "Carlos está entre Beto y Dante",
+          "B < C < D  o  D < C < B"
+         ],
+         [
+          "Dante está justo a la izquierda de Enrique",
+          "E = D + 1"
+         ],
+         [
+          "Fernando está a la izquierda de Beto",
+          "F < B"
+         ]
+        ],
+        "lineas": true,
+        "alinear": [
+         "izq",
+         "centro"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "seccion": "Ubicación de cada amigo",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Carlos está entre Beto y Dante, así que hay dos casos:",
+       "unir": true
+      },
+      {
+       "seccion": "Caso D < C < B",
+       "bloques": [
+        {
+         "texto": "Carlos está a la derecha de Angel y a la izquierda de Beto, y Beto está justo a la derecha de Angel:",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "A",
+           "rel": "<",
+           "der": "C < A + 1"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "No hay ningún asiento entre A y A + 1, así que este caso es imposible.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Caso B < C < D",
+       "bloques": [
+        {
+         "texto": "Fernando está a la izquierda de Beto y no es Angel, que ocupa el asiento de justo a la izquierda de Beto. Entonces Fernando está a la izquierda de Angel: F < A.",
+         "color": "azul"
+        },
+        {
+         "texto": "Juntando todos los datos (F < A, B = A + 1, B < C < D y E = D + 1):",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "der": "F < A < B < C < D < E",
+           "color": "azul"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Son seis números de asiento distintos entre 1 y 6, ordenados de menor a mayor, así que F = 1, A = 2, B = 3, C = 4, D = 5 y E = 6.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "La única ubicación posible es:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "tam": "S",
+       "pasos": [
+        {
+         "der": {
+          "tabla": [
+           [
+            "Asiento",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+           ],
+           [
+            "Amigo",
+            "Fernando",
+            "Angel",
+            "Beto",
+            "Carlos",
+            "Dante",
+            "Enrique"
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "I",
+     "marcador": "6.I: Fernando al lado de Beto",
+     "enunciado": "Fernando se sienta al lado de Beto",
+     "bloques": [
+      {
+       "texto": "Fernando está en el asiento 1 y Beto en el 3. Entre los dos se sienta Angel, en el asiento 2.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "«Fernando se sienta al lado de Beto» es falso",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "II",
+     "marcador": "6.II: Dante a la derecha de Carlos",
+     "enunciado": "Dante está a la derecha de Carlos",
+     "bloques": [
+      {
+       "texto": "Dante está en el asiento 5 y Carlos en el 4, y 5 > 4.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "«Dante está a la derecha de Carlos» es verdadero",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "III",
+     "marcador": "6.III: Enrique a la derecha de todos",
+     "enunciado": "Enrique está a la derecha de todos los demás",
+     "bloques": [
+      {
+       "texto": "Enrique está en el asiento 6, el último de la derecha, y los demás ocupan los asientos 1 a 5.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "«Enrique está a la derecha de todos los demás» es verdadero",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

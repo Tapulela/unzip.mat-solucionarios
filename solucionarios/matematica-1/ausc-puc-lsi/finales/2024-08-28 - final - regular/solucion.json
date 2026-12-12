@@ -711,15 +711,68 @@
            "rel": "=",
            "der": {
             "frac": [
+             [
+              {
+               "t": "15 · 14 · 13 · 12 · 11 · 10 · 9!",
+               "color": "producto"
+              }
+             ],
+             [
+              "9! · ",
+              {
+               "t": "6 · 5 · 4 · 3 · 2 · 1",
+               "color": "producto"
+              }
+             ]
+            ]
+           },
+           "nota": "Desarrollar 15! y 6!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              "15 · 14 · 13 · 12 · 11 · 10 · ",
+              {
+               "t": "9!",
+               "color": "producto",
+               "tachar": true
+              }
+             ],
+             [
+              {
+               "t": "9!",
+               "color": "producto",
+               "tachar": true
+              },
+              " · 6 · 5 · 4 · 3 · 2 · 1"
+             ]
+            ]
+           }
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
              "15 · 14 · 13 · 12 · 11 · 10",
              "6 · 5 · 4 · 3 · 2 · 1"
             ]
            },
-           "nota": "Simplificar 9!"
+           "nota": "Simplificar 9!",
+           "notaColor": "producto"
           },
           {
            "rel": "=",
-           "der": "5005"
+           "der": [
+            {
+             "t": "5005",
+             "color": "producto"
+            }
+           ],
+           "nota": "Resolver",
+           "notaColor": "producto"
           }
          ]
         }
@@ -750,20 +803,87 @@
             "7 · ",
             {
              "frac": [
+              [
+               {
+                "t": "13 · 12 · 11 · 10 · 9!",
+                "color": "producto"
+               }
+              ],
+              [
+               "9! · ",
+               {
+                "t": "4 · 3 · 2 · 1",
+                "color": "producto"
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Desarrollar 13! y 4!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "7 · ",
+            {
+             "frac": [
+              [
+               "13 · 12 · 11 · 10 · ",
+               {
+                "t": "9!",
+                "color": "producto",
+                "tachar": true
+               }
+              ],
+              [
+               {
+                "t": "9!",
+                "color": "producto",
+                "tachar": true
+               },
+               " · 4 · 3 · 2 · 1"
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "7 · ",
+            {
+             "frac": [
               "13 · 12 · 11 · 10",
               "4 · 3 · 2 · 1"
              ]
             }
            ],
-           "nota": "Simplificar 9!"
+           "nota": "Simplificar 9!",
+           "notaColor": "producto"
           },
           {
            "rel": "=",
-           "der": "7 · 715"
+           "der": [
+            "7 · ",
+            {
+             "t": "715",
+             "color": "producto"
+            }
+           ],
+           "nota": "Resolver la fracción",
+           "notaColor": "producto"
           },
           {
            "rel": "=",
-           "der": "5005"
+           "der": [
+            {
+             "t": "5005",
+             "color": "producto"
+            }
+           ],
+           "nota": "Multiplicar",
+           "notaColor": "producto"
           }
          ]
         }

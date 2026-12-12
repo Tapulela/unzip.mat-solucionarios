@@ -2,28 +2,38 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 6. Ejercicios: 38. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 8. Ejercicios: 52. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 8 |
-| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 3 |
+| [Lógica proposicional](#tema-logica-proposicional) | 9 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 7 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 2 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 4 |
-| [Álgebra de Boole](#tema-algebra-de-boole) | 2 |
-| [Números naturales y enteros](#tema-naturales-y-enteros) | 1 |
+| [Álgebra de Boole](#tema-algebra-de-boole) | 3 |
+| [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
 | [Inducción](#tema-induccion) | 4 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 3 |
-| [Sucesiones y progresiones](#tema-sucesiones) | 3 |
-| [Combinatoria](#tema-combinatoria) | 3 |
-| [Funciones](#tema-funciones) | 3 |
-| [Números complejos](#tema-numeros-complejos) | 4 |
+| [Sucesiones y progresiones](#tema-sucesiones) | 4 |
+| [Combinatoria](#tema-combinatoria) | 6 |
+| [Funciones](#tema-funciones) | 5 |
+| [Números complejos](#tema-numeros-complejos) | 7 |
 
 Todavía sin ejercicios: Números racionales y reales.
 
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final regular · 12 de febrero de 2025 · Ejercicio 6
+
+Seis amigos, Angel, Beto, Carlos, Dante, Enrique y Fernando se sientan en seis asientos contiguos en el cine, se sabe que: Angel se sienta junto y a la izquierda de Beto; Carlos está a la derecha de Angel y entre Beto y Dante; Dante está justo a la izquierda de Enrique, Fernando está a la izquierda de Beto. Indicar si es verdadero o Falso: I) Fernando se sienta al lado de Beto II) Dante está a la derecha de Carlos III) Enrique está a la derecha de todos los demás
+
+- **6.I** Fernando se sienta al lado de Beto
+- **6.II** Dante está a la derecha de Carlos
+- **6.III** Enrique está a la derecha de todos los demás
+
+[Resolución](../finales/2025-02-12%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 15 de agosto de 2024 · Ejercicio 1
 
@@ -76,6 +86,33 @@ Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a 
 <a id="tema-teoria-de-conjuntos"></a>
 
 ## Teoría de conjuntos
+
+### Examen final regular · 12 de febrero de 2025 · Ejercicio 3
+
+Del 1 al 360 ¿Cuántos números son divisibles por 3, pero no por 9?
+
+También: Números naturales y enteros. [Resolución](../finales/2025-02-12%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 12 de febrero de 2025 · Ejercicio 4
+
+Si el conjunto A tiene 1024 subconjuntos y tiene 3 elementos más que B, determinar: a) el número de subconjuntos de B, b) el número de subconjuntos propios de B.
+
+- **4.a** El número de subconjuntos de B.
+- **4.b** El número de subconjuntos propios de B.
+
+[Resolución](../finales/2025-02-12%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 12 de febrero de 2025 · Ejercicio 5
+
+Defina Conjunto Numerable como función
+
+También: Funciones. [Resolución](../finales/2025-02-12%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 28 de agosto de 2024 · Ejercicio 3
+
+Dados los conjuntos A = {1, 2, 3, 4, 5} B = {1, 2, 4, 6, 8} C = {2, 4, 5, 7} Obtenga un conjunto X tal que X ⊂ A y A − X = B ∩ C
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 31 de julio de 2024 · Ejercicio 3
 
@@ -149,6 +186,12 @@ Simplifique por algebra de Boole (A + B)(A̅ + C)(B + C)
 
 [Resolución](../finales/2024-08-28%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 28 de agosto de 2024 · Ejercicio 6
+
+Simplifique por algebra de Boole (A + B)(A̅ + C)(B + C)
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final libre · 1 de agosto de 2023 · Ejercicio 1
 
 Dado el siguiente esquema obtenga la función de salida (S) y simplifíquela
@@ -158,6 +201,12 @@ Dado el siguiente esquema obtenga la función de salida (S) y simplifíquela
 <a id="tema-naturales-y-enteros"></a>
 
 ## Números naturales y enteros
+
+### Examen final regular · 12 de febrero de 2025 · Ejercicio 3
+
+Del 1 al 360 ¿Cuántos números son divisibles por 3, pero no por 9?
+
+También: Teoría de conjuntos. [Resolución](../finales/2025-02-12%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 31 de julio de 2024 · Ejercicio 2
 
@@ -228,6 +277,12 @@ La suma de tres números de una progresión aritmética es 45 y su producto es 2
 
 [Resolución](../finales/2024-08-28%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 28 de agosto de 2024 · Ejercicio 5
+
+La suma de tres números de una progresión aritmética es 45 y su producto es 2640 ¿Cuál es la razón positiva de la progresión?
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final libre · 31 de julio de 2024 · Ejercicio 6
 
 Mi prima Ángela ha vuelto encantada de sus vacaciones, y ha compartido con 30 amigos las fotos en una red social. Cada uno de ellos, a su vez, las ha compartido con otros 30, y así sucesivamente. ¿Cuántas personas pueden ver las fotos de las vacaciones de mi prima, si se han compartido hasta el 10.º grado de amistad?
@@ -244,11 +299,29 @@ La suma de los 6 primeros términos de una es 9 veces la suma de los tres primer
 
 ## Combinatoria
 
+### Examen final regular · 12 de febrero de 2025 · Ejercicio 1
+
+Hallar n en: Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³
+
+[Resolución](../finales/2025-02-12%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 28 de agosto de 2024 · Ejercicio 1
 
 Hallar n en: Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³
 
 [Resolución](../finales/2024-08-28%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 28 de agosto de 2024 · Ejercicio 2
+
+¿En cuántos puntos se cortan, como máximo, las diagonales de un octógono?
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20libre/solucion.json)
+
+### Examen final libre · 28 de agosto de 2024 · Ejercicio 4
+
+Hallar n en: Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 15 de agosto de 2024 · Ejercicio 4
 
@@ -269,11 +342,23 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 
 ## Funciones
 
+### Examen final regular · 12 de febrero de 2025 · Ejercicio 5
+
+Defina Conjunto Numerable como función
+
+También: Teoría de conjuntos. [Resolución](../finales/2025-02-12%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 28 de agosto de 2024 · Ejercicio 4
 
 Si la función f : ℝ → B ⊆ ℝ tal que f(x) = \|x − 2\| − x es sobreyectiva, determine el conjunto B
 
 [Resolución](../finales/2024-08-28%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 28 de agosto de 2024 · Ejercicio 7
+
+Si la función f : ℝ → B ⊆ ℝ tal que f(x) = \|x − 2\| − x es sobreyectiva, determine el conjunto B
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 31 de julio de 2024 · Ejercicio 2
 
@@ -296,11 +381,29 @@ Dadas las funciones: a) determine el dominio de definición, b) la composición 
 
 ## Números complejos
 
+### Examen final regular · 12 de febrero de 2025 · Ejercicio 2
+
+Dado (a + bi) · (a′ + b′i) = (1, 1) hallar a′ + b′i
+
+[Resolución](../finales/2025-02-12%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 28 de agosto de 2024 · Ejercicio 5
 
 Si z, w ∈ ℂ demostrar \|z/w\| = (\|z\|)/(\|w\|) con w ≠ 0 + 0i
 
 [Resolución](../finales/2024-08-28%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 28 de agosto de 2024 · Ejercicio 1
+
+Calcular el módulo de z = ((2 − 3i)⁴(1 − i)³)/((5 + i))
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20libre/solucion.json)
+
+### Examen final libre · 28 de agosto de 2024 · Ejercicio 8
+
+Si z, w ∈ ℂ demostrar \|z/w\| = (\|z\|)/(\|w\|) con w ≠ 0 + 0i
+
+[Resolución](../finales/2024-08-28%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 15 de agosto de 2024 · Ejercicio 5
 

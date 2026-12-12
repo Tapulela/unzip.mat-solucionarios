@@ -105,7 +105,7 @@ se encarga la pizarra.
 | `{ "triangulos": [ { "nombre": "T₁", "angulos": [90, 30, 60] }, "R", { … } ] }` | Una fila de triángulos dibujados a partir de sus ángulos en grados (suman 180): el primero abajo a la izquierda, el segundo abajo a la derecha y el tercero arriba. Cada ángulo lleva su arco y su medida (el recto, un cuadradito) y el nombre va arriba. Un texto suelto («R», «∧», «=») se escribe entre los triángulos, a media altura. `alto` (por defecto 80) es la altura máxima; `color` es el de los lados. No se parte entre hojas. Sirve para contraejemplos con triángulos. |
 | `"unir": true` (en un bloque de texto) | El texto no se separa de lo que le sigue: si no entra, pasa a la hoja siguiente junto con el bloque de abajo. Sirve para «La tabla sigue:». |
 | `"continua": "..."` (en cualquier bloque) | Con `estilo.continuacion`, el aviso que se escribe si la hoja se corta justo antes de este bloque. Por ejemplo, `"La tabla sigue en la siguiente hoja"`. Con `""` no se escribe ningún aviso (por ejemplo, si el bloque anterior ya termina con «(La tabla continúa)»). |
-| `"notas": "arriba"` (en un bloque de pasos) | La nota de cada paso se escribe en su propio renglón, arriba del renglón donde se hace (y no a la derecha). Sirve para desarrollos angostos. Un bloque de pasos con `alLado` que no entra con las notas a la derecha se rehace solo con las notas arriba. |
+| `"notas": "arriba"` (en un bloque de pasos) | La nota de cada paso se escribe en su propio renglón, arriba del renglón donde se hace (y no a la derecha). Sirve para desarrollos angostos. Un bloque de pasos con `alLado` que no entra con las notas a la derecha se rehace solo con las notas arriba. Sin `"notas": "arriba"`, las notas van a la derecha y solo sube arriba de su renglón la que no entra antes del borde de la hoja (la del renglón más ancho primero); las demás siguen en su columna. |
 | `"tam": "S"` (en un bloque de pasos) | Tamaño del texto de ese bloque (`S`, `M`, `L` o `XL`). Sirve para que un renglón largo entre a lo ancho de la hoja. |
 | `"unir": true` (en un bloque de pasos) | Como en un texto: el bloque no se separa del siguiente (por ejemplo, el título «Paso 3» de la ecuación que va abajo, más chica). |
 | `"entero": true` (en un bloque de pasos) | El desarrollo no se parte entre dos hojas: si no entra al pie, pasa entero a la siguiente (si entra en una hoja). Los dibujos de los generadores ya se comportan así. |
@@ -184,7 +184,8 @@ generadores de la pizarra):
 4. **Las marcas se dibujan**: nada de ✓ o ✗ como caracteres; se usa `{ "marca": "ok" }`.
 5. **Las propiedades importantes se marcan** con `marcar` (por ejemplo, trinomio
    cuadrado perfecto o diferencia de cuadrados).
-6. **Las verificaciones van sin colores**, salvo la marca ✓/✗.
+6. **Las verificaciones llevan colores como cualquier desarrollo**: lo que cambia en
+   cada paso y su nota, en el color del paso (REGLAS.md, B5), y la marca ✓/✗ al final.
 7. **El resultado final va en un recuadro** (`caja`).
 
 ## Generadores disponibles

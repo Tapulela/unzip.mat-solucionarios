@@ -1,0 +1,109 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 12 de febrero de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 12/02/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 12/02/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Hallar n en Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³",
+   "enunciado": "Hallar n en: Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: (a + bi) · (a′ + b′i) = (1, 1), hallar a′ + b′i",
+   "enunciado": "Dado (a + bi) · (a′ + b′i) = (1, 1) hallar a′ + b′i",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Del 1 al 360, divisibles por 3 y no por 9",
+   "enunciado": "Del 1 al 360 ¿Cuántos números son divisibles por 3, pero no por 9?",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: A con 1024 subconjuntos y 3 elementos más que B",
+   "enunciado": "Si el conjunto A tiene 1024 subconjuntos y tiene 3 elementos más que B, determinar:\na) el número de subconjuntos de B,\nb) el número de subconjuntos propios de B.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: Subconjuntos de B",
+     "enunciado": "El número de subconjuntos de B.",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: Subconjuntos propios de B",
+     "enunciado": "El número de subconjuntos propios de B.",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Conjunto numerable como función",
+   "enunciado": "Defina Conjunto Numerable como función",
+   "bloques": []
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: Seis amigos en el cine",
+   "enunciado": "Seis amigos, Angel, Beto, Carlos, Dante, Enrique y Fernando se sientan en seis asientos contiguos en el cine, se sabe que: Angel se sienta junto y a la izquierda de Beto; Carlos está a la derecha de Angel y entre Beto y Dante; Dante está justo a la izquierda de Enrique, Fernando está a la izquierda de Beto. Indicar si es verdadero o Falso:\nI) Fernando se sienta al lado de Beto\nII) Dante está a la derecha de Carlos\nIII) Enrique está a la derecha de todos los demás",
+   "items": [
+    {
+     "numero": "I",
+     "marcador": "6.I: Fernando al lado de Beto",
+     "enunciado": "Fernando se sienta al lado de Beto",
+     "bloques": []
+    },
+    {
+     "numero": "II",
+     "marcador": "6.II: Dante a la derecha de Carlos",
+     "enunciado": "Dante está a la derecha de Carlos",
+     "bloques": []
+    },
+    {
+     "numero": "III",
+     "marcador": "6.III: Enrique a la derecha de todos",
+     "enunciado": "Enrique está a la derecha de todos los demás",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

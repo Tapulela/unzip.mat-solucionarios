@@ -1,0 +1,3524 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Resolución · 28 de agosto de 2024",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 28/08/2024",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2024,
+  "tp": "Examen final libre",
+  "fuente": "Foto del examen final libre del 28/08/2024 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 1: Módulo de z = (2 − 3i)⁴(1 − i)³/(5 + i)",
+   "enunciado": [
+    [
+     "Calcular el módulo de z = ",
+     {
+      "frac": [
+       "(2 − 3i)⁴(1 − i)³",
+       "(5 + i)"
+      ]
+     }
+    ]
+   ],
+   "bloques": [
+    {
+     "texto": "Se usan las propiedades del módulo: el módulo de un cociente es el cociente de los módulos (se demuestra en el ejercicio 8), el de un producto es el producto de los módulos y el de una potencia es la potencia del módulo.",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "|z|",
+       "der": [
+        "|",
+        {
+         "frac": [
+          "(2 − 3i)⁴(1 − i)³",
+          "(5 + i)"
+         ]
+        },
+        "|"
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "|",
+            "color": "producto"
+           },
+           "(2 − 3i)⁴(1 − i)³",
+           {
+            "t": "|",
+            "color": "producto"
+           }
+          ],
+          [
+           {
+            "t": "|",
+            "color": "producto"
+           },
+           "5 + i",
+           {
+            "t": "|",
+            "color": "producto"
+           }
+          ]
+         ]
+        }
+       ],
+       "nota": "Módulo de un cociente: |z/w| = |z|/|w|",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "|",
+            "color": "producto"
+           },
+           "(2 − 3i)⁴",
+           {
+            "t": "| · |",
+            "color": "producto"
+           },
+           "(1 − i)³",
+           {
+            "t": "|",
+            "color": "producto"
+           }
+          ],
+          "|5 + i|"
+         ]
+        }
+       ],
+       "nota": "Módulo de un producto: |z · w| = |z| · |w|",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "|2 − 3i|⁴",
+            "color": "producto"
+           },
+           " · ",
+           {
+            "t": "|1 − i|³",
+            "color": "producto"
+           }
+          ],
+          "|5 + i|"
+         ]
+        }
+       ],
+       "nota": "Módulo de una potencia: |zⁿ| = |z|ⁿ",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "texto": "Se calcula cada módulo con la definición |a + bi| = √(a² + b²):",
+     "unir": true
+    },
+    {
+     "notas": "arriba",
+     "pasos": [
+      {
+       "izq": "|2 − 3i|",
+       "der": "√(2² + (−3)²)"
+      },
+      {
+       "rel": "=",
+       "der": "√(4 + 9)"
+      },
+      {
+       "rel": "=",
+       "der": "√13"
+      }
+     ]
+    },
+    {
+     "alLado": true,
+     "notas": "arriba",
+     "pasos": [
+      {
+       "izq": "|1 − i|",
+       "der": "√(1² + (−1)²)"
+      },
+      {
+       "rel": "=",
+       "der": "√(1 + 1)"
+      },
+      {
+       "rel": "=",
+       "der": "√2"
+      }
+     ]
+    },
+    {
+     "alLado": true,
+     "notas": "arriba",
+     "pasos": [
+      {
+       "izq": "|5 + i|",
+       "der": "√(5² + 1²)"
+      },
+      {
+       "rel": "=",
+       "der": "√(25 + 1)"
+      },
+      {
+       "rel": "=",
+       "der": "√26"
+      }
+     ]
+    },
+    {
+     "texto": "Se reemplazan los módulos y se opera:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "|z|",
+       "der": [
+        {
+         "frac": [
+          "|2 − 3i|⁴ · |1 − i|³",
+          "|5 + i|"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "(√13)⁴",
+            "color": "producto"
+           },
+           " · ",
+           {
+            "t": "(√2)³",
+            "color": "producto"
+           }
+          ],
+          {
+           "t": "√26",
+           "color": "producto"
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar los módulos",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "13²",
+            "color": "producto"
+           },
+           " · (√2)³"
+          ],
+          "√26"
+         ]
+        }
+       ],
+       "nota": "(√13)⁴ = ((√13)²)² = 13²",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "169 · (√2)³",
+          "√26"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "169 · ",
+           {
+            "t": "(√2)² · √2",
+            "color": "producto"
+           }
+          ],
+          "√26"
+         ]
+        }
+       ],
+       "nota": "(√2)³ = (√2)² · √2",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "169 · ",
+           {
+            "t": "2",
+            "color": "producto"
+           },
+           " · √2"
+          ],
+          "√26"
+         ]
+        }
+       ],
+       "nota": "(√2)² = 2",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "338 · √2",
+          "√26"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "338 · ",
+           {
+            "t": "√2",
+            "tachar": true
+           }
+          ],
+          [
+           {
+            "t": "√13 · ",
+            "color": "producto"
+           },
+           {
+            "t": "√2",
+            "color": "producto",
+            "tachar": true
+           }
+          ]
+         ]
+        }
+       ],
+       "nota": "√26 = √(13 · 2) = √13 · √2",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "338",
+          "√13"
+         ]
+        }
+       ],
+       "nota": "Simplificar √2"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "338",
+           {
+            "t": " · √13",
+            "color": "suma"
+           }
+          ],
+          [
+           "√13",
+           {
+            "t": " · √13",
+            "color": "suma"
+           }
+          ]
+         ],
+         "color": "suma"
+        }
+       ],
+       "nota": [
+        "Racionalizar: multiplicar numerador",
+        "y denominador por √13"
+       ],
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "338 · √13",
+          {
+           "t": "13",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "nota": "√13 · √13 = 13",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "26 · ",
+            "color": "producto"
+           },
+           {
+            "t": "13",
+            "color": "producto",
+            "tachar": true
+           },
+           " · √13"
+          ],
+          {
+           "t": "13",
+           "tachar": true
+          }
+         ]
+        }
+       ],
+       "nota": "338 = 26 · 13",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "26 · √13",
+       "nota": "Simplificar 13"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "|z| = 26√13",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede calcular z en forma binómica y después su módulo, pero hay que desarrollar dos potencias y un cociente. Con las propiedades del módulo solo se calculan tres módulos chicos. Para tener una idea del valor, 26√13 ≈ 93,74.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "combinatoria"
+   ],
+   "marcador": "Ejercicio 2: Puntos de corte de las diagonales de un octógono",
+   "enunciado": "¿En cuántos puntos se cortan, como máximo, las diagonales de un octógono?",
+   "bloques": [
+    "Cada punto donde se cortan dos diagonales (adentro del octógono) queda determinado por 4 vértices: dos diagonales que se cortan tienen 4 extremos distintos, y esos 4 vértices forman un cuadrilátero cuyas dos diagonales se cortan en un solo punto.",
+    "Al revés, cada elección de 4 vértices da un punto de corte. La cantidad es máxima cuando no pasan tres diagonales por un mismo punto: así cada grupo de 4 vértices da un punto distinto.",
+    "Entonces la cantidad máxima de puntos es la cantidad de grupos de 4 vértices que se pueden elegir entre los 8, sin importar el orden: las combinaciones de 8 elementos tomados de a 4.",
+    {
+     "texto": "Fórmula de las combinaciones sin repetición de m elementos tomados de a k:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "Cₖᵐ",
+       "der": {
+        "frac": [
+         "m!",
+         "k! · (m − k)!"
+        ]
+       }
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Con m = 8 y k = 4:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "C₄⁸",
+       "der": [
+        {
+         "frac": [
+          "8!",
+          "4! · (8 − 4)!"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "8!",
+          "4! · 4!"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "8 · 7 · 6 · 5 · ",
+            "color": "producto"
+           },
+           {
+            "t": "4!",
+            "color": "producto",
+            "tachar": true
+           }
+          ],
+          [
+           "4! · ",
+           {
+            "t": "4!",
+            "tachar": true
+           }
+          ]
+         ]
+        }
+       ],
+       "nota": "Desarrollar 8! hasta 4!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "8 · 7 · 6 · 5",
+          "4!"
+         ]
+        }
+       ],
+       "nota": "Simplificar 4!"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "8 · 7 · 6 · 5",
+          {
+           "t": "4 · 3 · 2 · 1",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "nota": "Desarrollar 4!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "1680",
+          "24"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": "70"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "Las diagonales de un octógono se cortan, como máximo, en 70 puntos.",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: el octógono tiene C₂⁸ − 8 = 28 − 8 = 20 diagonales (los segmentos entre dos vértices, menos los 8 lados). En el octógono regular las 4 diagonales que pasan por el centro se cortan en un mismo punto, y hay menos de 70 puntos de corte: por eso la consigna dice «como máximo».",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 3: X ⊂ A tal que A − X = B ∩ C",
+   "enunciado": "Dados los conjuntos\nA = {1, 2, 3, 4, 5}\nB = {1, 2, 4, 6, 8}\nC = {2, 4, 5, 7}\nObtenga un conjunto X tal que X ⊂ A y A − X = B ∩ C",
+   "bloques": [
+    {
+     "texto": "Primero se calcula B ∩ C:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "B ∩ C",
+       "der": "{x / x ∈ B ∧ x ∈ C}"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "{1, 2, 4, 6, 8}",
+         "color": "producto"
+        },
+        " ∩ ",
+        {
+         "t": "{2, 4, 5, 7}",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar B y C",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "{2, 4}",
+       "nota": "Elementos que están en los dos"
+      }
+     ]
+    },
+    "Entonces la condición es A − X = {2, 4}. Por definición de diferencia, A − X = {x / x ∈ A ∧ x ∉ X}: son los elementos de A que no están en X.",
+    "Como X ⊂ A, cada elemento de A está en X o en A − X, y no en los dos. Se analiza cada elemento de A:",
+    {
+     "pasos": [
+      {
+       "der": "2 ∈ A − X y 4 ∈ A − X  ⇒  2 ∉ X y 4 ∉ X"
+      },
+      {
+       "der": "1, 3, 5 ∈ A y no están en A − X  ⇒  1, 3, 5 ∈ X"
+      }
+     ]
+    },
+    {
+     "texto": "X tiene exactamente los elementos 1, 3 y 5:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "X = {1, 3, 5}",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "seccion": "Verificación",
+     "marcador": true,
+     "bloques": [
+      "X ⊂ A porque 1, 3 y 5 son elementos de A, y X ≠ A porque 2 ∈ A y 2 ∉ X.",
+      {
+       "pasos": [
+        {
+         "izq": "A − X",
+         "der": "{1, 2, 3, 4, 5} − {1, 3, 5}"
+        },
+        {
+         "rel": "=",
+         "der": "{2, 4}"
+        },
+        {
+         "izq": "A − X",
+         "rel": "=",
+         "der": [
+          "B ∩ C ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: X = {1, 3, 5} es el único conjunto que cumple las dos condiciones, porque el análisis dice, para cada elemento de A, si tiene que estar en X o no; y X no puede tener elementos fuera de A. Es lo mismo que calcular X = A − (B ∩ C).",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "combinatoria"
+   ],
+   "marcador": "Ejercicio 4: Hallar n en Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³",
+   "enunciado": "Hallar n en: Cₙ₋₁ⁿ⁺⁵ = 7Cₙ₋₁ⁿ⁺³",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en el examen, los ejercicios 4 a 8 forman la parte «Teoría» y están numerados del 1 al 5.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Fórmula de las combinaciones sin repetición de m elementos tomados de a k:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "Cₖᵐ",
+       "der": {
+        "frac": [
+         "m!",
+         "k! · (m − k)!"
+        ]
+       }
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: en la consigna, arriba de la C va la cantidad de elementos (m) y abajo, de a cuántos se toman (k). En los dos miembros k = n − 1, y m vale n + 5 a la izquierda y n + 3 a la derecha.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Para que las combinaciones tengan sentido, n − 1 tiene que ser un natural o 0, así que n ∈ ℕ (n ≥ 1).",
+     "color": "azul"
+    },
+    {
+     "texto": "Se reemplaza la fórmula en los dos miembros y se despeja n:",
+     "unir": true
+    },
+    {
+     "notas": "arriba",
+     "pasos": [
+      {
+       "izq": "Cₙ₋₁ⁿ⁺⁵",
+       "rel": "=",
+       "der": "7 · Cₙ₋₁ⁿ⁺³"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          {
+           "t": "(n + 5)!",
+           "color": "producto"
+          },
+          {
+           "t": "(n − 1)! · (n + 5 − (n − 1))!",
+           "color": "producto"
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "frac": [
+          {
+           "t": "(n + 3)!",
+           "color": "producto"
+          },
+          {
+           "t": "(n − 1)! · (n + 3 − (n − 1))!",
+           "color": "producto"
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar la fórmula de Cₖᵐ en los dos miembros",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5)!",
+          [
+           "(n − 1)! · ",
+           {
+            "t": "6",
+            "color": "suma"
+           },
+           "!"
+          ]
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "frac": [
+          "(n + 3)!",
+          [
+           "(n − 1)! · ",
+           {
+            "t": "4",
+            "color": "suma"
+           },
+           "!"
+          ]
+         ]
+        }
+       ],
+       "nota": "Resolver n + 5 − (n − 1) = 6 y n + 3 − (n − 1) = 4",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           {
+            "t": "(n + 5) · (n + 4) · (n + 3)!",
+            "color": "producto"
+           }
+          ],
+          "(n − 1)! · 6!"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "frac": [
+          "(n + 3)!",
+          "(n − 1)! · 4!"
+         ]
+        }
+       ],
+       "nota": "Escribir (n + 5)! = (n + 5) · (n + 4) · (n + 3)!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4) · (n + 3)!",
+          [
+           "(n − 1)! · ",
+           {
+            "t": "6 · 5 · 4!",
+            "color": "producto"
+           }
+          ]
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "frac": [
+          "(n + 3)!",
+          "(n − 1)! · 4!"
+         ]
+        }
+       ],
+       "nota": "Escribir 6! = 6 · 5 · 4!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4) · (n + 3)!",
+          [
+           {
+            "t": "(n − 1)!",
+            "tachar": true
+           },
+           " · 6 · 5 · ",
+           {
+            "t": "4!",
+            "tachar": true
+           }
+          ]
+         ]
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "t": "(n − 1)!",
+         "color": "producto",
+         "tachar": true
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "t": "4!",
+         "color": "producto",
+         "tachar": true
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "frac": [
+          "(n + 3)!",
+          [
+           {
+            "t": "(n − 1)!",
+            "tachar": true
+           },
+           " · ",
+           {
+            "t": "4!",
+            "tachar": true
+           }
+          ]
+         ]
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "t": "(n − 1)!",
+         "color": "producto",
+         "tachar": true
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "t": "4!",
+         "color": "producto",
+         "tachar": true
+        }
+       ],
+       "nota": "Multiplicar los dos miembros por (n − 1)! · 4!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4) · (n + 3)!",
+          "6 · 5"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": "7 · (n + 3)!",
+       "nota": "Simplificar (n − 1)! y 4!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(n + 5) · (n + 4) · ",
+           {
+            "t": "(n + 3)!",
+            "tachar": true
+           }
+          ],
+          "6 · 5"
+         ]
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "(n + 3)!",
+           "color": "producto",
+           "tachar": true
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7 · ",
+        {
+         "t": "(n + 3)!",
+         "tachar": true
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "frac": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          {
+           "t": "(n + 3)!",
+           "color": "producto",
+           "tachar": true
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar los dos miembros por 1/(n + 3)!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4)",
+          "6 · 5"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": "7",
+       "nota": "Simplificar (n + 3)!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4)",
+          "30"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": "7"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "(n + 5) · (n + 4)",
+          {
+           "t": "30",
+           "tachar": true
+          }
+         ]
+        },
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "t": "30",
+         "color": "producto",
+         "tachar": true
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "7",
+        {
+         "t": " · 30",
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar los dos miembros por 30",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "(n + 5) · (n + 4)",
+       "rel": "=",
+       "der": "210",
+       "nota": "Simplificar 30",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "t": "n² + 4n + 5n + 20",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": "210",
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "n² + ",
+        {
+         "t": "9n",
+         "color": "suma"
+        },
+        " + 20"
+       ],
+       "rel": "=",
+       "der": "210",
+       "nota": "Sumar 4n + 5n",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        "n² + 9n + 20 ",
+        {
+         "t": "− 210",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "210 ",
+        {
+         "t": "− 210",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 210 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "n² + 9n − 190",
+       "rel": "=",
+       "der": "0"
+      }
+     ]
+    },
+    {
+     "texto": "Es una ecuación cuadrática con a = 1, b = 9 y c = −190. Se resuelve con la fórmula cuadrática:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−b ± ",
+          {
+           "raiz": "b² − 4ac"
+          }
+         ],
+         "2a"
+        ]
+       }
+      },
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−",
+          {
+           "t": "9",
+           "color": "b"
+          },
+          " ± ",
+          {
+           "raiz": [
+            {
+             "t": "9",
+             "color": "b"
+            },
+            "² − 4 · ",
+            {
+             "t": "1",
+             "color": "a"
+            },
+            " · ",
+            {
+             "t": "(−190)",
+             "color": "c"
+            }
+           ]
+          }
+         ],
+         [
+          "2 · ",
+          {
+           "t": "1",
+           "color": "a"
+          }
+         ]
+        ]
+       },
+       "nota": "Reemplazar a = 1, b = 9 y c = −190",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−9 ± ",
+          {
+           "raiz": [
+            {
+             "t": "81",
+             "color": "producto"
+            },
+            " − 4 · 1 · (−190)"
+           ]
+          }
+         ],
+         "2 · 1"
+        ]
+       },
+       "nota": "Resolver la potencia",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−9 ± ",
+          {
+           "raiz": [
+            "81 ",
+            {
+             "t": "+ 760",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         {
+          "t": "2",
+          "color": "producto"
+         }
+        ]
+       },
+       "nota": "Resolver los productos",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−9 ± ",
+          {
+           "raiz": {
+            "t": "841",
+            "color": "suma"
+           }
+          }
+         ],
+         "2"
+        ]
+       },
+       "nota": "Resolver la suma",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "n₁,₂",
+       "der": {
+        "frac": [
+         [
+          "−9 ± ",
+          {
+           "t": "29",
+           "color": "producto"
+          }
+         ],
+         "2"
+        ]
+       },
+       "nota": "√841 = 29",
+       "notaColor": "producto",
+       "llave": true
+      },
+      {
+       "rama": "n₁",
+       "der": [
+        {
+         "frac": [
+          "−9 + 29",
+          "2"
+         ]
+        },
+        " = ",
+        {
+         "frac": [
+          "20",
+          "2"
+         ]
+        },
+        " = 10"
+       ],
+       "nota": "Calcular las dos raíces",
+       "notaColor": "suma"
+      },
+      {
+       "rama": "n₂",
+       "der": [
+        {
+         "frac": [
+          "−9 − 29",
+          "2"
+         ]
+        },
+        " = ",
+        {
+         "frac": [
+          "−38",
+          "2"
+         ]
+        },
+        " = −19"
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "n₂ = −19 no sirve, porque n − 1 = −20 no es un natural ni 0: no se puede tomar de a −20 elementos. Queda n = 10.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "n = 10",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "seccion": "Verificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Con n = 10, la ecuación queda C₉¹⁵ = 7C₉¹³.",
+       "unir": true
+      },
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "C₉¹⁵",
+           "der": {
+            "frac": [
+             "15!",
+             "9! · 6!"
+            ]
+           }
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              {
+               "t": "15 · 14 · 13 · 12 · 11 · 10 · 9!",
+               "color": "producto"
+              }
+             ],
+             [
+              "9! · ",
+              {
+               "t": "6 · 5 · 4 · 3 · 2 · 1",
+               "color": "producto"
+              }
+             ]
+            ]
+           },
+           "nota": "Desarrollar 15! y 6!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              "15 · 14 · 13 · 12 · 11 · 10 · ",
+              {
+               "t": "9!",
+               "color": "producto",
+               "tachar": true
+              }
+             ],
+             [
+              {
+               "t": "9!",
+               "color": "producto",
+               "tachar": true
+              },
+              " · 6 · 5 · 4 · 3 · 2 · 1"
+             ]
+            ]
+           }
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             "15 · 14 · 13 · 12 · 11 · 10",
+             "6 · 5 · 4 · 3 · 2 · 1"
+            ]
+           },
+           "nota": "Simplificar 9!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "5005",
+             "color": "producto"
+            }
+           ],
+           "nota": "Resolver",
+           "notaColor": "producto"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "alLado": true,
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "7C₉¹³",
+           "der": [
+            "7 · ",
+            {
+             "frac": [
+              "13!",
+              "9! · 4!"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "7 · ",
+            {
+             "frac": [
+              [
+               {
+                "t": "13 · 12 · 11 · 10 · 9!",
+                "color": "producto"
+               }
+              ],
+              [
+               "9! · ",
+               {
+                "t": "4 · 3 · 2 · 1",
+                "color": "producto"
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Desarrollar 13! y 4!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "7 · ",
+            {
+             "frac": [
+              [
+               "13 · 12 · 11 · 10 · ",
+               {
+                "t": "9!",
+                "color": "producto",
+                "tachar": true
+               }
+              ],
+              [
+               {
+                "t": "9!",
+                "color": "producto",
+                "tachar": true
+               },
+               " · 4 · 3 · 2 · 1"
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "7 · ",
+            {
+             "frac": [
+              "13 · 12 · 11 · 10",
+              "4 · 3 · 2 · 1"
+             ]
+            }
+           ],
+           "nota": "Simplificar 9!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "7 · ",
+            {
+             "t": "715",
+             "color": "producto"
+            }
+           ],
+           "nota": "Resolver la fracción",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "5005",
+             "color": "producto"
+            }
+           ],
+           "nota": "Multiplicar",
+           "notaColor": "producto"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "5005",
+         "rel": "=",
+         "der": [
+          "5005 ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "sucesiones"
+   ],
+   "marcador": "Ejercicio 5: Progresión aritmética con suma 45 y producto 2640",
+   "enunciado": "La suma de tres números de una progresión aritmética es 45 y su producto es 2640 ¿Cuál es la razón positiva de la progresión?",
+   "bloques": [
+    {
+     "texto": "Los tres números son tres términos seguidos de la progresión: a₁, a₂ y a₃, con razón (diferencia) d. Con la fórmula general, a₁ y a₃ se escriben con el término del medio, a₂, y la diferencia:",
+     "unir": true
+    },
+    {
+     "seccion": "Término a₁",
+     "bloques": [
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₂",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 1 y k = 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₁",
+         "der": [
+          "a₂ ",
+          {
+           "t": "− d",
+           "color": "suma"
+          }
+         ],
+         "nota": "Resolver (1 − 2) · d",
+         "notaColor": "suma"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Término a₃",
+     "bloques": [
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "der": "aₖ + (n − k) · d"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₃",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "a",
+          {
+           "t": "₂",
+           "color": "producto"
+          },
+          " + (",
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          ") · d"
+         ],
+         "nota": "Reemplazar n = 3 y k = 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₃",
+         "der": [
+          "a₂ ",
+          {
+           "t": "+ d",
+           "color": "suma"
+          }
+         ],
+         "nota": "Resolver (3 − 2) · d",
+         "notaColor": "suma"
+        }
+       ]
+      }
+     ],
+     "alLado": true
+    },
+    {
+     "seccion": "La suma es 45",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "La suma de los tres números es 45:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": [
+          "a₁",
+          " + a₂ + ",
+          "a₃"
+         ],
+         "der": "45",
+         "reemplazos": [
+          {
+           "de": 0,
+           "hacia": {
+            "de": 0,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 2,
+           "hacia": {
+            "de": 2,
+            "en": "izq"
+           },
+           "en": "izq"
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "t": "(a₂ − d)",
+           "color": "producto"
+          },
+          " + a₂ + ",
+          {
+           "t": "(a₂ + d)",
+           "color": "producto"
+          }
+         ],
+         "der": "45",
+         "nota": "Reemplazar a₁ = a₂ − d y a₃ = a₂ + d",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "a₂ ",
+          {
+           "t": "− d",
+           "color": "suma",
+           "tachar": true
+          },
+          " + a₂ + a₂ ",
+          {
+           "t": "+ d",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "der": "45",
+         "nota": "Quitar los paréntesis"
+        },
+        {
+         "izq": "a₂ + a₂ + a₂",
+         "der": "45",
+         "nota": "Cancelar − d + d",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "3a₂",
+           "color": "suma"
+          }
+         ],
+         "der": "45",
+         "nota": "Sumar a₂ + a₂ + a₂",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "3",
+              "tachar": true
+             },
+             "a₂"
+            ],
+            {
+             "t": "3",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            "45",
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 3 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₂",
+         "der": "15"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "El producto es 2640",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "El producto de los tres números es 2640:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": [
+          "a₁",
+          " · a₂ · ",
+          "a₃"
+         ],
+         "der": "2640",
+         "reemplazos": [
+          {
+           "de": 0,
+           "hacia": {
+            "de": 0,
+            "a": 2,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 2,
+           "hacia": {
+            "de": 4,
+            "a": 6,
+            "en": "izq"
+           },
+           "en": "izq"
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          {
+           "t": "a₂",
+           "color": "producto"
+          },
+          {
+           "t": " − d)",
+           "color": "producto"
+          },
+          " · a₂ · ",
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          {
+           "t": "a₂",
+           "color": "producto"
+          },
+          {
+           "t": " + d)",
+           "color": "producto"
+          }
+         ],
+         "der": "2640",
+         "nota": "Reemplazar a₁ = a₂ − d y a₃ = a₂ + d",
+         "notaColor": "producto",
+         "reemplazos": [
+          {
+           "de": 1,
+           "hacia": {
+            "de": 1,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 3,
+           "hacia": {
+            "de": 3,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 5,
+           "hacia": {
+            "de": 5,
+            "en": "izq"
+           },
+           "en": "izq"
+          }
+         ]
+        },
+        {
+         "izq": [
+          "(",
+          {
+           "t": "15",
+           "color": "producto"
+          },
+          " − d) · ",
+          {
+           "t": "15",
+           "color": "producto"
+          },
+          " · (",
+          {
+           "t": "15",
+           "color": "producto"
+          },
+          " + d)"
+         ],
+         "der": "2640",
+         "nota": "Reemplazar a₂ = 15",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "15 · ",
+           "color": "producto"
+          },
+          "(15 − d) · (15 + d)"
+         ],
+         "der": "2640",
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "15 · ",
+          {
+           "t": "(15² − d²)",
+           "color": "producto"
+          }
+         ],
+         "der": "2640",
+         "nota": [
+          "Diferencia de cuadrados:",
+          "(u − v) · (u + v) = u² − v²"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "15 · (",
+          {
+           "t": "225",
+           "color": "producto"
+          },
+          " − d²)"
+         ],
+         "der": "2640",
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "15",
+              "tachar": true
+             },
+             " · (225 − d²)"
+            ],
+            {
+             "t": "15",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            "2640",
+            {
+             "t": "15",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 15 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "225 − d²",
+         "der": "176"
+        },
+        {
+         "izq": [
+          "225 − d² ",
+          {
+           "t": "− 225",
+           "color": "suma"
+          }
+         ],
+         "der": [
+          "176 ",
+          {
+           "t": "− 225",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 225 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "−d²",
+         "der": "−49"
+        },
+        {
+         "izq": [
+          "−d² · ",
+          {
+           "t": "(−1)",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "−49 · ",
+          {
+           "t": "(−1)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar por −1 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "d²",
+         "der": "49"
+        },
+        {
+         "izq": [
+          {
+           "raiz": "d²"
+          }
+         ],
+         "der": [
+          {
+           "raiz": "49"
+          }
+         ],
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|d|",
+         "der": "7",
+         "nota": "√(d²) = |d|",
+         "llave": true
+        },
+        {
+         "rama": "d₁",
+         "der": "7"
+        },
+        {
+         "rama": "d₂",
+         "der": "−7"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "La consigna pide la razón positiva, así que d = 7. Con a₂ = 15 y d = 7:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "a₁",
+       "der": "a₂ − d"
+      },
+      {
+       "izq": "a₁",
+       "der": [
+        {
+         "t": "15",
+         "color": "producto"
+        },
+        " − ",
+        {
+         "t": "7",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar a₂ = 15 y d = 7",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a₁",
+       "der": "8"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "izq": "a₃",
+       "der": "a₂ + d"
+      },
+      {
+       "izq": "a₃",
+       "der": [
+        {
+         "t": "15",
+         "color": "producto"
+        },
+        " + ",
+        {
+         "t": "7",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar a₂ = 15 y d = 7",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "a₃",
+       "der": "22"
+      }
+     ],
+     "alLado": true
+    },
+    {
+     "texto": "Nota para el estudiante: con d = −7 salen los mismos números en el orden inverso: 22, 15 y 8.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Verificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": [
+          "8 + 15 + 22 = 45 ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "der": [
+          "8 · 15 · 22 = 2640 ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "La razón positiva de la progresión es d = 7 (los números son a₁ = 8, a₂ = 15 y a₃ = 22).",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "temas": [
+    "algebra-de-boole"
+   ],
+   "marcador": "Ejercicio 6: Simplificar (A + B)(A̅ + C)(B + C)",
+   "enunciado": "Simplifique por algebra de Boole (A + B)(A̅ + C)(B + C)",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: el complemento se escribe con prima (A' es A̅, «A negado»), porque la barra de arriba no se puede escribir en un renglón.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Se simplifica paso a paso con las leyes del álgebra de Boole:",
+     "unir": true
+    },
+    {
+     "notas": "arriba",
+     "pasos": [
+      {
+       "izq": "F",
+       "rel": "=",
+       "der": "(A + B)·(A' + C)·(B + C)"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A + B)·(A' + C)·(B + C",
+        {
+         "t": " + 0",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Identidad: X + 0 = X",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A + B)·(A' + C)·(B + C + ",
+        {
+         "t": "A·A'",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Complemento: X·X' = 0",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A + B)·(A' + C)·",
+        {
+         "t": "[(B + C + A)·(B + C + A')]",
+         "color": "producto"
+        }
+       ],
+       "nota": "Distributividad: X + Y·Z = (X + Y)·(X + Z), con X = B + C",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A + B)·(A' + C)·",
+        {
+         "t": "(B + C + A)·(B + C + A')",
+         "color": "producto"
+        }
+       ],
+       "nota": "Asociatividad: quitar los corchetes",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A + B)·",
+        {
+         "t": "(A + B + C)",
+         "color": "producto"
+        },
+        "·(A' + C)·",
+        {
+         "t": "(A' + C + B)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Conmutatividad: ordenar los términos y los factores",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "(A + B)",
+         "color": "producto"
+        },
+        "·(A' + C)·(A' + C + B)"
+       ],
+       "nota": "Absorción total: X·(X + Y) = X, con X = A + B",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A + B)·",
+        {
+         "t": "(A' + C)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Absorción total: X·(X + Y) = X, con X = A' + C",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "F = (A + B)·(A' + C)",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: este ejercicio es un caso especial del teorema del consenso, en su forma para productos de sumas: (X + Y)·(X' + Z)·(Y + Z) = (X + Y)·(X' + Z), con X = A, Y = B y Z = C. El factor B + C es el consenso de A + B y A' + C, y por eso se puede quitar. El desarrollo de arriba es la demostración de ese teorema.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "temas": [
+    "funciones"
+   ],
+   "marcador": "Ejercicio 7: Codominio B de f(x) = |x − 2| − x sobreyectiva",
+   "enunciado": "Si la función f : ℝ → B ⊆ ℝ tal que f(x) = |x − 2| − x es sobreyectiva, determine el conjunto B",
+   "bloques": [
+    {
+     "texto": "f es sobreyectiva cuando todo elemento del codominio B es imagen de algún x del dominio, es decir, cuando B es igual a la imagen de f. Por eso hay que hallar la imagen de f.",
+     "color": "azul"
+    },
+    {
+     "seccion": "f como función por tramos",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Por la definición de valor absoluto, aplicada a lo de adentro del valor absoluto (x − 2):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|x − 2|",
+         "der": {
+          "sistema": [
+           "x − 2,       si x − 2 ≥ 0",
+           "−(x − 2),   si x − 2 < 0"
+          ]
+         }
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "x − 2 ≥ 0 cuando x ≥ 2, y x − 2 < 0 cuando x < 2. Se reemplaza en cada tramo:",
+       "unir": true
+      },
+      {
+       "seccion": "Tramo x ≥ 2",
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "f(x)",
+           "der": [
+            {
+             "t": "x − 2",
+             "color": "producto"
+            },
+            " − x"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "x",
+             "tachar": true
+            },
+            " − 2 ",
+            {
+             "t": "− x",
+             "tachar": true
+            }
+           ],
+           "nota": "Reemplazar |x − 2| = x − 2"
+          },
+          {
+           "rel": "=",
+           "der": "−2",
+           "nota": "Cancelar x − x",
+           "notaColor": "suma"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Tramo x < 2",
+       "alLado": true,
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "f(x)",
+           "der": [
+            {
+             "t": "−(x − 2)",
+             "color": "producto"
+            },
+            " − x"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "−x + 2",
+             "color": "producto"
+            },
+            " − x"
+           ],
+           "nota": "Quitar el paréntesis",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "2 − 2x",
+             "color": "suma"
+            }
+           ],
+           "nota": "Agrupar −x − x = −2x",
+           "notaColor": "suma"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(x)",
+         "der": {
+          "sistema": [
+           "−2,        si x ≥ 2",
+           "2 − 2x,   si x < 2"
+          ]
+         }
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Imagen de f",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Se busca el dominio de la relación inversa: en cada tramo se despeja x en función de y, y se ve para qué valores de y existe x dentro del tramo.",
+       "unir": true
+      },
+      {
+       "seccion": "Tramo x ≥ 2",
+       "bloques": [
+        {
+         "texto": "En este tramo f(x) = −2 para todo x ≥ 2 (por ejemplo, f(2) = −2). El único valor que toma es y = −2."
+        }
+       ]
+      },
+      {
+       "seccion": "Tramo x < 2",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "y",
+           "rel": "=",
+           "der": "2 − 2x"
+          },
+          {
+           "izq": [
+            "y ",
+            {
+             "t": "− 2",
+             "color": "suma"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "t": "2",
+             "tachar": true
+            },
+            " − 2x ",
+            {
+             "t": "− 2",
+             "color": "suma",
+             "tachar": true
+            }
+           ],
+           "nota": "Restar 2 en los dos miembros",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "y − 2",
+           "rel": "=",
+           "der": "−2x"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "y − 2",
+              {
+               "t": "−2",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               {
+                "t": "−2",
+                "tachar": true
+               },
+               "x"
+              ],
+              {
+               "t": "−2",
+               "color": "producto",
+               "tachar": true
+              }
+             ]
+            }
+           ],
+           "nota": "Dividir por −2 en los dos miembros",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "y − 2",
+              "−2"
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": "x"
+          },
+          {
+           "izq": "x",
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "y − 2",
+              "−2"
+             ]
+            }
+           ],
+           "nota": "Escribir la igualdad al revés"
+          },
+          {
+           "izq": "x",
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              {
+               "t": "2 − y",
+               "color": "producto"
+              },
+              {
+               "t": "2",
+               "color": "producto"
+              }
+             ],
+             "color": "producto"
+            }
+           ],
+           "nota": "Multiplicar numerador y denominador por −1",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "texto": "Ese x tiene que estar en el tramo, es decir, cumplir la condición x < 2:",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "x",
+           "rel": "<",
+           "der": "2"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              {
+               "t": "2 − y",
+               "color": "producto"
+              },
+              {
+               "t": "2",
+               "color": "producto"
+              }
+             ],
+             "color": "producto"
+            }
+           ],
+           "rel": "<",
+           "der": "2",
+           "nota": [
+            "Reemplazar x por la expresión que",
+            "se despejó en función de y"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "2 − y",
+              {
+               "t": "2",
+               "tachar": true
+              }
+             ]
+            },
+            {
+             "t": " · ",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           "rel": "<",
+           "der": [
+            "2",
+            {
+             "t": " · 2",
+             "color": "producto"
+            }
+           ],
+           "nota": [
+            "Multiplicar por 2 en los dos miembros",
+            "(positivo, no cambia la desigualdad)"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "izq": "2 − y",
+           "rel": "<",
+           "der": "4"
+          },
+          {
+           "izq": [
+            "2 − y ",
+            {
+             "t": "− 2",
+             "color": "suma"
+            }
+           ],
+           "rel": "<",
+           "der": [
+            "4 ",
+            {
+             "t": "− 2",
+             "color": "suma"
+            }
+           ],
+           "nota": "Restar 2 en los dos miembros",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "−y",
+           "rel": "<",
+           "der": "2"
+          },
+          {
+           "izq": [
+            "−y · ",
+            {
+             "t": "(−1)",
+             "color": "producto"
+            }
+           ],
+           "rel": ">",
+           "der": [
+            "2 · ",
+            {
+             "t": "(−1)",
+             "color": "producto"
+            }
+           ],
+           "nota": [
+            "Multiplicar por −1 en los dos miembros",
+            "(negativo, cambia la desigualdad)"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "izq": "y",
+           "rel": ">",
+           "der": "−2"
+          }
+         ]
+        },
+        {
+         "texto": "En este tramo f toma todos los valores mayores que −2."
+        }
+       ]
+      },
+      {
+       "texto": "La imagen es la unión de lo que toma f en los dos tramos:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "Im f",
+         "der": "{−2} ∪ (−2, +∞)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "[",
+           "color": "producto"
+          },
+          "−2, +∞)"
+         ],
+         "nota": "El −2 cierra el intervalo por la izquierda",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: la consigna no pide el gráfico de f; se hace a modo ilustrativo, para ver la imagen [−2, +∞) en el eje y.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
+      },
+      {
+       "generador": "funcion",
+       "op": {
+        "filas": [
+         {
+          "nombre": "f",
+          "texto": "x => 2 - 2*x",
+          "color": "#1971c2",
+          "dominio": "x < 2"
+         },
+         {
+          "nombre": "f",
+          "texto": "x => -2",
+          "color": "#1971c2",
+          "dominio": "x >= 2"
+         }
+        ],
+        "xMin": "-2",
+        "xMax": "5",
+        "yAuto": false,
+        "yMin": "-3",
+        "yMax": "5",
+        "tamano": "mini",
+        "escalaIgual": true,
+        "tamNumeros": "S",
+        "fuente": "normal",
+        "grosor": "normal",
+        "cuadricula": true,
+        "cuadrada": true,
+        "soloEnteros": true,
+        "ocultarNumeros": false,
+        "referencia": false,
+        "posReferencia": "arriba",
+        "marcarExtremos": true,
+        "titulos": false
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "Im f = [−2, +∞)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": "centro"
+      }
+     ]
+    },
+    {
+     "texto": "Para que f sea sobreyectiva, el codominio tiene que ser igual a la imagen:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "B = [−2, +∞)",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: si B tuviera algún número menor que −2, ese número no sería imagen de ningún x y f no sería sobreyectiva.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 8: Demostrar |z/w| = |z|/|w|",
+   "enunciado": [
+    [
+     "Si z, w ∈ ℂ demostrar |",
+     {
+      "frac": [
+       "z",
+       "w"
+      ]
+     },
+     "| = ",
+     {
+      "frac": [
+       "|z|",
+       "|w|"
+      ]
+     },
+     " con w ≠ 0 + 0i"
+    ]
+   ],
+   "bloques": [
+    {
+     "seccion": "Demostración",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Hipótesis: z = a + bi y w = c + di, con a, b, c, d ∈ ℝ y w ≠ 0 + 0i. Como w ≠ 0 + 0i, c y d no son los dos 0, así que c² + d² ≠ 0.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "Tesis: |",
+          {
+           "frac": [
+            "z",
+            "w"
+           ]
+          },
+          "| = ",
+          {
+           "frac": [
+            "|z|",
+            "|w|"
+           ]
+          }
+         ],
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Se usa la definición de módulo: |a + bi| = √(a² + b²). Se parte del miembro izquierdo de la tesis y se llega al miembro derecho."
+      },
+      {
+       "texto": "Primero se escribe el cociente en forma binómica:",
+       "unir": true
+      },
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": [
+          {
+           "frac": [
+            "z",
+            "w"
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            "a + bi",
+            "c + di"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             "(a + bi)",
+             {
+              "t": " · (c − di)",
+              "color": "producto"
+             }
+            ],
+            [
+             "(c + di)",
+             {
+              "t": " · (c − di)",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Multiplicar numerador y denominador por el conjugado del denominador",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "ac − adi + bci − bdi²",
+             "color": "producto"
+            },
+            {
+             "t": "c² − (di)²",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Numerador: distributiva",
+          "Denominador: diferencia de cuadrados, (c + di)(c − di) = c² − (di)²"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "ac − adi + bci − bdi²",
+            [
+             "c² − ",
+             {
+              "t": "d² · i²",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Distribuir la potencia: (di)² = d² · i²",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             "ac − adi + bci − bd · ",
+             {
+              "t": "(−1)",
+              "color": "producto"
+             }
+            ],
+            [
+             "c² − d² · ",
+             {
+              "t": "(−1)",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Reemplazar i² = (−1)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             "ac − adi + bci ",
+             {
+              "t": "+ bd",
+              "color": "producto"
+             }
+            ],
+            [
+             "c² ",
+             {
+              "t": "+ d²",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             {
+              "t": "(ac + bd) + (bc − ad)i",
+              "color": "producto"
+             }
+            ],
+            "c² + d²"
+           ]
+          }
+         ],
+         "nota": "Agrupar la parte real y la parte imaginaria",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "ac + bd",
+            "c² + d²"
+           ]
+          },
+          {
+           "t": " + ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            "bc − ad",
+            "c² + d²"
+           ]
+          },
+          "i"
+         ],
+         "nota": "Separar en parte real y parte imaginaria",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Ahora el módulo, con la definición:",
+       "unir": true
+      },
+      {
+       "notas": "arriba",
+       "tam": "S",
+       "pasos": [
+        {
+         "izq": [
+          "|",
+          {
+           "frac": [
+            "z",
+            "w"
+           ]
+          },
+          "|"
+         ],
+         "der": [
+          {
+           "raiz": [
+            "(",
+            {
+             "frac": [
+              "ac + bd",
+              "c² + d²"
+             ]
+            },
+            ")² + (",
+            {
+             "frac": [
+              "bc − ad",
+              "c² + d²"
+             ]
+            },
+            ")²"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": [
+            {
+             "frac": [
+              {
+               "t": "(ac + bd)²",
+               "color": "producto"
+              },
+              {
+               "t": "(c² + d²)²",
+               "color": "producto"
+              }
+             ],
+             "color": "producto"
+            },
+            " + ",
+            {
+             "frac": [
+              {
+               "t": "(bc − ad)²",
+               "color": "producto"
+              },
+              {
+               "t": "(c² + d²)²",
+               "color": "producto"
+              }
+             ],
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Distribuir la potencia en cada fracción",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             {
+              "t": "(ac + bd)² + (bc − ad)²",
+              "color": "suma"
+             },
+             {
+              "t": "(c² + d²)²",
+              "color": "suma"
+             }
+            ],
+            "color": "suma"
+           }
+          }
+         ],
+         "nota": "Sumar las fracciones (tienen el mismo denominador)",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             [
+              {
+               "t": "a²c² ",
+               "color": "producto"
+              },
+              {
+               "t": "+ 2abcd",
+               "color": "producto",
+               "tachar": true
+              },
+              {
+               "t": " + b²d² + b²c² ",
+               "color": "producto"
+              },
+              {
+               "t": "− 2abcd",
+               "color": "producto",
+               "tachar": true
+              },
+              {
+               "t": " + a²d²",
+               "color": "producto"
+              }
+             ],
+             "(c² + d²)²"
+            ]
+           }
+          }
+         ],
+         "nota": "Cuadrado de un binomio: (u ± v)² = u² ± 2uv + v²",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             "a²c² + b²d² + b²c² + a²d²",
+             "(c² + d²)²"
+            ]
+           }
+          }
+         ],
+         "nota": "Cancelar + 2abcd − 2abcd",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             [
+              {
+               "t": "a²c² + a²d²",
+               "color": "producto"
+              },
+              " + b²c² + b²d²"
+             ],
+             "(c² + d²)²"
+            ]
+           }
+          }
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             [
+              {
+               "t": "a² · (",
+               "color": "producto"
+              },
+              "c²",
+              {
+               "t": " + ",
+               "color": "producto"
+              },
+              "d²",
+              {
+               "t": ")",
+               "color": "producto"
+              },
+              " + b²c² + b²d²"
+             ],
+             "(c² + d²)²"
+            ]
+           }
+          }
+         ],
+         "nota": "Sacar factor común a²",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             [
+              "a² · (c² + d²) + ",
+              {
+               "t": "b² · (",
+               "color": "producto"
+              },
+              "c²",
+              {
+               "t": " + ",
+               "color": "producto"
+              },
+              "d²",
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "(c² + d²)²"
+            ]
+           }
+          }
+         ],
+         "nota": "Sacar factor común b²",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             [
+              {
+               "t": "(c² + d²) · (",
+               "color": "producto"
+              },
+              "a²",
+              {
+               "t": " + ",
+               "color": "producto"
+              },
+              "b²",
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "(c² + d²)²"
+            ]
+           }
+          }
+         ],
+         "nota": "Sacar factor común (c² + d²)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             [
+              {
+               "t": "(c² + d²)",
+               "tachar": true
+              },
+              " · (a² + b²)"
+             ],
+             [
+              {
+               "t": "(c² + d²)",
+               "color": "producto",
+               "tachar": true
+              },
+              {
+               "t": " · (c² + d²)",
+               "color": "producto"
+              }
+             ]
+            ]
+           }
+          }
+         ],
+         "nota": "Escribir el cuadrado como producto",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": {
+            "frac": [
+             "a² + b²",
+             "c² + d²"
+            ]
+           }
+          }
+         ],
+         "nota": "Simplificar (c² + d²), que no es 0",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "raiz": "a² + b²"
+            },
+            {
+             "raiz": "c² + d²"
+            }
+           ],
+           "color": "producto"
+          }
+         ],
+         "nota": "Raíz de un cociente: cociente de las raíces",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "|z|",
+             "color": "producto"
+            },
+            {
+             "t": "|w|",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Definición de módulo:",
+          "√(a² + b²) = |z| y √(c² + d²) = |w|"
+         ],
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Partiendo del miembro izquierdo se llegó al miembro derecho. Queda demostrado:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "|",
+          {
+           "frac": [
+            "z",
+            "w"
+           ]
+          },
+          "| = ",
+          {
+           "frac": [
+            "|z|",
+            "|w|"
+           ]
+          },
+          "  para todo z, w ∈ ℂ con w ≠ 0 + 0i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: también se puede demostrar con la forma polar (al dividir, los módulos se dividen y los argumentos se restan) o con la propiedad z · z̄ = |z|².",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

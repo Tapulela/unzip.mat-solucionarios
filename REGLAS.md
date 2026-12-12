@@ -303,6 +303,11 @@ Antes de entregar, cada resolución cumple:
   su término: no hace falta escribir el factor como «1,5» ni cambiar el JSON.
 - **Definición y después reemplazo.** Si se usa una definición (A Δ B, A − B, Aᶜ),
   primero se escribe la definición y en el renglón siguiente se reemplaza.
+- **Las verificaciones, con colores**: una verificación es un desarrollo más, con lo
+  que cambia en cada paso y su nota en el color del paso (violeta para multiplicar,
+  distribuir o reemplazar, verde para sumar, restar o simplificar una suma), las
+  flechas de la distributiva y el tachado de lo que se cancela. No va en gris ni en
+  tinta sola.
 - **Las cuentas simples no llevan nota** (sumar o restar números, «Sumar 3 + 9 + 5»).
   Sí la llevan si la nota agrega una interpretación («Sumar todas las zonas», «Restar
   del total»).
@@ -1214,8 +1219,30 @@ No hace falta hacerlo a mano, pero conviene saberlo para no pelear con el result
   + 6(k + 3)]» salen solo de k hacia 2k y 7; el (k + 1) de afuera no lleva flechas
   porque sigue multiplicando al corchete (aunque el corchete pase a paréntesis). Un PDF
   generado antes de ese ajuste (11 de diciembre de 2026) tiene flechas de más: se
-  regenera.
+  regenera. Al revés, un producto que es un término de la suma que se distribuye no
+  lleva flechas propias: en «(a + bi) · [(a + b) + (a − b)i]» las flechas salen de a y
+  de bi hacia (a + b) y (a − b)i, y no de la i hacia a y b, porque (a − b)i se
+  multiplica entero. Un PDF generado antes de ese ajuste (12 de diciembre de 2026)
+  puede tener esas flechas de más: se regenera.
+- **Distributiva en dos pasos con un factor que es una suma**: si en el renglón
+  siguiente el factor sigue escrito entero multiplicando a cada término
+  («(a + bi) · [(a + b) + (a − b)i]» → «(a + bi) · (a + b) + (a + bi) · [(a − b)i]»),
+  sale una sola flecha desde todo el factor hacia cada término, y no una desde a y
+  otra desde bi. En el paso siguiente, el término que no es una suma va entre
+  corchetes («[(a − b)i]») y (a + bi) se reparte entero sobre a y b: «(a + bi) · a +
+  (a + bi) · b + (a + bi) · ai − (a + bi) · bi», con las flechas desde todo (a + bi)
+  hacia la a y la b de adentro del corchete. Recién después se reparte cada término:
+  «a · a + bi · a + …», con las flechas desde a, b, ai y bi hacia los términos de
+  (a + bi). Si el renglón siguiente no deja (a + bi) entero, un corchete con un solo
+  término después de « · » es un factor entero y las flechas salen de él.
 - Lo que va al lado (`alLado`) y no entra a lo ancho queda debajo, con un aviso.
+- **Las notas de un desarrollo van a la derecha** y solo sube arriba de su renglón la
+  que no entra antes del borde de la hoja: primero la del renglón más ancho, hasta
+  que las demás entran en su columna. Si el desarrollo se parte entre hojas, cada
+  hoja calcula su propia columna con sus renglones (en la hoja con renglones más
+  angostos, las notas quedan más a la izquierda). No hace falta `"notas": "arriba"` para un
+  desarrollo con algunos renglones largos (un PDF generado antes del 12 de diciembre
+  de 2026 tiene esas notas afuera de la hoja: se regenera).
 - El recuadro (`caja`) se mide con lo que se dibuja: abarca entera una raíz (√) o un
   exponente al final del renglón, sin pisarlos, y deja margen en los cuatro lados:
   ni el gancho de una raíz ni un paréntesis alto tocan el borde.
