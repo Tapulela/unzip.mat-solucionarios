@@ -1,0 +1,2087 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 12 de marzo de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 12/03/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 12/03/2025 (consigna.png, en esta carpeta); el grafo del ejercicio 2, según el redibujo del docente (con la diagonal de r a s)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 1: Ley de exportación",
+   "enunciado": "La ley de exportación dice que [(P ∧ Q) → R] → [P → (Q → R)]; demuéstrela con las reglas de inferencia.",
+   "bloques": [
+    {
+     "texto": "Se demuestra con la regla de la prueba condicional: para probar un condicional se supone su antecedente y, con las reglas de inferencia, se deduce su consecuente. Como el consecuente también es un condicional, se repite la regla con P y con Q.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: reglas que se usan. Adjunción: de A y de B se deduce A ∧ B. Modus ponens: de A → B y de A se deduce B. Prueba condicional: si al suponer A se deduce B, queda probado A → B (y el supuesto A se descarga).",
+     "color": "gris",
+     "tam": "S",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "tabla": [
+         [
+          "",
+          "Proposición",
+          "Justificación"
+         ],
+         [
+          "1",
+          "(P ∧ Q) → R",
+          "Supuesto (antecedente)"
+         ],
+         [
+          "2",
+          "P",
+          "Supuesto (antecedente)"
+         ],
+         [
+          "3",
+          "Q",
+          "Supuesto (antecedente)"
+         ],
+         [
+          "4",
+          "P ∧ Q",
+          "Adjunción en 2 y 3"
+         ],
+         [
+          "5",
+          "R",
+          "Modus ponens en 1 y 4"
+         ],
+         [
+          "6",
+          "Q → R",
+          "Prueba condicional de 3 a 5"
+         ],
+         [
+          "7",
+          "P → (Q → R)",
+          "Prueba condicional de 2 a 6"
+         ],
+         [
+          "8",
+          "[(P ∧ Q) → R] → [P → (Q → R)]",
+          "Prueba condicional de 1 a 7"
+         ]
+        ],
+        "lineas": true,
+        "alinear": [
+         "der",
+         "izq",
+         "izq"
+        ]
+       }
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Los tres supuestos se descargaron en los pasos 6, 7 y 8, así que la proposición del paso 8 se deduce sin premisas: es una tautología.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "[(P ∧ Q) → R] → [P → (Q → R)] es una tautología (ley de exportación)",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede demostrar con una tabla de verdad, o simplificando con las leyes del álgebra proposicional (ley del condicional, De Morgan y asociativa) hasta llegar a V. Se eligió la deducción porque es lo que pide la consigna.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "relaciones-binarias"
+   ],
+   "marcador": "Ejercicio 2: Relación dada por su grafo",
+   "enunciado": "Dado el grafo, escriba la relación, analice las propiedades y clasifíquela.",
+   "bloques": [
+    {
+     "texto": "Grafo de la consigna:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "generador": "relaciones",
+     "op": {
+      "filas": [
+       {
+        "nombre": "A",
+        "texto": "{p, q, r, s}",
+        "color": "#1971c2"
+       },
+       {
+        "nombre": "R",
+        "texto": "{(p, r), (p, s), (q, q), (q, r), (q, s), (r, p), (r, q), (r, r), (r, s), (s, p), (s, q)}",
+        "base": "A × A",
+        "color": "#e03131"
+       }
+      ],
+      "cartesiano": false,
+      "sagital": false,
+      "grafo": true,
+      "escribir": false,
+      "mostrarDef": false,
+      "dominio": false,
+      "propiedades": false,
+      "clases": false,
+      "titulos": false,
+      "ancho": "angosto"
+     }
+    },
+    {
+     "seccion": "La relación",
+     "marcador": "La relación",
+     "bloques": [
+      {
+       "texto": "Cada flecha del grafo, de un vértice x a un vértice y, es un par (x, y) de la relación; cada lazo es un par (x, x). La relación está definida en el conjunto de los vértices:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = {p, q, r, s}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "R = {(p, r), (p, s), (q, q), (q, r), (q, s), (r, p), (r, q), (r, r), (r, s), (s, p), (s, q)}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad reflexiva",
+     "marcador": "Propiedad reflexiva",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x: x ∈ A → (x, x) ∈ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x: x ∈ {p, q, r, s} → (x, x) ∈ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x = p  ⇒  p ∈ A → (p, p) ∈ R",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para x = p la proposición es falsa (p no tiene lazo), por lo tanto R no es reflexiva.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es reflexiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Como la propiedad reflexiva no se cumple, cabe la posibilidad de que la relación sea arreflexiva, por lo tanto corresponde un análisis de dicha propiedad.",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "seccion": "Análisis de la propiedad arreflexiva",
+     "marcador": "Propiedad arreflexiva",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x: x ∈ A → (x, x) ∉ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x: x ∈ {p, q, r, s} → (x, x) ∉ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x = q  ⇒  q ∈ A → (q, q) ∉ R",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para x = q la proposición es falsa (q tiene lazo), por lo tanto R no es arreflexiva.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es arreflexiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad simétrica",
+     "marcador": "Propiedad simétrica",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x, y ∈ A: (x, y) ∈ R → (y, x) ∈ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x, y ∈ {p, q, r, s}: (x, y) ∈ R → (y, x) ∈ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x = r, y = s  ⇒  (r, s) ∈ R → (s, r) ∈ R",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para x = r e y = s la proposición es falsa (la diagonal va de r a s y no vuelve), por lo tanto R no es simétrica.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es simétrica.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "seccion": "Análisis de la propiedad asimétrica",
+     "marcador": "Propiedad asimétrica",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x, y ∈ A: (x, y) ∈ R → (y, x) ∉ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x, y ∈ {p, q, r, s}: (x, y) ∈ R → (y, x) ∉ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x = p, y = s  ⇒  (p, s) ∈ R → (s, p) ∉ R",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para x = p e y = s la proposición es falsa, por lo tanto R no es asimétrica.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es asimétrica.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad antisimétrica",
+     "marcador": "Propiedad antisimétrica",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x, y ∈ A: [(x, y) ∈ R ∧ (y, x) ∈ R] → x = y",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x, y ∈ {p, q, r, s}: [(x, y) ∈ R ∧ (y, x) ∈ R] → x = y",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x = p, y = s  ⇒  [(p, s) ∈ R ∧ (s, p) ∈ R] → p = s",
+         "valores": [
+          "V",
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para x = p e y = s la proposición es falsa, por lo tanto R no es antisimétrica.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es antisimétrica.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad transitiva",
+     "marcador": "Propiedad transitiva",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x, y, z ∈ A: [(x, y) ∈ R ∧ (y, z) ∈ R] → (x, z) ∈ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x, y, z ∈ {p, q, r, s}: [(x, y) ∈ R ∧ (y, z) ∈ R] → (x, z) ∈ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x = p, y = s, z = p  ⇒  [(p, s) ∈ R ∧ (s, p) ∈ R] → (p, p) ∈ R",
+         "valores": [
+          "V",
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para x = p, y = s y z = p la proposición es falsa, por lo tanto R no es transitiva.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es transitiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Como la propiedad transitiva no se cumple, cabe la posibilidad de que la relación sea atransitiva, por lo tanto corresponde un análisis de dicha propiedad.",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "seccion": "Análisis de la propiedad atransitiva",
+     "marcador": "Propiedad atransitiva",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x, y, z ∈ A: [(x, y) ∈ R ∧ (y, z) ∈ R] → (x, z) ∉ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "∀x, y, z ∈ {p, q, r, s}: [(x, y) ∈ R ∧ (y, z) ∈ R] → (x, z) ∉ R",
+       "color": "azul",
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x = q, y = q, z = q  ⇒  [(q, q) ∈ R ∧ (q, q) ∈ R] → (q, q) ∉ R",
+         "valores": [
+          "V",
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para x = q, y = q y z = q la proposición es falsa, por lo tanto R no es atransitiva.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es atransitiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Clasificación",
+     "marcador": "Clasificación",
+     "bloques": [
+      {
+       "texto": "Para ser de equivalencia tiene que ser reflexiva, simétrica y transitiva, y R no cumple ninguna de las tres. Para ser de orden amplio tiene que ser reflexiva, antisimétrica y transitiva, y para ser de orden estricto, arreflexiva, asimétrica y transitiva: R no cumple ninguna de esas propiedades.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es de equivalencia ni de orden (ni amplio ni estricto).",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "polinomios"
+   ],
+   "marcador": "Ejercicio 3: R = MCM/MCD de P y Q",
+   "enunciado": [
+    "Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²), n > 0, y además con los datos P(0) = 2n³, Q(0) = 0, Q(3) = −120, calcular",
+    [
+     "R = ",
+     {
+      "frac": [
+       "MCM",
+       "MCD"
+      ]
+     }
+    ]
+   ],
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la consigna no dice el coeficiente principal de P ni de Q, y con cualquier valor habría infinitas respuestas. Se asume, como es habitual al hablar de MCD y MCM de polinomios, que P y Q son mónicos (coeficiente principal 1).",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Forma de P y Q",
+     "marcador": "Forma de P y Q",
+     "bloques": [
+      {
+       "texto": "El MCD se factoriza:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "MCD(P, Q)",
+         "rel": "=",
+         "der": "x² − n²"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(x − n)(x + n)",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Diferencia de cuadrados:",
+          "u² − v² = (u − v)(u + v)"
+         ],
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "P y Q son de tercer grado y los dos son divisibles por (x − n)(x + n), así que a cada uno le falta un factor de primer grado, x − α en P y x − β en Q (con α ≠ β, porque si no el MCD sería de tercer grado). Como son mónicos:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "P(x)",
+         "rel": "=",
+         "der": "(x − n)(x + n)(x − α)"
+        },
+        {
+         "izq": "Q(x)",
+         "rel": "=",
+         "der": "(x − n)(x + n)(x − β)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Dato Q(0) = 0",
+     "marcador": "Dato Q(0) = 0",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Q(0)",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          "(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − n)(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " + n)(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − β)"
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Reemplazar x = 0 en Q(x)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(−n)",
+           "color": "suma"
+          },
+          " · ",
+          {
+           "t": "n",
+           "color": "suma"
+          },
+          " · ",
+          {
+           "t": "(−β)",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Resolver los paréntesis",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "n²β",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "n²",
+              "color": "producto",
+              "tachar": true
+             },
+             "β"
+            ],
+            {
+             "t": "n²",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "0",
+            {
+             "t": "n²",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Dividir los dos miembros por n²",
+          "(n > 0, así que n² ≠ 0)"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "der": "β = 0",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "Q(x)",
+         "rel": "=",
+         "der": [
+          "(x − n)(x + n)(x − ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          ")"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(x − n)(x + n) · ",
+          {
+           "t": "x",
+           "color": "suma"
+          }
+         ],
+         "nota": "Resolver x − 0",
+         "notaColor": "suma"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Dato Q(3) = −120",
+     "marcador": "Dato Q(3) = −120",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "Q(3)",
+         "rel": "=",
+         "der": "−120"
+        },
+        {
+         "izq": [
+          "(",
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          " − n)(",
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          " + n) · ",
+          {
+           "t": "3",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "−120",
+         "nota": "Reemplazar x = 3 en Q(x)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(3² − n²)",
+           "color": "producto"
+          },
+          " · 3"
+         ],
+         "rel": "=",
+         "der": "−120",
+         "nota": [
+          "Diferencia de cuadrados:",
+          "(u − v)(u + v) = u² − v²"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(9 − n²)",
+           "color": "producto"
+          },
+          " · 3"
+         ],
+         "rel": "=",
+         "der": "−120",
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "27",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "3n²",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "−120",
+         "nota": "Distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "27",
+           "color": "suma",
+           "tachar": true
+          },
+          " − 3n² ",
+          {
+           "t": "− 27",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "−120 ",
+          {
+           "t": "− 27",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 27 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "−3n²",
+         "rel": "=",
+         "der": [
+          {
+           "t": "−147",
+           "color": "suma"
+          }
+         ],
+         "nota": "Simplificar y restar",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "−3",
+              "color": "producto",
+              "tachar": true
+             },
+             "n²"
+            ],
+            {
+             "t": "−3",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "−147",
+            {
+             "t": "−3",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir los dos miembros por −3",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n²",
+         "rel": "=",
+         "der": [
+          {
+           "t": "49",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "t": "√(n²)",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "√49",
+           "color": "producto"
+          }
+         ],
+         "nota": "Raíz cuadrada en ambos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|n|",
+         "rel": "=",
+         "der": "7",
+         "nota": "√(u²) = |u|",
+         "notaColor": "producto"
+        },
+        {
+         "der": "n = 7",
+         "nota": "Como n > 0, |n| = n",
+         "notaColor": "producto",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Dato P(0) = 2n³",
+     "marcador": "Dato P(0) = 2n³",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "P(0)",
+         "rel": "=",
+         "der": "2n³"
+        },
+        {
+         "izq": [
+          "(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − n)(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " + n)(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − α)"
+         ],
+         "rel": "=",
+         "der": "2n³",
+         "nota": "Reemplazar x = 0 en P(x)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(−n)",
+           "color": "suma"
+          },
+          " · ",
+          {
+           "t": "n",
+           "color": "suma"
+          },
+          " · ",
+          {
+           "t": "(−α)",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": "2n³",
+         "nota": "Resolver los paréntesis",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "n²α",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "2n³",
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n²α",
+         "rel": "=",
+         "der": [
+          "2n · ",
+          {
+           "t": "n²",
+           "color": "producto"
+          }
+         ],
+         "nota": "Escribir n³ = n · n²",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "n²",
+              "color": "producto",
+              "tachar": true
+             },
+             "α"
+            ],
+            {
+             "t": "n²",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             "2n · ",
+             {
+              "t": "n²",
+              "color": "producto",
+              "tachar": true
+             }
+            ],
+            {
+             "t": "n²",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          }
+         ],
+         "nota": [
+          "Dividir los dos miembros por n²",
+          "(n² ≠ 0)"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "α",
+         "rel": "=",
+         "der": "2n"
+        },
+        {
+         "izq": "α",
+         "rel": "=",
+         "der": [
+          "2 · ",
+          {
+           "t": "7",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 7",
+         "notaColor": "producto"
+        },
+        {
+         "der": "α = 14",
+         "nota": "Multiplicar",
+         "notaColor": "producto",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Los polinomios",
+     "marcador": "Los polinomios",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "P(x)",
+         "rel": "=",
+         "der": "(x − n)(x + n)(x − α)"
+        },
+        {
+         "izq": "P(x)",
+         "rel": "=",
+         "der": [
+          "(x − ",
+          {
+           "t": "7",
+           "color": "producto"
+          },
+          ")(x + ",
+          {
+           "t": "7",
+           "color": "producto"
+          },
+          ")(x − ",
+          {
+           "t": "14",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar n = 7 y α = 14",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "Q(x)",
+         "rel": "=",
+         "der": "(x − n)(x + n) · x"
+        },
+        {
+         "izq": "Q(x)",
+         "rel": "=",
+         "der": [
+          "(x − ",
+          {
+           "t": "7",
+           "color": "producto"
+          },
+          ")(x + ",
+          {
+           "t": "7",
+           "color": "producto"
+          },
+          ") · x"
+         ],
+         "nota": "Reemplazar n = 7",
+         "notaColor": "producto"
+        }
+       ],
+       "alLado": true,
+       "notas": "arriba"
+      }
+     ]
+    },
+    {
+     "seccion": "Verificación",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "P(0)",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − 7)(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " + 7)(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − 14)"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(−7)",
+           "color": "suma"
+          },
+          " · ",
+          {
+           "t": "7",
+           "color": "suma"
+          },
+          " · ",
+          {
+           "t": "(−14)",
+           "color": "suma"
+          }
+         ],
+         "nota": "Resolver los paréntesis",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "686",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "2n³",
+         "rel": "=",
+         "der": [
+          "2 · ",
+          {
+           "t": "7",
+           "color": "producto"
+          },
+          "³"
+         ],
+         "seccion": true
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2 · ",
+          {
+           "t": "343",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "686",
+           "color": "producto"
+          },
+          " ",
+          {
+           "marca": "ok"
+          }
+         ],
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "Q(3)",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          " − 7)(",
+          {
+           "t": "3",
+           "color": "producto"
+          },
+          " + 7) · ",
+          {
+           "t": "3",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(−4)",
+           "color": "suma"
+          },
+          " · ",
+          {
+           "t": "10",
+           "color": "suma"
+          },
+          " · 3"
+         ],
+         "nota": "Resolver los paréntesis",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "−120",
+           "color": "producto"
+          },
+          " ",
+          {
+           "marca": "ok"
+          }
+         ],
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "Q(0)",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − 7)(",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " + 7) · ",
+          {
+           "t": "0",
+           "color": "producto"
+          }
+         ],
+         "seccion": true
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " ",
+          {
+           "marca": "ok"
+          }
+         ],
+         "nota": "Un factor es 0",
+         "notaColor": "producto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "MCD, MCM y R",
+     "marcador": "MCD, MCM y R",
+     "bloques": [
+      {
+       "texto": "El MCD es el producto de los factores comunes con su menor exponente, y el MCM, el producto de los factores comunes y no comunes con su mayor exponente:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "MCD(P, Q)",
+         "rel": "=",
+         "der": "(x − 7)(x + 7)"
+        },
+        {
+         "izq": "MCM(P, Q)",
+         "rel": "=",
+         "der": "(x − 7)(x + 7) · x · (x − 14)"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "R",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "MCM(P, Q)",
+            "MCD(P, Q)"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             {
+              "t": "(x − 7)(x + 7)",
+              "color": "producto",
+              "tachar": true
+             },
+             {
+              "t": " · x · (x − 14)",
+              "color": "producto"
+             }
+            ],
+            {
+             "t": "(x − 7)(x + 7)",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "x · (x − 14)"
+         ],
+         "nota": "Simplificar (x − 7)(x + 7)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "x²",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "14x",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "der": "R = x² − 14x",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "induccion"
+   ],
+   "marcador": "Ejercicio 4: 1 + 2 + 4 + … + 2ⁿ⁻¹ = 2ⁿ − 1",
+   "enunciado": "Demuestre por inducción que 1 + 2 + 4 + … + 2ⁿ⁻¹ = 2ⁿ − 1",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 1: Probar para n = 1",
+        "color": "azul"
+       }
+      },
+      {
+       "izq": [
+        "2",
+        {
+         "t": "¹",
+         "color": "producto"
+        },
+        "⁻¹"
+       ],
+       "rel": "=",
+       "der": [
+        "2",
+        {
+         "t": "¹",
+         "color": "producto"
+        },
+        " − 1"
+       ],
+       "nota": "Reemplazar n = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "2",
+        {
+         "t": "⁰",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "t": "2",
+         "color": "suma"
+        },
+        " − 1"
+       ],
+       "nota": "Resolver el exponente y la potencia",
+       "notaColor": "suma"
+      },
+      {
+       "izq": {
+        "t": "1",
+        "color": "producto"
+       },
+       "rel": "=",
+       "der": [
+        {
+         "t": "1",
+         "color": "suma"
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "2⁰ = 1 y restar",
+       "notaColor": "suma"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 2: Plantear para n = k (hipótesis de inducción)",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": "1 + 2 + 4 + … + 2ᵏ⁻¹ = 2ᵏ − 1",
+       "caja": "#e8590c"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 3: Probar para n = k + 1",
+        "color": "azul"
+       }
+      }
+     ],
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "1 + 2 + 4 + … + 2ᵏ⁻¹",
+        " + ",
+        "2",
+        {
+         "t": "⁽ᵏ⁺¹⁾",
+         "color": "producto"
+        },
+        "⁻¹",
+        " = 2",
+        {
+         "t": "ᵏ⁺¹",
+         "color": "producto"
+        },
+        " − 1"
+       ],
+       "libre": true,
+       "arriba": [
+        {
+         "de": 0,
+         "a": 0,
+         "texto": "k términos",
+         "color": "suma"
+        },
+        {
+         "de": 2,
+         "a": 4,
+         "texto": "término k + 1",
+         "color": "suma"
+        }
+       ],
+       "marcar": {
+        "de": 0,
+        "a": 0,
+        "texto": [
+         "Aplicar hipótesis de inducción"
+        ],
+        "color": "#e8590c"
+       }
+      },
+      {
+       "izq": [
+        {
+         "t": "2ᵏ − 1",
+         "color": "#e8590c"
+        },
+        " + 2⁽ᵏ⁺¹⁾⁻¹"
+       ],
+       "rel": "=",
+       "der": "2ᵏ⁺¹ − 1"
+      },
+      {
+       "izq": [
+        "2ᵏ − 1 + 2",
+        {
+         "t": "ᵏ",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": "2ᵏ⁺¹ − 1",
+       "nota": "Resolver el exponente: (k + 1) − 1 = k",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        "2ᵏ ",
+        {
+         "t": "+ 2ᵏ",
+         "color": "suma"
+        },
+        " − 1"
+       ],
+       "rel": "=",
+       "der": "2ᵏ⁺¹ − 1",
+       "nota": "Propiedad conmutativa",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "t": "2 · 2ᵏ",
+         "color": "suma"
+        },
+        " − 1"
+       ],
+       "rel": "=",
+       "der": "2ᵏ⁺¹ − 1",
+       "nota": "Sumar: 2ᵏ + 2ᵏ = 2 · 2ᵏ",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        "2",
+        {
+         "t": "ᵏ⁺¹",
+         "color": "producto"
+        },
+        " − 1"
+       ],
+       "rel": "=",
+       "der": [
+        "2ᵏ⁺¹ − 1 ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": [
+        "Producto de potencias de igual base:",
+        "2¹ · 2ᵏ = 2ᵏ⁺¹"
+       ],
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "texto": "Vale para n = k + 1: por inducción, vale para todo n ∈ ℕ.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "1 + 2 + 4 + … + 2ⁿ⁻¹ = 2ⁿ − 1, para todo n ∈ ℕ",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "combinatoria"
+   ],
+   "marcador": "Ejercicio 5: V²₍ₓ₋₁₎ − 8 = V²₍ₓ₊₁₎",
+   "enunciado": "Hallar el valor de x: V²₍ₓ₋₁₎ − 8 = V²₍ₓ₊₁₎",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la consigna escribe los índices al revés que la notación de la cátedra (en V₃⁴, arriba va la cantidad de elementos y abajo de a cuántos se toman). Se interpreta que son variaciones de x − 1 y de x + 1 elementos tomados de a 2: V₂ˣ⁻¹ y V₂ˣ⁺¹.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Fórmula y condición",
+     "marcador": "Fórmula y condición",
+     "bloques": [
+      {
+       "texto": "Las variaciones de m elementos tomados de a 2 son el producto de 2 factores, desde m hacia abajo:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "V₂ᵐ",
+         "rel": "=",
+         "der": "m · (m − 1)"
+        }
+       ]
+      },
+      {
+       "texto": "Para que existan las dos variaciones, x tiene que ser natural y x − 1 ≥ 2, es decir, x ≥ 3.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Resolución de la ecuación",
+     "marcador": "Resolución de la ecuación",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "V₂ˣ⁻¹ − 8",
+         "rel": "=",
+         "der": "V₂ˣ⁺¹"
+        },
+        {
+         "izq": [
+          {
+           "t": "(x − 1) · (x − 2)",
+           "color": "producto"
+          },
+          " − 8"
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "(x + 1) · x",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar con la fórmula (m = x − 1 y m = x + 1)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "x² − 2x − x + 2",
+           "color": "producto"
+          },
+          " − 8"
+         ],
+         "rel": "=",
+         "der": "(x + 1) · x",
+         "nota": "Distributiva en el miembro izquierdo",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "x² ",
+          {
+           "t": "− 3x",
+           "color": "suma"
+          },
+          " ",
+          {
+           "t": "− 6",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": "(x + 1) · x",
+         "nota": "Sumar los términos semejantes",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x² − 3x − 6",
+         "rel": "=",
+         "der": [
+          {
+           "t": "x²",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "x",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distributiva en el miembro derecho",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "x²",
+           "color": "suma",
+           "tachar": true
+          },
+          " − 3x − 6 ",
+          {
+           "t": "− x²",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "x²",
+           "color": "suma",
+           "tachar": true
+          },
+          " + x ",
+          {
+           "t": "− x²",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Restar x² en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "−3x − 6",
+         "rel": "=",
+         "der": "x",
+         "nota": "Simplificar",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "−3x",
+           "color": "suma",
+           "tachar": true
+          },
+          " − 6 ",
+          {
+           "t": "+ 3x",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "x ",
+          {
+           "t": "+ 3x",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar 3x en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "−6",
+         "rel": "=",
+         "der": [
+          {
+           "t": "4x",
+           "color": "suma"
+          }
+         ],
+         "nota": "Simplificar y sumar",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "−6",
+            {
+             "t": "4",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             {
+              "t": "4",
+              "color": "producto",
+              "tachar": true
+             },
+             "x"
+            ],
+            {
+             "t": "4",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir los dos miembros por 4",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            {
+             "t": "−3",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "x",
+         "nota": "Simplificar la fracción por 2",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "El valor −3/2 no es un número natural (y no cumple x ≥ 3): no hay variaciones de −5/2 elementos. Por lo tanto la ecuación no tiene solución.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "No existe ningún valor de x que cumpla V₂ˣ⁻¹ − 8 = V₂ˣ⁺¹",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

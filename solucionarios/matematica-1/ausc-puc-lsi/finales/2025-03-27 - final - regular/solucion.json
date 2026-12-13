@@ -1,0 +1,1797 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 27 de marzo de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 27/03/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 27/03/2025 (consigna.png, en esta carpeta); el ejercicio 6, con la lectura del docente («720 mayor» como 720 veces mayor)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 1: Valor de verdad de (q ∨ s) → ∼(r ∧ p)",
+   "enunciado": "Si (∼p ∧ q) → r es falso, determine el valor de verdad de\n(q ∨ s) → ∼(r ∧ p)",
+   "bloques": [
+    {
+     "texto": "Primero se buscan los valores de p, q y r a partir de la proposición falsa:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "(∼p ∧ q) → r = F"
+      },
+      {
+       "der": "∼p ∧ q = V  y  r = F",
+       "nota": [
+        "→ es F sólo si",
+        "V → F"
+       ]
+      },
+      {
+       "der": "∼p = V,  q = V  y  r = F",
+       "nota": [
+        "∧ es V sólo si",
+        "las dos son V"
+       ]
+      },
+      {
+       "der": "p = F,  q = V  y  r = F",
+       "color": "azul",
+       "nota": "Negar: ∼p = V, así que p = F"
+      }
+     ]
+    },
+    {
+     "texto": "La proposición s no aparece en (∼p ∧ q) → r, así que su valor de verdad no se conoce. Se reemplazan los valores conocidos:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "(q ∨ s) → ∼(r ∧ p)"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(",
+        {
+         "t": "V",
+         "color": "producto"
+        },
+        " ∨ s) → ∼(",
+        {
+         "t": "F",
+         "color": "producto"
+        },
+        " ∧ ",
+        {
+         "t": "F",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Reemplazar",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "V",
+         "color": "suma"
+        },
+        " → ∼(F ∧ F)"
+       ],
+       "nota": [
+        "V ∨ s es V, valga lo",
+        "que valga s"
+       ],
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "V → ∼",
+        {
+         "t": "F",
+         "color": "suma"
+        }
+       ],
+       "nota": "F ∧ F es F",
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "V → ",
+        {
+         "t": "V",
+         "color": "suma"
+        }
+       ],
+       "nota": "Negar: ∼F = V",
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": {
+        "t": "V",
+        "color": "suma"
+       },
+       "nota": "V → V es V",
+       "notaColor": "suma"
+      },
+      {
+       "der": "(q ∨ s) → ∼(r ∧ p) = V",
+       "caja": "azul",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "La proposición es verdadera, cualquiera sea el valor de verdad de s.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "relaciones-binarias"
+   ],
+   "marcador": "Ejercicio 2: Propiedades del conjunto cociente A/R",
+   "enunciado": "Sea R una relación de equivalencia en A ≠ ∅, entonces A/R ¿Qué propiedades tiene?",
+   "bloques": [
+    {
+     "texto": "Como R es reflexiva, simétrica y transitiva, cada elemento a ∈ A tiene su clase de equivalencia, formada por los elementos de A que están relacionados con a:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "[a] = K_{a} = {x ∈ A / x R a}",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "El conjunto cociente A/R es el conjunto de todas las clases de equivalencia:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "A/R = {[a] / a ∈ A} = {K_{a} / a ∈ A}",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "El conjunto cociente A/R es una partición de A. Es decir, cumple estas tres propiedades:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "1) Ninguna clase es vacía:  ∀a ∈ A: [a] = K_{a} ≠ ∅",
+       "color": "azul"
+      },
+      {
+       "der": "    porque a ∈ [a] = K_{a}, ya que a R a (reflexiva).",
+       "color": "azul"
+      },
+      {
+       "der": "2) Dos clases distintas son disjuntas:",
+       "color": "azul"
+      },
+      {
+       "der": "    K_{a} ≠ K_{b} → K_{a} ∩ K_{b} = ∅",
+       "color": "azul"
+      },
+      {
+       "der": "    (dos clases son iguales o no tienen elementos comunes).",
+       "color": "azul"
+      },
+      {
+       "der": "3) La unión de todas las clases es A:  ⋃_{a ∈ A} K_{a} = A",
+       "color": "azul"
+      },
+      {
+       "der": "    porque cada x ∈ A está en su propia clase [x] = K_{x}.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Además:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "4) Dos elementos tienen la misma clase si y sólo si",
+       "color": "azul"
+      },
+      {
+       "der": "    están relacionados:  K_{a} = K_{b} ⇔ a R b",
+       "color": "azul"
+      },
+      {
+       "der": "5) A/R ≠ ∅, porque A ≠ ∅ (cada a ∈ A da su clase K_{a}).",
+       "color": "azul"
+      },
+      {
+       "der": "6) Cada clase es un subconjunto de A:  A/R ⊆ P(A)",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: la propiedad 2 sale de la simétrica y la transitiva: si x ∈ K_{a} ∩ K_{b}, entonces x R a y x R b; por la simétrica a R x y, por la transitiva, a R b, así que las dos clases son la misma. Por ejemplo, en A = {1, 2, 3} con R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)}, las clases son [1] = K_{1} = [2] = K_{2} = {1, 2} y [3] = K_{3} = {3}, y A/R = {{1, 2}, {3}}: no tienen elementos comunes y entre las dos forman A.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "funciones"
+   ],
+   "marcador": "Ejercicio 3: a para que F sea función",
+   "enunciado": "Sea F ⊆ A × ℝ = {(2, 5a + 2), (4, a), (4, 2a + 1), (7, 2a² − 1)} una relación donde A = {2, 4, 7}.\nDetermine a perteneciente a ℝ para que F sea función",
+   "bloques": [
+    {
+     "texto": "F es función de A en ℝ si cumple la existencia (todo elemento de A tiene imagen) y la unicidad (esa imagen es única).",
+     "color": "azul"
+    },
+    {
+     "seccion": "Existencia",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "2, 4 y 7 son primera componente de algún par de F, así que todos tienen imagen, cualquiera sea a. La condición de existencia se cumple.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Unicidad",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "El 2 y el 7 aparecen en un solo par. El 4 aparece en dos pares, (4, a) y (4, 2a + 1): para que su imagen sea única, las dos segundas componentes tienen que ser iguales.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "a",
+         "rel": "=",
+         "der": "2a + 1"
+        },
+        {
+         "izq": [
+          "a ",
+          {
+           "t": "− 2a",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "2a",
+           "color": "suma",
+           "tachar": true
+          },
+          " + 1 ",
+          {
+           "t": "− 2a",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Restar 2a en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "−a",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": "1",
+         "nota": "Simplificar",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          "−a",
+          {
+           "t": " · (−1)",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "1",
+          {
+           "t": " · (−1)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar los dos miembros por −1",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "a",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "−1",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "a = −1",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Verificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Con a = −1 se calcula la segunda componente de cada par:",
+       "unir": true
+      },
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "5a + 2",
+         "der": [
+          "5 · ",
+          {
+           "t": "(−1)",
+           "color": "producto"
+          },
+          " + 2"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "−5",
+           "color": "producto"
+          },
+          " + 2"
+         ],
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "−3"
+        }
+       ]
+      },
+      {
+       "notas": "arriba",
+       "alLado": true,
+       "pasos": [
+        {
+         "izq": "2a + 1",
+         "der": [
+          "2 · ",
+          {
+           "t": "(−1)",
+           "color": "producto"
+          },
+          " + 1"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "−2",
+           "color": "producto"
+          },
+          " + 1"
+         ],
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−1"
+         ]
+        }
+       ]
+      },
+      {
+       "notas": "arriba",
+       "alLado": true,
+       "pasos": [
+        {
+         "izq": "2a² − 1",
+         "der": [
+          "2 · ",
+          {
+           "t": "(−1)²",
+           "color": "producto"
+          },
+          " − 1"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2 · ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          " − 1"
+         ],
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          " − 1"
+         ],
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "1"
+        }
+       ]
+      },
+      {
+       "texto": "El par (4, a) queda (4, −1) y el par (4, 2a + 1) también queda (4, −1): son el mismo par. Entonces:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "F = {(2, −3), (4, −1), (7, 1)}",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Cada elemento de A tiene una sola imagen: se cumplen la existencia y la unicidad, así que F es función.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "F es función para a = −1",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "algebra-de-boole"
+   ],
+   "marcador": "Ejercicio 4: a + b·c' = (a + b)·(a + b' + c')",
+   "enunciado": "Sea la función booleana F = a + bc' y G = (a + b)(a + b' + c')\nDemostrar que son equivalentes",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la prima indica el complemento (c' es el complemento de c). El producto se escribe con punto y sin espacios (b·c').",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "F y G son equivalentes si F = G para todos los valores de a, b y c. Se desarrolla cada miembro de la igualdad a + b·c' = (a + b)·(a + b' + c'):",
+     "color": "azul"
+    },
+    {
+     "seccion": "Miembro izquierdo",
+     "bloques": [
+      {
+       "texto": "F = a + b·c' ya está en su forma más simple: no hay nada que desarrollar.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Miembro derecho",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "G",
+         "rel": "=",
+         "der": "(a + b)·(a + b' + c')"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(a + b)·",
+          {
+           "t": "[",
+           "color": "producto"
+          },
+          "a + ",
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          "b' + c'",
+          {
+           "t": ")]",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Asociatividad:",
+          "agregar paréntesis"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a + ",
+          {
+           "t": "b·(b' + c')",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Distributividad:",
+          "(X + Y)·(X + Z) = X + Y·Z"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a + ",
+          {
+           "t": "b·b' + b·c'",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Distributividad:",
+          "X·(Y + Z) = X·Y + X·Z"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a + ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " + b·c'"
+         ],
+         "nota": [
+          "Complemento:",
+          "X·X' = 0"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a + b·c'",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Identidad:",
+          "X + 0 = X"
+         ],
+         "notaColor": "producto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": [
+        "a + b·c' = a + b·c'   ",
+        {
+         "marca": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "texto": "Los dos miembros son iguales, así que F y G son equivalentes.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "F = G:  a + b·c' = (a + b)·(a + b' + c')",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede demostrar con la tabla de verdad de F y de G (las dos columnas tienen que ser iguales en las 8 filas). Se eligió simplificar con las leyes porque es más corto.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 5: Propiedades de z y su conjugado",
+   "enunciado": "Sea z = a + bi y su conjugado determine las propiedades de z y su conjugado",
+   "bloques": [
+    {
+     "texto": "Si z = a + bi, con a, b ∈ ℝ, su conjugado es z̅ = a − bi: tiene la misma parte real y la parte imaginaria opuesta.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Propiedades",
+     "bloques": [
+      {
+       "texto": "1) En el plano complejo, z̅ es el simétrico de z con respecto al eje real: z = (a, b) y z̅ = (a, −b).",
+       "color": "azul"
+      },
+      {
+       "texto": "2) El conjugado de z̅ es z: si a a − bi se le cambia el signo de la parte imaginaria, vuelve a quedar a + bi.",
+       "color": "azul"
+      },
+      {
+       "texto": "3) La suma de z y su conjugado es un número real, el doble de la parte real:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "z + z̅",
+         "der": "(a + bi) + (a − bi)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a + bi + a ",
+          {
+           "t": "−",
+           "color": "suma"
+          },
+          " bi"
+         ],
+         "nota": "Quitar los paréntesis",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a + a + ",
+          {
+           "t": "bi",
+           "color": "suma",
+           "tachar": true
+          },
+          " ",
+          {
+           "t": "− bi",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "2a",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar a + a; bi − bi se cancela",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "z + z̅ = 2a = 2 · Re(z)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "4) La resta de z y su conjugado es un imaginario puro:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "z − z̅",
+         "der": "(a + bi) − (a − bi)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a + bi ",
+          {
+           "t": "− a + bi",
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "El − cambia los signos",
+          "del paréntesis"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a",
+           "color": "suma",
+           "tachar": true
+          },
+          " ",
+          {
+           "t": "− a",
+           "color": "suma",
+           "tachar": true
+          },
+          " + bi + bi"
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "2bi",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar bi + bi; a − a se cancela",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "z − z̅ = 2bi = 2 · Im(z) · i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "5) El producto de z y su conjugado es un número real que nunca es negativo, el cuadrado del módulo:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "z · z̅",
+         "der": "(a + bi) · (a − bi)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "a² − (bi)²",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Diferencia de cuadrados:",
+          "(u + v)(u − v) = u² − v²"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a² − ",
+          {
+           "t": "b² · i²",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distribuir la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a² − b² · ",
+          {
+           "t": "(−1)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar i² = (−1)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "a² ",
+          {
+           "t": "+ b²",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "z · z̅ = a² + b² = |z|²",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "6) z y su conjugado tienen el mismo módulo:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|z̅|",
+         "der": "√(a² + (−b)²)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": [
+            "a² + ",
+            {
+             "t": "b²",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "|z|"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "|z̅| = |z|",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "7) z es real si y sólo si es igual a su conjugado: z = z̅ ⇔ b = 0. Y z es imaginario puro si y sólo si su conjugado es su opuesto: z̅ = −z ⇔ a = 0.",
+       "color": "azul"
+      },
+      {
+       "texto": "8) En forma polar, si z = ρ · (cos α + i sen α), entonces z̅ = ρ · (cos(−α) + i sen(−α)): el mismo módulo y el argumento opuesto.",
+       "color": "azul"
+      },
+      {
+       "texto": "9) El conjugado respeta las operaciones (z₁ y z₂ complejos, z₂ ≠ 0 en el cociente):",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "z̅₁̅ ̅+̅ ̅z̅₂̅ = z̅₁̅ + z̅₂̅",
+         "color": "azul"
+        },
+        {
+         "der": "z̅₁̅ ̅−̅ ̅z̅₂̅ = z̅₁̅ − z̅₂̅",
+         "color": "azul"
+        },
+        {
+         "der": "z̅₁̅ ̅·̅ ̅z̅₂̅ = z̅₁̅ · z̅₂̅",
+         "color": "azul"
+        },
+        {
+         "der": [
+          "El conjugado de ",
+          {
+           "frac": [
+            "z₁",
+            "z₂"
+           ]
+          },
+          " es ",
+          {
+           "frac": [
+            "z̅₁̅",
+            "z̅₂̅"
+           ]
+          }
+         ],
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "10) Si z ≠ 0, su inverso es  z⁻¹ = ",
+          {
+           "frac": [
+            "z̅",
+            "|z|²"
+           ]
+          },
+          ",  porque z · z̅ = |z|²."
+         ],
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "temas": [
+    "combinatoria"
+   ],
+   "marcador": "Ejercicio 6: V₆ⁿ = 720 · C₄ⁿ",
+   "enunciado": "El número de variaciones de n objetos tomados de a 6 en 6 es 720 mayor que el número de combinaciones de esos objetos tomados de 4 a 4. Plantear la ecuación resultante. ¿De cuántos objetos se trata?",
+   "bloques": [
+    {
+     "texto": "Fórmulas de las variaciones y de las combinaciones sin repetición de m elementos tomados de a k:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "Vₖᵐ",
+       "der": {
+        "frac": [
+         "m!",
+         "(m − k)!"
+        ]
+       }
+      },
+      {
+       "izq": "Cₖᵐ",
+       "der": {
+        "frac": [
+         "m!",
+         "k! · (m − k)!"
+        ]
+       }
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Para que existan V₆ⁿ y C₄ⁿ, n tiene que ser natural y n ≥ 6. «720 mayor» se lee como 720 veces mayor: las variaciones son 720 por las combinaciones.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Planteo de la ecuación",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Las variaciones de n objetos de a 6 son 720 veces las combinaciones de a 4:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "V₆ⁿ = 720 · C₄ⁿ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Resolución de la ecuación",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Se reemplazan las fórmulas de V₆ⁿ y C₄ⁿ y se despeja n:",
+       "unir": true
+      },
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": [
+          {
+           "frac": [
+            "n!",
+            "(n − 6)!"
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "720 · ",
+          {
+           "frac": [
+            "n!",
+            "4! · (n − 4)!"
+           ]
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "n!",
+            "(n − 6)!"
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "720 · ",
+          {
+           "frac": [
+            "n!",
+            [
+             "4! · ",
+             {
+              "t": "(n − 4) · (n − 5) · (n − 6)!",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Escribir (n − 4)! = (n − 4) · (n − 5) · (n − 6)!",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "n!",
+            {
+             "t": "(n − 6)!",
+             "tachar": true
+            }
+           ]
+          },
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          {
+           "t": "(n − 6)!",
+           "color": "producto",
+           "tachar": true
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "720 · ",
+          {
+           "frac": [
+            "n!",
+            [
+             "4! · (n − 4) · (n − 5) · ",
+             {
+              "t": "(n − 6)!",
+              "tachar": true
+             }
+            ]
+           ]
+          },
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          {
+           "t": "(n − 6)!",
+           "color": "producto",
+           "tachar": true
+          }
+         ],
+         "nota": "Multiplicar los dos miembros por (n − 6)!",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n!",
+         "rel": "=",
+         "der": [
+          "720 · ",
+          {
+           "frac": [
+            "n!",
+            "4! · (n − 4) · (n − 5)"
+           ]
+          }
+         ],
+         "nota": "Simplificar (n − 6)!",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "n!",
+          {
+           "t": " · 4! · (n − 4) · (n − 5)",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "720 · ",
+          {
+           "frac": [
+            "n!",
+            {
+             "t": "4! · (n − 4) · (n − 5)",
+             "tachar": true
+            }
+           ]
+          },
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          {
+           "t": "4! · (n − 4) · (n − 5)",
+           "color": "producto",
+           "tachar": true
+          }
+         ],
+         "nota": "Multiplicar los dos miembros por 4! · (n − 4) · (n − 5)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "n! · ",
+          {
+           "t": "24",
+           "color": "producto"
+          },
+          " · (n − 4) · (n − 5)"
+         ],
+         "rel": "=",
+         "der": "720 · n!",
+         "nota": "Simplificar y escribir 4! = 24",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "n!",
+              "tachar": true
+             },
+             " · 24 · (n − 4) · (n − 5)"
+            ],
+            {
+             "t": "n!",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            [
+             "720 · ",
+             {
+              "t": "n!",
+              "tachar": true
+             }
+            ],
+            {
+             "t": "n!",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           "color": "producto"
+          }
+         ],
+         "nota": "Dividir los dos miembros por n! (n! ≠ 0)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "24 · (n − 4) · (n − 5)",
+         "rel": "=",
+         "der": "720",
+         "nota": "Simplificar n!",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "24",
+              "tachar": true
+             },
+             " · (n − 4) · (n − 5)"
+            ],
+            {
+             "t": "24",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "720",
+            {
+             "t": "24",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          }
+         ],
+         "nota": "Dividir los dos miembros por 24",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "(n − 4) · (n − 5)",
+         "rel": "=",
+         "der": [
+          {
+           "t": "30",
+           "color": "producto"
+          }
+         ],
+         "nota": "Simplificar 24 y dividir",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "n² − 5n − 4n + 20",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "30",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "n² ",
+          {
+           "t": "− 9n",
+           "color": "suma"
+          },
+          " + 20"
+         ],
+         "rel": "=",
+         "der": "30",
+         "nota": "Sumar −5n − 4n",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          "n² − 9n + 20 ",
+          {
+           "t": "− 30",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "30 ",
+          {
+           "t": "− 30",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 30 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "n² − 9n − 10",
+         "rel": "=",
+         "der": "0"
+        }
+       ]
+      },
+      {
+       "texto": "Esta es la ecuación resultante:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "n² − 9n − 10 = 0",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Es una ecuación cuadrática con a = 1, b = −9 y c = −10. Se resuelve con la fórmula cuadrática:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "n₁,₂",
+         "der": {
+          "frac": [
+           [
+            "−b ± ",
+            {
+             "raiz": "b² − 4ac"
+            }
+           ],
+           "2a"
+          ]
+         }
+        },
+        {
+         "izq": "n₁,₂",
+         "der": {
+          "frac": [
+           [
+            "−",
+            {
+             "t": "(−9)",
+             "color": "b"
+            },
+            " ± ",
+            {
+             "raiz": [
+              {
+               "t": "(−9)",
+               "color": "b"
+              },
+              "² − 4 · ",
+              {
+               "t": "1",
+               "color": "a"
+              },
+              " · ",
+              {
+               "t": "(−10)",
+               "color": "c"
+              }
+             ]
+            }
+           ],
+           [
+            "2 · ",
+            {
+             "t": "1",
+             "color": "a"
+            }
+           ]
+          ]
+         },
+         "nota": "Reemplazar a = 1, b = −9 y c = −10",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n₁,₂",
+         "der": {
+          "frac": [
+           [
+            {
+             "t": "9",
+             "color": "producto"
+            },
+            " ± ",
+            {
+             "raiz": [
+              {
+               "t": "81",
+               "color": "producto"
+              },
+              " − 4 · 1 · (−10)"
+             ]
+            }
+           ],
+           "2 · 1"
+          ]
+         },
+         "nota": "Resolver el signo y la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n₁,₂",
+         "der": {
+          "frac": [
+           [
+            "9 ± ",
+            {
+             "raiz": [
+              "81 ",
+              {
+               "t": "+ 40",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           {
+            "t": "2",
+            "color": "producto"
+           }
+          ]
+         },
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n₁,₂",
+         "der": {
+          "frac": [
+           [
+            "9 ± ",
+            {
+             "raiz": {
+              "t": "121",
+              "color": "suma"
+             }
+            }
+           ],
+           "2"
+          ]
+         },
+         "nota": "Resolver la suma",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "n₁,₂",
+         "der": {
+          "frac": [
+           [
+            "9 ± ",
+            {
+             "t": "11",
+             "color": "producto"
+            }
+           ],
+           "2"
+          ]
+         },
+         "nota": "√121 = 11",
+         "notaColor": "producto",
+         "llave": true
+        },
+        {
+         "rama": "n₁",
+         "der": [
+          {
+           "frac": [
+            "9 + 11",
+            "2"
+           ]
+          },
+          " = ",
+          {
+           "frac": [
+            "20",
+            "2"
+           ]
+          },
+          " = 10"
+         ],
+         "nota": "Calcular las dos raíces",
+         "notaColor": "suma"
+        },
+        {
+         "rama": "n₂",
+         "der": [
+          {
+           "frac": [
+            "9 − 11",
+            "2"
+           ]
+          },
+          " = ",
+          {
+           "frac": [
+            "−2",
+            "2"
+           ]
+          },
+          " = −1"
+         ]
+        }
+       ]
+      },
+      {
+       "texto": "n₂ = −1 no sirve, porque n tiene que ser natural y n ≥ 6. Queda n = 10, que cumple n ≥ 6.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Se trata de 10 objetos.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Verificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Con n = 10, la igualdad queda V₆¹⁰ = 720 · C₄¹⁰.",
+       "unir": true
+      },
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "V₆¹⁰",
+           "der": {
+            "frac": [
+             "10!",
+             "4!"
+            ]
+           }
+          },
+          {
+           "rel": "=",
+           "der": {
+            "frac": [
+             [
+              {
+               "t": "10 · 9 · 8 · 7 · 6 · 5 · ",
+               "color": "producto"
+              },
+              {
+               "t": "4!",
+               "color": "producto",
+               "tachar": true
+              }
+             ],
+             {
+              "t": "4!",
+              "color": "producto",
+              "tachar": true
+             }
+            ],
+            "color": "producto"
+           },
+           "nota": "Desarrollar 10! y simplificar 4!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "151200",
+             "color": "producto"
+            }
+           ],
+           "nota": "Multiplicar",
+           "notaColor": "producto"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "alLado": true,
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "720 · C₄¹⁰",
+           "der": [
+            "720 · ",
+            {
+             "frac": [
+              "10!",
+              "4! · 6!"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "720 · ",
+            {
+             "frac": [
+              [
+               {
+                "t": "10 · 9 · 8 · 7 · ",
+                "color": "producto"
+               },
+               {
+                "t": "6!",
+                "color": "producto",
+                "tachar": true
+               }
+              ],
+              [
+               "4 · 3 · 2 · 1 · ",
+               {
+                "t": "6!",
+                "color": "producto",
+                "tachar": true
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Desarrollar y simplificar 6!",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "720 · ",
+            {
+             "t": "210",
+             "color": "producto"
+            }
+           ],
+           "nota": "Resolver la fracción",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "151200",
+             "color": "producto"
+            }
+           ],
+           "nota": "Multiplicar",
+           "notaColor": "producto"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "151200",
+         "rel": "=",
+         "der": [
+          "151200 ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

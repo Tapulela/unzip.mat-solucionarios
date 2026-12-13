@@ -1,0 +1,77 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 27 de marzo de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 27/03/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 27/03/2025 (consigna.png, en esta carpeta); el ejercicio 6, con la lectura del docente («720 mayor» como 720 veces mayor)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Valor de verdad de (q ∨ s) → ∼(r ∧ p)",
+   "enunciado": "Si (∼p ∧ q) → r es falso, determine el valor de verdad de\n(q ∨ s) → ∼(r ∧ p)",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Propiedades del conjunto cociente A/R",
+   "enunciado": "Sea R una relación de equivalencia en A ≠ ∅, entonces A/R ¿Qué propiedades tiene?",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: a para que F sea función",
+   "enunciado": "Sea F ⊆ A × ℝ = {(2, 5a + 2), (4, a), (4, 2a + 1), (7, 2a² − 1)} una relación donde A = {2, 4, 7}.\nDetermine a perteneciente a ℝ para que F sea función",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: a + b·c' = (a + b)·(a + b' + c')",
+   "enunciado": "Sea la función booleana F = a + bc' y G = (a + b)(a + b' + c')\nDemostrar que son equivalentes",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Propiedades de z y su conjugado",
+   "enunciado": "Sea z = a + bi y su conjugado determine las propiedades de z y su conjugado",
+   "bloques": []
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: V₆ⁿ = 720 · C₄ⁿ",
+   "enunciado": "El número de variaciones de n objetos tomados de a 6 en 6 es 720 mayor que el número de combinaciones de esos objetos tomados de 4 a 4. Plantear la ecuación resultante. ¿De cuántos objetos se trata?",
+   "bloques": []
+  }
+ ]
+}

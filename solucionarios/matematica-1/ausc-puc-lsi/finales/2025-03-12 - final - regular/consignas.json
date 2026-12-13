@@ -1,0 +1,82 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 12 de marzo de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 12/03/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 12/03/2025 (consigna.png, en esta carpeta); el grafo del ejercicio 2, según el redibujo del docente (con la diagonal de r a s)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Ley de exportación",
+   "enunciado": "La ley de exportación dice que [(P ∧ Q) → R] → [P → (Q → R)]; demuéstrela con las reglas de inferencia.",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Relación dada por su grafo",
+   "enunciado": "Dado el grafo, escriba la relación, analice las propiedades y clasifíquela.",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: R = MCM/MCD de P y Q",
+   "enunciado": [
+    "Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²), n > 0, y además con los datos P(0) = 2n³, Q(0) = 0, Q(3) = −120, calcular",
+    [
+     "R = ",
+     {
+      "frac": [
+       "MCM",
+       "MCD"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: 1 + 2 + 4 + … + 2ⁿ⁻¹ = 2ⁿ − 1",
+   "enunciado": "Demuestre por inducción que 1 + 2 + 4 + … + 2ⁿ⁻¹ = 2ⁿ − 1",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: V²₍ₓ₋₁₎ − 8 = V²₍ₓ₊₁₎",
+   "enunciado": "Hallar el valor de x: V²₍ₓ₋₁₎ − 8 = V²₍ₓ₊₁₎",
+   "bloques": []
+  }
+ ]
+}

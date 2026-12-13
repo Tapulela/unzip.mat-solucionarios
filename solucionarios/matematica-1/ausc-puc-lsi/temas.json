@@ -51,6 +51,10 @@
    "nombre": "Funciones"
   },
   {
+   "id": "polinomios",
+   "nombre": "Polinomios"
+  },
+  {
    "id": "numeros-complejos",
    "nombre": "Números complejos"
   }

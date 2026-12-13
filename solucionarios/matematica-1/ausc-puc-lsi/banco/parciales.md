@@ -15,7 +15,7 @@ Exámenes: 5. Ejercicios: 25. Un ejercicio que junta varios temas aparece en cad
 | [Combinatoria](#tema-combinatoria) | 5 |
 | [Números complejos](#tema-numeros-complejos) | 2 |
 
-Todavía sin ejercicios: Lógica proposicional, Teoría de conjuntos, Relaciones binarias, Álgebra de Boole, Funciones.
+Todavía sin ejercicios: Lógica proposicional, Teoría de conjuntos, Relaciones binarias, Álgebra de Boole, Funciones, Polinomios.
 
 <a id="tema-estructuras-algebraicas"></a>
 

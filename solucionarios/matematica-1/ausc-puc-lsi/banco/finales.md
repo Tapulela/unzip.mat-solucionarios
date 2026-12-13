@@ -2,28 +2,41 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 9. Ejercicios: 58. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 11. Ejercicios: 69. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 11 |
+| [Lógica proposicional](#tema-logica-proposicional) | 13 |
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 7 |
-| [Relaciones binarias](#tema-relaciones-binarias) | 2 |
+| [Relaciones binarias](#tema-relaciones-binarias) | 4 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 5 |
-| [Álgebra de Boole](#tema-algebra-de-boole) | 3 |
+| [Álgebra de Boole](#tema-algebra-de-boole) | 4 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
-| [Inducción](#tema-induccion) | 5 |
+| [Inducción](#tema-induccion) | 6 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 3 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 5 |
-| [Combinatoria](#tema-combinatoria) | 7 |
-| [Funciones](#tema-funciones) | 5 |
-| [Números complejos](#tema-numeros-complejos) | 7 |
+| [Combinatoria](#tema-combinatoria) | 9 |
+| [Funciones](#tema-funciones) | 6 |
+| [Polinomios](#tema-polinomios) | 1 |
+| [Números complejos](#tema-numeros-complejos) | 8 |
 
 Todavía sin ejercicios: Números racionales y reales.
 
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final regular · 27 de marzo de 2025 · Ejercicio 1
+
+Si (∼p ∧ q) → r es falso, determine el valor de verdad de (q ∨ s) → ∼(r ∧ p)
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 12 de marzo de 2025 · Ejercicio 1
+
+La ley de exportación dice que \[(P ∧ Q) → R\] → \[P → (Q → R)\]; demuéstrela con las reglas de inferencia.
+
+[Resolución](../finales/2025-03-12%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 27 de febrero de 2025 · Ejercicio 5
 
@@ -148,6 +161,18 @@ En una empresa trabajan 20 personas de las cuales 13 son casadas y 11 son profes
 
 ## Relaciones binarias
 
+### Examen final regular · 27 de marzo de 2025 · Ejercicio 2
+
+Sea R una relación de equivalencia en A ≠ ∅, entonces A/R ¿Qué propiedades tiene?
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 12 de marzo de 2025 · Ejercicio 2
+
+Dado el grafo, escriba la relación, analice las propiedades y clasifíquela.
+
+[Resolución](../finales/2025-03-12%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 15 de agosto de 2024 · Ejercicio 4
 
 En ℕ definimos la relación T por aTb ↔ ∃n ∈ ℕ / aⁿ = b. Demuestre que T es una relación de orden ¿Cuál? ¿es de orden total?
@@ -198,6 +223,12 @@ Sean S = {a + b · √2 / a, b ∈ ℚ} y las operaciones de adición y multipli
 
 ## Álgebra de Boole
 
+### Examen final regular · 27 de marzo de 2025 · Ejercicio 4
+
+Sea la función booleana F = a + bc' y G = (a + b)(a + b' + c') Demostrar que son equivalentes
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 28 de agosto de 2024 · Ejercicio 3
 
 Simplifique por algebra de Boole (A + B)(A̅ + C)(B + C)
@@ -235,6 +266,12 @@ También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final
 <a id="tema-induccion"></a>
 
 ## Inducción
+
+### Examen final regular · 12 de marzo de 2025 · Ejercicio 4
+
+Demuestre por inducción que 1 + 2 + 4 + … + 2ⁿ⁻¹ = 2ⁿ − 1
+
+[Resolución](../finales/2025-03-12%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 27 de febrero de 2025 · Ejercicio 1
 
@@ -329,6 +366,18 @@ La suma de los 6 primeros términos de una es 9 veces la suma de los tres primer
 
 ## Combinatoria
 
+### Examen final regular · 27 de marzo de 2025 · Ejercicio 6
+
+El número de variaciones de n objetos tomados de a 6 en 6 es 720 mayor que el número de combinaciones de esos objetos tomados de 4 a 4. Plantear la ecuación resultante. ¿De cuántos objetos se trata?
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 12 de marzo de 2025 · Ejercicio 5
+
+Hallar el valor de x: V²₍ₓ₋₁₎ − 8 = V²₍ₓ₊₁₎
+
+[Resolución](../finales/2025-03-12%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 27 de febrero de 2025 · Ejercicio 2
 
 Pruebe la igualdad y halle el valor de x 12 · Pₓ + 5 · Pₓ₊₁ = Pₓ₊₂
@@ -378,6 +427,12 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 
 ## Funciones
 
+### Examen final regular · 27 de marzo de 2025 · Ejercicio 3
+
+Sea F ⊆ A × ℝ = {(2, 5a + 2), (4, a), (4, 2a + 1), (7, 2a² − 1)} una relación donde A = {2, 4, 7}. Determine a perteneciente a ℝ para que F sea función
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 12 de febrero de 2025 · Ejercicio 5
 
 Defina Conjunto Numerable como función
@@ -413,9 +468,25 @@ Dadas las funciones: a) determine el dominio de definición, b) la composición 
 
 [Resolución](../finales/2023-08-01%20-%20final%20-%20libre/solucion.json)
 
+<a id="tema-polinomios"></a>
+
+## Polinomios
+
+### Examen final regular · 12 de marzo de 2025 · Ejercicio 3
+
+Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²), n \> 0, y además con los datos P(0) = 2n³, Q(0) = 0, Q(3) = −120, calcular R = MCM/MCD
+
+[Resolución](../finales/2025-03-12%20-%20final%20-%20regular/solucion.json)
+
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final regular · 27 de marzo de 2025 · Ejercicio 5
+
+Sea z = a + bi y su conjugado determine las propiedades de z y su conjugado
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 12 de febrero de 2025 · Ejercicio 2
 
