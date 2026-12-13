@@ -1,0 +1,91 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 27 de febrero de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 27/02/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 27/02/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: 1 · 2 + 2 · 3 + … = n(n + 1)(n + 2)/3",
+   "enunciado": [
+    "Demuestre por inducción",
+    [
+     "1 · 2 + 2 · 3 + 3 · 4 + … + n · (n + 1) = ",
+     {
+      "frac": [
+       "n(n + 1)(n + 2)",
+       "3"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: 12 · Pₓ + 5 · Pₓ₊₁ = Pₓ₊₂",
+   "enunciado": [
+    "Pruebe la igualdad y halle el valor de x",
+    "12 · Pₓ + 5 · Pₓ₊₁ = Pₓ₊₂"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: El secreto de Juana",
+   "enunciado": "El lunes Juana cuenta un secreto a 5 amigos. Al día siguiente, estos 5 amigos cuentan el secreto a otros 5 amigos. Al día siguiente, las nuevas personas que saben el secreto también lo cuentan a otras 5 personas. Y, así, sucesivamente. Suponiendo que cada persona sólo ha contado el secreto a otras 5. ¿Cuántas personas saben el secreto el domingo?",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Estructura (ℤ, ∗, ∘)",
+   "enunciado": "Indicar qué estructura tiene en el conjunto de los números enteros (ℤ, ∗, ∘) con las operaciones:\na ∗ b = ab − 3ab\nx ∘ y = x + y − 2\nDecir qué propiedades cumplen.",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: «Es falso que si Ud. ve un gato negro…»",
+   "enunciado": "Hallar el equivalente a: “Es falso que si Ud. ve un gato negro, entonces tendrá mala suerte”. Formalice la proposición, simplifique e indique las leyes usadas y reescriba la frase equivalente y su circuito.",
+   "bloques": []
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: (q → p) ∧ [p ↔ (r ∧ s)] ∧ (∼s → ¬q)",
+   "enunciado": "Dada (q → p) ∧ [p ↔ (r ∧ s)] ∧ (∼s → ¬q) simplifique utilizando las propiedades",
+   "bloques": []
+  }
+ ]
+}

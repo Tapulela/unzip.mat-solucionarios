@@ -2,20 +2,20 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 8. Ejercicios: 52. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 9. Ejercicios: 58. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 9 |
+| [Lógica proposicional](#tema-logica-proposicional) | 11 |
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 7 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 2 |
-| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 4 |
+| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 5 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 3 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
-| [Inducción](#tema-induccion) | 4 |
+| [Inducción](#tema-induccion) | 5 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 3 |
-| [Sucesiones y progresiones](#tema-sucesiones) | 4 |
-| [Combinatoria](#tema-combinatoria) | 6 |
+| [Sucesiones y progresiones](#tema-sucesiones) | 5 |
+| [Combinatoria](#tema-combinatoria) | 7 |
 | [Funciones](#tema-funciones) | 5 |
 | [Números complejos](#tema-numeros-complejos) | 7 |
 
@@ -24,6 +24,18 @@ Todavía sin ejercicios: Números racionales y reales.
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final regular · 27 de febrero de 2025 · Ejercicio 5
+
+Hallar el equivalente a: “Es falso que si Ud. ve un gato negro, entonces tendrá mala suerte”. Formalice la proposición, simplifique e indique las leyes usadas y reescriba la frase equivalente y su circuito.
+
+[Resolución](../finales/2025-02-27%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 27 de febrero de 2025 · Ejercicio 6
+
+Dada (q → p) ∧ \[p ↔ (r ∧ s)\] ∧ (∼s → ¬q) simplifique utilizando las propiedades
+
+[Resolución](../finales/2025-02-27%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 12 de febrero de 2025 · Ejercicio 6
 
@@ -152,6 +164,12 @@ En el conjunto de los números reales ℝ definimos la relación S por: aSb ⇔ 
 
 ## Estructuras algebraicas
 
+### Examen final regular · 27 de febrero de 2025 · Ejercicio 4
+
+Indicar qué estructura tiene en el conjunto de los números enteros (ℤ, ∗, ∘) con las operaciones: a ∗ b = ab − 3ab x ∘ y = x + y − 2 Decir qué propiedades cumplen.
+
+[Resolución](../finales/2025-02-27%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 15 de agosto de 2024 · Ejercicio 3
 
 En ℤ se define la operación binaria interna ∗ tal que a ∗ b = a + b². Estudie la asociatividad, conmutatividad, elemento neutro y elemento inverso. Y determine su estructura.
@@ -218,6 +236,12 @@ También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final
 
 ## Inducción
 
+### Examen final regular · 27 de febrero de 2025 · Ejercicio 1
+
+Demuestre por inducción 1 · 2 + 2 · 3 + 3 · 4 + … + n · (n + 1) = (n(n + 1)(n + 2))/3
+
+[Resolución](../finales/2025-02-27%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 15 de agosto de 2024 · Ejercicio 5
 
 Pruebe por inducción matemática para todo número Natural 1 · 3 + 2 · 4 + … + n · (n + 2) = (n · (n + 1)(2n + 7))/6
@@ -271,6 +295,12 @@ Resolver la siguiente desigualdad: x² − x − 2 \> 0 y graficar el conjunto s
 
 ## Sucesiones y progresiones
 
+### Examen final regular · 27 de febrero de 2025 · Ejercicio 3
+
+El lunes Juana cuenta un secreto a 5 amigos. Al día siguiente, estos 5 amigos cuentan el secreto a otros 5 amigos. Al día siguiente, las nuevas personas que saben el secreto también lo cuentan a otras 5 personas. Y, así, sucesivamente. Suponiendo que cada persona sólo ha contado el secreto a otras 5. ¿Cuántas personas saben el secreto el domingo?
+
+[Resolución](../finales/2025-02-27%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 28 de agosto de 2024 · Ejercicio 2
 
 La suma de tres números de una progresión aritmética es 45 y su producto es 2640 ¿Cuál es la razón positiva de la progresión?
@@ -298,6 +328,12 @@ La suma de los 6 primeros términos de una es 9 veces la suma de los tres primer
 <a id="tema-combinatoria"></a>
 
 ## Combinatoria
+
+### Examen final regular · 27 de febrero de 2025 · Ejercicio 2
+
+Pruebe la igualdad y halle el valor de x 12 · Pₓ + 5 · Pₓ₊₁ = Pₓ₊₂
+
+[Resolución](../finales/2025-02-27%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 12 de febrero de 2025 · Ejercicio 1
 
