@@ -2051,394 +2051,117 @@
      "marcador": true,
      "bloques": [
       {
-       "texto": "Se busca el dominio de la relación inversa en cada sección: se despeja x en función de y y se reemplaza en la condición de x de la sección."
+       "texto": "Nota para el estudiante: en rigor, el rango se demuestra hallando el dominio de la relación inversa: en cada sección se despeja x en función de y y se ve para qué valores de y hay un x en la sección (así se hace en el trabajo práctico de funciones). Como la consigna da el gráfico de la función, acá el rango se lee del gráfico, y con la fórmula se calculan solo las alturas de los extremos de cada sección, para leerlas con exactitud.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
       },
       {
-       "seccion": "Sección x², con −2 ≤ x < 0",
+       "texto": "El rango son los valores de y que alcanza la función: en el gráfico, lo que ocupa la curva sobre el eje y. En cada sección la curva baja o sube sin cortes, así que toma todos los valores entre las alturas de sus extremos. El punto lleno o vacío dice si esa altura está incluida."
+      },
+      {
+       "seccion": "Sección x², con −2 ≤ x < 0 (azul)",
        "marcador": true,
        "bloques": [
         {
-         "texto": "Como y = x², y ≥ 0:",
-         "unir": true
-        },
-        {
          "pasos": [
           {
-           "izq": "y",
-           "rel": "=",
-           "der": "x²"
-          },
-          {
-           "izq": [
-            {
-             "t": "√y",
-             "color": "producto"
-            }
-           ],
-           "rel": "=",
+           "izq": "f(−2)",
            "der": [
             {
-             "t": "√(x²)",
+             "t": "(−2)²",
              "color": "producto"
             }
-           ],
-           "nota": "Raíz cuadrada en los dos miembros",
-           "notaColor": "producto"
+           ]
           },
           {
-           "izq": "√y",
            "rel": "=",
-           "der": [
-            {
-             "t": "|x|",
-             "color": "producto"
-            }
-           ],
-           "nota": "√(x²) = |x|",
-           "notaColor": "producto"
+           "der": "4"
           },
           {
-           "izq": "√y",
-           "rel": "=",
-           "der": [
-            {
-             "t": "−x",
-             "color": "producto"
-            }
-           ],
-           "nota": "Como x < 0, |x| = −x",
-           "notaColor": "producto"
-          },
-          {
-           "izq": [
-            "√y ",
-            {
-             "t": "· (−1)",
-             "color": "producto"
-            }
-           ],
-           "rel": "=",
-           "der": [
-            "−x ",
-            {
-             "t": "· (−1)",
-             "color": "producto"
-            }
-           ],
-           "nota": "Multiplicar por −1 en los dos miembros",
-           "notaColor": "producto"
-          },
-          {
-           "izq": "−√y",
-           "rel": "=",
-           "der": "x"
+           "izq": "0²",
+           "der": "0",
+           "seccion": true
           }
-         ]
+         ],
+         "entero": true
         },
         {
-         "texto": "Se reemplaza x en la condición de la sección:",
-         "unir": true
-        },
-        {
-         "pasos": [
-          {
-           "rel": "",
-           "der": "−2 ≤ x < 0"
-          },
-          {
-           "rel": "",
-           "der": [
-            "−2 ≤ ",
-            {
-             "t": "−√y",
-             "color": "producto"
-            },
-            " < 0"
-           ],
-           "nota": "Reemplazar x = −√y",
-           "notaColor": "producto"
-          },
-          {
-           "rel": "",
-           "der": [
-            "−2 ",
-            {
-             "t": "· (−1)",
-             "color": "producto"
-            },
-            " ≥ −√y ",
-            {
-             "t": "· (−1)",
-             "color": "producto"
-            },
-            " > 0 ",
-            {
-             "t": "· (−1)",
-             "color": "producto"
-            }
-           ],
-           "nota": [
-            "Multiplicar por −1 (negativo:",
-            "cambian las desigualdades)"
-           ],
-           "notaColor": "producto"
-          },
-          {
-           "rel": "",
-           "der": "2 ≥ √y > 0"
-          },
-          {
-           "rel": "",
-           "der": [
-            {
-             "t": "2²",
-             "color": "producto"
-            },
-            " ≥ ",
-            {
-             "t": "(√y)²",
-             "color": "producto"
-            },
-            " > ",
-            {
-             "t": "0²",
-             "color": "producto"
-            }
-           ],
-           "nota": [
-            "Elevar al cuadrado (los tres",
-            "miembros son positivos o 0)"
-           ],
-           "notaColor": "producto"
-          },
-          {
-           "rel": "",
-           "der": "4 ≥ y > 0"
-          }
-         ]
-        },
-        {
-         "texto": "Toma los valores de (0, 4]."
+         "texto": "La curva baja desde 4 (punto lleno, en x = −2) hasta 0 (punto vacío, porque x = 0 no está en esta sección): toma los valores de (0, 4]."
         }
        ]
       },
       {
-       "seccion": "Sección x − 1, con 0 ≤ x ≤ 2",
+       "seccion": "Sección x − 1, con 0 ≤ x ≤ 2 (verde)",
        "marcador": true,
        "bloques": [
         {
          "pasos": [
           {
-           "izq": "y",
-           "rel": "=",
-           "der": "x − 1"
-          },
-          {
-           "izq": [
-            "y ",
-            {
-             "t": "+ 1",
-             "color": "suma"
-            }
-           ],
-           "rel": "=",
+           "izq": "f(0)",
            "der": [
-            "x − 1 ",
             {
-             "t": "+ 1",
-             "color": "suma"
-            }
-           ],
-           "nota": "Sumar 1 en los dos miembros",
-           "notaColor": "suma"
-          },
-          {
-           "izq": "y + 1",
-           "rel": "=",
-           "der": "x"
-          }
-         ]
-        },
-        {
-         "texto": "Se reemplaza x en la condición de la sección:",
-         "unir": true
-        },
-        {
-         "pasos": [
-          {
-           "rel": "",
-           "der": "0 ≤ x ≤ 2"
-          },
-          {
-           "rel": "",
-           "der": [
-            "0 ≤ ",
-            {
-             "t": "y + 1",
+             "t": "0 − 1",
              "color": "producto"
-            },
-            " ≤ 2"
-           ],
-           "nota": "Reemplazar x = y + 1",
-           "notaColor": "producto"
+            }
+           ]
           },
           {
-           "rel": "",
+           "rel": "=",
+           "der": "−1"
+          },
+          {
+           "izq": "f(2)",
            "der": [
-            "0 ",
             {
-             "t": "− 1",
-             "color": "suma"
-            },
-            " ≤ y + 1 ",
-            {
-             "t": "− 1",
-             "color": "suma"
-            },
-            " ≤ 2 ",
-            {
-             "t": "− 1",
-             "color": "suma"
+             "t": "2 − 1",
+             "color": "producto"
             }
            ],
-           "nota": "Restar 1 en los tres miembros",
-           "notaColor": "suma"
+           "seccion": true
           },
           {
-           "rel": "",
-           "der": "−1 ≤ y ≤ 1"
+           "rel": "=",
+           "der": "1"
           }
-         ]
+         ],
+         "entero": true
         },
         {
-         "texto": "Toma los valores de [−1, 1]."
+         "texto": "El segmento sube desde −1 hasta 1, con los dos puntos llenos: toma los valores de [−1, 1]."
         }
        ]
       },
       {
-       "seccion": "Sección √x, con 2 < x ≤ 4",
+       "seccion": "Sección √x, con 2 < x ≤ 4 (rojo)",
        "marcador": true,
        "bloques": [
         {
-         "texto": "Como y = √x, y ≥ 0:",
-         "unir": true
-        },
-        {
          "pasos": [
           {
-           "izq": "y",
-           "rel": "=",
-           "der": "√x"
+           "izq": "√2",
+           "rel": "≈",
+           "der": "1,41"
           },
           {
-           "izq": [
-            {
-             "t": "y²",
-             "color": "producto"
-            }
-           ],
-           "rel": "=",
+           "izq": "f(4)",
            "der": [
-            {
-             "t": "(√x)²",
-             "color": "producto"
-            }
-           ],
-           "nota": "Elevar al cuadrado los dos miembros",
-           "notaColor": "producto"
-          },
-          {
-           "izq": "y²",
-           "rel": "=",
-           "der": [
-            {
-             "t": "x",
-             "color": "producto"
-            }
-           ],
-           "nota": "(√x)² = x, porque x ≥ 0",
-           "notaColor": "producto"
-          }
-         ]
-        },
-        {
-         "texto": "Se reemplaza x en la condición de la sección:",
-         "unir": true
-        },
-        {
-         "pasos": [
-          {
-           "rel": "",
-           "der": "2 < x ≤ 4"
-          },
-          {
-           "rel": "",
-           "der": [
-            "2 < ",
-            {
-             "t": "y²",
-             "color": "producto"
-            },
-            " ≤ 4"
-           ],
-           "nota": "Reemplazar x = y²",
-           "notaColor": "producto"
-          },
-          {
-           "rel": "",
-           "der": [
-            {
-             "t": "√2",
-             "color": "producto"
-            },
-            " < ",
-            {
-             "t": "√(y²)",
-             "color": "producto"
-            },
-            " ≤ ",
             {
              "t": "√4",
              "color": "producto"
             }
            ],
-           "nota": "Raíz cuadrada en los tres miembros",
-           "notaColor": "producto"
+           "seccion": true
           },
           {
-           "rel": "",
-           "der": [
-            "√2 < ",
-            {
-             "t": "|y|",
-             "color": "producto"
-            },
-            " ≤ ",
-            {
-             "t": "2",
-             "color": "producto"
-            }
-           ],
-           "nota": "√(y²) = |y| y √4 = 2",
-           "notaColor": "producto"
-          },
-          {
-           "rel": "",
-           "der": [
-            "√2 < ",
-            {
-             "t": "y",
-             "color": "producto"
-            },
-            " ≤ 2"
-           ],
-           "nota": "Como y ≥ 0, |y| = y",
-           "notaColor": "producto"
+           "rel": "=",
+           "der": "2"
           }
-         ]
+         ],
+         "entero": true
         },
         {
-         "texto": "Toma los valores de (√2, 2]."
+         "texto": "La curva sube desde √2 (punto vacío, porque x = 2 no está en esta sección) hasta 2 (punto lleno, en x = 4): toma los valores de (√2, 2]."
         }
        ]
       },
@@ -2468,6 +2191,9 @@
        ],
        "entero": true,
        "alLado": "centro"
+      },
+      {
+       "texto": "Se ve también en el gráfico: el punto más bajo es (0, −1) y el más alto (−2, 4), y entre −1 y 4 no queda ninguna altura sin curva (el salto entre 1, donde termina la sección verde, y √2, donde empieza la roja, lo cubre la sección azul)."
       }
      ]
     }

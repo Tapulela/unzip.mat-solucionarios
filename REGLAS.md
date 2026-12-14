@@ -1196,7 +1196,18 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
   de y, un paso por renglón, y se ve para qué valores de y existe x dentro del dominio
   de la función (radicandos ≥ 0, denominadores ≠ 0, la condición de x de cada sección,
   un valor absoluto o una raíz nunca negativos). Ese dominio de la relación inversa es
-  el rango. No se deduce mirando el gráfico.
+  el rango. No se deduce mirando el gráfico, salvo en el caso de abajo.
+- **Excepción: si la consigna trae el gráfico de la función, el rango se lee del
+  gráfico**, porque la consigna invita a usarlo (pasó en el final regular del
+  30/07/2025). Primero va una nota para el estudiante que dice que, en rigor, el rango
+  se demuestra con el dominio de la relación inversa, y que acá se lee del gráfico
+  porque la consigna lo da. Después, sección por sección (con el color del tramo en el
+  gráfico): la altura de cada extremo se calcula con la fórmula, un paso por renglón,
+  para leerla con exactitud (√2, no «un poco menos de 1,5»); el punto lleno o vacío
+  dice si esa altura está incluida, y el intervalo que recorre la sección se escribe
+  en una oración. Al final, la unión de los intervalos y el rango en un recuadro.
+  Si la consigna no trae el gráfico (aunque la resolución lo dibuje), vale la regla de
+  arriba.
 
 ## D9. Números complejos
 
