@@ -2351,6 +2351,7 @@
         "clasesGrafo": true,
         "clasesTexto": false,
         "clasesSigue": true,
+        "clasesInvertir": true,
         "cartesiano": false,
         "sagital": false,
         "grafo": false,
