@@ -2051,7 +2051,7 @@
       {
        "pasos": [
         {
-         "der": "R es una relación de equivalencia en ℝ",
+         "der": "R es una relación de equivalencia en A",
          "color": "azul",
          "caja": "azul"
         }
@@ -2074,17 +2074,17 @@
     },
     {
      "numero": "c",
-     "marcador": "4.c: Conjunto cociente ℝ/R",
+     "marcador": "4.c: Conjunto cociente A/R",
      "enunciado": "Si es posible, hallar el conjunto cociente.",
      "bloques": [
       {
-       "texto": "Es posible, porque R es una relación de equivalencia (4.b). La clase de equivalencia de un real a es el conjunto de los x relacionados con a:",
+       "texto": "Es posible, porque R es una relación de equivalencia (4.b). La clase de equivalencia de un elemento a de A es el conjunto de los x de A relacionados con a:",
        "color": "azul"
       },
       {
        "pasos": [
         {
-         "der": "[a] = K_{a} = {x ∈ ℝ / x R a} = {x ∈ ℝ / x² + a = a² + x}",
+         "der": "[a] = K_{a} = {x ∈ A / x R a} = {x ∈ A / x² + a = a² + x}",
          "color": "azul"
         }
        ]
@@ -2232,7 +2232,7 @@
        ]
       },
       {
-       "texto": "Cada clase tiene los dos reales a y 1 − a (si a = 1/2 son el mismo número, y la clase tiene un solo elemento):",
+       "texto": "Cada clase tiene los dos elementos a y 1 − a (si a = 1/2 son el mismo número, y la clase tiene un solo elemento):",
        "color": "azul"
       },
       {
@@ -2297,13 +2297,13 @@
        ]
       },
       {
-       "texto": "Por ejemplo: [0] = K_{0} = {0, 1}, [2] = K_{2} = {2, −1} y [1/2] = K_{1/2} = {1/2}. Como K_{a} = K_{1 − a}, cada clase aparece dos veces si a recorre todo ℝ; para nombrar cada clase una sola vez alcanza con los a ≥ 1/2.",
+       "texto": "Por ejemplo: [0] = K_{0} = {0, 1}, [2] = K_{2} = {2, −1} y [1/2] = K_{1/2} = {1/2}. Como K_{a} = K_{1 − a}, cada clase aparece dos veces si a recorre todo A; para nombrar cada clase una sola vez alcanza con los a ≥ 1/2.",
        "color": "azul"
       },
       {
        "pasos": [
         {
-         "der": "ℝ/R = {[a] / a ∈ ℝ} = {K_{a} / a ∈ ℝ}",
+         "der": "A/R = {[a] / a ∈ A} = {K_{a} / a ∈ A}",
          "color": "azul"
         }
        ]
@@ -2311,12 +2311,52 @@
       {
        "pasos": [
         {
-         "der": "ℝ/R = {{a, 1 − a} / a ∈ ℝ ∧ a ≥ 1/2}",
+         "der": "A/R = {{a, 1 − a} / a ∈ A ∧ a ≥ 1/2}",
          "color": "azul",
          "caja": "azul"
         }
        ],
        "entero": true
+      },
+      {
+       "texto": "Gráfico de las clases de equivalencia: cada óvalo es una clase, con un lazo en cada elemento (reflexiva) y una flecha doble entre sus dos elementos (simétrica). Se dibujan tres clases; los «…» indican que A tiene infinitas.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "generador": "relaciones",
+       "op": {
+        "filas": [
+         {
+          "nombre": "A",
+          "texto": "{0, 1, -1, 2, -2, 3}",
+          "color": "#1971c2"
+         },
+         {
+          "nombre": "R",
+          "texto": "(x, y) => x*x + y == y*y + x",
+          "base": "A × A",
+          "color": "#e03131"
+         }
+        ],
+        "tamTexto": "M",
+        "fuente": "normal",
+        "escribir": false,
+        "mostrarDef": false,
+        "traducirMod": false,
+        "dominio": false,
+        "propiedades": false,
+        "propDetalle": false,
+        "clases": true,
+        "clasesGrafo": true,
+        "clasesTexto": false,
+        "clasesSigue": true,
+        "cartesiano": false,
+        "sagital": false,
+        "grafo": false,
+        "hasse": false,
+        "titulos": false
+       }
       },
       {
        "texto": "Nota para el estudiante: la condición x² + y = y² + x es lo mismo que x² − x = y² − y. Dos reales están relacionados cuando t² − t vale lo mismo en los dos; como la parábola t² − t es simétrica respecto de t = 1/2, los que valen lo mismo son a y 1 − a.",
