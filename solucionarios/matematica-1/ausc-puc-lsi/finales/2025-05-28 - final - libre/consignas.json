@@ -1,0 +1,132 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Consignas · 28 de mayo de 2025",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 28/05/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final libre",
+  "fuente": "Imagen del examen final libre del 28/05/2025 (consigna.png, en esta carpeta); los ejercicios 3, 4, 5, 7 y 8 son los del final regular del mismo día",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Pₓ = 2V₃⁵",
+   "enunciado": "Resolver Pₓ = 2V₃⁵",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: A = {x ∈ ℝ / (2 + x)/(x − 5) < 2}",
+   "enunciado": [
+    "Escribir como intervalo o como unión de intervalos el conjunto",
+    [
+     "A = {x ∈ ℝ / ",
+     {
+      "frac": [
+       "2 + x",
+       "x − 5"
+      ]
+     },
+     " < 2}"
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Simplificar (ab + c + d)(c̅ + d)(c̅ + d + e)",
+   "enunciado": "Identificar la siguiente expresión del álgebra de Boole, simplificar e identificar las propiedades\nf(a, b, c, d, e) = (ab + c + d)(c̅ + d)(c̅ + d + e)",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: k tal que (g∘f)(1) = 2",
+   "enunciado": [
+    [
+     "Sea f(x) = 4x + k y g(x) = ",
+     {
+      "frac": [
+       "10",
+       "x"
+      ]
+     },
+     "."
+    ],
+    "Hallar el valor de k ∈ ℝ tal que (g∘f)(1) = 2"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: |z − 2| = 1",
+   "enunciado": "Determinar todos los números en ℂ tales que |z − 2| = 1",
+   "bloques": []
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: [(¬p ∨ q) → q] → (p ∨ q)",
+   "enunciado": "Simplificar demostrando que se cumple o no la implicación\n[(¬p ∨ q) → q] → (p ∨ q)",
+   "bloques": []
+  },
+  {
+   "numero": 7,
+   "marcador": "Ejercicio 7: xRy ⇔ x² + y = y² + x en ℝ",
+   "enunciado": "Sea A = ℝ, xRy si y solo si x² + y = y² + x\na) Clasificar la relación según sus propiedades\nb) Determinar si es de equivalencia u orden\nc) Si es posible hallar el conjunto cociente",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "7.a: Propiedades de R",
+     "enunciado": "Clasificar la relación según sus propiedades",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "7.b: ¿Equivalencia u orden?",
+     "enunciado": "Determinar si es de equivalencia u orden",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "7.c: Conjunto cociente A/R",
+     "enunciado": "Si es posible hallar el conjunto cociente",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "marcador": "Ejercicio 8: Inducción 3⁴ⁿ + 9 múltiplo de 10",
+   "enunciado": "Demostrar que si n ∈ ℕ⁺, 3⁴ⁿ + 9 es múltiplo de 10. Si se cumple la inducción verificar para n = 5",
+   "bloques": []
+  }
+ ]
+}

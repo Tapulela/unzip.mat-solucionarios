@@ -2,29 +2,35 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 13. Ejercicios: 84. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 14. Ejercicios: 92. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 15 |
+| [Lógica proposicional](#tema-logica-proposicional) | 16 |
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 8 |
-| [Relaciones binarias](#tema-relaciones-binarias) | 6 |
+| [Relaciones binarias](#tema-relaciones-binarias) | 7 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 6 |
-| [Álgebra de Boole](#tema-algebra-de-boole) | 5 |
+| [Álgebra de Boole](#tema-algebra-de-boole) | 6 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
-| [Inducción](#tema-induccion) | 7 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 4 |
+| [Inducción](#tema-induccion) | 8 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 5 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 5 |
-| [Combinatoria](#tema-combinatoria) | 10 |
-| [Funciones](#tema-funciones) | 9 |
+| [Combinatoria](#tema-combinatoria) | 11 |
+| [Funciones](#tema-funciones) | 10 |
 | [Polinomios](#tema-polinomios) | 1 |
-| [Números complejos](#tema-numeros-complejos) | 10 |
+| [Números complejos](#tema-numeros-complejos) | 11 |
 
 Todavía sin ejercicios: Números racionales y reales.
 
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final libre · 28 de mayo de 2025 · Ejercicio 6
+
+Simplificar demostrando que se cumple o no la implicación \[(¬p ∨ q) → q\] → (p ∨ q)
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 27 de marzo de 2025 · Ejercicio 1
 
@@ -194,6 +200,16 @@ Sea A = ℝ, xRy si y sólo si x² + y = y² + x a) Clasificar la relación seg�
 
 [Resolución](../finales/2025-05-28%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 28 de mayo de 2025 · Ejercicio 7
+
+Sea A = ℝ, xRy si y solo si x² + y = y² + x a) Clasificar la relación según sus propiedades b) Determinar si es de equivalencia u orden c) Si es posible hallar el conjunto cociente
+
+- **7.a** Clasificar la relación según sus propiedades
+- **7.b** Determinar si es de equivalencia u orden
+- **7.c** Si es posible hallar el conjunto cociente
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 27 de marzo de 2025 · Ejercicio 2
 
 Sea R una relación de equivalencia en A ≠ ∅, entonces A/R ¿Qué propiedades tiene?
@@ -274,6 +290,12 @@ Identificar la siguiente expresión del álgebra de Boole, simplificar e identif
 
 [Resolución](../finales/2025-05-28%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 28 de mayo de 2025 · Ejercicio 3
+
+Identificar la siguiente expresión del álgebra de Boole, simplificar e identificar las propiedades f(a, b, c, d, e) = (ab + c + d)(c̅ + d)(c̅ + d + e)
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 27 de marzo de 2025 · Ejercicio 4
 
 Sea la función booleana F = a + bc' y G = (a + b)(a + b' + c') Demostrar que son equivalentes
@@ -324,6 +346,12 @@ Demostrar si n ∈ ℕ⁺, donde 3⁴ⁿ + 9 es múltiplo de 10, si se cumple la
 
 [Resolución](../finales/2025-05-28%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 28 de mayo de 2025 · Ejercicio 8
+
+Demostrar que si n ∈ ℕ⁺, 3⁴ⁿ + 9 es múltiplo de 10. Si se cumple la inducción verificar para n = 5
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 12 de marzo de 2025 · Ejercicio 4
 
 Demuestre por inducción que 1 + 2 + 4 + … + 2ⁿ⁻¹ = 2ⁿ − 1
@@ -363,6 +391,12 @@ Demostrar por inducción matemática que 7 · 16ⁿ⁻¹ + 3 es divisible entre 
 <a id="tema-desigualdades"></a>
 
 ## Desigualdades e inecuaciones
+
+### Examen final libre · 28 de mayo de 2025 · Ejercicio 2
+
+Escribir como intervalo o como unión de intervalos el conjunto A = {x ∈ ℝ / (2 + x)/(x − 5) \< 2}
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 27 de marzo de 2025 · Ejercicio 4
 
@@ -431,6 +465,12 @@ La suma de los 6 primeros términos de una es 9 veces la suma de los tres primer
 <a id="tema-combinatoria"></a>
 
 ## Combinatoria
+
+### Examen final libre · 28 de mayo de 2025 · Ejercicio 1
+
+Resolver Pₓ = 2V₃⁵
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 27 de marzo de 2025 · Ejercicio 6
 
@@ -508,6 +548,12 @@ Sea f(x) = 4x + k y g(x) = 10/x
 
 [Resolución](../finales/2025-05-28%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 28 de mayo de 2025 · Ejercicio 4
+
+Sea f(x) = 4x + k y g(x) = 10/x. Hallar el valor de k ∈ ℝ tal que (g∘f)(1) = 2
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 27 de marzo de 2025 · Ejercicio 3
 
 Sea F ⊆ A × ℝ = {(2, 5a + 2), (4, a), (4, 2a + 1), (7, 2a² − 1)} una relación donde A = {2, 4, 7}. Determine a perteneciente a ℝ para que F sea función
@@ -580,6 +626,12 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 Determine todos los números en ℂ tales que \|z − 2\| = 1
 
 [Resolución](../finales/2025-05-28%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 28 de mayo de 2025 · Ejercicio 5
+
+Determinar todos los números en ℂ tales que \|z − 2\| = 1
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 27 de marzo de 2025 · Ejercicio 5
 

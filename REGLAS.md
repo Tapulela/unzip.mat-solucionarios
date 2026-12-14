@@ -321,6 +321,14 @@ Antes de entregar, cada resolución cumple:
 
 **El primer renglón**
 
+- **Una ecuación se resuelve en un solo desarrollo, desde la ecuación de la consigna**
+  (regla general, salvo que la consigna pida explícitamente otra cosa): el primer
+  renglón es la ecuación tal cual («Pₓ = 2V₃⁵») y los pasos siguen debajo, uno por
+  renglón. No se calcula aparte una parte (un miembro, una variación, un término) en
+  otro bloque o sección para reemplazar después su valor: se reemplaza su fórmula
+  dentro de la ecuación («x! = 2 · 5!/(5 − 3)!», con la nota «Reemplazar V₃⁵ =
+  5!/(5 − 3)!») y se resuelve ahí. La verificación sigue aparte (C4).
+
 - **La operación igualada a su reemplazo**: «z₁ + z₂ = (4 + 5i) + (3 − 2i)», sin nota (el
   reemplazo se ve en el mismo renglón), y los pasos siguen abajo con «= …». No se hace
   cuando el primer renglón ya son números (no hay nada que reemplazar).
@@ -1286,6 +1294,10 @@ No hace falta hacerlo a mano, pero conviene saberlo para no pelear con el result
 - Con las notas arriba (`"notas": "arriba"`), el espacio de la nota va pegado a la
   expresión que anuncia: las llaves de factor común y las flechas de la distributiva
   se dibujan entre la nota y su renglón, no entre el renglón anterior y la nota.
+- Los índices apilados («V₃⁵», «x₁²») van separados de la letra, un poco más en la
+  fuente de código de la consigna, donde la V llena su celda: el 5 y el 3 no tocan
+  la V. Un PDF generado antes de ese ajuste (14 de diciembre de 2026) tiene los
+  índices pegados (en la consigna, el superíndice encima de la V): se regenera.
 - Un carácter seguido de U+0305 se dibuja con una raya encima, continua en todo el
   tramo (B1), pegada a las mayúsculas de su renglón; un renglón de texto con barra se
   separa un poco del de arriba, para que la barra no parezca subrayarlo.
