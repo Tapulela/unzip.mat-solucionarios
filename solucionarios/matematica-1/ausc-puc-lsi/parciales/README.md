@@ -49,6 +49,10 @@ Los ejercicios por tema están en el [banco de preguntas](../banco/parciales.md)
     - [Consigna](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/consigna.png)
     - [Resolución](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/solucion.json)
     - [Solo consignas](segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/consignas.json)
+  - [Resuelto] [2025 - Cuatrimestre 1 - Parcial 2 TEÓRICO - Recuperatorio](segundo-parcial-teorico/2025%20-%20cuatrimestre%201%20-%20parcial%202%20teorico%20-%20recuperatorio/) — ejercicios 1, 3, 4 y 5 iguales a los del final regular del 30/07/2025
+    - [Consigna](segundo-parcial-teorico/2025%20-%20cuatrimestre%201%20-%20parcial%202%20teorico%20-%20recuperatorio/consigna.png)
+    - [Resolución](segundo-parcial-teorico/2025%20-%20cuatrimestre%201%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
+    - [Solo consignas](segundo-parcial-teorico/2025%20-%20cuatrimestre%201%20-%20parcial%202%20teorico%20-%20recuperatorio/consignas.json)
 - **Segundo parcial práctico teórico** — `segundo-parcial-practico-teorico/`
 
 Al agregar un parcial: crear su carpeta en el tipo que corresponde, subir la consigna,

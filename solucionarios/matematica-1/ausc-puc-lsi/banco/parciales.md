@@ -2,20 +2,21 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 5. Ejercicios: 25. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 6. Ejercicios: 30. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 5 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 5 |
 | [Inducción](#tema-induccion) | 2 |
-| [Números racionales y reales](#tema-racionales-y-reales) | 1 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 3 |
-| [Sucesiones y progresiones](#tema-sucesiones) | 4 |
+| [Números racionales y reales](#tema-racionales-y-reales) | 2 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 4 |
+| [Sucesiones y progresiones](#tema-sucesiones) | 5 |
 | [Combinatoria](#tema-combinatoria) | 5 |
-| [Números complejos](#tema-numeros-complejos) | 2 |
+| [Funciones](#tema-funciones) | 1 |
+| [Números complejos](#tema-numeros-complejos) | 3 |
 
-Todavía sin ejercicios: Lógica proposicional, Teoría de conjuntos, Relaciones binarias, Álgebra de Boole, Funciones, Polinomios.
+Todavía sin ejercicios: Lógica proposicional, Teoría de conjuntos, Relaciones binarias, Álgebra de Boole, Polinomios.
 
 <a id="tema-estructuras-algebraicas"></a>
 
@@ -124,9 +125,21 @@ Analizá si la operación es cerrada en ese conjunto. Es decir, si opero dos ele
 
 También: Estructuras algebraicas. [Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/solucion.json)
 
+### Recuperatorio del segundo parcial teórico · Año 2025 · Cuatrimestre 1 · Recuperatorio · Ejercicio 2
+
+Hallar x que satisface que la siguiente ecuación: \|(x² + 4x + 9) + (2x − 3)\| = \|(x² + 4x + 9)\| + \|(2x − 3)\|
+
+[Resolución](../parciales/segundo-parcial-teorico/2025%20-%20cuatrimestre%201%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
+
 <a id="tema-desigualdades"></a>
 
 ## Desigualdades e inecuaciones
+
+### Recuperatorio del segundo parcial teórico · Año 2025 · Cuatrimestre 1 · Recuperatorio · Ejercicio 5
+
+Probar que si 0 \< x \< y entonces x \< √xy \< (x + y)/2 \< y
+
+[Resolución](../parciales/segundo-parcial-teorico/2025%20-%20cuatrimestre%201%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
 
 ### Recuperatorio del segundo parcial práctico · Año 2026 · Cuatrimestre 2 · Recuperatorio · Ejercicio 7
 
@@ -168,6 +181,15 @@ Un youtuber de Posadas empieza con 200 seguidores. Cada mes, su cantidad de segu
 - **2.d** ¿En qué mes superará los 100.000 seguidores?
 
 [Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico/solucion.json)
+
+### Recuperatorio del segundo parcial teórico · Año 2025 · Cuatrimestre 1 · Recuperatorio · Ejercicio 1
+
+En una urbanización realizaron la instalación del gas natural en el año 1999. Consideramos que en ese momento se hizo la primera revisión. Sabiendo que las revisiones sucesivas se realizan cada 3 años, responde: a) ¿En qué año se realizará la décima revisión? b) ¿Cuál es el número de revisión que se realizará en el año 2035?
+
+- **1.a** ¿En qué año se realizará la décima revisión?
+- **1.b** ¿Cuál es el número de revisión que se realizará en el año 2035?
+
+[Resolución](../parciales/segundo-parcial-teorico/2025%20-%20cuatrimestre%201%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
 
 ### Recuperatorio del segundo parcial práctico · Año 2026 · Cuatrimestre 2 · Recuperatorio · Ejercicio 10
 
@@ -238,6 +260,16 @@ En una empresa de tecnología hay 15 empleados: 9 programadores y 6 diseñadores
 
 [Resolución](../parciales/segundo-parcial-practico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20practico%20-%20fila%201/solucion.json)
 
+<a id="tema-funciones"></a>
+
+## Funciones
+
+### Recuperatorio del segundo parcial teórico · Año 2025 · Cuatrimestre 1 · Recuperatorio · Ejercicio 3
+
+Encontrar el dominio y el rango de la siguiente función definida por secciones
+
+[Resolución](../parciales/segundo-parcial-teorico/2025%20-%20cuatrimestre%201%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
+
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
@@ -256,3 +288,9 @@ Determinar k para que el cociente z = (−2 + ki)/(k − i) sea: a) un número r
 - **1.b** Un número imaginario puro. ¿Qué número es?
 
 [Resolución](../parciales/segundo-parcial-teorico/2026%20-%20cuatrimestre%202%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)
+
+### Recuperatorio del segundo parcial teórico · Año 2025 · Cuatrimestre 1 · Recuperatorio · Ejercicio 4
+
+Determinar un complejo z tal que \|z\| = 1/(\|z\|) = \|1 − z\|
+
+[Resolución](../parciales/segundo-parcial-teorico/2025%20-%20cuatrimestre%201%20-%20parcial%202%20teorico%20-%20recuperatorio/solucion.json)

@@ -1,0 +1,113 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Recuperatorio del segundo parcial teórico",
+ "subtitulo": "Consignas · Año 2025 · Cuatrimestre 1 · Recuperatorio",
+ "tema": "Recuperatorio del segundo parcial teórico",
+ "cabecera": "Matemática 1\nRecuperatorio del segundo parcial teórico - Año 2025 - Cuatrimestre 1",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Recuperatorio del segundo parcial teórico",
+  "fuente": "Foto del examen, recuperatorio del segundo parcial teórico, 1.er cuatrimestre 2025 (consigna.png, en esta carpeta). Los ejercicios 1, 3, 4 y 5 son los del final regular del 30/07/2025 y se copiaron de su resolución.",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Revisiones del gas cada 3 años (progresión aritmética)",
+   "enunciado": "En una urbanización realizaron la instalación del gas natural en el año 1999. Consideramos que en ese momento se hizo la primera revisión. Sabiendo que las revisiones sucesivas se realizan cada 3 años, responde:\na) ¿En qué año se realizará la décima revisión?\nb) ¿Cuál es el número de revisión que se realizará en el año 2035?",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: Año de la décima revisión",
+     "enunciado": "¿En qué año se realizará la décima revisión?",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: Número de revisión en el año 2035",
+     "enunciado": "¿Cuál es el número de revisión que se realizará en el año 2035?",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: |(x² + 4x + 9) + (2x − 3)| = |x² + 4x + 9| + |2x − 3|",
+   "enunciado": [
+    "Hallar x que satisface que la siguiente ecuación:",
+    "|(x² + 4x + 9) + (2x − 3)| = |(x² + 4x + 9)| + |(2x − 3)|"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Dominio y rango de f definida por secciones",
+   "enunciado": "Encontrar el dominio y el rango de la siguiente función definida por secciones",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: |z| = 1/|z| = |1 − z|",
+   "enunciado": [
+    [
+     "Determinar un complejo z tal que |z| = ",
+     {
+      "frac": [
+       "1",
+       "|z|"
+      ]
+     },
+     " = |1 − z|"
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Si 0 < x < y, x < √(xy) < (x + y)/2 < y",
+   "enunciado": [
+    [
+     "Probar que si 0 < x < y entonces x < ",
+     {
+      "raiz": "xy"
+     },
+     " < ",
+     {
+      "frac": [
+       "x + y",
+       "2"
+      ]
+     },
+     " < y"
+    ]
+   ],
+   "bloques": []
+  }
+ ]
+}
