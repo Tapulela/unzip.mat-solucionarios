@@ -2,23 +2,23 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 14. Ejercicios: 92. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 15. Ejercicios: 97. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
 | [Lógica proposicional](#tema-logica-proposicional) | 16 |
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 8 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 7 |
-| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 6 |
+| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 7 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 6 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
 | [Inducción](#tema-induccion) | 8 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 5 |
-| [Sucesiones y progresiones](#tema-sucesiones) | 5 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 6 |
+| [Sucesiones y progresiones](#tema-sucesiones) | 6 |
 | [Combinatoria](#tema-combinatoria) | 11 |
-| [Funciones](#tema-funciones) | 10 |
+| [Funciones](#tema-funciones) | 11 |
 | [Polinomios](#tema-polinomios) | 1 |
-| [Números complejos](#tema-numeros-complejos) | 11 |
+| [Números complejos](#tema-numeros-complejos) | 12 |
 
 Todavía sin ejercicios: Números racionales y reales.
 
@@ -244,6 +244,12 @@ En el conjunto de los números reales ℝ definimos la relación S por: aSb ⇔ 
 
 ## Estructuras algebraicas
 
+### Examen final regular · 30 de julio de 2025 · Ejercicio 2
+
+En ℝ⁺ definimos las operaciones binarias internas ∗ y ∘ tal que a ∗ b = ba y a ∘ b = ab. Demuestre la estructura de (ℝ⁺, ∗, ∘)
+
+[Resolución](../finales/2025-07-30%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final libre · 27 de marzo de 2025 · Ejercicio 5
 
 Dada la operación ∗ en el conjunto A = {1, 5, 8, 12}, a través de la tabla establezca las propiedades que cumple y su estructura.
@@ -392,6 +398,12 @@ Demostrar por inducción matemática que 7 · 16ⁿ⁻¹ + 3 es divisible entre 
 
 ## Desigualdades e inecuaciones
 
+### Examen final regular · 30 de julio de 2025 · Ejercicio 5
+
+Probar que si 0 \< x \< y entonces x \< √xy \< (x + y)/2 \< y
+
+[Resolución](../finales/2025-07-30%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final libre · 28 de mayo de 2025 · Ejercicio 2
 
 Escribir como intervalo o como unión de intervalos el conjunto A = {x ∈ ℝ / (2 + x)/(x − 5) \< 2}
@@ -431,6 +443,15 @@ Resolver la siguiente desigualdad: x² − x − 2 \> 0 y graficar el conjunto s
 <a id="tema-sucesiones"></a>
 
 ## Sucesiones y progresiones
+
+### Examen final regular · 30 de julio de 2025 · Ejercicio 1
+
+En una urbanización realizaron la instalación del gas natural en el año 1999. Consideramos que en ese momento se hizo la primera revisión. Sabiendo que las revisiones sucesivas se realizan cada 3 años, responde: a) ¿En qué año se realizará la décima revisión? b) ¿Cuál es el número de revisión que se realizará en el año 2035?
+
+- **1.a** ¿En qué año se realizará la décima revisión?
+- **1.b** ¿Cuál es el número de revisión que se realizará en el año 2035?
+
+[Resolución](../finales/2025-07-30%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 27 de febrero de 2025 · Ejercicio 3
 
@@ -539,6 +560,12 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 
 ## Funciones
 
+### Examen final regular · 30 de julio de 2025 · Ejercicio 3
+
+Encontrar el dominio y el rango de la siguiente función definida por secciones
+
+[Resolución](../finales/2025-07-30%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 2
 
 Sea f(x) = 4x + k y g(x) = 10/x
@@ -620,6 +647,12 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final regular · 30 de julio de 2025 · Ejercicio 4
+
+Determinar un complejo z tal que \|z\| = 1/(\|z\|) = \|1 − z\|
+
+[Resolución](../finales/2025-07-30%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 3
 
