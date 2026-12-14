@@ -313,8 +313,16 @@ export function revisar(sol, opc = {}) {
     if (typeof l === "string" || Array.isArray(l)) l = { der: l };
     if (!l || typeof l !== "object") { err(r, "renglón inválido"); return; }
     for (const k of Object.keys(l)) {
-      if (!["izq", "rel", "der", "nota", "notaColor", "color", "caja", "llave", "rama", "marcar", "arriba", "seccion", "libre", "valores", "reemplazos"].includes(k)) av(r, `campo desconocido «${k}» (se ignora)`);
+      if (!["izq", "rel", "der", "nota", "notaColor", "color", "caja", "llave", "rama", "marcar", "arriba", "seccion", "libre", "valores", "reemplazos", "sumar"].includes(k)) av(r, `campo desconocido «${k}» (se ignora)`);
     }
+    // suma de ecuaciones (B5): en columna, con «sumar» en la segunda ecuación
+    if (l.sumar !== undefined) {
+      if (!(l.sumar === true || ["+", "−"].includes(l.sumar))) err(r + ".sumar", "es true (o \"+\") para sumar y \"−\" para restar");
+      if (!i) err(r + ".sumar", "va en la segunda ecuación: el primer renglón del bloque es la primera");
+      if (l.nota) av(r + ".sumar", "la segunda ecuación de una suma en columna no lleva nota: la suma se anuncia con un texto antes del bloque");
+    }
+    if (l.nota && (Array.isArray(l.nota) ? l.nota : [l.nota]).some((n) => /^\s*(sumar|restar)\b.*(ecuaci|miembro a miembro)/i.test(String(n))))
+      av(r + ".nota", "dos ecuaciones se suman (o restan) en columna, con «+» y una raya: «\"sumar\": true» en la segunda ecuación (REGLAS.md, B5)");
     const der = items(l.der, r + ".der");
     const izqIts = l.izq && typeof l.izq === "object" ? items(l.izq, r + ".izq") : null;
     if (l.izq && !izqIts) texto(String(l.izq), r + ".izq");

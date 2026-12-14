@@ -83,10 +83,13 @@
           "marcador": "3.a: Resolver por reducción",
           "enunciado": "Resolverlo por reducción.",
           "bloques": [
+            { "texto": "Sumando las dos ecuaciones, se tiene que:", "unir": true },
             {
               "pasos": [
-                { "der": { "sistema": [["x + y = 5"], ["x − y = 1"]] } },
-                { "der": [{ "t": "2x", "color": "suma" }, " = ", { "t": "6", "color": "suma" }], "nota": "Sumar las dos ecuaciones (se cancela y)", "notaColor": "suma" },
+                { "izq": "x + y", "rel": "=", "der": "5" },
+                { "izq": "x − y", "rel": "=", "der": "1", "sumar": true },
+                { "izq": ["x ", { "t": "+ y", "tachar": "rojo" }, " + x ", { "t": "− y", "tachar": "rojo" }], "rel": "=", "der": "5 + 1" },
+                { "izq": [{ "t": "2x", "color": "suma" }], "rel": "=", "der": [{ "t": "6", "color": "suma" }], "nota": "Simplificar y y sumar los términos semejantes", "notaColor": "suma" },
                 { "izq": "x", "der": { "frac": ["6", { "t": "2", "color": "producto" }] }, "nota": "Dividir por 2", "notaColor": "producto" },
                 { "izq": "x", "der": "3" },
                 { "izq": "y", "der": "5 − x", "nota": "Despejar y de la primera ecuación" },

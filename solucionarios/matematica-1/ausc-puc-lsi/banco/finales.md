@@ -2,23 +2,23 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 12. Ejercicios: 79. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 13. Ejercicios: 84. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
 | [Lógica proposicional](#tema-logica-proposicional) | 15 |
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 8 |
-| [Relaciones binarias](#tema-relaciones-binarias) | 5 |
+| [Relaciones binarias](#tema-relaciones-binarias) | 6 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 6 |
-| [Álgebra de Boole](#tema-algebra-de-boole) | 4 |
+| [Álgebra de Boole](#tema-algebra-de-boole) | 5 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
-| [Inducción](#tema-induccion) | 6 |
+| [Inducción](#tema-induccion) | 7 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 4 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 5 |
 | [Combinatoria](#tema-combinatoria) | 10 |
-| [Funciones](#tema-funciones) | 8 |
+| [Funciones](#tema-funciones) | 9 |
 | [Polinomios](#tema-polinomios) | 1 |
-| [Números complejos](#tema-numeros-complejos) | 9 |
+| [Números complejos](#tema-numeros-complejos) | 10 |
 
 Todavía sin ejercicios: Números racionales y reales.
 
@@ -184,6 +184,16 @@ En una empresa trabajan 20 personas de las cuales 13 son casadas y 11 son profes
 
 ## Relaciones binarias
 
+### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 4
+
+Sea A = ℝ, xRy si y sólo si x² + y = y² + x a) Clasificar la relación según propiedades. b) Determinar si es de equivalencia u orden. c) Si es posible, hallar el conjunto cociente.
+
+- **4.a** Clasificar la relación según propiedades.
+- **4.b** Determinar si es de equivalencia u orden.
+- **4.c** Si es posible, hallar el conjunto cociente.
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 27 de marzo de 2025 · Ejercicio 2
 
 Sea R una relación de equivalencia en A ≠ ∅, entonces A/R ¿Qué propiedades tiene?
@@ -258,6 +268,12 @@ Sean S = {a + b · √2 / a, b ∈ ℚ} y las operaciones de adición y multipli
 
 ## Álgebra de Boole
 
+### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 1
+
+Identificar la siguiente expresión del álgebra de Boole, simplificar e identificar las propiedades f(a, b, c, d, e) = (ab + c + d)(c̅ + d)(c̅ + d + e)
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 27 de marzo de 2025 · Ejercicio 4
 
 Sea la función booleana F = a + bc' y G = (a + b)(a + b' + c') Demostrar que son equivalentes
@@ -301,6 +317,12 @@ También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final
 <a id="tema-induccion"></a>
 
 ## Inducción
+
+### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 5
+
+Demostrar si n ∈ ℕ⁺, donde 3⁴ⁿ + 9 es múltiplo de 10, si se cumple la inducción verificar para n = 5.
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 12 de marzo de 2025 · Ejercicio 4
 
@@ -477,6 +499,15 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 
 ## Funciones
 
+### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 2
+
+Sea f(x) = 4x + k y g(x) = 10/x
+
+- **2.1** Hallar el valor de k ∈ ℝ tal que (g∘f)(1) = 2
+- **2.2** Explique qué tipo de función es (su definición)
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 27 de marzo de 2025 · Ejercicio 3
 
 Sea F ⊆ A × ℝ = {(2, 5a + 2), (4, a), (4, 2a + 1), (7, 2a² − 1)} una relación donde A = {2, 4, 7}. Determine a perteneciente a ℝ para que F sea función
@@ -543,6 +574,12 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 3
+
+Determine todos los números en ℂ tales que \|z − 2\| = 1
+
+[Resolución](../finales/2025-05-28%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 27 de marzo de 2025 · Ejercicio 5
 

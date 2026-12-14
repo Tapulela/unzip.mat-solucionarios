@@ -362,6 +362,30 @@ Antes de entregar, cada resolución cumple:
   (propiedad uniforme): «x² + 1 − 1 = 0 − 1», con los dos «− 1» en verde.
   **En el JSON:** como `izq` no admite colores, esos renglones van enteros en `der`,
   con `"rel": ""` y espacios delante para que los «=» queden alineados.
+- **Dos ecuaciones se suman en columna, siempre, como en el pizarrón** (muy
+  importante): un texto que lo anuncia («Sumando las dos ecuaciones de la hipótesis,
+  se tiene que:»), la primera ecuación, debajo la segunda con el «+» a la izquierda
+  entre las dos, una raya debajo y, abajo de la raya, la suma miembro a miembro, con
+  los tres «=» alineados:
+
+  ```
+      x² + y = y² + x
+    +
+      y² + z = z² + y
+    ─────────────────────────────
+    x² + y + y² + z = y² + x + z² + y
+  ```
+
+  Nunca «Sumar la segunda ecuación en ambos miembros» en un renglón, aunque las dos
+  cosas que se suman sean iguales. Lo mismo para restar dos ecuaciones (con «−»).
+  Después, lo que se cancela se resta en los dos miembros entre paréntesis
+  («− (y + y²)», en color en los dos), en el renglón siguiente se quita el paréntesis
+  y se tacha cada par que se cancela, cada par con su color de tachado (por ejemplo,
+  las y en rojo y las y² en naranja), y después se simplifica.
+  **En el JSON:** un bloque de pasos que empieza con la primera ecuación y sigue con la
+  segunda con `"sumar": true` (sin nota) y la suma en el renglón siguiente; la pizarra
+  dibuja el «+» y la raya. El tachado de cada par, con `"tachar": "rojo"`,
+  `"naranja"`… *(validador: una nota «Sumar … ecuación» o «miembro a miembro»)*
 - **El tachado es solo para lo que se cancela**: una suma con su resta («2 − x − 2») o
   un numerador con su denominador («2x/2»). Al multiplicar por −1 los negativos se
   multiplican y nada se tacha: «−x · (−1) > −2 · (−1)» y debajo «x > 2», con la nota

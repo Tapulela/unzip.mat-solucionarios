@@ -127,6 +127,7 @@ se encarga la pizarra.
 | `notaColor` | Color de la nota. Conviene que sea el mismo color de lo que cambia en el paso. |
 | `color` | Color de todo el renglón (por ejemplo, el resultado final). |
 | `caja` | Recuadro redondeado alrededor de la expresión: `true` o un color. |
+| `sumar` | Suma de ecuaciones en columna (REGLAS.md, B5): va en la segunda ecuación, debajo de la primera. La pizarra escribe el «+» a la izquierda, entre las dos, y una raya debajo de la segunda, de lado a lado de las dos; el renglón siguiente es el resultado. `true` o `"+"` para sumar, `"−"` para restar. Los `=` de las tres quedan alineados. |
 | `llave` | Llave debajo del renglón, de la que salen los renglones `rama` que le siguen. |
 | `rama` | Etiqueta de una bifurcación: `"x₁"` dibuja `→ x₁ = …` colgando de la llave. Con `true`, la flecha y `der` sin etiqueta (los casos de una inecuación). |
 | `marcar` | `{ "de": 0, "a": 1, "texto": ["Aplicar diferencia de cuadrados:", "u² − v² = (u − v)(u + v)"], "color": "producto" }`: llave bajo los items `de`..`a` de `der` (índices desde 0; tienen que ser textos) y una flecha al renglón siguiente con la explicación. Con `"en": "izq"` la llave va bajo los items del miembro izquierdo (`izq` como lista): así, en una igualdad, el renglón se parte en `izq`, `rel` y `der` y queda alineado con los demás, en vez de ir entera en `der` con `"rel": ""`. |

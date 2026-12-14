@@ -1,0 +1,113 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular (mesa extraordinaria)",
+ "subtitulo": "Consignas · 28 de mayo de 2025",
+ "tema": "Examen final regular (mesa extraordinaria)",
+ "cabecera": "Matemática 1\nExamen final regular (mesa extraordinaria) - 28/05/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular (mesa extraordinaria)",
+  "fuente": "Imagen del examen final regular del 28/05/2025, mesa extraordinaria (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Simplificar (ab + c + d)(c̅ + d)(c̅ + d + e)",
+   "enunciado": "Identificar la siguiente expresión del álgebra de Boole, simplificar e identificar las propiedades\nf(a, b, c, d, e) = (ab + c + d)(c̅ + d)(c̅ + d + e)",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: f(x) = 4x + k, g(x) = 10/x y g∘f",
+   "enunciado": [
+    [
+     "Sea f(x) = 4x + k y g(x) = ",
+     {
+      "frac": [
+       "10",
+       "x"
+      ]
+     }
+    ]
+   ],
+   "items": [
+    {
+     "numero": "1",
+     "marcador": "2.1: k tal que (g∘f)(1) = 2",
+     "enunciado": "Hallar el valor de k ∈ ℝ tal que (g∘f)(1) = 2",
+     "bloques": []
+    },
+    {
+     "numero": "2",
+     "marcador": "2.2: Qué tipo de función es g∘f",
+     "enunciado": "Explique qué tipo de función es (su definición)",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: |z − 2| = 1",
+   "enunciado": "Determine todos los números en ℂ tales que |z − 2| = 1",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: xRy ⇔ x² + y = y² + x en ℝ",
+   "enunciado": "Sea A = ℝ, xRy si y sólo si x² + y = y² + x\na) Clasificar la relación según propiedades.\nb) Determinar si es de equivalencia u orden.\nc) Si es posible, hallar el conjunto cociente.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: Propiedades de R",
+     "enunciado": "Clasificar la relación según propiedades.",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: ¿Equivalencia u orden?",
+     "enunciado": "Determinar si es de equivalencia u orden.",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "4.c: Conjunto cociente ℝ/R",
+     "enunciado": "Si es posible, hallar el conjunto cociente.",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Inducción 3⁴ⁿ + 9 múltiplo de 10",
+   "enunciado": "Demostrar si n ∈ ℕ⁺, donde 3⁴ⁿ + 9 es múltiplo de 10, si se cumple la inducción verificar para n = 5.",
+   "bloques": []
+  }
+ ]
+}

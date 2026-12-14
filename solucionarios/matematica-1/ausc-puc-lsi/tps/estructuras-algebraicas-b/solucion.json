@@ -11346,28 +11346,50 @@
        "entero": true
       },
       {
-       "texto": "Multiplicamos la primera ecuación por a y la segunda por b:",
+       "texto": "Multiplicamos la primera ecuación por a y la segunda por b. Sumando las dos ecuaciones, se tiene que:",
        "color": "azul",
        "unir": true
       },
       {
        "pasos": [
         {
-         "rel": "",
-         "der": {
-          "sistema": [
-           "a²c − abd = 0",
-           "abd + b²c = 0"
-          ]
-         }
+         "izq": "a²c − abd",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": "abd + b²c",
+         "rel": "=",
+         "der": "0",
+         "sumar": true
         },
         {
          "izq": [
-          "a²c + b²c"
+          "a²c ",
+          {
+           "t": "− abd",
+           "tachar": "rojo"
+          },
+          " + ",
+          {
+           "t": "abd",
+           "tachar": "rojo"
+          },
+          " + b²c"
          ],
          "rel": "=",
-         "der": "0",
-         "nota": "Sumar las dos ecuaciones",
+         "der": "0 + 0"
+        },
+        {
+         "izq": "a²c + b²c",
+         "rel": "=",
+         "der": [
+          {
+           "t": "0",
+           "color": "suma"
+          }
+         ],
+         "nota": "Simplificar abd",
          "notaColor": "suma"
         },
         {
@@ -11403,29 +11425,61 @@
        "entero": true
       },
       {
-       "texto": "Multiplicamos la primera ecuación por −b y la segunda por a:",
+       "texto": "Multiplicamos la primera ecuación por −b y la segunda por a. Sumando las dos ecuaciones, se tiene que:",
        "color": "azul",
        "unir": true
       },
       {
        "pasos": [
         {
-         "rel": "",
-         "der": {
-          "sistema": [
-           "−abc + b²d = 0",
-           "a²d + abc = 0"
-          ]
-         }
+         "izq": "−abc + b²d",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": "a²d + abc",
+         "rel": "=",
+         "der": "0",
+         "sumar": true
         },
         {
          "izq": [
-          "a²d + b²d"
+          {
+           "t": "−abc",
+           "tachar": "rojo"
+          },
+          " + b²d + a²d + ",
+          {
+           "t": "abc",
+           "tachar": "rojo"
+          }
+         ],
+         "rel": "=",
+         "der": "0 + 0"
+        },
+        {
+         "izq": "b²d + a²d",
+         "rel": "=",
+         "der": [
+          {
+           "t": "0",
+           "color": "suma"
+          }
+         ],
+         "nota": "Simplificar abc",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "a²d + b²d",
+           "color": "producto"
+          }
          ],
          "rel": "=",
          "der": "0",
-         "nota": "Sumar las dos ecuaciones",
-         "notaColor": "suma"
+         "nota": "Conmutatividad de la suma",
+         "notaColor": "producto"
         },
         {
          "izq": [
