@@ -292,6 +292,18 @@ export function revisar(sol, opc = {}) {
         av(r + ".alinear", "tiene que ser \"izq\", \"centro\" o \"der\" (o una lista, una por columna)");
       if (x.columnasFijas !== undefined && !(Number.isInteger(x.columnasFijas) && x.columnasFijas >= 1))
         av(r + ".columnasFijas", "tiene que ser un número entero desde 1");
+      if (x.marcas !== undefined) {
+        const celda = (p) => Array.isArray(p) && p.length === 2 && p.every((n) => Number.isInteger(n) && n >= 0);
+        if (!Array.isArray(x.marcas)) av(r + ".marcas", "es una lista de marcas");
+        else x.marcas.forEach((m, k) => {
+          if (!m || !celda(m.de) || (m.a !== undefined && !celda(m.a)))
+            av(`${r}.marcas[${k}]`, "lleva «de» (y «a») como [fila, columna], desde 0");
+          else if (Array.isArray(x.tabla) && [m.de, m.a || m.de].some(([f, c]) => f >= x.tabla.length || c >= (x.tabla[f] || []).length))
+            av(`${r}.marcas[${k}]`, "señala una celda que no está en la tabla");
+          if (m && m.forma !== undefined && !["recuadro", "diagonal"].includes(m.forma))
+            av(`${r}.marcas[${k}].forma`, "es \"recuadro\" o \"diagonal\"");
+        });
+      }
       return {};
     }
     err(r, `no se reconoce el item ${JSON.stringify(x).slice(0, 60)}`);

@@ -1918,553 +1918,103 @@
           "bloques": [
             "Definición general: ∀a, b, c ∈ G: (a ∗ b) ∗ c = a ∗ (b ∗ c)",
             "Definición aplicada: ∀a, b, c ∈ A: (a ∗ b) ∗ c = a ∗ (b ∗ c)",
+            "Como A tiene 4 elementos, cada uno de a, b y c puede tomar 4 valores: hay 4³ = 64 posibilidades. Se escriben las dos primeras y la última; las demás se verifican igual.",
             {
-              "texto": "En la tabla, la fila y la columna del 1 repiten los encabezados: 1 ∗ x = x y x ∗ 1 = x. Por eso, si alguno de los tres es 1, los dos miembros son iguales:",
+              "texto": "a = 1, b = 1, c = 1:",
               "unir": true
             },
             {
               "pasos": [
                 {
-                  "izq": "a = 1:  (1 ∗ b) ∗ c",
+                  "izq": "(1 ∗ 1) ∗ 1",
                   "rel": "=",
-                  "der": "b ∗ c = 1 ∗ (b ∗ c)"
+                  "der": "1 ∗ (1 ∗ 1)"
                 },
                 {
-                  "izq": "b = 1:  (a ∗ 1) ∗ c",
+                  "izq": "1 ∗ 1",
                   "rel": "=",
-                  "der": "a ∗ c = a ∗ (1 ∗ c)"
+                  "der": "1 ∗ 1"
                 },
                 {
-                  "izq": "c = 1:  (a ∗ b) ∗ 1",
+                  "izq": "1",
                   "rel": "=",
-                  "der": "a ∗ b = a ∗ (b ∗ 1)"
+                  "der": [
+                    "1   ",
+                    {
+                      "marca": "ok"
+                    }
+                  ]
+                }
+              ],
+              "entero": true
+            },
+            {
+              "texto": "a = 1, b = 1, c = 5:",
+              "unir": true
+            },
+            {
+              "pasos": [
+                {
+                  "izq": "(1 ∗ 1) ∗ 5",
+                  "rel": "=",
+                  "der": "1 ∗ (1 ∗ 5)"
+                },
+                {
+                  "izq": "1 ∗ 5",
+                  "rel": "=",
+                  "der": "1 ∗ 5"
+                },
+                {
+                  "izq": "5",
+                  "rel": "=",
+                  "der": [
+                    "5   ",
+                    {
+                      "marca": "ok"
+                    }
+                  ]
+                }
+              ],
+              "entero": true
+            },
+            {
+              "pasos": [
+                {
+                  "rel": "",
+                  "der": "      …"
                 }
               ]
             },
             {
-              "texto": "Quedan los 27 casos con a, b y c en {5, 8, 12}:",
+              "texto": "a = 12, b = 12, c = 12:",
               "unir": true
             },
             {
               "pasos": [
                 {
-                  "rel": "",
-                  "der": {
-                    "tabla": [
-                      [
-                        "a",
-                        "b",
-                        "c",
-                        "a ∗ b",
-                        {
-                          "t": "(a ∗ b) ∗ c",
-                          "color": "azul"
-                        },
-                        "b ∗ c",
-                        {
-                          "t": "a ∗ (b ∗ c)",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "5",
-                        "5",
-                        "5",
-                        "12",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        },
-                        "12",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "5",
-                        "5",
-                        "8",
-                        "12",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        },
-                        "1",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "5",
-                        "5",
-                        "12",
-                        "12",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        },
-                        "8",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "5",
-                        "8",
-                        "5",
-                        "1",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        },
-                        "1",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "5",
-                        "8",
-                        "8",
-                        "1",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        },
-                        "12",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "5",
-                        "8",
-                        "12",
-                        "1",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        },
-                        "5",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "5",
-                        "12",
-                        "5",
-                        "8",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        },
-                        "8",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "5",
-                        "12",
-                        "8",
-                        "8",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        },
-                        "5",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "5",
-                        "12",
-                        "12",
-                        "8",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        },
-                        "1",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        }
-                      ]
-                    ],
-                    "lineas": true,
-                    "alinear": "centro",
-                    "columnasFijas": 3
-                  }
-                }
-              ],
-              "entero": true
-            },
-            {
-              "texto": "(La tabla continúa)",
-              "color": "gris",
-              "tam": "S"
-            },
-            {
-              "texto": "Continuación de la tabla:",
-              "color": "gris",
-              "tam": "S",
-              "unir": true,
-              "continua": ""
-            },
-            {
-              "pasos": [
+                  "izq": "(12 ∗ 12) ∗ 12",
+                  "rel": "=",
+                  "der": "12 ∗ (12 ∗ 12)"
+                },
                 {
-                  "rel": "",
-                  "der": {
-                    "tabla": [
-                      [
-                        "a",
-                        "b",
-                        "c",
-                        "a ∗ b",
-                        {
-                          "t": "(a ∗ b) ∗ c",
-                          "color": "azul"
-                        },
-                        "b ∗ c",
-                        {
-                          "t": "a ∗ (b ∗ c)",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "8",
-                        "5",
-                        "5",
-                        "1",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        },
-                        "12",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "8",
-                        "5",
-                        "8",
-                        "1",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        },
-                        "1",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "8",
-                        "5",
-                        "12",
-                        "1",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        },
-                        "8",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "8",
-                        "8",
-                        "5",
-                        "12",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        },
-                        "1",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "8",
-                        "8",
-                        "8",
-                        "12",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        },
-                        "12",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "8",
-                        "8",
-                        "12",
-                        "12",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        },
-                        "5",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "8",
-                        "12",
-                        "5",
-                        "5",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        },
-                        "8",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "8",
-                        "12",
-                        "8",
-                        "5",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        },
-                        "5",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "8",
-                        "12",
-                        "12",
-                        "5",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        },
-                        "1",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        }
-                      ]
-                    ],
-                    "lineas": true,
-                    "alinear": "centro",
-                    "columnasFijas": 3
-                  }
-                }
-              ],
-              "entero": true
-            },
-            {
-              "texto": "(La tabla continúa)",
-              "color": "gris",
-              "tam": "S"
-            },
-            {
-              "texto": "Continuación de la tabla:",
-              "color": "gris",
-              "tam": "S",
-              "unir": true,
-              "continua": ""
-            },
-            {
-              "pasos": [
+                  "izq": "1 ∗ 12",
+                  "rel": "=",
+                  "der": "12 ∗ 1"
+                },
                 {
-                  "rel": "",
-                  "der": {
-                    "tabla": [
-                      [
-                        "a",
-                        "b",
-                        "c",
-                        "a ∗ b",
-                        {
-                          "t": "(a ∗ b) ∗ c",
-                          "color": "azul"
-                        },
-                        "b ∗ c",
-                        {
-                          "t": "a ∗ (b ∗ c)",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "12",
-                        "5",
-                        "5",
-                        "8",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        },
-                        "12",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "12",
-                        "5",
-                        "8",
-                        "8",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        },
-                        "1",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "12",
-                        "5",
-                        "12",
-                        "8",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        },
-                        "8",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "12",
-                        "8",
-                        "5",
-                        "5",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        },
-                        "1",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "12",
-                        "8",
-                        "8",
-                        "5",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        },
-                        "12",
-                        {
-                          "t": "1",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "12",
-                        "8",
-                        "12",
-                        "5",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        },
-                        "5",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "12",
-                        "12",
-                        "5",
-                        "1",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        },
-                        "8",
-                        {
-                          "t": "5",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "12",
-                        "12",
-                        "8",
-                        "1",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        },
-                        "5",
-                        {
-                          "t": "8",
-                          "color": "azul"
-                        }
-                      ],
-                      [
-                        "12",
-                        "12",
-                        "12",
-                        "1",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        },
-                        "1",
-                        {
-                          "t": "12",
-                          "color": "azul"
-                        }
-                      ]
-                    ],
-                    "lineas": true,
-                    "alinear": "centro",
-                    "columnasFijas": 3
-                  }
+                  "izq": "12",
+                  "rel": "=",
+                  "der": [
+                    "12   ",
+                    {
+                      "marca": "ok"
+                    }
+                  ]
                 }
               ],
               "entero": true
             },
-            "Las columnas de los dos miembros coinciden en todas las filas. Se cumple."
+            "En las 64 posibilidades los dos miembros dan el mismo resultado. Se cumple."
           ]
         },
         {
@@ -2473,6 +2023,73 @@
           "bloques": [
             "Definición general: ∀a, b ∈ G: a ∗ b = b ∗ a",
             "Definición aplicada: ∀a, b ∈ A: a ∗ b = b ∗ a",
+            {
+              "texto": "La tabla es simétrica con respecto a la diagonal principal: cada resultado se repite en el lugar opuesto.",
+              "unir": true
+            },
+            {
+              "pasos": [
+                {
+                  "rel": "",
+                  "der": {
+                    "tabla": [
+                      [
+                        "∗",
+                        "1",
+                        "5",
+                        "8",
+                        "12"
+                      ],
+                      [
+                        "1",
+                        "1",
+                        "5",
+                        "8",
+                        "12"
+                      ],
+                      [
+                        "5",
+                        "5",
+                        "12",
+                        "1",
+                        "8"
+                      ],
+                      [
+                        "8",
+                        "8",
+                        "1",
+                        "12",
+                        "5"
+                      ],
+                      [
+                        "12",
+                        "12",
+                        "8",
+                        "5",
+                        "1"
+                      ]
+                    ],
+                    "lineas": true,
+                    "alinear": "centro",
+                    "marcas": [
+                      {
+                        "de": [
+                          1,
+                          1
+                        ],
+                        "a": [
+                          4,
+                          4
+                        ],
+                        "forma": "diagonal",
+                        "color": "azul"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "entero": true
+            },
             {
               "texto": "Si a = b, los dos miembros son iguales. Los casos con a ≠ b son:",
               "unir": true
@@ -2580,7 +2197,7 @@
               ],
               "alLado": true
             },
-            "La tabla es simétrica con respecto a la diagonal. Se cumple."
+            "Se cumple."
           ]
         },
         {
@@ -2621,6 +2238,90 @@
                 }
               ]
             },
+            {
+              "texto": "En la tabla, la columna y la fila del 1 repiten los encabezados, y se cruzan en el 1:",
+              "unir": true
+            },
+            {
+              "pasos": [
+                {
+                  "rel": "",
+                  "der": {
+                    "tabla": [
+                      [
+                        "∗",
+                        "1",
+                        "5",
+                        "8",
+                        "12"
+                      ],
+                      [
+                        "1",
+                        "1",
+                        "5",
+                        "8",
+                        "12"
+                      ],
+                      [
+                        "5",
+                        "5",
+                        "12",
+                        "1",
+                        "8"
+                      ],
+                      [
+                        "8",
+                        "8",
+                        "1",
+                        "12",
+                        "5"
+                      ],
+                      [
+                        "12",
+                        "12",
+                        "8",
+                        "5",
+                        "1"
+                      ]
+                    ],
+                    "lineas": true,
+                    "alinear": "centro",
+                    "marcas": [
+                      {
+                        "de": [
+                          1,
+                          1
+                        ],
+                        "a": [
+                          1,
+                          4
+                        ],
+                        "color": "naranja"
+                      },
+                      {
+                        "de": [
+                          1,
+                          1
+                        ],
+                        "a": [
+                          4,
+                          1
+                        ],
+                        "color": "naranja"
+                      },
+                      {
+                        "de": [
+                          1,
+                          1
+                        ],
+                        "color": "producto"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "entero": true
+            },
             "Como ∗ es conmutativa, no hace falta analizar el neutro por izquierda. Se cumple: e = 1."
           ]
         },
@@ -2656,6 +2357,89 @@
                   "der": "1, entonces 12' = 12"
                 }
               ]
+            },
+            {
+              "texto": "En la tabla, el neutro aparece una sola vez en cada fila y una sola vez en cada columna:",
+              "unir": true
+            },
+            {
+              "pasos": [
+                {
+                  "rel": "",
+                  "der": {
+                    "tabla": [
+                      [
+                        "∗",
+                        "1",
+                        "5",
+                        "8",
+                        "12"
+                      ],
+                      [
+                        "1",
+                        "1",
+                        "5",
+                        "8",
+                        "12"
+                      ],
+                      [
+                        "5",
+                        "5",
+                        "12",
+                        "1",
+                        "8"
+                      ],
+                      [
+                        "8",
+                        "8",
+                        "1",
+                        "12",
+                        "5"
+                      ],
+                      [
+                        "12",
+                        "12",
+                        "8",
+                        "5",
+                        "1"
+                      ]
+                    ],
+                    "lineas": true,
+                    "alinear": "centro",
+                    "marcas": [
+                      {
+                        "de": [
+                          1,
+                          1
+                        ],
+                        "color": "producto"
+                      },
+                      {
+                        "de": [
+                          2,
+                          3
+                        ],
+                        "color": "producto"
+                      },
+                      {
+                        "de": [
+                          3,
+                          2
+                        ],
+                        "color": "producto"
+                      },
+                      {
+                        "de": [
+                          4,
+                          4
+                        ],
+                        "color": "producto"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "entero": true
             },
             "Como ∗ es conmutativa, no hace falta analizar el inverso por izquierda. Todo elemento de A tiene inverso. Se cumple."
           ]
