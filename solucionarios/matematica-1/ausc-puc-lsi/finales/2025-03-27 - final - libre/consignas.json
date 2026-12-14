@@ -1,0 +1,150 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Consignas · 27 de marzo de 2025",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 27/03/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final libre",
+  "fuente": "Foto del examen final libre del 27/03/2025 (consigna.png, en esta carpeta); la parte «Teoría» (ejercicios 6 a 10) es la del final regular del mismo día",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Valor veritativo de ∼(p ∧ q) ⇔ [(∼p) ∨ (∼q)]",
+   "enunciado": "Determine el valor veritativo de ∼(p ∧ q) ⇔ [(∼p) ∨ (∼q)].",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: f(x) = (2x + 3)/(x − 1), ¿inyectiva, sobreyectiva o biyectiva?",
+   "enunciado": [
+    [
+     "Considere la función f: ℝ − {1} → ℝ − {2} tal que f(x) = ",
+     {
+      "frac": [
+       "2x + 3",
+       "x − 1"
+      ]
+     }
+    ],
+    "demuestre si es inyectiva, sobreyectiva o biyectiva"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Divisores de 12 y de 24",
+   "enunciado": "Sean los conjuntos:\nP = {x ∈ ℕ / x es divisor de 12}\nQ = {x ∈ ℕ / x es divisor de 24}\ndeterminar:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "3.a: P ∪ Q",
+     "enunciado": "P ∪ Q",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "3.b: P ∩ Q",
+     "enunciado": "P ∩ Q",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "3.c: P − Q",
+     "enunciado": "P − Q",
+     "bloques": []
+    },
+    {
+     "numero": "d",
+     "marcador": "3.d: (Q − P) ∪ (P − Q)",
+     "enunciado": "(Q − P) ∪ (P − Q)",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Inecuaciones",
+   "enunciado": "Dadas las inecuaciones halle el conjunto solución",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: 2(x − 1) − 4 > 3x + 5",
+     "enunciado": "2(x − 1) − 4 > 3x + 5",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: x² + 3x > 4",
+     "enunciado": "x² + 3x > 4",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Estructura de (A, ∗) con A = {1, 5, 8, 12}",
+   "enunciado": "Dada la operación ∗ en el conjunto A = {1, 5, 8, 12}, a través de la tabla establezca las propiedades que cumple y su estructura.",
+   "bloques": []
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: Valor de verdad de (q ∨ s) → ∼(r ∧ p)",
+   "enunciado": "Si (∼p ∧ q) → r es falso, determine el valor de verdad de\n(q ∨ s) → ∼(r ∧ p)",
+   "bloques": []
+  },
+  {
+   "numero": 7,
+   "marcador": "Ejercicio 7: Propiedades del conjunto cociente A/R",
+   "enunciado": "Sea R una relación de equivalencia definida en A ≠ ∅, entonces A/R ¿Qué propiedades posee?",
+   "bloques": []
+  },
+  {
+   "numero": 8,
+   "marcador": "Ejercicio 8: a para que f sea función",
+   "enunciado": "Sean f ⊆ A × ℝ = {(2, 5a + 2), (4, a), (4, 2a + 1), (7, 2a² − 1)} una relación donde A = {2, 4, 7}. Determine a pertenece a ℝ para que f sea función.",
+   "bloques": []
+  },
+  {
+   "numero": 9,
+   "marcador": "Ejercicio 9: Propiedades de z y su conjugado",
+   "enunciado": "Sea z = a + bi y su conjugado determine las propiedades de z y su conjugado",
+   "bloques": []
+  },
+  {
+   "numero": 10,
+   "marcador": "Ejercicio 10: V₆ⁿ = 720 · C₄ⁿ",
+   "enunciado": "El número de variaciones de n objetos tomados de seis en seis es 720 veces mayor que el de combinaciones de estos objetos tomados de cuatro en cuatro. Plantear la ecuación resultante. ¿De cuántos objetos se trata?",
+   "bloques": []
+  }
+ ]
+}

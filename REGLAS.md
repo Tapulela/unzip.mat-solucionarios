@@ -1115,6 +1115,19 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
 
 ## D8. Funciones
 
+- **Inyectividad y sobreyectividad, siempre con las definiciones** (receta C1), se
+  cumplan o no: primero «Definición general:» (∀a, b: a, b ∈ Dom f ∧ f(a) = f(b) →
+  a = b; ∀y: y ∈ Codom f → ∃x ∈ Dom f: f(x) = y), después «Definición aplicada:» con el
+  dominio y el codominio del ejercicio, y «Es decir:» con f reemplazada por su fórmula.
+  Recién después va la demostración (o el contraejemplo, si no se cumple). Nunca una
+  «Definición:» sola con el conjunto ya puesto.
+- **Sobreyectividad con el rango**: se dice que f es sobreyectiva si su rango es igual
+  al codominio, y que el rango se halla con el método del dominio de la relación
+  inversa (ver abajo), aclarando que hallar ese dominio es lo mismo que hallar el
+  rango: cada y para el que existe x en el dominio de f es una imagen. Al despejar se
+  analizan los y que no sirven (un denominador que se anula, un x fuera del dominio),
+  el rango va en un recuadro («Rango f = ℝ − {2}») y la conclusión lo compara con el
+  codominio.
 - **Una propiedad que no se cumple se escribe y se refuta con un contraejemplo y su
   tabla de verdad** (C2), como la paridad: «Definición general de función inyectiva:»
   (∀a, b: a, b ∈ Dom f ∧ f(a) = f(b) → a = b), «Definición aplicada en el contexto de

@@ -2,23 +2,23 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 11. Ejercicios: 69. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 12. Ejercicios: 79. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 13 |
-| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 7 |
-| [Relaciones binarias](#tema-relaciones-binarias) | 4 |
-| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 5 |
+| [Lógica proposicional](#tema-logica-proposicional) | 15 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 8 |
+| [Relaciones binarias](#tema-relaciones-binarias) | 5 |
+| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 6 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 4 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
 | [Inducción](#tema-induccion) | 6 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 3 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 4 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 5 |
-| [Combinatoria](#tema-combinatoria) | 9 |
-| [Funciones](#tema-funciones) | 6 |
+| [Combinatoria](#tema-combinatoria) | 10 |
+| [Funciones](#tema-funciones) | 8 |
 | [Polinomios](#tema-polinomios) | 1 |
-| [Números complejos](#tema-numeros-complejos) | 8 |
+| [Números complejos](#tema-numeros-complejos) | 9 |
 
 Todavía sin ejercicios: Números racionales y reales.
 
@@ -31,6 +31,18 @@ Todavía sin ejercicios: Números racionales y reales.
 Si (∼p ∧ q) → r es falso, determine el valor de verdad de (q ∨ s) → ∼(r ∧ p)
 
 [Resolución](../finales/2025-03-27%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 27 de marzo de 2025 · Ejercicio 1
+
+Determine el valor veritativo de ∼(p ∧ q) ⇔ \[(∼p) ∨ (∼q)\].
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20libre/solucion.json)
+
+### Examen final libre · 27 de marzo de 2025 · Ejercicio 6
+
+Si (∼p ∧ q) → r es falso, determine el valor de verdad de (q ∨ s) → ∼(r ∧ p)
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 12 de marzo de 2025 · Ejercicio 1
 
@@ -112,6 +124,17 @@ Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a 
 
 ## Teoría de conjuntos
 
+### Examen final libre · 27 de marzo de 2025 · Ejercicio 3
+
+Sean los conjuntos: P = {x ∈ ℕ / x es divisor de 12} Q = {x ∈ ℕ / x es divisor de 24} determinar: a) P ∪ Q b) P ∩ Q c) P − Q d) (Q − P) ∪ (P − Q)
+
+- **3.a** P ∪ Q
+- **3.b** P ∩ Q
+- **3.c** P − Q
+- **3.d** (Q − P) ∪ (P − Q)
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 12 de febrero de 2025 · Ejercicio 3
 
 Del 1 al 360 ¿Cuántos números son divisibles por 3, pero no por 9?
@@ -167,6 +190,12 @@ Sea R una relación de equivalencia en A ≠ ∅, entonces A/R ¿Qué propiedade
 
 [Resolución](../finales/2025-03-27%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 27 de marzo de 2025 · Ejercicio 7
+
+Sea R una relación de equivalencia definida en A ≠ ∅, entonces A/R ¿Qué propiedades posee?
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 12 de marzo de 2025 · Ejercicio 2
 
 Dado el grafo, escriba la relación, analice las propiedades y clasifíquela.
@@ -188,6 +217,12 @@ En el conjunto de los números reales ℝ definimos la relación S por: aSb ⇔ 
 <a id="tema-estructuras-algebraicas"></a>
 
 ## Estructuras algebraicas
+
+### Examen final libre · 27 de marzo de 2025 · Ejercicio 5
+
+Dada la operación ∗ en el conjunto A = {1, 5, 8, 12}, a través de la tabla establezca las propiedades que cumple y su estructura.
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 27 de febrero de 2025 · Ejercicio 4
 
@@ -307,6 +342,15 @@ Demostrar por inducción matemática que 7 · 16ⁿ⁻¹ + 3 es divisible entre 
 
 ## Desigualdades e inecuaciones
 
+### Examen final libre · 27 de marzo de 2025 · Ejercicio 4
+
+Dadas las inecuaciones halle el conjunto solución a) 2(x − 1) − 4 \> 3x + 5 b) x² + 3x \> 4
+
+- **4.a** 2(x − 1) − 4 \> 3x + 5
+- **4.b** x² + 3x \> 4
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final libre · 15 de agosto de 2024 · Ejercicio 2
 
 Considere la operación ∗ definida en ℝ por a ∗ b = a + b + 2ab tal que es asociativa, con neutro e = 0 y a' = (−a)/(2a + 1) con a ≠ − 1/2. Resuelva la inecuación (̅−̅2̅ ̅⊗̅ ̅x̅̅)̅ ≤ 2
@@ -372,6 +416,12 @@ El número de variaciones de n objetos tomados de a 6 en 6 es 720 mayor que el n
 
 [Resolución](../finales/2025-03-27%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 27 de marzo de 2025 · Ejercicio 10
+
+El número de variaciones de n objetos tomados de seis en seis es 720 veces mayor que el de combinaciones de estos objetos tomados de cuatro en cuatro. Plantear la ecuación resultante. ¿De cuántos objetos se trata?
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 12 de marzo de 2025 · Ejercicio 5
 
 Hallar el valor de x: V²₍ₓ₋₁₎ − 8 = V²₍ₓ₊₁₎
@@ -433,6 +483,18 @@ Sea F ⊆ A × ℝ = {(2, 5a + 2), (4, a), (4, 2a + 1), (7, 2a² − 1)} una rel
 
 [Resolución](../finales/2025-03-27%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 27 de marzo de 2025 · Ejercicio 2
+
+Considere la función f: ℝ − {1} → ℝ − {2} tal que f(x) = (2x + 3)/(x − 1) demuestre si es inyectiva, sobreyectiva o biyectiva
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20libre/solucion.json)
+
+### Examen final libre · 27 de marzo de 2025 · Ejercicio 8
+
+Sean f ⊆ A × ℝ = {(2, 5a + 2), (4, a), (4, 2a + 1), (7, 2a² − 1)} una relación donde A = {2, 4, 7}. Determine a pertenece a ℝ para que f sea función.
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 12 de febrero de 2025 · Ejercicio 5
 
 Defina Conjunto Numerable como función
@@ -487,6 +549,12 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 Sea z = a + bi y su conjugado determine las propiedades de z y su conjugado
 
 [Resolución](../finales/2025-03-27%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 27 de marzo de 2025 · Ejercicio 9
+
+Sea z = a + bi y su conjugado determine las propiedades de z y su conjugado
+
+[Resolución](../finales/2025-03-27%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 12 de febrero de 2025 · Ejercicio 2
 
