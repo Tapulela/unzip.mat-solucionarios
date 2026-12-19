@@ -191,7 +191,7 @@ generadores de la pizarra):
 
 ## Generadores disponibles
 
-`recta`, `funcion`, `analisis`, `tabla`, `boole`, `conjuntos`, `venn`, `relaciones`, `estructuras`,
+`recta`, `funcion`, `analisis`, `operaciones`, `tabla`, `boole`, `conjuntos`, `venn`, `relaciones`, `estructuras`,
 `combinatoria`, `mcm`, `valorAbsoluto`, `inecuaciones2`, `racionales`, `factorizacion`,
 `raicesC`, `complejos`, `razonamientos`, `simpLogica`, `simpBoole`, `simpConjuntos` y
 `plantillas`. En `op` van las opciones del generador. Lo que no se pone queda como en el
@@ -230,6 +230,32 @@ separados con `;` (el último puede ser `en otro caso`). En cada fila, `dominio`
   y `gauss` (cúbicas) también se pueden apagar.
 - No analiza trigonométricas, dominios ℕ o ℤ, ni sumas de familias distintas
   (`√x + x`). Si una fórmula no se puede analizar, el panel dice por qué.
+
+Las cuentas con funciones (`operaciones`): las funciones van en `filas` (como en
+`analisis`, con `dominio` opcional) y lo que hay que hacer, en `operaciones`, separado con `;`:
+
+```json
+{ "generador": "operaciones", "partir": true, "op": { "filas": [
+  { "nombre": "f", "texto": "√x" }, { "nombre": "g", "texto": "x² − 5" }],
+  "operaciones": "g ∘ f; f ∘ g; (f ∘ g)(3)", "datos": false } }
+```
+
+| Operación | Qué hace |
+|---|---|
+| `f(2)`, `3f(−1) + 5h(2)`, `(f ∘ g)(2)`, `f(g(2))` | Evalúa paso a paso (en una por tramos, dice qué tramo va) |
+| `f ∘ g`, `h ∘ g ∘ f` | La compuesta simplificada y su dominio |
+| `2f(x) + g(x)`, `f(−x)`, `f(x)/g(x)` | La cuenta con las fórmulas y su dominio |
+| `f⁻¹` | La inversa, su dominio e imagen, la verificación y el gráfico con y = x; si f no es inyectiva, lo muestra con un contraejemplo |
+| `f(x) = 11` | Resuelve la ecuación y la verifica |
+| `f⁻¹(3)`, `f⁻¹({4, 5})`, `f⁻¹((0, 4] ∪ {5})` | La preimagen, tramo por tramo |
+
+- `datos: false` no vuelve a escribir las funciones (si ya están en el enunciado);
+  `verificar: false` quita las verificaciones; `imagen: true` agrega la imagen de la
+  compuesta; `notas` y `grafico` (de la inversa) también se pueden apagar.
+- Con varias operaciones, cada una lleva su letra (`a)`, `b)`…). En una hoja A4 conviene
+  `"partir": true` y, con la inversa, `"posGrafico": "debajo"`.
+- No usa dominios ℕ o ℤ ni funciones de dos variables. Una operación que no se puede
+  hacer no se dibuja: el panel dice por qué.
 
 Ejemplo, una recta real con un intervalo:
 
