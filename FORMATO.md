@@ -191,7 +191,7 @@ generadores de la pizarra):
 
 ## Generadores disponibles
 
-`recta`, `funcion`, `tabla`, `boole`, `conjuntos`, `venn`, `relaciones`, `estructuras`,
+`recta`, `funcion`, `analisis`, `tabla`, `boole`, `conjuntos`, `venn`, `relaciones`, `estructuras`,
 `combinatoria`, `mcm`, `valorAbsoluto`, `inecuaciones2`, `racionales`, `factorizacion`,
 `raicesC`, `complejos`, `razonamientos`, `simpLogica`, `simpBoole`, `simpConjuntos` y
 `plantillas`. En `op` van las opciones del generador. Lo que no se pone queda como en el
@@ -210,6 +210,26 @@ función por tramos (el mismo `nombre` en cada tramo) y `puntos` para marcar
 valores. `tamano`: `mini` (unos 360 de ancho), `chico`, `medio` o `grande`.
 Con `marcarExtremos` dibuja ● y ○ en los extremos de cada tramo; donde se tocan
 dos tramos, el que se escribe después queda arriba.
+
+El análisis completo de una función (`analisis`): dominio, imagen, C⁰, C⁺, C⁻,
+crecimiento, paridad, inyectividad y sobreyectividad, con sus demostraciones. La fórmula
+se escribe como en el papel: polinómicas, racionales, exponenciales, logarítmicas, con una
+raíz (`√(3x − 6)`, `∛(x + 1)`, `√[4](x)`), con valor absoluto (`|x² − 9|`) y por tramos,
+separados con `;` (el último puede ser `en otro caso`). En cada fila, `dominio` y
+`codominio` son opcionales:
+
+```json
+{ "generador": "analisis", "op": { "filas": [{ "nombre": "f",
+  "texto": "x² si −2 ≤ x < 0; x − 1 si 0 ≤ x ≤ 2; √x si 2 < x ≤ 4", "codominio": "ℝ" }],
+  "tamTexto": "S", "tamGrafico": "mini", "posGrafico": "debajo" } }
+```
+
+- En una hoja A4 conviene `"posGrafico": "debajo"` (al lado no entra) y `"tamTexto": "S"`.
+- `formal: false` deja solo el resumen con sus notas; `demos: false` quita las
+  demostraciones; `notas`, `elementos` (vértice, asíntotas, saltos), `inySobre`, `grafico`
+  y `gauss` (cúbicas) también se pueden apagar.
+- No analiza trigonométricas, dominios ℕ o ℤ, ni sumas de familias distintas
+  (`√x + x`). Si una fórmula no se puede analizar, el panel dice por qué.
 
 Ejemplo, una recta real con un intervalo:
 
