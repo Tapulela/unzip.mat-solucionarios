@@ -2,7 +2,7 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 15. Ejercicios: 97. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 16. Ejercicios: 101. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
@@ -10,15 +10,15 @@ Exámenes: 15. Ejercicios: 97. Un ejercicio que junta varios temas aparece en ca
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 8 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 7 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 7 |
-| [Álgebra de Boole](#tema-algebra-de-boole) | 6 |
+| [Álgebra de Boole](#tema-algebra-de-boole) | 7 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
 | [Inducción](#tema-induccion) | 8 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 6 |
-| [Sucesiones y progresiones](#tema-sucesiones) | 6 |
-| [Combinatoria](#tema-combinatoria) | 11 |
-| [Funciones](#tema-funciones) | 11 |
+| [Sucesiones y progresiones](#tema-sucesiones) | 7 |
+| [Combinatoria](#tema-combinatoria) | 12 |
+| [Funciones](#tema-funciones) | 12 |
 | [Polinomios](#tema-polinomios) | 1 |
-| [Números complejos](#tema-numeros-complejos) | 12 |
+| [Números complejos](#tema-numeros-complejos) | 13 |
 
 Todavía sin ejercicios: Números racionales y reales.
 
@@ -290,6 +290,15 @@ Sean S = {a + b · √2 / a, b ∈ ℚ} y las operaciones de adición y multipli
 
 ## Álgebra de Boole
 
+### Examen final libre · 30 de julio de 2025 · Ejercicio 3
+
+Demostrar las siguientes proposiciones válidas para la estructura de álgebra de Boole: a) ab + ab' = a b) (a + b)(a + b') = a y verificar para a = 111001, b = 101100
+
+- **3.a** ab + ab' = a
+- **3.b** (a + b)(a + b') = a
+
+[Resolución](../finales/2025-07-30%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 1
 
 Identificar la siguiente expresión del álgebra de Boole, simplificar e identificar las propiedades f(a, b, c, d, e) = (ab + c + d)(c̅ + d)(c̅ + d + e)
@@ -453,6 +462,14 @@ En una urbanización realizaron la instalación del gas natural en el año 1999.
 
 [Resolución](../finales/2025-07-30%20-%20final%20-%20regular/solucion.json)
 
+### Examen final libre · 30 de julio de 2025 · Ejercicio 2
+
+a) En una progresión geométrica, sabemos que el primer término es 6 y el cuarto es 48. Calcular el término general y la suma de los primeros 5 términos. b) En un concurso de cocina, 7 participantes preparan un platillo, pero solo 4 avanzarán a la final. ¿De cuántas formas posibles pueden seleccionarse los 4 finalistas?
+
+- **2.a** Calcular el término general y la suma de los primeros 5 términos.
+
+[Resolución](../finales/2025-07-30%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 27 de febrero de 2025 · Ejercicio 3
 
 El lunes Juana cuenta un secreto a 5 amigos. Al día siguiente, estos 5 amigos cuentan el secreto a otros 5 amigos. Al día siguiente, las nuevas personas que saben el secreto también lo cuentan a otras 5 personas. Y, así, sucesivamente. Suponiendo que cada persona sólo ha contado el secreto a otras 5. ¿Cuántas personas saben el secreto el domingo?
@@ -486,6 +503,14 @@ La suma de los 6 primeros términos de una es 9 veces la suma de los tres primer
 <a id="tema-combinatoria"></a>
 
 ## Combinatoria
+
+### Examen final libre · 30 de julio de 2025 · Ejercicio 2
+
+a) En una progresión geométrica, sabemos que el primer término es 6 y el cuarto es 48. Calcular el término general y la suma de los primeros 5 términos. b) En un concurso de cocina, 7 participantes preparan un platillo, pero solo 4 avanzarán a la final. ¿De cuántas formas posibles pueden seleccionarse los 4 finalistas?
+
+- **2.b** ¿De cuántas formas posibles pueden seleccionarse los 4 finalistas?
+
+[Resolución](../finales/2025-07-30%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 28 de mayo de 2025 · Ejercicio 1
 
@@ -565,6 +590,16 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 Encontrar el dominio y el rango de la siguiente función definida por secciones
 
 [Resolución](../finales/2025-07-30%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 30 de julio de 2025 · Ejercicio 1
+
+Para las siguientes funciones: f(x) = x − 1/x g(x) = (x² − 4)/(x − 2)
+
+- **1.a** Determinar el dominio de f y g
+- **1.b** Realizar la composición f ∘ g y simplificar
+- **1.c** Obtener el producto f ∗ g
+
+[Resolución](../finales/2025-07-30%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 2
 
@@ -653,6 +688,12 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 Determinar un complejo z tal que \|z\| = 1/(\|z\|) = \|1 − z\|
 
 [Resolución](../finales/2025-07-30%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 30 de julio de 2025 · Ejercicio 4
+
+Reducir y hallar el módulo y el argumento del siguiente número complejo: z = (1 + i√3)(i³) : (√3 − i)
+
+[Resolución](../finales/2025-07-30%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 3
 

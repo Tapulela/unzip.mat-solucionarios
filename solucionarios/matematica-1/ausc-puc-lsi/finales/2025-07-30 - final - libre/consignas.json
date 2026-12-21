@@ -1,0 +1,137 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Consignas · 30 de julio de 2025",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 30/07/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final libre",
+  "fuente": "Imagen del examen final libre del 30/07/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: f(x) = x − 1/x y g(x) = (x² − 4)/(x − 2)",
+   "enunciado": [
+    "Para las siguientes funciones:",
+    [
+     "f(x) = x − ",
+     {
+      "frac": [
+       "1",
+       "x"
+      ]
+     },
+     "        g(x) = ",
+     {
+      "frac": [
+       "x² − 4",
+       "x − 2"
+      ]
+     }
+    ]
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: Dominios de f y g",
+     "enunciado": "Determinar el dominio de f y g",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: Composición f ∘ g",
+     "enunciado": "Realizar la composición f ∘ g y simplificar",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "1.c: Producto f · g",
+     "enunciado": "Obtener el producto f ∗ g",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Progresión geométrica y combinatoria",
+   "enunciado": [
+    "a) En una progresión geométrica, sabemos que el primer término es 6 y el cuarto es 48. Calcular el término general y la suma de los primeros 5 términos.",
+    "b) En un concurso de cocina, 7 participantes preparan un platillo, pero solo 4 avanzarán a la final. ¿De cuántas formas posibles pueden seleccionarse los 4 finalistas?"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "2.a: Progresión geométrica con a₁ = 6 y a₄ = 48",
+     "enunciado": "Calcular el término general y la suma de los primeros 5 términos.",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "2.b: 4 finalistas entre 7 participantes",
+     "enunciado": "¿De cuántas formas posibles pueden seleccionarse los 4 finalistas?",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: ab + ab' = a y (a + b)(a + b') = a",
+   "enunciado": [
+    "Demostrar las siguientes proposiciones válidas para la estructura de álgebra de Boole:",
+    "y verificar para a = 111001, b = 101100"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "3.a: a·b + a·b' = a",
+     "enunciado": "ab + ab' = a",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "3.b: (a + b)·(a + b') = a",
+     "enunciado": "(a + b)(a + b') = a",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: z = (1 + i√3) · i³ / (√3 − i)",
+   "enunciado": [
+    "Reducir y hallar el módulo y el argumento del siguiente número complejo:",
+    "z = (1 + i√3)(i³) : (√3 − i)"
+   ],
+   "bloques": []
+  }
+ ]
+}
