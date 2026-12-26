@@ -1,0 +1,107 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 17 de diciembre de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 17/12/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Imagen del examen final regular del 17/12/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: ((10√3 + 10i)/(5 + 5i))⁻⁶ en forma a + bi",
+   "enunciado": [
+    "Escriba en forma a + bi la expresión",
+    [
+     "(",
+     {
+      "frac": [
+       "10√3 + 10i",
+       "5 + 5i"
+      ]
+     },
+     ")⁻⁶"
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Inducción, 1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2)",
+   "enunciado": [
+    "Probar que, ∀n ∈ ℕ:",
+    [
+     "1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2) = ",
+     {
+      "frac": [
+       "n(n + 1)(2n + 7)",
+       "6"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Estructura de (P(A), ∪, ∩)",
+   "enunciado": "Si A es un conjunto y P(A) = {X / X ⊆ A} entonces la operación ∪, ∩ definida en P(A) determine la estructura algebraica en ambas operaciones.",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Número de subconjuntos de A ∪ B",
+   "enunciado": "Dados los conjuntos A y B tales que #A = 4, #B = 5 y #A ∩ B = 3, determine el número de subconjuntos de A ∪ B",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Simplificar formas proposicionales",
+   "enunciado": "Simplificar las formas proposicionales siguientes:\na) [(p ∧ q) ∧ r] ∨ [(p ∧ q) ∧ ∼r] ∨ [∼p ∧ q]\nb) [p → (q ∨ ∼r)] ∧ (∼p ∧ q)",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: [(p ∧ q) ∧ r] ∨ [(p ∧ q) ∧ ∼r] ∨ [∼p ∧ q]",
+     "enunciado": "[(p ∧ q) ∧ r] ∨ [(p ∧ q) ∧ ∼r] ∨ [∼p ∧ q]",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: [p → (q ∨ ∼r)] ∧ (∼p ∧ q)",
+     "enunciado": "[p → (q ∨ ∼r)] ∧ (∼p ∧ q)",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

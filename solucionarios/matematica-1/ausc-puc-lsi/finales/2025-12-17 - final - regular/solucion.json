@@ -1,0 +1,1947 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 17 de diciembre de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 17/12/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Imagen del examen final regular del 17/12/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 1: ((10√3 + 10i)/(5 + 5i))⁻⁶ en forma a + bi",
+   "enunciado": [
+    "Escriba en forma a + bi la expresión",
+    [
+     "(",
+     {
+      "frac": [
+       "10√3 + 10i",
+       "5 + 5i"
+      ]
+     },
+     ")⁻⁶"
+    ]
+   ],
+   "bloques": [
+    {
+     "texto": "Se opera en forma polar, porque el cociente y la potencia salen en un paso cada uno. Los dos números tienen a > 0 y b > 0: están en el primer cuadrante.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Forma polar de 10√3 + 10i",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "ρ",
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "a² + b²"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "(10√3)² + 10²"
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "300 + 100"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "√400"
+        },
+        {
+         "rel": "=",
+         "der": "20"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "φ",
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "|b|",
+            "|a|"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "10",
+            "10√3"
+           ]
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "1",
+            "√3"
+           ]
+          }
+         ],
+         "nota": "Simplificar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "30°"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "10√3 + 10i = [20; 30°]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Forma polar de 5 + 5i",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "ρ",
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "a² + b²"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "5² + 5²"
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "25 + 25"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "√50"
+        },
+        {
+         "rel": "=",
+         "der": "5√2"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "φ",
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "|b|",
+            "|a|"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "5",
+            "5"
+           ]
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "arctg 1",
+         "nota": "Simplificar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "45°"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "5 + 5i = [5√2; 45°]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Cociente y potencia",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": [
+          "(",
+          {
+           "frac": [
+            "10√3 + 10i",
+            "5 + 5i"
+           ]
+          },
+          ")⁻⁶"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "frac": [
+            "[20; 30°]",
+            "[5√2; 45°]"
+           ],
+           "color": "producto"
+          },
+          ")⁻⁶"
+         ],
+         "nota": "Reemplazar las formas polares",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[",
+          {
+           "frac": [
+            "20",
+            "5√2"
+           ],
+           "color": "producto"
+          },
+          {
+           "t": "; 30° − 45°",
+           "color": "producto"
+          },
+          "]⁻⁶"
+         ],
+         "nota": [
+          "Dividir los módulos",
+          "y restar los argumentos"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[",
+          {
+           "frac": [
+            "4",
+            "√2"
+           ]
+          },
+          "; −15°]⁻⁶"
+         ],
+         "nota": "Resolver",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[(",
+          {
+           "frac": [
+            "4",
+            "√2"
+           ]
+          },
+          ")⁻⁶; ",
+          {
+           "t": "(−6) · (−15°)",
+           "color": "producto"
+          },
+          "]"
+         ],
+         "nota": "De Moivre",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[(",
+          {
+           "frac": [
+            "√2",
+            "4"
+           ],
+           "color": "producto"
+          },
+          ")⁶; 90°]"
+         ],
+         "nota": "Exponente negativo: invertir la base",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[",
+          {
+           "frac": [
+            "(√2)⁶",
+            "4⁶"
+           ],
+           "color": "producto"
+          },
+          "; 90°]"
+         ],
+         "nota": "Distribuir la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[",
+          {
+           "frac": [
+            "8",
+            "4096"
+           ],
+           "color": "producto"
+          },
+          "; 90°]"
+         ],
+         "nota": "Resolver las potencias",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "[",
+          {
+           "frac": [
+            "1",
+            "512"
+           ]
+          },
+          "; 90°]"
+         ],
+         "nota": "Simplificar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "512"
+           ]
+          },
+          " · (cos 90° + i sen 90°)"
+         ],
+         "nota": "Forma trigonométrica",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "512"
+           ]
+          },
+          " · (",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " + i · ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar cos 90° = 0 y sen 90° = 1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "0 + ",
+          {
+           "frac": [
+            "1",
+            "512"
+           ]
+          },
+          "i"
+         ],
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "(",
+          {
+           "frac": [
+            "10√3 + 10i",
+            "5 + 5i"
+           ]
+          },
+          ")⁻⁶ = 0 + ",
+          {
+           "frac": [
+            "1",
+            "512"
+           ]
+          },
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "induccion"
+   ],
+   "marcador": "Ejercicio 2: Inducción, 1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2)",
+   "enunciado": [
+    "Probar que, ∀n ∈ ℕ:",
+    [
+     "1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2) = ",
+     {
+      "frac": [
+       "n(n + 1)(2n + 7)",
+       "6"
+      ]
+     }
+    ]
+   ],
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 1: Probar para n = 1",
+        "color": "azul"
+       }
+      },
+      {
+       "izq": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " · (",
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " + 2)"
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "1",
+            "color": "producto"
+           },
+           " · (",
+           {
+            "t": "1",
+            "color": "producto"
+           },
+           " + 1)(2 · ",
+           {
+            "t": "1",
+            "color": "producto"
+           },
+           " + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Reemplazar n = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "1 · ",
+        {
+         "t": "3",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "1 · ",
+           {
+            "t": "2",
+            "color": "suma"
+           },
+           "(2 · 1 + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Resolver las sumas 1 + 2 y 1 + 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "1 · 3",
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "1 · 2(",
+           {
+            "t": "2",
+            "color": "producto"
+           },
+           " + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Multiplicar 2 · 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "1 · 3",
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "1 · 2 · ",
+           {
+            "t": "9",
+            "color": "suma"
+           }
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sumar 2 + 7",
+       "notaColor": "suma"
+      },
+      {
+       "izq": {
+        "t": "3",
+        "color": "producto"
+       },
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          {
+           "t": "18",
+           "color": "producto"
+          },
+          "6"
+         ]
+        }
+       ],
+       "nota": "Multiplicar",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "3",
+       "rel": "=",
+       "der": [
+        {
+         "t": "3",
+         "color": "producto"
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Dividir",
+       "notaColor": "producto"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 2: Plantear para n = k (hipótesis de inducción)",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": [
+        "1 · 3 + 2 · 4 + 3 · 5 + … + k(k + 2) = ",
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ]
+        }
+       ],
+       "caja": "#e8590c"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 3: Probar para n = k + 1",
+        "color": "azul"
+       }
+      },
+      {
+       "der": [
+        "1 · 3 + 2 · 4 + 3 · 5 + … + k(k + 2)",
+        " + ",
+        "(",
+        {
+         "t": "k + 1",
+         "color": "producto"
+        },
+        ")(",
+        {
+         "t": "k + 1",
+         "color": "producto"
+        },
+        " + 2)",
+        " = ",
+        {
+         "frac": [
+          [
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           "(",
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           " + 1)(2",
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           " + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "libre": true,
+       "nota": "Reemplazar n = k + 1",
+       "notaColor": "producto",
+       "arriba": [
+        {
+         "de": 0,
+         "a": 0,
+         "texto": "k términos",
+         "color": "suma"
+        },
+        {
+         "de": 2,
+         "a": 6,
+         "texto": "término k + 1",
+         "color": "suma"
+        }
+       ],
+       "marcar": {
+        "de": 0,
+        "a": 0,
+        "texto": [
+         "Aplicar hipótesis de inducción"
+        ],
+        "color": "#e8590c"
+       }
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ],
+         "color": "#e8590c"
+        },
+        " + (k + 1)((k + 1) + 2)"
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ]
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ]
+        },
+        " + (k + 1)",
+        {
+         "t": "(k + 3)",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Resolver el paréntesis",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          [
+           {
+            "t": "6 · ",
+            "color": "producto"
+           },
+           "(k + 1)(k + 3)"
+          ],
+          {
+           "t": "6",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": [
+        "Denominador común 6: multiplicar",
+        "numerador y denominador por 6"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "k(k + 1)(2k + 7)",
+           {
+            "t": " + ",
+            "color": "suma"
+           },
+           "6(k + 1)(k + 3)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sumar las fracciones",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           {
+            "t": "(k + 1)[",
+            "color": "producto"
+           },
+           "k(2k + 7)",
+           {
+            "t": " + ",
+            "color": "producto"
+           },
+           "6(k + 3)",
+           {
+            "t": "]",
+            "color": "producto"
+           }
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sacar factor común (k + 1)",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)[",
+           {
+            "t": "2k² + 7k",
+            "color": "producto"
+           },
+           " + 6(k + 3)]"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)[2k² + 7k + ",
+           {
+            "t": "6k + 18",
+            "color": "producto"
+           },
+           "]"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)[2k² + ",
+           {
+            "t": "13k",
+            "color": "suma"
+           },
+           " + 18]"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sumar 7k + 6k",
+       "notaColor": "suma"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "texto": "Para factorizar 2k² + 13k + 18 se aplica descomposición, caso ax² + bx + c: se buscan dos números con p + q = 13 y p · q = 2 · 18 = 36, que son 4 y 9:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "2k² + 13k + 18"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2k² + ",
+        {
+         "t": "(4 + 9)",
+         "color": "b"
+        },
+        "k + 18"
+       ],
+       "nota": "Escribir 13k como (4 + 9)k",
+       "notaColor": "b"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2k² + ",
+        {
+         "t": "4k + 9k",
+         "color": "b"
+        },
+        " + 18"
+       ],
+       "nota": "Aplicar la distributiva",
+       "notaColor": "b"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "2k(",
+         "color": "caso"
+        },
+        "k ",
+        {
+         "t": "+",
+         "color": "caso"
+        },
+        " 2",
+        {
+         "t": ")",
+         "color": "caso"
+        },
+        " + 9k + 18"
+       ],
+       "nota": "Sacar factor común 2k en el primer grupo",
+       "notaColor": "caso"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2k(k + 2) ",
+        {
+         "t": "+ 9(",
+         "color": "b"
+        },
+        "k ",
+        {
+         "t": "+",
+         "color": "b"
+        },
+        " 2",
+        {
+         "t": ")",
+         "color": "b"
+        }
+       ],
+       "nota": "Sacar factor común 9 en el segundo",
+       "notaColor": "b"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "(k + 2)(",
+         "color": "producto"
+        },
+        "2k ",
+        {
+         "t": "+",
+         "color": "producto"
+        },
+        " 9",
+        {
+         "t": ")",
+         "color": "producto"
+        }
+       ],
+       "nota": "Sacar factor común (k + 2)",
+       "notaColor": "producto"
+      },
+      {
+       "der": "2k² + 13k + 18 = (k + 2)(2k + 9)",
+       "caja": true
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede factorizar con la fórmula cuadrática (raíces k₁ = −2 y k₂ = −9/2). Para verificar, se desarrolla (k + 2)(2k + 9) = 2k² + 9k + 4k + 18 = 2k² + 13k + 18.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "izq": [
+        {
+         "frac": [
+          "(k + 1)[2k² + 13k + 18]",
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ]
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)",
+           {
+            "t": "(k + 2)(2k + 9)",
+            "color": "producto"
+           }
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Reemplazar la factorización",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)(",
+           {
+            "t": "(k + 1) + 1",
+            "color": "suma"
+           },
+           ")(2k + 9)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Escribir k + 2 = (k + 1) + 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)((k + 1) + 1)(",
+           {
+            "t": "2(k + 1) + 7",
+            "color": "suma"
+           },
+           ")"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Escribir 2k + 9 = 2(k + 1) + 7",
+       "notaColor": "suma"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "texto": "Los dos miembros son iguales: vale para n = k + 1. Como vale para n = 1 y P(k) → P(k + 1), por inducción vale para todo n ∈ ℕ:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2) = ",
+        {
+         "frac": [
+          "n(n + 1)(2n + 7)",
+          "6"
+         ]
+        },
+        ", para todo n ∈ ℕ"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "estructuras-algebraicas",
+    "algebra-de-boole"
+   ],
+   "marcador": "Ejercicio 3: Estructura de (P(A), ∪, ∩)",
+   "enunciado": "Si A es un conjunto y P(A) = {X / X ⊆ A} entonces la operación ∪, ∩ definida en P(A) determine la estructura algebraica en ambas operaciones.",
+   "bloques": [
+    {
+     "texto": "(B, +, ∗) es un álgebra de Boole si (B, +) y (B, ∗) son semigrupos conmutativos con unidad, todo elemento tiene complemento y cada operación es distributiva con respecto a la otra. Se analiza cada propiedad con ∪ como + y ∩ como ∗.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: en las definiciones generales el conjunto se llama B, porque A ya es el conjunto de la consigna, y e₊ y e∗ son los neutros de + y de ∗. Los elementos de P(A) son los subconjuntos de A: X ∈ P(A) significa X ⊆ A.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Análisis de la ley de composición interna",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y: x ∈ B ∧ y ∈ B → x ∗ y ∈ B",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀X, Y: X ∈ P(A) ∧ Y ∈ P(A) → X ∪ Y ∈ P(A)",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": "∀X, Y: X ∈ P(A) ∧ Y ∈ P(A) → X ∩ Y ∈ P(A)",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀X, Y: X ⊆ A ∧ Y ⊆ A → X ∪ Y ⊆ A",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": "∀X, Y: X ⊆ A ∧ Y ⊆ A → X ∩ Y ⊆ A",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad se cumple en las dos operaciones y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "Hipótesis:  X ⊆ A  e  Y ⊆ A",
+           "color": "azul"
+          },
+          {
+           "der": "Tesis:  X ∪ Y ⊆ A  y  X ∩ Y ⊆ A",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "→ Los elementos de X y los de Y están en A, por hipótesis.",
+           "color": "azul"
+          },
+          {
+           "der": "→ Todo elemento de X ∪ Y está en X o en Y, así que está en A.",
+           "color": "azul"
+          },
+          {
+           "der": "→ Todo elemento de X ∩ Y está en X, así que está en A.",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "Por lo tanto X ∪ Y ∈ P(A) y X ∩ Y ∈ P(A). Queda demostrado que ∪ y ∩ son leyes de composición interna en P(A). Se cumple.",
+         "color": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la ley de composición interna",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la propiedad asociativa",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y, z ∈ B: x ∗ (y ∗ z) = (x ∗ y) ∗ z",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀X, Y, Z ∈ P(A): X ∪ (Y ∪ Z) = (X ∪ Y) ∪ Z",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": "∀X, Y, Z ∈ P(A): X ∩ (Y ∩ Z) = (X ∩ Y) ∩ Z",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Son la propiedad asociativa de la unión y la de la intersección de conjuntos. Se cumple.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la propiedad asociativa",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la propiedad conmutativa",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ B: x ∗ y = y ∗ x",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀X, Y ∈ P(A): X ∪ Y = Y ∪ X",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": "∀X, Y ∈ P(A): X ∩ Y = Y ∩ X",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Son la propiedad conmutativa de la unión y la de la intersección de conjuntos. Se cumple.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la propiedad conmutativa",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la existencia de elemento neutro",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∃e ∈ B / ∀x ∈ B: x ∗ e = e ∗ x = x",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∃E ∈ P(A) / ∀X ∈ P(A): X ∪ E = E ∪ X = X",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": "∃E ∈ P(A) / ∀X ∈ P(A): X ∩ E = E ∩ X = X",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "Para ∪, E = ∅: X ∪ ∅ = X, y ∅ ∈ P(A) porque ∅ ⊆ A.",
+         "color": "azul"
+        },
+        {
+         "der": "Para ∩, E = A: X ∩ A = X porque X ⊆ A, y A ∈ P(A) porque A ⊆ A.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Como ∪ y ∩ son conmutativas, por esa propiedad no hace falta analizarlo por izquierda. Se cumple.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la existencia de elemento neutro",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la existencia de complemento",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x ∈ B, ∃x' ∈ B / x + x' = e∗ ∧ x ∗ x' = e₊",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀X ∈ P(A), ∃X' ∈ P(A) / X ∪ X' = A ∧ X ∩ X' = ∅",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "X' = A − X, el complemento de X con A como universo. Está en P(A) porque A − X ⊆ A, y las dos igualdades son la ley de complemento. Se cumple.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la existencia de complemento",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Análisis de la propiedad distributiva",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y, z ∈ B: x ∗ (y + z) = (x ∗ y) + (x ∗ z)",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": "∀x, y, z ∈ B: x + (y ∗ z) = (x + y) ∗ (x + z)",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀X, Y, Z ∈ P(A): X ∩ (Y ∪ Z) = (X ∩ Y) ∪ (X ∩ Z)",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": "∀X, Y, Z ∈ P(A): X ∪ (Y ∩ Z) = (X ∪ Y) ∩ (X ∪ Z)",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Son las dos propiedades distributivas de conjuntos. Como ∪ y ∩ son conmutativas, también valen por derecha. Se cumple.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Análisis de la propiedad distributiva",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Estructura",
+     "bloques": [
+      {
+       "texto": "Resumen de propiedades:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          " Ley de composición interna (∪ y ∩)"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          " Propiedad asociativa (∪ y ∩)"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          " Propiedad conmutativa (∪ y ∩)"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          " Elemento neutro: ∅ para ∪, A para ∩"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          " Complemento: X' = A − X"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          " Propiedad distributiva (cada una con respecto a la otra)"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "(P(A), ∪) y (P(A), ∩) son semigrupos conmutativos con unidad, y juntas forman un álgebra de Boole:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "(P(A), ∪, ∩) es un álgebra de Boole",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ],
+     "marcador": {
+      "titulo": "Estructura",
+      "nivel": 2
+     }
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 4: Número de subconjuntos de A ∪ B",
+   "enunciado": "Dados los conjuntos A y B tales que #A = 4, #B = 5 y #A ∩ B = 3, determine el número de subconjuntos de A ∪ B",
+   "bloques": [
+    {
+     "texto": "Al sumar #A y #B, los elementos de A ∩ B se cuentan dos veces, por eso se restan una vez:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "#(A ∪ B)",
+       "rel": "=",
+       "der": "#A + #B − #(A ∩ B)"
+      },
+      {
+       "rel": "=",
+       "der": "4 + 5 − 3",
+       "nota": "Reemplazar los datos",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "6"
+      }
+     ]
+    },
+    {
+     "texto": "Un conjunto con n elementos tiene 2ⁿ subconjuntos. A ∪ B tiene 6 elementos:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "2⁶",
+       "rel": "=",
+       "der": "64"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "A ∪ B tiene 64 subconjuntos.",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 5: Simplificar formas proposicionales",
+   "enunciado": "Simplificar las formas proposicionales siguientes:\na) [(p ∧ q) ∧ r] ∨ [(p ∧ q) ∧ ∼r] ∨ [∼p ∧ q]\nb) [p → (q ∨ ∼r)] ∧ (∼p ∧ q)",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: [(p ∧ q) ∧ r] ∨ [(p ∧ q) ∧ ∼r] ∨ [∼p ∧ q]",
+     "enunciado": "[(p ∧ q) ∧ r] ∨ [(p ∧ q) ∧ ∼r] ∨ [∼p ∧ q]",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "[(p ∧ q) ∧ r] ∨ [(p ∧ q) ∧ ∼r] ∨ [∼p ∧ q]"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "[(p ∧ q) ∧ (r ∨ ∼r)]",
+           "color": "producto"
+          },
+          " ∨ (∼p ∧ q)"
+         ],
+         "nota": "Inversa distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "[(p ∧ q) ∧ ",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          "] ∨ (∼p ∧ q)"
+         ],
+         "nota": "Ley de complemento",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(p ∧ q)",
+           "color": "producto"
+          },
+          " ∨ (∼p ∧ q)"
+         ],
+         "nota": "Ley de identidad",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(p ∨ ∼p) ∧ q",
+           "color": "producto"
+          }
+         ],
+         "nota": "Inversa distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ q"
+         ],
+         "nota": "Ley de complemento",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "q",
+           "color": "producto"
+          }
+         ],
+         "nota": "Ley de identidad",
+         "notaColor": "producto"
+        },
+        {
+         "der": "[(p ∧ q) ∧ r] ∨ [(p ∧ q) ∧ ∼r] ∨ [∼p ∧ q] ≡ q",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: [p → (q ∨ ∼r)] ∧ (∼p ∧ q)",
+     "enunciado": "[p → (q ∨ ∼r)] ∧ (∼p ∧ q)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "[p → (q ∨ ∼r)] ∧ (∼p ∧ q)"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "[∼p ∨ (q ∨ ∼r)]",
+           "color": "producto"
+          },
+          " ∧ (∼p ∧ q)"
+         ],
+         "nota": "Ley del condicional",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "{[∼p ∨ (q ∨ ∼r)] ∧ ∼p} ∧ q",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad asociativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "∼p",
+           "color": "producto"
+          },
+          " ∧ q"
+         ],
+         "nota": "Absorción total",
+         "notaColor": "producto"
+        },
+        {
+         "der": "[p → (q ∨ ∼r)] ∧ (∼p ∧ q) ≡ ∼p ∧ q",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

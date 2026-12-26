@@ -2,28 +2,37 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 21. Ejercicios: 126. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 22. Ejercicios: 131. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 19 |
-| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 11 |
+| [Lógica proposicional](#tema-logica-proposicional) | 20 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 12 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 8 |
-| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 9 |
-| [Álgebra de Boole](#tema-algebra-de-boole) | 8 |
+| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 10 |
+| [Álgebra de Boole](#tema-algebra-de-boole) | 9 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 3 |
-| [Inducción](#tema-induccion) | 10 |
+| [Inducción](#tema-induccion) | 11 |
 | [Números racionales y reales](#tema-racionales-y-reales) | 1 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 8 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 7 |
 | [Combinatoria](#tema-combinatoria) | 13 |
 | [Funciones](#tema-funciones) | 15 |
 | [Polinomios](#tema-polinomios) | 3 |
-| [Números complejos](#tema-numeros-complejos) | 17 |
+| [Números complejos](#tema-numeros-complejos) | 18 |
 
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final regular · 17 de diciembre de 2025 · Ejercicio 5
+
+Simplificar las formas proposicionales siguientes: a) \[(p ∧ q) ∧ r\] ∨ \[(p ∧ q) ∧ ∼r\] ∨ \[∼p ∧ q\] b) \[p → (q ∨ ∼r)\] ∧ (∼p ∧ q)
+
+- **5.a** \[(p ∧ q) ∧ r\] ∨ \[(p ∧ q) ∧ ∼r\] ∨ \[∼p ∧ q\]
+- **5.b** \[p → (q ∨ ∼r)\] ∧ (∼p ∧ q)
+
+[Resolución](../finales/2025-12-17%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 8 de octubre de 2025 · Ejercicio 1
 
@@ -152,6 +161,12 @@ Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a 
 <a id="tema-teoria-de-conjuntos"></a>
 
 ## Teoría de conjuntos
+
+### Examen final regular · 17 de diciembre de 2025 · Ejercicio 4
+
+Dados los conjuntos A y B tales que #A = 4, #B = 5 y #A ∩ B = 3, determine el número de subconjuntos de A ∪ B
+
+[Resolución](../finales/2025-12-17%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 8 de octubre de 2025 · Ejercicio 3
 
@@ -300,6 +315,12 @@ En el conjunto de los números reales ℝ definimos la relación S por: aSb ⇔ 
 
 ## Estructuras algebraicas
 
+### Examen final regular · 17 de diciembre de 2025 · Ejercicio 3
+
+Si A es un conjunto y P(A) = {X / X ⊆ A} entonces la operación ∪, ∩ definida en P(A) determine la estructura algebraica en ambas operaciones.
+
+También: Álgebra de Boole. [Resolución](../finales/2025-12-17%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 8 de octubre de 2025 · Ejercicio 2
 
 Estudiar en (ℤ, ∗) la estructura considerando que a ∗ b = a − b + 8 y a # b = a · b
@@ -357,6 +378,12 @@ Sean S = {a + b · √2 / a, b ∈ ℚ} y las operaciones de adición y multipli
 <a id="tema-algebra-de-boole"></a>
 
 ## Álgebra de Boole
+
+### Examen final regular · 17 de diciembre de 2025 · Ejercicio 3
+
+Si A es un conjunto y P(A) = {X / X ⊆ A} entonces la operación ∪, ∩ definida en P(A) determine la estructura algebraica en ambas operaciones.
+
+También: Estructuras algebraicas. [Resolución](../finales/2025-12-17%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 13 de agosto de 2025 · Ejercicio 4
 
@@ -434,6 +461,12 @@ También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final
 <a id="tema-induccion"></a>
 
 ## Inducción
+
+### Examen final regular · 17 de diciembre de 2025 · Ejercicio 2
+
+Probar que, ∀n ∈ ℕ: 1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2) = (n(n + 1)(2n + 7))/6
+
+[Resolución](../finales/2025-12-17%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 27 de agosto de 2025 · Ejercicio 4
 
@@ -839,6 +872,12 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final regular · 17 de diciembre de 2025 · Ejercicio 1
+
+Escriba en forma a + bi la expresión ((10√3 + 10i)/(5 + 5i))⁻⁶
+
+[Resolución](../finales/2025-12-17%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 27 de agosto de 2025 · Ejercicio 5
 
