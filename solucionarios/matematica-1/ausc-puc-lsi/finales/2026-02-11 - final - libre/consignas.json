@@ -1,0 +1,163 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Consignas · 11 de febrero de 2026",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 11/02/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final libre",
+  "fuente": "Foto del examen final libre del 11/02/2026 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Tabla de verdad y operaciones con conjuntos",
+   "enunciado": [
+    "[(¬p → t) ∧ (t → r)] → (¬p → r)",
+    "A = {∀x ∈ ℝ / x ≥ 0};",
+    "B = {∀x ∈ ℝ / x < 2}.",
+    "Halle A ∪ B; A ∩ B; A′; B′."
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: [(¬p → t) ∧ (t → r)] → (¬p → r)",
+     "enunciado": [
+      "Realice una tabla de verdad para determinar si la siguiente proposición compuesta se trata de una contingencia, tautología o contradicción:",
+      "[(¬p → t) ∧ (t → r)] → (¬p → r)"
+     ],
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: A ∪ B, A ∩ B, A′ y B′",
+     "enunciado": [
+      "Considerando como universo al conjunto de los reales;",
+      "A = {∀x ∈ ℝ / x ≥ 0};",
+      "B = {∀x ∈ ℝ / x < 2}.",
+      "Halle A ∪ B; A ∩ B; A′; B′."
+     ],
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: R = {(x, y) ∈ A² / 2 | (x + y)}",
+   "enunciado": [
+    "En A = {0, 1, 3, 5, 7} se define la siguiente relación:",
+    "R = {(x, y) ∈ A² / 2 | (x + y)}."
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "2.a: R por extensión",
+     "enunciado": "Defina a R por extensión.",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "2.b: Gráfico cartesiano",
+     "enunciado": "Realice el gráfico cartesiano correspondiente.",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "2.c: Simetría, reflexividad y transitividad",
+     "enunciado": "Estudie la simetría, reflexividad y transitividad de R.",
+     "bloques": []
+    },
+    {
+     "numero": "d",
+     "marcador": "2.d: Orden de la relación",
+     "enunciado": "Clasifique el orden de la relación.",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: S₁₀ de 4, 2, 1, …",
+   "enunciado": "Hallar la suma de los diez primeros términos 4, 2, 1 en una progresión geométrica.",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Factorizar P(x) y resolver una inecuación",
+   "enunciado": [
+    "P(x) = −3x² − 3x + 6",
+    [
+     {
+      "frac": [
+       "1",
+       "5 − x"
+      ]
+     },
+     " ≤ 2"
+    ]
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: P(x) = −3x² − 3x + 6",
+     "enunciado": [
+      "Factorizar el siguiente polinomio utilizando el método de completar el cuadrado:",
+      "P(x) = −3x² − 3x + 6"
+     ],
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: 1/(5 − x) ≤ 2",
+     "enunciado": [
+      "Resolver la siguiente inecuación y expresar el conjunto solución como intervalo:",
+      [
+       {
+        "frac": [
+         "1",
+         "5 − x"
+        ]
+       },
+       " ≤ 2"
+      ]
+     ],
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: x e y tales que z₁ + z̅₂ = 0",
+   "enunciado": "Sean los complejos z₁ = (2x + 1) + yi y z₂ = −y + 2i. Determine x e y de modo que z₁ + z̅₂ = 0",
+   "bloques": []
+  }
+ ]
+}

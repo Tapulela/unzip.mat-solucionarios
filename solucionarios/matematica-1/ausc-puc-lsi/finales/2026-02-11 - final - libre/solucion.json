@@ -1,0 +1,2000 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Resolución · 11 de febrero de 2026",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 11/02/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final libre",
+  "fuente": "Foto del examen final libre del 11/02/2026 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Tabla de verdad y operaciones con conjuntos",
+   "enunciado": [
+    "a) Realice una tabla de verdad para determinar si la siguiente proposición compuesta se trata de una contingencia, tautología o contradicción:",
+    "[(¬p → t) ∧ (t → r)] → (¬p → r)",
+    "b) Considerando como universo al conjunto de los reales;",
+    "A = {∀x ∈ ℝ / x ≥ 0};",
+    "B = {∀x ∈ ℝ / x < 2}.",
+    "Halle A ∪ B; A ∩ B; A′; B′."
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "temas": [
+      "logica-proposicional"
+     ],
+     "marcador": "1.a: [(¬p → t) ∧ (t → r)] → (¬p → r)",
+     "enunciado": [
+      "Realice una tabla de verdad para determinar si la siguiente proposición compuesta se trata de una contingencia, tautología o contradicción:",
+      "[(¬p → t) ∧ (t → r)] → (¬p → r)"
+     ],
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "¬p",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p → t",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "t → r",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(¬p → t) ∧ (t → r)",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "¬p → r",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "[(¬p → t) ∧ (t → r)] → (¬p → r)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, t, r",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "S",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
+      },
+      {
+       "texto": "La última columna es siempre V:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "[(¬p → t) ∧ (t → r)] → (¬p → r): Tautología",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "temas": [
+      "teoria-de-conjuntos"
+     ],
+     "marcador": "1.b: A ∪ B, A ∩ B, A′ y B′",
+     "enunciado": [
+      "Considerando como universo al conjunto de los reales;",
+      "A = {∀x ∈ ℝ / x ≥ 0};",
+      "B = {∀x ∈ ℝ / x < 2}.",
+      "Halle A ∪ B; A ∩ B; A′; B′."
+     ],
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: los conjuntos están mal escritos, porque para definir un conjunto por comprensión no va el cuantificador ∀. Se interpreta A = {x ∈ ℝ / x ≥ 0} y B = {x ∈ ℝ / x < 2}.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "Se escriben los conjuntos como intervalos:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A",
+         "rel": "=",
+         "der": "[0, ∞)",
+         "color": "azul"
+        },
+        {
+         "izq": "B",
+         "rel": "=",
+         "der": "(−∞, 2)",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "generador": "recta",
+       "alLado": "centro",
+       "op": {
+        "filas": [
+         {
+          "texto": "[0, ∞)",
+          "color": "#1971c2"
+         },
+         {
+          "texto": "(-∞, 2)",
+          "color": "#e03131"
+         }
+        ],
+        "operacion": "interseccion",
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 20,
+        "margenDer": 20
+       }
+      },
+      {
+       "texto": "Nota para el estudiante: la línea de arriba es A y la de abajo es B.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A ∪ B",
+         "rel": "=",
+         "der": "[0, ∞) ∪ (−∞, 2)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "ℝ",
+           "color": "producto"
+          }
+         ],
+         "nota": "Elementos de A o de B",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∪ B = ℝ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "notas": "arriba"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A ∩ B",
+         "rel": "=",
+         "der": "[0, ∞) ∩ (−∞, 2)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "[0, 2)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Elementos comunes",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∩ B = [0, 2)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "notas": "arriba",
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A′",
+         "rel": "=",
+         "der": "ℝ − [0, ∞)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(−∞, 0)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Sacar de ℝ los elementos de A",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A′ = (−∞, 0)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "notas": "arriba"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "B′",
+         "rel": "=",
+         "der": "ℝ − (−∞, 2)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "[2, ∞)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Sacar de ℝ los elementos de B",
+         "notaColor": "producto"
+        },
+        {
+         "der": "B′ = [2, ∞)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "notas": "arriba",
+       "alLado": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "relaciones-binarias"
+   ],
+   "marcador": "Ejercicio 2: R = {(x, y) ∈ A² / 2 | (x + y)}",
+   "enunciado": [
+    "En A = {0, 1, 3, 5, 7} se define la siguiente relación:",
+    "R = {(x, y) ∈ A² / 2 | (x + y)}.",
+    "a) Defina a R por extensión.",
+    "b) Realice el gráfico cartesiano correspondiente.",
+    "c) Estudie la simetría, reflexividad y transitividad de R.",
+    "d) Clasifique el orden de la relación."
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "2.a: R por extensión",
+     "enunciado": "Defina a R por extensión.",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: en la foto del examen dice «A² R = {…}». El primer A² está de más: A² es A × A, el conjunto donde se define R.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "R son todos los pares de A × A en los que 2 divide a la suma del primer elemento (x) más el segundo (y), es decir, en los que la suma es par. El 0 es el único par de A, así que solo se relaciona consigo mismo. La suma de dos impares es par, así que 1, 3, 5 y 7 se relacionan todos entre sí:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "R = {(0, 0), (1, 1), (1, 3), (1, 5), (1, 7),",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": "        (3, 1), (3, 3), (3, 5), (3, 7),",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": "        (5, 1), (5, 3), (5, 5), (5, 7),",
+         "color": "azul"
+        },
+        {
+         "rel": "",
+         "der": "        (7, 1), (7, 3), (7, 5), (7, 7)}",
+         "color": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "2.b: Gráfico cartesiano",
+     "enunciado": "Realice el gráfico cartesiano correspondiente.",
+     "bloques": [
+      {
+       "generador": "relaciones",
+       "op": {
+        "filas": [
+         {
+          "nombre": "A",
+          "texto": "{0, 1, 3, 5, 7}",
+          "color": "#1971c2"
+         },
+         {
+          "nombre": "R",
+          "texto": "{(0, 0), (1, 1), (1, 3), (1, 5), (1, 7), (3, 1), (3, 3), (3, 5), (3, 7), (5, 1), (5, 3), (5, 5), (5, 7), (7, 1), (7, 3), (7, 5), (7, 7)}",
+          "base": "A × A",
+          "color": "#e03131"
+         }
+        ],
+        "cartesiano": true,
+        "sagital": false,
+        "grafo": false,
+        "escribir": false,
+        "mostrarDef": false,
+        "dominio": false,
+        "propiedades": false,
+        "clases": false,
+        "titulos": false,
+        "ancho": "angosto"
+       }
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "2.c: Simetría, reflexividad y transitividad",
+     "enunciado": "Estudie la simetría, reflexividad y transitividad de R.",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: comprobar la proposición caso por caso solo sirve cuando la relación está definida sobre un conjunto finito, y para afirmar que la propiedad se cumple hay que revisar todos los casos. Se muestran los dos primeros y el último; los del medio se comprueban igual.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "seccion": "Análisis de la propiedad simétrica",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "texto": "∀x, y ∈ A: (x, y) ∈ R → (y, x) ∈ R",
+         "color": "azul",
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "∀",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": " ∈ A: (",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": ") ∈ R → (",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ") ∈ R",
+             "color": "azul"
+            }
+           ]
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "texto": "Es decir:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "∀",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": " ∈ A: 2 | (",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": " + ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": ") → 2 | (",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": " + ",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ")",
+             "color": "azul"
+            }
+           ]
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 0, y = 0  ⇒  (0, 0) ∈ R → (0, 0) ∈ R",
+           "valores": [
+            "V",
+            "V"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 0, y = 1  ⇒  (0, 1) ∈ R → (1, 0) ∈ R",
+           "valores": [
+            "F",
+            "F"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "      …"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 7, y = 7  ⇒  (7, 7) ∈ R → (7, 7) ∈ R",
+           "valores": [
+            "V",
+            "V"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "De esta forma se verifica la proposición para cada valor de x e y, por lo tanto R es simétrica.",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "der": "R es simétrica.",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": true
+      },
+      {
+       "seccion": "Análisis de la propiedad reflexiva",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "texto": "∀x: x ∈ A → (x, x) ∈ R",
+         "color": "azul",
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "∀",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ": ",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": " ∈ A → (",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ") ∈ R",
+             "color": "azul"
+            }
+           ]
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "texto": "Es decir:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "∀",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ": ",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": " ∈ A → 2 | (",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": " + ",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ")",
+             "color": "azul"
+            }
+           ]
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 0  ⇒  0 ∈ A → (0, 0) ∈ R",
+           "valores": [
+            "V",
+            "V"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 1  ⇒  1 ∈ A → (1, 1) ∈ R",
+           "valores": [
+            "V",
+            "V"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "      …"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 7  ⇒  7 ∈ A → (7, 7) ∈ R",
+           "valores": [
+            "V",
+            "V"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "De esta forma se verifica la proposición para cada valor de x, por lo tanto R es reflexiva.",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "der": "R es reflexiva.",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": true
+      },
+      {
+       "seccion": "Análisis de la propiedad transitiva",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "texto": "∀x, y, z ∈ A: [(x, y) ∈ R ∧ (y, z) ∈ R] → (x, z) ∈ R",
+         "color": "azul",
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "∀",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "z",
+             "color": "verde"
+            },
+            {
+             "t": " ∈ A: [(",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": ") ∈ R ∧ (",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "z",
+             "color": "verde"
+            },
+            {
+             "t": ") ∈ R] → (",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "z",
+             "color": "verde"
+            },
+            {
+             "t": ") ∈ R",
+             "color": "azul"
+            }
+           ]
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "texto": "Es decir:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "∀",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "z",
+             "color": "verde"
+            },
+            {
+             "t": " ∈ A: [2 | (",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": " + ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": ") ∧ 2 | (",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": " + ",
+             "color": "azul"
+            },
+            {
+             "t": "z",
+             "color": "verde"
+            },
+            {
+             "t": ")] → 2 | (",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": " + ",
+             "color": "azul"
+            },
+            {
+             "t": "z",
+             "color": "verde"
+            },
+            {
+             "t": ")",
+             "color": "azul"
+            }
+           ]
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 0, y = 0, z = 0  ⇒  [(0, 0) ∈ R ∧ (0, 0) ∈ R] → (0, 0) ∈ R",
+           "valores": [
+            "V",
+            "V",
+            "V"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 0, y = 0, z = 1  ⇒  [(0, 0) ∈ R ∧ (0, 1) ∈ R] → (0, 1) ∈ R",
+           "valores": [
+            "V",
+            "F",
+            "F"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "      …"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 7, y = 7, z = 7  ⇒  [(7, 7) ∈ R ∧ (7, 7) ∈ R] → (7, 7) ∈ R",
+           "valores": [
+            "V",
+            "V",
+            "V"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "De esta forma se verifica la proposición para cada valor de x, y y z, por lo tanto R es transitiva.",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "der": "R es transitiva.",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": true
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "marcador": "2.d: Orden de la relación",
+     "enunciado": "Clasifique el orden de la relación.",
+     "bloques": [
+      {
+       "texto": "Una relación de orden amplio es reflexiva, antisimétrica y transitiva, y una de orden estricto es arreflexiva, asimétrica y transitiva. Falta analizar la antisimetría:",
+       "color": "azul"
+      },
+      {
+       "seccion": "Análisis de la propiedad antisimétrica",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "texto": "∀x, y ∈ A: [(x, y) ∈ R ∧ (y, x) ∈ R] → x = y",
+         "color": "azul",
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "∀",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": " ∈ A: [(",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": ") ∈ R ∧ (",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ") ∈ R] → ",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": " = ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            }
+           ]
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "texto": "Es decir:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "t": "∀",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ", ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": " ∈ A: [2 | (",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": " + ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": ") ∧ 2 | (",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            },
+            {
+             "t": " + ",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": ")] → ",
+             "color": "azul"
+            },
+            {
+             "t": "x",
+             "color": "violeta"
+            },
+            {
+             "t": " = ",
+             "color": "azul"
+            },
+            {
+             "t": "y",
+             "color": "naranja"
+            }
+           ]
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "texto": "La propiedad no se cumple. Se demuestra con un contraejemplo, un caso en el que la proposición es falsa:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 1, y = 3  ⇒  [(1, 3) ∈ R ∧ (3, 1) ∈ R] → 1 = 3",
+           "valores": [
+            "V",
+            "V",
+            "F"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Para x = 1 e y = 3 la proposición es falsa, por lo tanto R no es antisimétrica.",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "der": "R no es antisimétrica.",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": true
+      },
+      {
+       "texto": "R no es de orden amplio porque no es antisimétrica, y no es de orden estricto porque no es arreflexiva, dado que (0, 0) ∈ R.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es una relación de orden amplio ni de orden estricto.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: como R es reflexiva, simétrica y transitiva, es una relación de equivalencia.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "enunciado": "Hallar la suma de los diez primeros términos 4, 2, 1 en una progresión geométrica.",
+   "marcador": "Ejercicio 3: S₁₀ de 4, 2, 1, …",
+   "bloques": [
+    {
+     "texto": "Es una progresión geométrica con a₁ = 4 y razón:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "r",
+       "der": [
+        {
+         "frac": [
+          "2",
+          "4"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "1",
+          "2"
+         ]
+        }
+       ]
+      }
+     ],
+     "alLado": "centro"
+    },
+    {
+     "texto": "Suma de los n primeros términos de una progresión geométrica:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "S₁₀",
+       "der": [
+        "a₁ · ",
+        {
+         "frac": [
+          "r¹⁰ − 1",
+          "r − 1"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "4",
+         "color": "producto"
+        },
+        " · ",
+        {
+         "frac": [
+          [
+           "(",
+           {
+            "frac": [
+             {
+              "t": "1",
+              "color": "producto"
+             },
+             {
+              "t": "2",
+              "color": "producto"
+             }
+            ],
+            "color": "producto"
+           },
+           ")¹⁰ − 1"
+          ],
+          [
+           {
+            "frac": [
+             {
+              "t": "1",
+              "color": "producto"
+             },
+             {
+              "t": "2",
+              "color": "producto"
+             }
+            ],
+            "color": "producto"
+           },
+           " − 1"
+          ]
+         ]
+        }
+       ],
+       "nota": "Reemplazar a₁ = 4 y r = 1/2",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "4 · ",
+        {
+         "frac": [
+          [
+           {
+            "frac": [
+             {
+              "t": "1",
+              "color": "producto"
+             },
+             {
+              "t": "1024",
+              "color": "producto"
+             }
+            ],
+            "color": "producto"
+           },
+           " − 1"
+          ],
+          [
+           {
+            "frac": [
+             "1",
+             "2"
+            ]
+           },
+           " − 1"
+          ]
+         ]
+        }
+       ],
+       "nota": "Calcular la potencia (1/2)¹⁰",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "4 · ",
+        {
+         "frac": [
+          [
+           "−",
+           {
+            "frac": [
+             {
+              "t": "1023",
+              "color": "suma"
+             },
+             {
+              "t": "1024",
+              "color": "suma"
+             }
+            ],
+            "color": "suma"
+           }
+          ],
+          [
+           "−",
+           {
+            "frac": [
+             {
+              "t": "1",
+              "color": "suma"
+             },
+             {
+              "t": "2",
+              "color": "suma"
+             }
+            ],
+            "color": "suma"
+           }
+          ]
+         ]
+        }
+       ],
+       "nota": "Restar",
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "4 · ",
+        {
+         "frac": [
+          [
+           "−",
+           {
+            "frac": [
+             "1023",
+             "1024"
+            ]
+           },
+           {
+            "t": " · (−2)",
+            "color": "suma"
+           }
+          ],
+          [
+           "−",
+           {
+            "frac": [
+             "1",
+             {
+              "t": "2",
+              "tachar": true
+             }
+            ]
+           },
+           {
+            "t": " · (−",
+            "color": "suma"
+           },
+           {
+            "t": "2",
+            "color": "suma",
+            "tachar": true
+           },
+           {
+            "t": ")",
+            "color": "suma"
+           }
+          ]
+         ]
+        }
+       ],
+       "nota": [
+        "Multiplicar numerador y",
+        "denominador por −2"
+       ],
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "4 · ",
+        {
+         "frac": [
+          {
+           "t": "2046",
+           "color": "producto"
+          },
+          "1024"
+         ]
+        }
+       ],
+       "nota": "Multiplicar",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "8184",
+          "1024"
+         ]
+        }
+       ]
+      },
+      {
+       "der": [
+        "S₁₀ = ",
+        {
+         "frac": [
+          "1023",
+          "128"
+         ]
+        },
+        " ≈ 7,99"
+       ],
+       "color": "azul",
+       "caja": "azul",
+       "nota": "Simplificar por 8",
+       "notaColor": "producto"
+      }
+     ]
+    }
+   ],
+   "temas": [
+    "sucesiones"
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Factorizar P(x) y resolver una inecuación",
+   "enunciado": [
+    "a) Factorizar el siguiente polinomio utilizando el método de completar el cuadrado:",
+    "P(x) = −3x² − 3x + 6",
+    "b) Resolver la siguiente inecuación y expresar el conjunto solución como intervalo:",
+    [
+     {
+      "frac": [
+       "1",
+       "5 − x"
+      ]
+     },
+     " ≤ 2"
+    ]
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "temas": [
+      "polinomios"
+     ],
+     "marcador": "4.a: P(x) = −3x² − 3x + 6",
+     "enunciado": [
+      "Factorizar el siguiente polinomio utilizando el método de completar el cuadrado:",
+      "P(x) = −3x² − 3x + 6"
+     ],
+     "bloques": [
+      {
+       "generador": "factorizacion",
+       "partir": true,
+       "op": {
+        "filas": [
+         {
+          "nombre": "P",
+          "texto": "−3x² − 3x + 6",
+          "color": "#1971c2"
+         }
+        ],
+        "mFormula": false,
+        "mCompletar": true,
+        "mDescomposicion": false,
+        "discriminante": true,
+        "notas": true,
+        "titulos": false,
+        "tamTexto": "S",
+        "fuente": "normal"
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "P(x) = −3(x − 1)(x + 2)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: se completa el cuadrado porque lo pide la consigna. Es más corto sacar factor común −3 y aplicar descomposición, caso x² + bx + c, con p + q = 1 y p · q = −2: −3(x² + x − 2) = −3(x − 1)(x + 2). Esa misma cuenta sirve para verificar.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "temas": [
+      "desigualdades"
+     ],
+     "marcador": "4.b: 1/(5 − x) ≤ 2",
+     "enunciado": [
+      "Resolver la siguiente inecuación y expresar el conjunto solución como intervalo:",
+      [
+       {
+        "frac": [
+         "1",
+         "5 − x"
+        ]
+       },
+       " ≤ 2"
+      ]
+     ],
+     "bloques": [
+      {
+       "texto": "Se resuelve con la regla de los signos:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "generador": "racionales",
+       "partir": true,
+       "op": {
+        "filas": [
+         {
+          "texto": "1/(5 − x) ≤ 2",
+          "color": "#1971c2"
+         }
+        ],
+        "notas": false,
+        "recta": true,
+        "estiloRecta": "lineas",
+        "colorLineas": true,
+        "tamTexto": "S",
+        "fuente": "normal"
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "S = (−∞, ",
+          {
+           "frac": [
+            "9",
+            "2"
+           ]
+          },
+          "] ∪ (5, ∞)"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "(−∞, 9/2] ∪ (5, ∞)",
+          "color": "#1971c2"
+         }
+        ],
+        "operacion": "union",
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       },
+       "alLado": "centro"
+      },
+      {
+       "texto": "Nota para el estudiante: el 5 queda afuera porque anula el denominador. El 9/2 está incluido porque ahí la fracción vale 2, y 2 ≤ 2 es verdadero.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 5: x e y tales que z₁ + z̅₂ = 0",
+   "enunciado": "Sean los complejos z₁ = (2x + 1) + yi y z₂ = −y + 2i. Determine x e y de modo que z₁ + z̅₂ = 0",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la raya sobre z₂ indica su conjugado, que se obtiene cambiando el signo de la parte imaginaria: z̅₂ = −y − 2i. x e y son números reales.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "z₁ + z̅₂",
+       "rel": "=",
+       "der": "0"
+      },
+      {
+       "izq": [
+        {
+         "t": "[(2x + 1) + yi]",
+         "color": "producto"
+        },
+        " + ",
+        {
+         "t": "(−y − 2i)",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": "0",
+       "nota": "Reemplazar z₁ y z̅₂",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "2x + 1 + yi ",
+        {
+         "t": "− y − 2i",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": "0",
+       "nota": "Quitar paréntesis",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "t": "(2x + 1 − y) + (y − 2)i",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": "0",
+       "nota": [
+        "Agrupar parte real",
+        "e imaginaria"
+       ],
+       "notaColor": "suma"
+      },
+      {
+       "izq": "(2x + 1 − y) + (y − 2)i",
+       "rel": "=",
+       "der": [
+        {
+         "t": "0 + 0i",
+         "color": "producto"
+        }
+       ],
+       "nota": "Escribir 0 en forma binómica",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "texto": "Dos números complejos son iguales si sus partes reales son iguales y sus partes imaginarias son iguales. Primero se iguala la parte imaginaria, que solo tiene y. Con ese valor se resuelve la parte real:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "y − 2",
+       "rel": "=",
+       "der": "0"
+      },
+      {
+       "izq": [
+        "y ",
+        {
+         "t": "− 2",
+         "tachar": true
+        },
+        {
+         "t": " + 2",
+         "color": "suma",
+         "tachar": true
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "0",
+        {
+         "t": " + 2",
+         "color": "suma"
+        }
+       ],
+       "nota": "Sumar 2 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "y",
+       "rel": "=",
+       "der": "2"
+      }
+     ],
+     "notas": "arriba"
+    },
+    {
+     "pasos": [
+      {
+       "izq": "2x + 1 − y",
+       "rel": "=",
+       "der": "0"
+      },
+      {
+       "izq": [
+        "2x + 1 − ",
+        {
+         "t": "2",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": "0",
+       "nota": "Reemplazar y = 2",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "2x − 1",
+       "rel": "=",
+       "der": "0"
+      },
+      {
+       "izq": [
+        "2x ",
+        {
+         "t": "− 1",
+         "tachar": true
+        },
+        {
+         "t": " + 1",
+         "color": "suma",
+         "tachar": true
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "0",
+        {
+         "t": " + 1",
+         "color": "suma"
+        }
+       ],
+       "nota": "Sumar 1 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "2x",
+       "rel": "=",
+       "der": "1"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           {
+            "t": "2",
+            "tachar": true
+           },
+           "x"
+          ],
+          [
+           {
+            "t": "2",
+            "color": "suma",
+            "tachar": true
+           }
+          ]
+         ],
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "1",
+          [
+           {
+            "t": "2",
+            "color": "suma"
+           }
+          ]
+         ],
+         "color": "suma"
+        }
+       ],
+       "nota": "Dividir por 2 los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "x",
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "1",
+          "2"
+         ]
+        }
+       ]
+      }
+     ],
+     "notas": "arriba",
+     "alLado": true
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "x = ",
+        {
+         "frac": [
+          "1",
+          "2"
+         ]
+        },
+        "  e  y = 2"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: para verificar, con esos valores z₁ = 2 + 2i y z̅₂ = −2 − 2i, que suman 0.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  }
+ ]
+}

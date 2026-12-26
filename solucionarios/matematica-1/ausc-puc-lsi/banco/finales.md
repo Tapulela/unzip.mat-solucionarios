@@ -2,24 +2,24 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 23. Ejercicios: 136. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 24. Ejercicios: 141. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 21 |
-| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 12 |
-| [Relaciones binarias](#tema-relaciones-binarias) | 8 |
+| [Lógica proposicional](#tema-logica-proposicional) | 22 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 13 |
+| [Relaciones binarias](#tema-relaciones-binarias) | 9 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 10 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 10 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 4 |
 | [Inducción](#tema-induccion) | 11 |
 | [Números racionales y reales](#tema-racionales-y-reales) | 1 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 8 |
-| [Sucesiones y progresiones](#tema-sucesiones) | 8 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 9 |
+| [Sucesiones y progresiones](#tema-sucesiones) | 9 |
 | [Combinatoria](#tema-combinatoria) | 14 |
 | [Funciones](#tema-funciones) | 15 |
-| [Polinomios](#tema-polinomios) | 3 |
-| [Números complejos](#tema-numeros-complejos) | 18 |
+| [Polinomios](#tema-polinomios) | 4 |
+| [Números complejos](#tema-numeros-complejos) | 19 |
 
 <a id="tema-logica-proposicional"></a>
 
@@ -30,6 +30,14 @@ Exámenes: 23. Ejercicios: 136. Un ejercicio que junta varios temas aparece en c
 Demuestre que p ↔ q NO implica lógicamente p → q
 
 [Resolución](../finales/2026-02-11%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 11 de febrero de 2026 · Ejercicio 1
+
+a) Realice una tabla de verdad para determinar si la siguiente proposición compuesta se trata de una contingencia, tautología o contradicción: \[(¬p → t) ∧ (t → r)\] → (¬p → r) b) Considerando como universo al conjunto de los reales; A = {∀x ∈ ℝ / x ≥ 0}; B = {∀x ∈ ℝ / x \< 2}. Halle A ∪ B; A ∩ B; A′; B′.
+
+- **1.a** Realice una tabla de verdad para determinar si la siguiente proposición compuesta se trata de una contingencia, tautología o contradicción: \[(¬p → t) ∧ (t → r)\] → (¬p → r)
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 17 de diciembre de 2025 · Ejercicio 5
 
@@ -168,6 +176,14 @@ Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a 
 
 ## Teoría de conjuntos
 
+### Examen final libre · 11 de febrero de 2026 · Ejercicio 1
+
+a) Realice una tabla de verdad para determinar si la siguiente proposición compuesta se trata de una contingencia, tautología o contradicción: \[(¬p → t) ∧ (t → r)\] → (¬p → r) b) Considerando como universo al conjunto de los reales; A = {∀x ∈ ℝ / x ≥ 0}; B = {∀x ∈ ℝ / x \< 2}. Halle A ∪ B; A ∩ B; A′; B′.
+
+- **1.b** Considerando como universo al conjunto de los reales; A = {∀x ∈ ℝ / x ≥ 0}; B = {∀x ∈ ℝ / x \< 2}. Halle A ∪ B; A ∩ B; A′; B′.
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 17 de diciembre de 2025 · Ejercicio 4
 
 Dados los conjuntos A y B tales que #A = 4, #B = 5 y #A ∩ B = 3, determine el número de subconjuntos de A ∪ B
@@ -260,6 +276,17 @@ En una empresa trabajan 20 personas de las cuales 13 son casadas y 11 son profes
 <a id="tema-relaciones-binarias"></a>
 
 ## Relaciones binarias
+
+### Examen final libre · 11 de febrero de 2026 · Ejercicio 2
+
+En A = {0, 1, 3, 5, 7} se define la siguiente relación: R = {(x, y) ∈ A² / 2 \| (x + y)}. a) Defina a R por extensión. b) Realice el gráfico cartesiano correspondiente. c) Estudie la simetría, reflexividad y transitividad de R. d) Clasifique el orden de la relación.
+
+- **2.a** Defina a R por extensión.
+- **2.b** Realice el gráfico cartesiano correspondiente.
+- **2.c** Estudie la simetría, reflexividad y transitividad de R.
+- **2.d** Clasifique el orden de la relación.
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 13 de agosto de 2025 · Ejercicio 3
 
@@ -560,6 +587,14 @@ Hallar k en z si 1/((k + 4)) − 1/((k − 7)) = 11/30 con k ≠ −4, 7
 
 ## Desigualdades e inecuaciones
 
+### Examen final libre · 11 de febrero de 2026 · Ejercicio 4
+
+a) Factorizar el siguiente polinomio utilizando el método de completar el cuadrado: P(x) = −3x² − 3x + 6 b) Resolver la siguiente inecuación y expresar el conjunto solución como intervalo: 1/(5 − x) ≤ 2
+
+- **4.b** Resolver la siguiente inecuación y expresar el conjunto solución como intervalo: 1/(5 − x) ≤ 2
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final libre · 27 de agosto de 2025 · Ejercicio 3
 
 Resuelva las siguientes inecuaciones, expresar el conjunto solución y representarlo en la recta numérica. a) \|2 − 3x\| ≥ 1 − x b) (3 − 4x)/(2x + 1) \< −2
@@ -626,6 +661,12 @@ Resolver la siguiente desigualdad: x² − x − 2 \> 0 y graficar el conjunto s
 La suma de tres términos de una P.A. es 45 y su producto es 2640 ¿Cuál es la razón positiva de la progresión?
 
 [Resolución](../finales/2026-02-11%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 11 de febrero de 2026 · Ejercicio 3
+
+Hallar la suma de los diez primeros términos 4, 2, 1 en una progresión geométrica.
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 30 de julio de 2025 · Ejercicio 1
 
@@ -881,6 +922,14 @@ Dadas las funciones: a) determine el dominio de definición, b) la composición 
 
 ## Polinomios
 
+### Examen final libre · 11 de febrero de 2026 · Ejercicio 4
+
+a) Factorizar el siguiente polinomio utilizando el método de completar el cuadrado: P(x) = −3x² − 3x + 6 b) Resolver la siguiente inecuación y expresar el conjunto solución como intervalo: 1/(5 − x) ≤ 2
+
+- **4.a** Factorizar el siguiente polinomio utilizando el método de completar el cuadrado: P(x) = −3x² − 3x + 6
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final libre · 27 de agosto de 2025 · Ejercicio 4
 
 Factorizar los polinomios P por factorización compuesta y Q mediante el método de completar el cuadrado: P(x) = 3x² − 3x − 6 Q(x) = −2x² − 2x + 12
@@ -902,6 +951,12 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final libre · 11 de febrero de 2026 · Ejercicio 5
+
+Sean los complejos z₁ = (2x + 1) + yi y z₂ = −y + 2i. Determine x e y de modo que z₁ + z̅₂ = 0
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 17 de diciembre de 2025 · Ejercicio 1
 
