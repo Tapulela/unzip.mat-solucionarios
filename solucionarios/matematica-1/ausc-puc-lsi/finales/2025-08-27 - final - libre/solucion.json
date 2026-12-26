@@ -1,0 +1,2180 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Resolución · 27 de agosto de 2025",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 27/08/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final libre",
+  "fuente": "Imagen del examen final libre del 27/08/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 1: Tabla de verdad, clasificación y circuito lógico",
+   "enunciado": [
+    "Determinar si las siguientes sentencias son tautologías, contingencias o contradicciones y hacer el circuito lógico correspondiente. Construya una tabla de verdad:",
+    {
+     "grilla": [
+      "a) (p → q) ↔ ∼p ∨ q",
+      "b) [(p ∨ q) ∧ ∼p] → q"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "(p → q) ↔ ∼p ∨ q",
+     "marcador": "1.a: (p → q) ↔ ∼p ∨ q",
+     "bloques": [
+      {
+       "seccion": "Tabla de verdad y clasificación",
+       "bloques": [
+        {
+         "generador": "tabla",
+         "op": {
+          "filas": [
+           {
+            "texto": "p → q",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "¬p",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "¬p ∨ q",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "(p → q) ↔ (¬p ∨ q)",
+            "color": "#1971c2"
+           }
+          ],
+          "nVars": 2,
+          "nombres": "p, q",
+          "valores": "VF",
+          "primero": "V",
+          "tamTexto": "M",
+          "fuente": "normal",
+          "intermedias": false,
+          "lineasFilas": true,
+          "colorResultado": true,
+          "clasificar": false,
+          "ocultar": false,
+          "mostrarTabla": true,
+          "simplificar": false,
+          "interruptores": false,
+          "titulos": false
+         }
+        },
+        {
+         "texto": "(p → q) ↔ (¬p ∨ q): Tautología",
+         "color": "azul"
+        }
+       ],
+       "marcador": "Tabla de verdad y clasificación"
+      },
+      {
+       "seccion": "Circuito lógico",
+       "bloques": [
+        {
+         "texto": "Se reduce la proposición de la consigna a ¬, ∧ (en serie) y ∨ (en paralelo):",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "der": "(p → q) ↔ (¬p ∨ q)"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "(¬p ∨ q)",
+             "color": "producto"
+            },
+            " ↔ (¬p ∨ q)"
+           ],
+           "nota": "Ley del condicional",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "[(¬p ∨ q) → (¬p ∨ q)] ∧ [(¬p ∨ q) → (¬p ∨ q)]",
+             "color": "producto"
+            }
+           ],
+           "nota": "Ley del bicondicional",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "[¬(¬p ∨ q) ∨ (¬p ∨ q)] ∧ [¬(¬p ∨ q) ∨ (¬p ∨ q)]",
+             "color": "producto"
+            }
+           ],
+           "nota": "Ley del condicional",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "[",
+            {
+             "t": "(¬¬p ∧ ¬q)",
+             "color": "producto"
+            },
+            " ∨ (¬p ∨ q)] ∧ [",
+            {
+             "t": "(¬¬p ∧ ¬q)",
+             "color": "producto"
+            },
+            " ∨ (¬p ∨ q)]"
+           ],
+           "nota": "Ley de De Morgan",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "[(",
+            {
+             "t": "p",
+             "color": "producto"
+            },
+            " ∧ ¬q) ∨ (¬p ∨ q)] ∧ [(",
+            {
+             "t": "p",
+             "color": "producto"
+            },
+            " ∧ ¬q) ∨ (¬p ∨ q)]"
+           ],
+           "nota": "Ley de involución",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "generador": "tabla",
+         "op": {
+          "filas": [
+           {
+            "texto": "[(p ∧ ¬q) ∨ (¬p ∨ q)] ∧ [(p ∧ ¬q) ∨ (¬p ∨ q)]",
+            "color": "#1e1e1e"
+           }
+          ],
+          "nVars": 2,
+          "nombres": "p, q",
+          "tamTexto": "M",
+          "fuente": "normal",
+          "intermedias": false,
+          "colorResultado": true,
+          "clasificar": false,
+          "mostrarTabla": false,
+          "simplificar": false,
+          "interruptores": true,
+          "diseno": "abierto",
+          "circuitoDe": "original",
+          "titulos": false
+         }
+        }
+       ],
+       "marcador": "Circuito lógico"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "[(p ∨ q) ∧ ∼p] → q",
+     "marcador": "1.b: [(p ∨ q) ∧ ∼p] → q",
+     "bloques": [
+      {
+       "seccion": "Tabla de verdad y clasificación",
+       "bloques": [
+        {
+         "generador": "tabla",
+         "op": {
+          "filas": [
+           {
+            "texto": "p ∨ q",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "¬p",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "(p ∨ q) ∧ ¬p",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "[(p ∨ q) ∧ ¬p] → q",
+            "color": "#1971c2"
+           }
+          ],
+          "nVars": 2,
+          "nombres": "p, q",
+          "valores": "VF",
+          "primero": "V",
+          "tamTexto": "M",
+          "fuente": "normal",
+          "intermedias": false,
+          "lineasFilas": true,
+          "colorResultado": true,
+          "clasificar": false,
+          "ocultar": false,
+          "mostrarTabla": true,
+          "simplificar": false,
+          "interruptores": false,
+          "titulos": false
+         }
+        },
+        {
+         "texto": "[(p ∨ q) ∧ ¬p] → q: Tautología",
+         "color": "azul"
+        }
+       ],
+       "marcador": "Tabla de verdad y clasificación"
+      },
+      {
+       "seccion": "Circuito lógico",
+       "bloques": [
+        {
+         "texto": "Se reduce la proposición de la consigna a ¬, ∧ y ∨:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "der": "[(p ∨ q) ∧ ¬p] → q"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "¬[(p ∨ q) ∧ ¬p] ∨",
+             "color": "producto"
+            },
+            " q"
+           ],
+           "nota": "Ley del condicional",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "[¬(p ∨ q) ∨ ¬¬p]",
+             "color": "producto"
+            },
+            " ∨ q"
+           ],
+           "nota": "Ley de De Morgan",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "[",
+            {
+             "t": "(¬p ∧ ¬q)",
+             "color": "producto"
+            },
+            " ∨ ¬¬p] ∨ q"
+           ],
+           "nota": "Ley de De Morgan",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "[(¬p ∧ ¬q) ∨ ",
+            {
+             "t": "p",
+             "color": "producto"
+            },
+            "] ∨ q"
+           ],
+           "nota": "Ley de involución",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "generador": "tabla",
+         "op": {
+          "filas": [
+           {
+            "texto": "[(¬p ∧ ¬q) ∨ p] ∨ q",
+            "color": "#1e1e1e"
+           }
+          ],
+          "nVars": 2,
+          "nombres": "p, q",
+          "tamTexto": "M",
+          "fuente": "normal",
+          "intermedias": false,
+          "colorResultado": true,
+          "clasificar": false,
+          "mostrarTabla": false,
+          "simplificar": false,
+          "interruptores": true,
+          "diseno": "abierto",
+          "circuitoDe": "original",
+          "titulos": false
+         }
+        },
+        {
+         "texto": "Nota para el estudiante: el interruptor cerrado representa la variable y el abierto, la variable negada. Como las dos proposiciones son tautologías, la corriente pasa siempre. El circuito equivalente más corto es, en los dos casos, un cable sin interruptores.",
+         "color": "gris",
+         "tam": "S"
+        }
+       ],
+       "marcador": "Circuito lógico"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 2: Operaciones con conjuntos",
+   "enunciado": [
+    "a) Si E = ℕ < 20;",
+    "A = {números naturales < 20, divisibles por 2};",
+    "B = {números naturales / 6 < x < 18, divisibles por 2}.",
+    "Halle A ∪ B; A ∩ B; A′; B′.",
+    "b) Si E = ℤ < 10;",
+    "A = {números enteros mayores que −4 y menores a 6};",
+    "B = {números enteros / 1 < x < 9, impar}.",
+    "Halle A ∪ B; A ∩ B; A′; B′."
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "E = ℕ < 20",
+     "marcador": "2.a: E = ℕ < 20",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: E es el conjunto universal. «E = ℕ < 20» se lee como los naturales menores que 20, y se toma ℕ = {1, 2, 3, …}, sin el 0. Si se incluyera el 0, estaría también en E, A, A ∪ B y B′.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "seccion": "Los conjuntos por extensión",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "E = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19}",
+           "color": "azul"
+          },
+          {
+           "der": "A = {2, 4, 6, 8, 10, 12, 14, 16, 18}",
+           "color": "azul"
+          },
+          {
+           "der": "B = {8, 10, 12, 14, 16}",
+           "color": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": "Los conjuntos por extensión"
+      },
+      {
+       "seccion": "A ∪ B",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "A ∪ B",
+           "rel": "=",
+           "der": "{x ∈ E / x ∈ A ∨ x ∈ B}"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "A ∪ B = {2, 4, 6, 8, 10, 12, 14, 16, 18}",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "A ∩ B",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "A ∩ B",
+           "rel": "=",
+           "der": "{x ∈ E / x ∈ A ∧ x ∈ B}"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "A ∩ B = {8, 10, 12, 14, 16}",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "A′",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "A′",
+           "rel": "=",
+           "der": "{x ∈ E / x ∉ A}"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "A′ = {1, 3, 5, 7, 9, 11, 13, 15, 17, 19}",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "B′",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "B′",
+           "rel": "=",
+           "der": "{x ∈ E / x ∉ B}"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "B′ = {1, 2, 3, 4, 5, 6, 7, 9, 11, 13, 15, 17, 18, 19}",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: como B ⊆ A, la unión es A y la intersección es B.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "E = ℤ < 10",
+     "marcador": "2.b: E = ℤ < 10",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: «E = ℤ < 10» se lee como los enteros menores que 10. E no tiene primer elemento: sigue sin fin hacia los negativos, y por eso se escribe con puntos suspensivos a la izquierda. Lo mismo pasa con A′ y B′.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "seccion": "Los conjuntos por extensión",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "E = {…, −2, −1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
+           "color": "azul"
+          },
+          {
+           "der": "A = {−3, −2, −1, 0, 1, 2, 3, 4, 5}",
+           "color": "azul"
+          },
+          {
+           "der": "B = {3, 5, 7}",
+           "color": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": "Los conjuntos por extensión"
+      },
+      {
+       "seccion": "A ∪ B",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "A ∪ B",
+           "rel": "=",
+           "der": "{x ∈ E / x ∈ A ∨ x ∈ B}"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "A ∪ B = {−3, −2, −1, 0, 1, 2, 3, 4, 5, 7}",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "A ∩ B",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "A ∩ B",
+           "rel": "=",
+           "der": "{x ∈ E / x ∈ A ∧ x ∈ B}"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "A ∩ B = {3, 5}",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "A′",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "A′",
+           "rel": "=",
+           "der": "{x ∈ E / x ∉ A}"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "A′ = {…, −6, −5, −4, 6, 7, 8, 9}",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "B′",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "B′",
+           "rel": "=",
+           "der": "{x ∈ E / x ∉ B}"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "B′ = {…, −1, 0, 1, 2, 4, 6, 8, 9}",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "desigualdades"
+   ],
+   "marcador": "Ejercicio 3: Inecuaciones",
+   "enunciado": [
+    "Resuelva las siguientes inecuaciones, expresar el conjunto solución y representarlo en la recta numérica.",
+    "a) |2 − 3x| ≥ 1 − x",
+    [
+     "b) ",
+     {
+      "frac": [
+       "3 − 4x",
+       "2x + 1"
+      ]
+     },
+     " < −2"
+    ]
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "|2 − 3x| ≥ 1 − x",
+     "marcador": "3.a: |2 − 3x| ≥ 1 − x",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "|2 − 3x| ≥ 1 − x"
+        },
+        {
+         "rel": "⇔",
+         "der": [
+          " 2 − 3x ≥ 1 − x ∨ 2 − 3x ≤ ",
+          {
+           "t": "−(1 − x)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad del valor absoluto",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "⇔",
+         "der": [
+          " 2 − 3x ≥ 1 − x ∨ 2 − 3x ≤ ",
+          {
+           "t": "−1 + x",
+           "color": "producto"
+          }
+         ],
+         "nota": "Distribuir el signo −",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Se resuelve cada inecuación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "2 − 3x",
+         "rel": "≥",
+         "der": "1 − x"
+        },
+        {
+         "izq": [
+          "2 − 3x",
+          {
+           "t": " + x",
+           "color": "suma"
+          }
+         ],
+         "rel": "≥",
+         "der": [
+          "1 ",
+          {
+           "t": "− x",
+           "tachar": true
+          },
+          {
+           "t": " + x",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Sumar x en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2 − 2x",
+         "rel": "≥",
+         "der": "1"
+        },
+        {
+         "izq": [
+          {
+           "t": "2",
+           "tachar": true
+          },
+          " − 2x",
+          {
+           "t": " − 2",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "rel": "≥",
+         "der": [
+          "1",
+          {
+           "t": " − 2",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "−2x",
+         "rel": "≥",
+         "der": "−1"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "−2",
+              "tachar": true
+             },
+             "x"
+            ],
+            [
+             {
+              "t": "−2",
+              "color": "suma",
+              "tachar": true
+             }
+            ]
+           ],
+           "color": "suma"
+          }
+         ],
+         "rel": "≤",
+         "der": [
+          {
+           "frac": [
+            "−1",
+            [
+             {
+              "t": "−2",
+              "color": "suma"
+             }
+            ]
+           ],
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Dividir por −2 los dos miembros",
+          "(es negativo: la desigualdad se invierte)"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x",
+         "rel": "≤",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "notas": "arriba",
+       "alLado": true,
+       "pasos": [
+        {
+         "izq": "2 − 3x",
+         "rel": "≤",
+         "der": "−1 + x"
+        },
+        {
+         "izq": [
+          "2 − 3x",
+          {
+           "t": " − x",
+           "color": "suma"
+          }
+         ],
+         "rel": "≤",
+         "der": [
+          "−1 ",
+          {
+           "t": "+ x",
+           "tachar": true
+          },
+          {
+           "t": " − x",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Restar x en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2 − 4x",
+         "rel": "≤",
+         "der": "−1"
+        },
+        {
+         "izq": [
+          {
+           "t": "2",
+           "tachar": true
+          },
+          " − 4x",
+          {
+           "t": " − 2",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "rel": "≤",
+         "der": [
+          "−1",
+          {
+           "t": " − 2",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "−4x",
+         "rel": "≤",
+         "der": "−3"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "−4",
+              "tachar": true
+             },
+             "x"
+            ],
+            [
+             {
+              "t": "−4",
+              "color": "suma",
+              "tachar": true
+             }
+            ]
+           ],
+           "color": "suma"
+          }
+         ],
+         "rel": "≥",
+         "der": [
+          {
+           "frac": [
+            "−3",
+            [
+             {
+              "t": "−4",
+              "color": "suma"
+             }
+            ]
+           ],
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Dividir por −4 los dos miembros",
+          "(es negativo: la desigualdad se invierte)"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x",
+         "rel": "≥",
+         "der": [
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "texto": "Como están unidas por ∨, la solución es la unión:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "S = {x ∈ ℝ / x ≤ ",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " ∨ x ≥ ",
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          },
+          "}"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "S = (−∞, ",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          "] ∪ [",
+          {
+           "frac": [
+            "3",
+            "4"
+           ]
+          },
+          ", ∞)"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "(−∞, 1/2] ∪ [3/4, ∞)",
+          "color": "#1971c2"
+         }
+        ],
+        "operacion": "union",
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       }
+      },
+      {
+       "texto": "Nota para el estudiante: con la definición de valor absoluto, en dos casos, se llega a lo mismo, pero es más largo.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": [
+      [
+       {
+        "frac": [
+         "3 − 4x",
+         "2x + 1"
+        ]
+       },
+       " < −2"
+      ]
+     ],
+     "marcador": "3.b: (3 − 4x)/(2x + 1) < −2",
+     "bloques": [
+      {
+       "texto": "Restricción: el denominador no puede ser 0. 2x + 1 = 0 cuando x = −1/2, así que x ≠ −1/2."
+      },
+      {
+       "pasos": [
+        {
+         "izq": [
+          {
+           "frac": [
+            "3 − 4x",
+            "2x + 1"
+           ]
+          }
+         ],
+         "rel": "<",
+         "der": "−2"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "3 − 4x",
+            "2x + 1"
+           ]
+          },
+          {
+           "t": " + 2",
+           "color": "suma"
+          }
+         ],
+         "rel": "<",
+         "der": [
+          {
+           "t": "−2",
+           "tachar": true
+          },
+          {
+           "t": " + 2",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Sumar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "3 − 4x",
+            "2x + 1"
+           ]
+          },
+          " + 2"
+         ],
+         "rel": "<",
+         "der": "0"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "3 − 4x",
+            "2x + 1"
+           ]
+          },
+          " + ",
+          {
+           "frac": [
+            [
+             "2",
+             {
+              "t": " · (2x + 1)",
+              "color": "producto"
+             }
+            ],
+            [
+             {
+              "t": "2x + 1",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "rel": "<",
+         "der": "0",
+         "nota": "Denominador común 2x + 1",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             "3 − 4x",
+             {
+              "t": " + ",
+              "color": "suma"
+             },
+             "2 · (2x + 1)"
+            ],
+            "2x + 1"
+           ]
+          }
+         ],
+         "rel": "<",
+         "der": "0",
+         "nota": "Sumar las fracciones",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             "3 ",
+             {
+              "t": "− 4x",
+              "tachar": true
+             },
+             {
+              "t": " + 4x",
+              "color": "producto",
+              "tachar": true
+             },
+             {
+              "t": " + 2",
+              "color": "producto"
+             }
+            ],
+            "2x + 1"
+           ]
+          }
+         ],
+         "rel": "<",
+         "der": "0",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "5",
+              "color": "suma"
+             }
+            ],
+            "2x + 1"
+           ]
+          }
+         ],
+         "rel": "<",
+         "der": "0",
+         "nota": "Sumar 3 + 2",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "Como 5 > 0, el cociente es negativo solo si el denominador es negativo:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "2x + 1",
+         "rel": "<",
+         "der": "0"
+        },
+        {
+         "izq": [
+          "2x ",
+          {
+           "t": "+ 1",
+           "tachar": true
+          },
+          {
+           "t": " − 1",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "rel": "<",
+         "der": [
+          "0",
+          {
+           "t": " − 1",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 1 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2x",
+         "rel": "<",
+         "der": "−1"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "2",
+              "tachar": true
+             },
+             "x"
+            ],
+            [
+             {
+              "t": "2",
+              "color": "suma",
+              "tachar": true
+             }
+            ]
+           ],
+           "color": "suma"
+          }
+         ],
+         "rel": "<",
+         "der": [
+          {
+           "frac": [
+            "−1",
+            [
+             {
+              "t": "2",
+              "color": "suma"
+             }
+            ]
+           ],
+           "color": "suma"
+          }
+         ],
+         "nota": "Dividir por 2 los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "x",
+         "rel": "<",
+         "der": [
+          "−",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "S = {x ∈ ℝ / x < −",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          "}"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "S = (−∞, −",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          ")"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "(−∞, −1/2)",
+          "color": "#1971c2"
+         }
+        ],
+        "operacion": "union",
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       }
+      },
+      {
+       "texto": "Nota para el estudiante: no se multiplican los dos miembros por 2x + 1, porque su signo depende de x.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "polinomios"
+   ],
+   "marcador": "Ejercicio 4: Factorizar P y Q",
+   "enunciado": [
+    "Factorizar los polinomios P por factorización compuesta y Q mediante el método de completar el cuadrado:",
+    "P(x) = 3x² − 3x − 6",
+    "Q(x) = −2x² − 2x + 12"
+   ],
+   "bloques": [
+    {
+     "seccion": "P(x), por factorización compuesta",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "P(x)",
+         "rel": "=",
+         "der": "3x² − 3x − 6"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "3(",
+           "color": "producto"
+          },
+          "x² ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " x ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " 2",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "nota": "Sacar factor común 3",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Para factorizar x² − x − 2 se aplica descomposición, caso x² + bx + c: se buscan dos números con p + q = −1 y p · q = −2, que son 1 y −2:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "x² − x − 2"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "x² + ",
+          {
+           "t": "(1 − 2)x",
+           "color": "b"
+          },
+          " − 2"
+         ],
+         "nota": "Escribir −x como (1 − 2)x",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "x² + ",
+          {
+           "t": "x − 2x",
+           "color": "b"
+          },
+          " − 2"
+         ],
+         "nota": "Aplicar la distributiva",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "x(",
+           "color": "caso"
+          },
+          "x ",
+          {
+           "t": "+",
+           "color": "caso"
+          },
+          " 1",
+          {
+           "t": ")",
+           "color": "caso"
+          },
+          " − 2x − 2"
+         ],
+         "nota": "Sacar factor común x en el primer grupo",
+         "notaColor": "caso"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "x(x + 1) ",
+          {
+           "t": "− 2(",
+           "color": "b"
+          },
+          "x ",
+          {
+           "t": "+",
+           "color": "b"
+          },
+          " 1",
+          {
+           "t": ")",
+           "color": "b"
+          }
+         ],
+         "nota": "Sacar factor común −2 en el segundo",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(x + 1)(",
+           "color": "producto"
+          },
+          "x ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " 2",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "nota": "Sacar factor común (x + 1)",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Reemplazando la factorización en P(x):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "P(x) = 3(x + 1)(x − 2)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: es una factorización compuesta porque combina dos casos: primero factor común y después descomposición. Para verificar, se desarrolla 3(x + 1)(x − 2) = 3(x² − x − 2) = 3x² − 3x − 6.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ],
+     "marcador": "P(x) = 3x² − 3x − 6"
+    },
+    {
+     "seccion": "Q(x), completando el cuadrado",
+     "bloques": [
+      {
+       "generador": "factorizacion",
+       "partir": true,
+       "op": {
+        "filas": [
+         {
+          "nombre": "Q",
+          "texto": "−2x² − 2x + 12",
+          "color": "#1971c2"
+         }
+        ],
+        "mFormula": false,
+        "mCompletar": true,
+        "mDescomposicion": false,
+        "discriminante": true,
+        "notas": true,
+        "titulos": false,
+        "tamTexto": "S",
+        "fuente": "normal"
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "Q(x) = −2(x − 2)(x + 3)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: se completa el cuadrado porque lo pide la consigna. Es más corto sacar factor común −2 y aplicar descomposición, caso x² + bx + c, con p + q = 1 y p · q = −6: −2(x² + x − 6) = −2(x − 2)(x + 3). Esa misma cuenta sirve para verificar.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ],
+     "marcador": "Q(x) = −2x² − 2x + 12"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 5: Producto, forma trigonométrica y raíces cuartas",
+   "enunciado": [
+    "Sean w = −1 + i√3 ; z = 3(cos 60° + i sen 60°)",
+    "a) Halle z · w",
+    "b) Exprese w en forma trigonométrica",
+    "c) Halle y grafique las 4 raíces cuartas de w"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Halle z · w",
+     "marcador": "5.a: z · w",
+     "bloques": [
+      {
+       "texto": "Se usa la forma trigonométrica de w, que se calcula en el ítem 5.b:",
+       "unir": true
+      },
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "z · w",
+         "rel": "=",
+         "der": "3(cos 60° + i sen 60°) · 2(cos 120° + i sen 120°)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "3 · 2",
+           "color": "producto"
+          },
+          "[cos(",
+          {
+           "t": "60° + 120°",
+           "color": "producto"
+          },
+          ") + i sen(",
+          {
+           "t": "60° + 120°",
+           "color": "producto"
+          },
+          ")]"
+         ],
+         "nota": "Multiplicar los módulos y sumar los argumentos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "6(cos 180° + i sen 180°)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "6(",
+          {
+           "t": "−1",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          "i)"
+         ],
+         "nota": "Reemplazar cos 180° y sen 180°",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "−6"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "z · w = −6",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: en forma binómica, con la propiedad distributiva, se llega a lo mismo, pero es más largo.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Exprese w en forma trigonométrica",
+     "marcador": "5.b: Forma trigonométrica de w",
+     "bloques": [
+      {
+       "texto": "Parte real a = −1 y parte imaginaria b = √3. Como a < 0 y b > 0, w está en el segundo cuadrante y φ = 180° − α."
+      },
+      {
+       "notas": "arriba",
+       "pasos": [
+        {
+         "izq": "|w|",
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "a² + b²"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "(−1)² + (√3)²"
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "1 + 3"
+          }
+         ],
+         "nota": "Resolver las potencias",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "√4"
+        },
+        {
+         "rel": "=",
+         "der": "2"
+        }
+       ]
+      },
+      {
+       "notas": "arriba",
+       "alLado": true,
+       "pasos": [
+        {
+         "izq": "α",
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "|b|",
+            "|a|"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "√3",
+            "1"
+           ]
+          }
+         ],
+         "nota": "Reemplazar |a| y |b|",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "arctg √3"
+        },
+        {
+         "rel": "=",
+         "der": "60°"
+        },
+        {
+         "izq": "φ",
+         "rel": "=",
+         "der": "180° − α",
+         "seccion": true
+        },
+        {
+         "rel": "=",
+         "der": [
+          "180° − ",
+          {
+           "t": "60°",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar α",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "120°"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "w = 2(cos 120° + i sen 120°)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Halle y grafique las 4 raíces cuartas de w",
+     "marcador": "5.c: Raíces cuartas de w",
+     "bloques": [
+      {
+       "texto": "Se usa la forma trigonométrica de w del ítem 5.b, w = 2(cos 120° + i sen 120°)."
+      },
+      {
+       "seccion": "Fórmula general",
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "wₖ",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "ρ",
+             "indice": "n"
+            },
+            "[cos(",
+            {
+             "frac": [
+              "φ + 360° · k",
+              "n"
+             ]
+            },
+            ") + i sen(",
+            {
+             "frac": [
+              "φ + 360° · k",
+              "n"
+             ]
+            },
+            ")]"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "raiz": {
+              "t": "2",
+              "color": "producto"
+             },
+             "indice": "4"
+            },
+            "[cos(",
+            {
+             "frac": [
+              [
+               {
+                "t": "120°",
+                "color": "producto"
+               },
+               " + 360° · k"
+              ],
+              [
+               {
+                "t": "4",
+                "color": "producto"
+               }
+              ]
+             ]
+            },
+            ") + i sen(",
+            {
+             "frac": [
+              [
+               {
+                "t": "120°",
+                "color": "producto"
+               },
+               " + 360° · k"
+              ],
+              [
+               {
+                "t": "4",
+                "color": "producto"
+               }
+              ]
+             ]
+            },
+            ")]"
+           ],
+           "nota": "Reemplazar ρ = 2, φ = 120° y n = 4",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "2",
+             "indice": "4"
+            },
+            "[cos(",
+            {
+             "t": "30° + 90° · k",
+             "color": "producto"
+            },
+            ") + i sen(",
+            {
+             "t": "30° + 90° · k",
+             "color": "producto"
+            },
+            ")]"
+           ],
+           "nota": "Distribuir el denominador: 120° dividido 4 es 30° y 360° dividido 4 es 90°",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "texto": "Las 4 raíces se obtienen con k = 0, 1, 2 y 3.",
+         "color": "azul"
+        }
+       ],
+       "marcador": {
+        "titulo": "Fórmula general",
+        "nivel": 2
+       }
+      },
+      {
+       "seccion": "Las cuatro raíces",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "w₀",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "2",
+             "indice": "4"
+            },
+            "[cos(30° + 90° · ",
+            {
+             "t": "0",
+             "color": "producto"
+            },
+            ") + i sen(30° + 90° · ",
+            {
+             "t": "0",
+             "color": "producto"
+            },
+            ")]"
+           ]
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": [
+            "w₀ = ",
+            {
+             "raiz": "2",
+             "indice": "4"
+            },
+            "(cos 30° + i sen 30°)"
+           ],
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "w₁",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "2",
+             "indice": "4"
+            },
+            "[cos(30° + 90° · ",
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            ") + i sen(30° + 90° · ",
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            ")]"
+           ]
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": [
+            "w₁ = ",
+            {
+             "raiz": "2",
+             "indice": "4"
+            },
+            "(cos 120° + i sen 120°)"
+           ],
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "w₂",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "2",
+             "indice": "4"
+            },
+            "[cos(30° + 90° · ",
+            {
+             "t": "2",
+             "color": "producto"
+            },
+            ") + i sen(30° + 90° · ",
+            {
+             "t": "2",
+             "color": "producto"
+            },
+            ")]"
+           ]
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": [
+            "w₂ = ",
+            {
+             "raiz": "2",
+             "indice": "4"
+            },
+            "(cos 210° + i sen 210°)"
+           ],
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "w₃",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "2",
+             "indice": "4"
+            },
+            "[cos(30° + 90° · ",
+            {
+             "t": "3",
+             "color": "producto"
+            },
+            ") + i sen(30° + 90° · ",
+            {
+             "t": "3",
+             "color": "producto"
+            },
+            ")]"
+           ]
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": [
+            "w₃ = ",
+            {
+             "raiz": "2",
+             "indice": "4"
+            },
+            "(cos 300° + i sen 300°)"
+           ],
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "alLado": true
+        }
+       ],
+       "marcador": {
+        "titulo": "Las cuatro raíces",
+        "nivel": 2
+       }
+      },
+      {
+       "seccion": "Gráfico",
+       "bloques": [
+        {
+         "generador": "complejos",
+         "op": {
+          "filas": [
+           {
+            "nombre": "w₀",
+            "texto": "1,03 + 0,59i",
+            "color": "#1971c2"
+           },
+           {
+            "nombre": "w₁",
+            "texto": "−0,59 + 1,03i",
+            "color": "#2f9e44"
+           },
+           {
+            "nombre": "w₂",
+            "texto": "−1,03 − 0,59i",
+            "color": "#e03131"
+           },
+           {
+            "nombre": "w₃",
+            "texto": "0,59 − 1,03i",
+            "color": "#e8590c"
+           }
+          ],
+          "fBinomica": true,
+          "fPar": false,
+          "fPolar": false,
+          "fTrig": false,
+          "grafico": true,
+          "soloGrafico": true,
+          "angulosC": false,
+          "paralelogramo": false,
+          "cuadriculaC": true,
+          "tamGrafico": "chico",
+          "posGrafico": "derecha",
+          "titulos": false
+         }
+        },
+        {
+         "texto": "Nota para el estudiante: las raíces tienen el mismo módulo (la raíz cuarta de 2, aproximadamente 1,19), así que están sobre una circunferencia. Entre una y la siguiente hay 90°, por eso forman un cuadrado.",
+         "color": "gris",
+         "tam": "S"
+        }
+       ],
+       "marcador": {
+        "titulo": "Gráfico",
+        "nivel": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1570,7 +1570,7 @@
           },
           " + (A + B)"
          ],
-         "nota": "Ley de De Morgan: (X·Y)' = X' + Y'",
+         "nota": "Ley de De Morgan",
          "notaColor": "producto"
         },
         {
@@ -1583,7 +1583,7 @@
           },
           " + (A + B)"
          ],
-         "nota": "Involución: (X')' = X",
+         "nota": "Involución",
          "notaColor": "producto"
         },
         {
@@ -1595,7 +1595,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Idempotencia: X + X = X",
+         "nota": "Idempotencia",
          "notaColor": "producto"
         },
         {
@@ -1619,7 +1619,7 @@
           },
           " + B"
          ],
-         "nota": "Absorción total: X·Y + X = X",
+         "nota": "Absorción total",
          "notaColor": "producto"
         }
        ]

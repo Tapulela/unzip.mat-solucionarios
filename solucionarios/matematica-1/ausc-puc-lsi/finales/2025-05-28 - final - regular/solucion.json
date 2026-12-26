@@ -99,7 +99,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Absorción total: X·(X + Y) = X, con X = c' + d",
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -115,7 +115,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Conmutatividad: X + Y = Y + X",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         },
         {
@@ -126,7 +126,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Inversa distributiva: (X + Y)·(X + Z) = X + Y·Z, con X = d",
+         "nota": "Inversa distributiva",
          "notaColor": "producto"
         },
         {
@@ -150,7 +150,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Complemento: X·X' = 0",
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -161,7 +161,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Identidad: X + 0 = X",
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -172,7 +172,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Conmutatividad: X + Y = Y + X",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         }
        ]

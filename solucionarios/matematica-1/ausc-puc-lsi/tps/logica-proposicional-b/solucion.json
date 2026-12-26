@@ -1259,7 +1259,7 @@
         {
          "rel": "≡",
          "der": "∼p ∧ ∼q",
-         "nota": "Ley de De Morgan: ∼(a ∨ b) ≡ ∼a ∧ ∼b",
+         "nota": "Ley de De Morgan",
          "notaColor": "producto"
         }
        ]
@@ -1299,13 +1299,13 @@
         {
          "rel": "≡",
          "der": "∼q ∧ ∼∼p",
-         "nota": "Ley de De Morgan: ∼(a ∨ b) ≡ ∼a ∧ ∼b",
+         "nota": "Ley de De Morgan",
          "notaColor": "producto"
         },
         {
          "rel": "≡",
          "der": "∼q ∧ p",
-         "nota": "Ley de involución: ∼∼a ≡ a",
+         "nota": "Ley de involución",
          "notaColor": "producto"
         }
        ]
@@ -1345,13 +1345,13 @@
         {
          "rel": "≡",
          "der": "∼p ∧ ∼∼q",
-         "nota": "Ley de De Morgan: ∼(a ∨ b) ≡ ∼a ∧ ∼b",
+         "nota": "Ley de De Morgan",
          "notaColor": "producto"
         },
         {
          "rel": "≡",
          "der": "∼p ∧ q",
-         "nota": "Ley de involución: ∼∼a ≡ a",
+         "nota": "Ley de involución",
          "notaColor": "producto"
         }
        ]

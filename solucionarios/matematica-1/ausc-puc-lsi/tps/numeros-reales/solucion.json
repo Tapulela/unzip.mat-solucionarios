@@ -4304,7 +4304,7 @@
               "izq": "−2",
               "rel": "<",
               "der": "3x − 2 < 2",
-              "nota": "|E| < k ⇔ −k < E < k",
+              "nota": "Propiedad del valor absoluto",
               "notaColor": "producto"
             },
             {
@@ -4448,571 +4448,416 @@
       ],
       "bloques": [
         {
-          "texto": "Se separa en los dos casos de la definición de valor absoluto, según el signo de lo de adentro del valor absoluto: |E| = E si E ≥ 0, y |E| = −E si E < 0. En cada caso se resuelve la condición y la inecuación, y se intersecan."
-        },
-        {
-          "seccion": "Caso 1: x/2 − 1 ≥ 0",
-          "marcador": {
-            "titulo": "Caso 1: x/2 − 1 ≥ 0",
-            "nivel": 2
-          },
-          "bloques": [
+          "pasos": [
             {
-              "texto": "Condición:"
-            },
-            {
-              "pasos": [
+              "der": [
+                "|",
                 {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " − 1"
-                  ],
-                  "rel": "≥",
-                  "der": "0"
+                  "frac": [
+                    "x",
+                    "2"
+                  ]
                 },
-                {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " − 1 ",
-                    {
-                      "t": "+ 1",
-                      "color": "suma"
-                    }
-                  ],
-                  "rel": "≥",
-                  "der": [
-                    "0 ",
-                    {
-                      "t": "+ 1",
-                      "color": "suma"
-                    }
-                  ],
-                  "nota": "Sumar 1 en ambos miembros",
-                  "notaColor": "suma"
-                },
-                {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    }
-                  ],
-                  "rel": "≥",
-                  "der": "1"
-                },
-                {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    {
-                      "t": " · 2",
-                      "color": "producto"
-                    }
-                  ],
-                  "rel": "≥",
-                  "der": [
-                    "1 ",
-                    {
-                      "t": "· 2",
-                      "color": "producto"
-                    }
-                  ],
-                  "nota": "Multiplicar ambos miembros por 2",
-                  "notaColor": "producto"
-                },
-                {
-                  "izq": "x",
-                  "rel": "≥",
-                  "der": "2"
-                }
+                " − 1| ≥ 5x + 1"
               ]
             },
             {
-              "texto": "Como lo de adentro es mayor o igual que 0, |x/2 − 1| = x/2 − 1, y la inecuación queda:"
+              "rel": "⇔",
+              "der": [
+                " ",
+                {
+                  "frac": [
+                    "x",
+                    "2"
+                  ]
+                },
+                " − 1 ≥ 5x + 1  ∨  ",
+                {
+                  "frac": [
+                    "x",
+                    "2"
+                  ]
+                },
+                " − 1 ≤ ",
+                {
+                  "t": "−(5x + 1)",
+                  "color": "producto"
+                }
+              ],
+              "nota": "Propiedad del valor absoluto",
+              "notaColor": "producto"
             },
             {
-              "pasos": [
+              "rel": "⇔",
+              "der": [
+                " ",
                 {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " − 1"
-                  ],
-                  "rel": "≥",
-                  "der": "5x + 1"
+                  "frac": [
+                    "x",
+                    "2"
+                  ]
+                },
+                " − 1 ≥ 5x + 1  ∨  ",
+                {
+                  "frac": [
+                    "x",
+                    "2"
+                  ]
+                },
+                " − 1 ≤ ",
+                {
+                  "t": "−5x − 1",
+                  "color": "producto"
+                }
+              ],
+              "nota": "Distribuir el signo −",
+              "notaColor": "producto"
+            }
+          ]
+        },
+        {
+          "texto": "Se resuelve cada inecuación:",
+          "color": "azul",
+          "unir": true
+        },
+        {
+          "notas": "arriba",
+          "pasos": [
+            {
+              "izq": [
+                {
+                  "frac": [
+                    "x",
+                    "2"
+                  ]
+                },
+                " − 1"
+              ],
+              "rel": "≥",
+              "der": "5x + 1"
+            },
+            {
+              "izq": [
+                "(",
+                {
+                  "frac": [
+                    "x",
+                    "2"
+                  ]
+                },
+                " − 1)",
+                {
+                  "t": " · 2",
+                  "color": "producto"
+                }
+              ],
+              "rel": "≥",
+              "der": [
+                "(5x + 1)",
+                {
+                  "t": " · 2",
+                  "color": "producto"
+                }
+              ],
+              "nota": "Multiplicar ambos miembros por 2",
+              "notaColor": "producto"
+            },
+            {
+              "izq": "x − 2",
+              "rel": "≥",
+              "der": "10x + 2",
+              "nota": "Propiedad distributiva",
+              "notaColor": "producto"
+            },
+            {
+              "izq": [
+                "x − 2",
+                {
+                  "t": " − 10x",
+                  "color": "suma"
+                }
+              ],
+              "rel": "≥",
+              "der": [
+                {
+                  "t": "10x",
+                  "tachar": true
+                },
+                " + 2",
+                {
+                  "t": " − 10x",
+                  "color": "suma",
+                  "tachar": true
+                }
+              ],
+              "nota": "Restar 10x en ambos miembros",
+              "notaColor": "suma"
+            },
+            {
+              "izq": "−9x − 2",
+              "rel": "≥",
+              "der": "2"
+            },
+            {
+              "izq": [
+                "−9x ",
+                {
+                  "t": "− 2",
+                  "tachar": true
                 },
                 {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " − 1 ",
-                    {
-                      "t": "− 5x + 1",
-                      "color": "suma"
-                    }
-                  ],
-                  "rel": "≥",
-                  "der": [
-                    "5x + 1 ",
-                    {
-                      "t": "− 5x + 1",
-                      "color": "suma"
-                    }
-                  ],
-                  "nota": "Restar 5x y sumar 1 en ambos",
-                  "notaColor": "suma"
-                },
+                  "t": " + 2",
+                  "color": "suma",
+                  "tachar": true
+                }
+              ],
+              "rel": "≥",
+              "der": [
+                "2",
                 {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " − 5x"
-                  ],
-                  "rel": "≥",
-                  "der": "2"
-                },
+                  "t": " + 2",
+                  "color": "suma"
+                }
+              ],
+              "nota": "Sumar 2 en ambos miembros",
+              "notaColor": "suma"
+            },
+            {
+              "izq": "−9x",
+              "rel": "≥",
+              "der": "4"
+            },
+            {
+              "izq": [
                 {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " − ",
-                    {
-                      "frac": [
-                        "10x",
-                        "2"
-                      ]
-                    }
-                  ],
-                  "rel": "≥",
-                  "der": "2",
-                  "nota": "Denominador común 2",
-                  "notaColor": "producto"
-                },
+                  "frac": [
+                    [
+                      {
+                        "t": "−9",
+                        "tachar": true
+                      },
+                      "x"
+                    ],
+                    [
+                      {
+                        "t": "−9",
+                        "color": "producto",
+                        "tachar": true
+                      }
+                    ]
+                  ]
+                }
+              ],
+              "rel": "≤",
+              "der": [
                 {
-                  "izq": [
-                    "−",
-                    {
-                      "frac": [
-                        "9x",
-                        "2"
-                      ]
-                    }
-                  ],
-                  "rel": "≥",
-                  "der": "2"
-                },
+                  "frac": [
+                    "4",
+                    [
+                      {
+                        "t": "−9",
+                        "color": "producto"
+                      }
+                    ]
+                  ]
+                }
+              ],
+              "nota": [
+                "Dividir por −9 ambos miembros",
+                "(es negativo: la desigualdad se invierte)"
+              ],
+              "notaColor": "producto"
+            },
+            {
+              "izq": "x",
+              "rel": "≤",
+              "der": [
+                "−",
                 {
-                  "izq": [
-                    "−",
-                    {
-                      "frac": [
-                        "9x",
-                        "2"
-                      ]
-                    },
-                    {
-                      "t": " · 2",
-                      "color": "producto"
-                    }
-                  ],
-                  "rel": "≥",
-                  "der": [
-                    "2 ",
-                    {
-                      "t": "· 2",
-                      "color": "producto"
-                    }
-                  ],
-                  "nota": "Multiplicar ambos miembros por 2",
-                  "notaColor": "producto"
-                },
-                {
-                  "izq": "−9x",
-                  "rel": "≥",
-                  "der": "4"
-                },
-                {
-                  "izq": [
-                    {
-                      "frac": [
-                        "−9x",
-                        {
-                          "t": "−9",
-                          "color": "producto"
-                        }
-                      ]
-                    }
-                  ],
-                  "rel": "≤",
-                  "der": [
-                    {
-                      "frac": [
-                        "4",
-                        {
-                          "t": "−9",
-                          "color": "producto"
-                        }
-                      ]
-                    }
-                  ],
-                  "nota": [
-                    "Dividir por −9: se invierte",
-                    "la desigualdad"
-                  ],
-                  "notaColor": "producto"
-                },
-                {
-                  "izq": "x",
-                  "rel": "≤",
-                  "der": [
-                    "−",
-                    {
-                      "frac": [
-                        "4",
-                        "9"
-                      ]
-                    }
+                  "frac": [
+                    "4",
+                    "9"
                   ]
                 }
               ]
-            },
-            {
-              "texto": "Intersección con la condición: x ≥ 2 ∧ x ≤ −4/9. No hay ningún número que cumpla las dos."
-            },
-            {
-              "pasos": [
-                {
-                  "der": "S₁ = [2, ∞) ∩ (−∞, −4/9] = ∅",
-                  "color": "azul",
-                  "caja": "azul"
-                }
-              ]
             }
           ]
         },
         {
-          "seccion": "Caso 2: x/2 − 1 < 0",
-          "marcador": {
-            "titulo": "Caso 2: x/2 − 1 < 0",
-            "nivel": 2
-          },
-          "bloques": [
+          "notas": "arriba",
+          "alLado": true,
+          "pasos": [
             {
-              "texto": "Condición:"
+              "izq": [
+                {
+                  "frac": [
+                    "x",
+                    "2"
+                  ]
+                },
+                " − 1"
+              ],
+              "rel": "≤",
+              "der": "−5x − 1"
             },
             {
-              "pasos": [
+              "izq": [
+                "(",
                 {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " − 1"
-                  ],
-                  "rel": "<",
-                  "der": "0"
+                  "frac": [
+                    "x",
+                    "2"
+                  ]
                 },
+                " − 1)",
                 {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " − 1 ",
-                    {
-                      "t": "+ 1",
-                      "color": "suma"
-                    }
-                  ],
-                  "rel": "<",
-                  "der": [
-                    "0 ",
-                    {
-                      "t": "+ 1",
-                      "color": "suma"
-                    }
-                  ],
-                  "nota": "Sumar 1 en ambos miembros",
-                  "notaColor": "suma"
-                },
-                {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    }
-                  ],
-                  "rel": "<",
-                  "der": "1"
-                },
-                {
-                  "izq": [
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    {
-                      "t": " · 2",
-                      "color": "producto"
-                    }
-                  ],
-                  "rel": "<",
-                  "der": [
-                    "1 ",
-                    {
-                      "t": "· 2",
-                      "color": "producto"
-                    }
-                  ],
-                  "nota": "Multiplicar ambos miembros por 2",
-                  "notaColor": "producto"
-                },
-                {
-                  "izq": "x",
-                  "rel": "<",
-                  "der": "2"
+                  "t": " · 2",
+                  "color": "producto"
                 }
-              ]
-            },
-            {
-              "texto": "Como lo de adentro es negativo, |x/2 − 1| = −(x/2 − 1), y la inecuación queda:"
-            },
-            {
-              "pasos": [
+              ],
+              "rel": "≤",
+              "der": [
+                "(−5x − 1)",
                 {
-                  "izq": [
-                    "−(",
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " − 1)"
-                  ],
-                  "rel": "≥",
-                  "der": "5x + 1"
-                },
-                {
-                  "izq": [
-                    "−",
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " + 1"
-                  ],
-                  "rel": "≥",
-                  "der": "5x + 1",
-                  "nota": "Distribuir el signo −",
-                  "notaColor": "producto"
-                },
-                {
-                  "izq": [
-                    "−",
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " + 1 ",
-                    {
-                      "t": "− 5x − 1",
-                      "color": "suma"
-                    }
-                  ],
-                  "rel": "≥",
-                  "der": [
-                    "5x + 1 ",
-                    {
-                      "t": "− 5x − 1",
-                      "color": "suma"
-                    }
-                  ],
-                  "nota": "Restar 5x y 1 en ambos miembros",
-                  "notaColor": "suma"
-                },
-                {
-                  "izq": [
-                    "−",
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " − 5x"
-                  ],
-                  "rel": "≥",
-                  "der": "0"
-                },
-                {
-                  "izq": [
-                    "−",
-                    {
-                      "frac": [
-                        "x",
-                        "2"
-                      ]
-                    },
-                    " − ",
-                    {
-                      "frac": [
-                        "10x",
-                        "2"
-                      ]
-                    }
-                  ],
-                  "rel": "≥",
-                  "der": "0",
-                  "nota": "Denominador común 2",
-                  "notaColor": "producto"
-                },
-                {
-                  "izq": [
-                    "−",
-                    {
-                      "frac": [
-                        "11x",
-                        "2"
-                      ]
-                    }
-                  ],
-                  "rel": "≥",
-                  "der": "0"
-                },
-                {
-                  "izq": [
-                    "−",
-                    {
-                      "frac": [
-                        "11x",
-                        "2"
-                      ]
-                    },
-                    {
-                      "t": " · 2",
-                      "color": "producto"
-                    }
-                  ],
-                  "rel": "≥",
-                  "der": [
-                    "0 ",
-                    {
-                      "t": "· 2",
-                      "color": "producto"
-                    }
-                  ],
-                  "nota": "Multiplicar ambos miembros por 2",
-                  "notaColor": "producto"
-                },
-                {
-                  "izq": "−11x",
-                  "rel": "≥",
-                  "der": "0"
-                },
-                {
-                  "izq": [
-                    {
-                      "frac": [
-                        "−11x",
-                        {
-                          "t": "−11",
-                          "color": "producto"
-                        }
-                      ]
-                    }
-                  ],
-                  "rel": "≤",
-                  "der": [
-                    {
-                      "frac": [
-                        "0",
-                        {
-                          "t": "−11",
-                          "color": "producto"
-                        }
-                      ]
-                    }
-                  ],
-                  "nota": [
-                    "Dividir por −11: se invierte",
-                    "la desigualdad"
-                  ],
-                  "notaColor": "producto"
-                },
-                {
-                  "izq": "x",
-                  "rel": "≤",
-                  "der": "0"
+                  "t": " · 2",
+                  "color": "producto"
                 }
-              ]
+              ],
+              "nota": "Multiplicar ambos miembros por 2",
+              "notaColor": "producto"
             },
             {
-              "texto": "Intersección con la condición: x < 2 ∧ x ≤ 0, es decir, x ≤ 0."
+              "izq": "x − 2",
+              "rel": "≤",
+              "der": "−10x − 2",
+              "nota": "Propiedad distributiva",
+              "notaColor": "producto"
             },
             {
-              "pasos": [
+              "izq": [
+                "x − 2",
                 {
-                  "der": "S₂ = (−∞, 2) ∩ (−∞, 0] = (−∞, 0]",
-                  "color": "azul",
-                  "caja": "azul"
+                  "t": " + 10x",
+                  "color": "suma"
                 }
-              ]
+              ],
+              "rel": "≤",
+              "der": [
+                {
+                  "t": "−10x",
+                  "tachar": true
+                },
+                " − 2",
+                {
+                  "t": " + 10x",
+                  "color": "suma",
+                  "tachar": true
+                }
+              ],
+              "nota": "Sumar 10x en ambos miembros",
+              "notaColor": "suma"
+            },
+            {
+              "izq": "11x − 2",
+              "rel": "≤",
+              "der": "−2"
+            },
+            {
+              "izq": [
+                "11x ",
+                {
+                  "t": "− 2",
+                  "tachar": true
+                },
+                {
+                  "t": " + 2",
+                  "color": "suma",
+                  "tachar": true
+                }
+              ],
+              "rel": "≤",
+              "der": [
+                {
+                  "t": "−2",
+                  "tachar": true
+                },
+                {
+                  "t": " + 2",
+                  "color": "suma",
+                  "tachar": true
+                }
+              ],
+              "nota": "Sumar 2 en ambos miembros",
+              "notaColor": "suma"
+            },
+            {
+              "izq": "11x",
+              "rel": "≤",
+              "der": "0"
+            },
+            {
+              "izq": [
+                {
+                  "frac": [
+                    [
+                      {
+                        "t": "11",
+                        "tachar": true
+                      },
+                      "x"
+                    ],
+                    [
+                      {
+                        "t": "11",
+                        "color": "producto",
+                        "tachar": true
+                      }
+                    ]
+                  ]
+                }
+              ],
+              "rel": "≤",
+              "der": [
+                {
+                  "frac": [
+                    "0",
+                    [
+                      {
+                        "t": "11",
+                        "color": "producto"
+                      }
+                    ]
+                  ]
+                }
+              ],
+              "nota": "Dividir por 11 ambos miembros",
+              "notaColor": "producto"
+            },
+            {
+              "izq": "x",
+              "rel": "≤",
+              "der": "0"
             }
           ]
         },
         {
-          "texto": "La solución es la unión de las soluciones de los dos casos:"
+          "texto": "Como están unidas por ∨, la solución es la unión:",
+          "color": "azul",
+          "unir": true
         },
         {
           "pasos": [
             {
-              "der": "S = S₁ ∪ S₂ = ∅ ∪ (−∞, 0] = (−∞, 0]",
+              "der": [
+                "S = (−∞, −",
+                {
+                  "frac": [
+                    "4",
+                    "9"
+                  ]
+                },
+                "] ∪ (−∞, 0] = (−∞, 0]"
+              ],
               "color": "azul",
               "caja": "azul"
             }
@@ -5039,6 +4884,11 @@
             "margenDer": 10
           },
           "alLado": "centro"
+        },
+        {
+          "texto": "Nota para el estudiante: con la definición de valor absoluto, en dos casos, se llega a lo mismo, pero es más largo.",
+          "color": "gris",
+          "tam": "S"
         }
       ]
     },

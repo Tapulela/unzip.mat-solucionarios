@@ -2590,7 +2590,7 @@
           },
           " ∨ q"
          ],
-         "nota": "Idempotencia: p ∧ p ≡ p",
+         "nota": "Idempotencia",
          "notaColor": "producto"
         },
         {
@@ -2639,7 +2639,7 @@
           },
           " ∨ ¬q) ∧ p"
          ],
-         "nota": "Doble negación: ¬¬p ≡ p",
+         "nota": "Doble negación",
          "notaColor": "producto"
         },
         {
@@ -2648,10 +2648,7 @@
           "t": "p",
           "color": "producto"
          },
-         "nota": [
-          "Absorción total:",
-          "(p ∨ x) ∧ p ≡ p"
-         ],
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -2696,7 +2693,7 @@
           }
          ],
          "nota": [
-          "Ley de complemento: q ∧ ¬q ≡ F",
+          "Ley de complemento",
           "(también llamada ley de",
           "contradicción)"
          ],
@@ -2708,7 +2705,7 @@
           "t": "p",
           "color": "producto"
          },
-         "nota": "Identidad: p ∨ F ≡ p",
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -2738,7 +2735,7 @@
           },
           " (p ∧ q)"
          ],
-         "nota": "Condicional: a → b ≡ ¬a ∨ b",
+         "nota": "Condicional",
          "notaColor": "producto"
         },
         {
@@ -2762,7 +2759,7 @@
           " ∧ (¬p ∨ q)"
          ],
          "nota": [
-          "Ley de complemento: ¬p ∨ p ≡ V",
+          "Ley de complemento",
           "(también llamada ley de",
           "tercero excluido)"
          ],
@@ -2774,7 +2771,7 @@
           "t": "¬p ∨ q",
           "color": "producto"
          },
-         "nota": "Identidad: V ∧ x ≡ x",
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -2828,7 +2825,7 @@
           }
          ],
          "nota": [
-          "Ley de complemento: q ∨ ¬q ≡ V",
+          "Ley de complemento",
           "(también llamada ley de",
           "tercero excluido)"
          ],
@@ -2840,7 +2837,7 @@
           "t": "p",
           "color": "producto"
          },
-         "nota": "Identidad: p ∧ V ≡ p",
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {

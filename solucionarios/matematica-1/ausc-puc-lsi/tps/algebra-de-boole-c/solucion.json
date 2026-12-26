@@ -2355,7 +2355,7 @@
         },
         "·(a + b)"
        ],
-       "nota": "Complemento: a + a' = 1",
+       "nota": "Complemento",
        "notaColor": "producto"
       },
       {
@@ -2366,7 +2366,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Identidad: 1·X = X",
+       "nota": "Identidad",
        "notaColor": "producto"
       },
       {
@@ -2413,7 +2413,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Conmutatividad: c·a = a·c",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         }
        ]
@@ -2445,7 +2445,7 @@
           },
           "·(b + c)·(c + a)"
          ],
-         "nota": "Conmutatividad: a + b = b + a",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         },
         {
@@ -2469,7 +2469,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Conmutatividad: c + a = a + c",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         },
         {
@@ -2516,7 +2516,7 @@
           },
           " + b·c + a·c·c"
          ],
-         "nota": "Conmutatividad: b·a = a·b, c·a = a·c",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         },
         {
@@ -2532,7 +2532,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Idempotencia: X·X = X",
+         "nota": "Idempotencia",
          "notaColor": "producto"
         },
         {
@@ -2545,7 +2545,7 @@
           },
           " + a·c"
          ],
-         "nota": "Conmutatividad: a·c + b·c = b·c + a·c",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         },
         {
@@ -2557,7 +2557,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Idempotencia: X + X = X",
+         "nota": "Idempotencia",
          "notaColor": "producto"
         }
        ]
@@ -2671,7 +2671,7 @@
           },
           " + b·c"
          ],
-         "nota": "Conmutatividad: b·a = a·b",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         },
         {
@@ -2777,7 +2777,7 @@
           },
           " + a'·a"
          ],
-         "nota": "Complemento: a·a' = 0",
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -2789,7 +2789,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Conmutatividad: a'·a = a·a'",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         },
         {
@@ -2801,7 +2801,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Complemento: a·a' = 0",
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -2812,7 +2812,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Identidad: X + 0 = X",
+         "nota": "Identidad",
          "notaColor": "producto"
         }
        ]
@@ -2849,10 +2849,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Absorción total:",
-          "X = X·(X + Y)"
-         ],
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -2875,7 +2872,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Elementos dominantes: X·0 = 0",
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         }
        ]
@@ -2905,7 +2902,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Identidad: X·1 = X",
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -2917,7 +2914,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Complemento: b + b' = 1",
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -2951,7 +2948,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Identidad: X + 0 = X",
+         "nota": "Identidad",
          "notaColor": "producto"
         }
        ]
@@ -2973,7 +2970,7 @@
           },
           "·b"
          ],
-         "nota": "Identidad: 1·X = X",
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -2985,7 +2982,7 @@
           },
           "·b"
          ],
-         "nota": "Complemento: a + a' = 1",
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -3019,7 +3016,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Identidad: X + 0 = X",
+         "nota": "Identidad",
          "notaColor": "producto"
         }
        ],
@@ -3092,7 +3089,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Elementos dominantes: X + 1 = 1",
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -3103,7 +3100,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Elementos dominantes: X + 1 = 1",
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -3157,7 +3154,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Elementos dominantes: X·0 = 0",
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -3168,7 +3165,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Elementos dominantes: X·0 = 0",
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -3222,7 +3219,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Conmutatividad: c' + b = b + c'",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         },
         {
@@ -3245,7 +3242,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Complemento: c·c' = 0",
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -3256,7 +3253,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Identidad: X + 0 = X",
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -3310,7 +3307,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Ley de De Morgan: a'·b' = (a + b)'",
+         "nota": "Ley de De Morgan",
          "notaColor": "producto"
         },
         {
@@ -3321,7 +3318,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Complemento: X·X' = 0",
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -3373,10 +3370,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Elementos dominantes: X + 1 = 1,",
-          "con X = (a + b·a)'"
-         ],
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -4366,10 +4360,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Elementos dominantes:",
-          "1 + X = 1"
-         ],
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -4410,10 +4401,7 @@
           },
           "·1"
          ],
-         "nota": [
-          "Identidad:",
-          "1·X = X"
-         ],
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -4424,10 +4412,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Identidad:",
-          "1·X = X"
-         ],
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -4469,10 +4454,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Elementos dominantes:",
-          "X·0 = 0"
-         ],
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -4483,10 +4465,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Identidad:",
-          "X + 0 = X"
-         ],
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -4621,10 +4600,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Elementos dominantes:",
-          "X + 1 = 1"
-         ],
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -4635,10 +4611,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Elementos dominantes:",
-          "X + 1 = 1"
-         ],
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -4698,7 +4671,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Absorción total: X·(X + Y) = X, con X = a' + b",
+       "nota": "Absorción total",
        "notaColor": "producto"
       },
       {
@@ -4721,7 +4694,7 @@
         },
         " + b"
        ],
-       "nota": "Idempotencia: X + X = X",
+       "nota": "Idempotencia",
        "notaColor": "producto"
       },
       {
@@ -4773,7 +4746,7 @@
         },
         " + a·b + a·c + a·b'·c"
        ],
-       "nota": "Complemento: a·a' = 0",
+       "nota": "Complemento",
        "notaColor": "producto"
       },
       {
@@ -4784,7 +4757,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Identidad: 0 + X = X",
+       "nota": "Identidad",
        "notaColor": "producto"
       },
       {
@@ -4796,7 +4769,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Conmutatividad: a·b'·c = a·c·b'",
+       "nota": "Conmutatividad",
        "notaColor": "producto"
       },
       {
@@ -4808,7 +4781,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Absorción total: X + X·Y = X, con X = a·c",
+       "nota": "Absorción total",
        "notaColor": "producto"
       },
       {
@@ -4819,7 +4792,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Inversa distributiva: X·Y + X·Z = X·(Y + Z)",
+       "nota": "Inversa distributiva",
        "notaColor": "producto"
       },
       {
@@ -4871,7 +4844,7 @@
         },
         " + x'·y + x'·y'"
        ],
-       "nota": "Conmutatividad: x·z'·x·y = x·x·y·z'",
+       "nota": "Conmutatividad",
        "notaColor": "producto"
       },
       {
@@ -4884,7 +4857,7 @@
         },
         " + x'·y + x'·y'"
        ],
-       "nota": "Idempotencia: X·X = X",
+       "nota": "Idempotencia",
        "notaColor": "producto"
       },
       {
@@ -4896,7 +4869,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Inversa distributiva: X·Y + X·Z = X·(Y + Z)",
+       "nota": "Inversa distributiva",
        "notaColor": "producto"
       },
       {
@@ -4908,7 +4881,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Complemento: y + y' = 1",
+       "nota": "Complemento",
        "notaColor": "producto"
       },
       {
@@ -4920,7 +4893,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Identidad: X·1 = X",
+       "nota": "Identidad",
        "notaColor": "producto"
       },
       {
@@ -4944,7 +4917,7 @@
         },
         " + x·y·z'"
        ],
-       "nota": "Absorción total: X + X·Y = X, con X = x'",
+       "nota": "Absorción total",
        "notaColor": "producto"
       },
       {
@@ -4955,7 +4928,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Absorción parcial: X' + X·Y = X' + Y, con X = x",
+       "nota": "Absorción parcial",
        "notaColor": "producto"
       }
      ]
@@ -4985,7 +4958,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Ley de De Morgan: (X + Y)' = X'·Y'",
+       "nota": "Ley de De Morgan",
        "notaColor": "producto"
       },
       {
@@ -4997,7 +4970,7 @@
         },
         "·(y·z')'"
        ],
-       "nota": "Involución: X'' = X",
+       "nota": "Involución",
        "notaColor": "producto"
       },
       {
@@ -5009,7 +4982,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Ley de De Morgan: (X·Y)' = X' + Y'",
+       "nota": "Ley de De Morgan",
        "notaColor": "producto"
       },
       {
@@ -5022,7 +4995,7 @@
         },
         ")"
        ],
-       "nota": "Involución: X'' = X",
+       "nota": "Involución",
        "notaColor": "producto"
       },
       {

@@ -546,7 +546,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Absorción total: A + A·B = A",
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -584,10 +584,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Idempotencia: X + X = X",
-          "con X = A·B"
-         ],
+         "nota": "Idempotencia",
          "notaColor": "producto"
         },
         {
@@ -636,7 +633,7 @@
           },
           " + A·C + B·A + B·C"
          ],
-         "nota": "Idempotencia: A·A = A",
+         "nota": "Idempotencia",
          "notaColor": "producto"
         },
         {
@@ -648,7 +645,7 @@
           },
           " + B·A + B·C"
          ],
-         "nota": "Absorción total: A + A·C = A",
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -661,7 +658,7 @@
           },
           " + B·C"
          ],
-         "nota": "Conmutatividad: B·A = A·B",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         },
         {
@@ -673,7 +670,7 @@
           },
           " + B·C"
          ],
-         "nota": "Absorción total: A + A·B = A",
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -716,10 +713,7 @@
           },
           " + A·B·C + A·B·C"
          ],
-         "nota": [
-          "Idempotencia: X + X = X",
-          "con X = A·B·C"
-         ],
+         "nota": "Idempotencia",
          "notaColor": "producto"
         },
         {
@@ -731,9 +725,7 @@
           },
           " + A·B·C"
          ],
-         "nota": [
-          "Idempotencia: X + X = X"
-         ],
+         "nota": "Idempotencia",
          "notaColor": "producto"
         },
         {
@@ -744,9 +736,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Idempotencia: X + X = X"
-         ],
+         "nota": "Idempotencia",
          "notaColor": "producto"
         },
         {
@@ -1712,10 +1702,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Elementos dominantes:",
-          "1 + X = 1"
-         ],
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -1756,10 +1743,7 @@
           },
           "·1"
          ],
-         "nota": [
-          "Identidad:",
-          "1·X = X"
-         ],
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -1770,10 +1754,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Identidad:",
-          "1·X = X"
-         ],
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -1815,10 +1796,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Elementos dominantes:",
-          "X·0 = 0"
-         ],
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -1829,10 +1807,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Identidad:",
-          "X + 0 = X"
-         ],
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -1960,10 +1935,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Elementos dominantes:",
-          "X + 1 = 1"
-         ],
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -1974,10 +1946,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Elementos dominantes:",
-          "X + 1 = 1"
-         ],
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {

@@ -3004,7 +3004,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+       "nota": "Ley del condicional",
        "notaColor": "producto"
       },
       {
@@ -3015,7 +3015,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Ley de De Morgan: ¬(a ∨ b) ≡ ¬a ∧ ¬b",
+       "nota": "Ley de De Morgan",
        "notaColor": "producto"
       },
       {
@@ -3027,7 +3027,7 @@
         },
         " ∧ ¬q"
        ],
-       "nota": "Ley de involución: ¬¬a ≡ a",
+       "nota": "Ley de involución",
        "notaColor": "producto"
       },
       {
@@ -3117,7 +3117,7 @@
         },
         " ∧ [p ↔ (r ∧ s)] ∧ (¬s → ¬q)"
        ],
-       "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+       "nota": "Ley del condicional",
        "notaColor": "producto"
       },
       {
@@ -3129,7 +3129,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+       "nota": "Ley del condicional",
        "notaColor": "producto"
       },
       {
@@ -3142,7 +3142,7 @@
         },
         " ∨ ¬q)"
        ],
-       "nota": "Ley de involución: ¬¬a ≡ a",
+       "nota": "Ley de involución",
        "notaColor": "producto"
       },
       {
@@ -3155,7 +3155,7 @@
         },
         " ∧ (s ∨ ¬q)"
        ],
-       "nota": "Ley del bicondicional: a ↔ b ≡ (a → b) ∧ (b → a)",
+       "nota": "Ley del bicondicional",
        "notaColor": "producto"
       },
       {
@@ -3168,7 +3168,7 @@
         },
         " ∧ ((r ∧ s) → p)] ∧ (s ∨ ¬q)"
        ],
-       "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+       "nota": "Ley del condicional",
        "notaColor": "producto"
       },
       {
@@ -3181,7 +3181,7 @@
         },
         "] ∧ (s ∨ ¬q)"
        ],
-       "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+       "nota": "Ley del condicional",
        "notaColor": "producto"
       },
       {
@@ -3194,7 +3194,7 @@
         },
         " ∨ p)] ∧ (s ∨ ¬q)"
        ],
-       "nota": "Ley de De Morgan: ¬(a ∧ b) ≡ ¬a ∨ ¬b",
+       "nota": "Ley de De Morgan",
        "notaColor": "producto"
       },
       {
@@ -3207,7 +3207,7 @@
         },
         " ∧ ((¬r ∨ ¬s) ∨ p)] ∧ (s ∨ ¬q)"
        ],
-       "nota": "Distributiva: a ∨ (b ∧ c) ≡ (a ∨ b) ∧ (a ∨ c)",
+       "nota": "Propiedad distributiva",
        "notaColor": "producto"
       },
       {
@@ -3260,7 +3260,7 @@
         },
         " ∧ (¬p ∨ r) ∧ ((¬r ∨ ¬s) ∨ p)"
        ],
-       "nota": "Teorema del consenso: (a ∨ b) ∧ (¬a ∨ c) ∧ (b ∨ c) ≡ (a ∨ b) ∧ (¬a ∨ c)",
+       "nota": "Teorema del consenso",
        "notaColor": "producto"
       },
       {
@@ -3286,7 +3286,7 @@
         },
         " ∧ ((¬r ∨ ¬s) ∨ p)"
        ],
-       "nota": "Inversa distributiva: (a ∨ b) ∧ (a ∨ c) ≡ a ∨ (b ∧ c)",
+       "nota": "Inversa distributiva",
        "notaColor": "producto"
       },
       {
@@ -3319,7 +3319,7 @@
      "entero": true
     },
     {
-     "texto": "Nota para el estudiante: en el teorema del consenso, a es p, b es ¬q y c es s. La cláusula (¬q ∨ s) se puede quitar porque es el consenso de (p ∨ ¬q) y (¬p ∨ s): si p es verdadera, tiene que serlo s; si p es falsa, tiene que serlo ¬q; en los dos casos ¬q ∨ s es verdadera. Es la misma ley que en el álgebra de Boole.",
+     "texto": "Nota para el estudiante: en el teorema del consenso, la cláusula (¬q ∨ s) se puede quitar porque es el consenso de (p ∨ ¬q) y (¬p ∨ s): si p es verdadera, tiene que serlo s; si p es falsa, tiene que serlo ¬q; en los dos casos ¬q ∨ s es verdadera. Es la misma ley que en el álgebra de Boole.",
      "color": "gris",
      "tam": "S"
     },

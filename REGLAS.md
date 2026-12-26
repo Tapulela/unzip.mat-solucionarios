@@ -66,7 +66,8 @@ Antes de entregar, cada resolución cumple:
 1. La consigna de cada ejercicio e ítem está escrita, expandida, y cada ítem tiene su
    respuesta (B1).
 2. Las respuestas están en azul; todo lo gris empieza con «Nota para el estudiante:» (B1).
-3. Se respondió lo literal, con una sola interpretación (B3).
+3. Se respondió lo literal, con una sola interpretación (B3), y por el camino más corto
+   (B1).
 4. `estilo`, `cabecera`, `pie` y `marcador` en cada ejercicio e ítem (B4).
 5. Un paso por renglón, la acción anunciada antes, las relaciones alineadas (B5).
 6. El resultado en un recuadro con la igualdad entera (B6).
@@ -84,6 +85,14 @@ Antes de entregar, cada resolución cumple:
 
 - **Siempre se escribe la consigna**: el enunciado de cada ejercicio y el de cada ítem,
   y debajo, la respuesta. Nunca la respuesta sola.
+- **La respuesta, lo más corta posible (principio del mínimo esfuerzo).** De los métodos
+  que permite la consigna se usa el más corto, y no se resuelve dos veces lo mismo: si la
+  consigna pide un procedimiento que ya contesta otra parte, se aprovecha. Por ejemplo,
+  si pide la tabla de verdad, con ella se clasifica la proposición, sin simplificar. Más
+  corto es con menos trabajo, no salteando pasos: sigue yendo un paso por renglón (B5).
+  Si después de resolver se ve que había una forma más corta, se cambia la resolución; y
+  si no se puede cambiar (la consigna obliga a usar otro método), una nota para el
+  estudiante dice cuál es la forma más corta.
 - **Primero la consigna completa, después la resolución.** La consigna de un ejercicio
   se escribe entera al principio, con todos sus incisos, antes de cualquier nota o
   desarrollo: nunca una nota para el estudiante o un desarrollo en el medio de la
@@ -498,10 +507,10 @@ Antes de entregar, cada resolución cumple:
   la hipótesis:» (o la primera), y el primer renglón es esa ecuación escrita igual que en
   la hipótesis, con los miembros en el mismo orden: si la hipótesis dice «bᵐ = c», el
   desarrollo empieza en «bᵐ = c», no en «c = bᵐ».
-- **Si hay varios métodos**, se elige uno y se aclara en gris que existen otros,
+- **Si hay varios métodos**, se elige el más corto (B1) y se aclara en gris que existen otros,
   nombrándolos: tabla de verdad, simplificación con las leyes del álgebra
   proposicional, razonamiento deductivo, mostrar que el bicondicional es una
-  tautología. Si conviene, se dice por qué se eligió ese.
+  tautología.
 
 ## B8. Hojas y espacio
 
@@ -761,6 +770,9 @@ mismo bloque de pasos que la tabla. Antes de la segunda tabla va
   **En el JSON:** las columnas explícitas en `filas`, con `intermedias: false`; las
   intermedias en tinta (`#1e1e1e`) y la de la fórmula en azul (`#1971c2`).
 - Primera fila con todo verdadero; valores V y F.
+- **Para clasificar (tautología, contingencia o contradicción) alcanza con la tabla de
+  verdad**: si la consigna la pide, no se simplifica además con las leyes (B1). Las leyes
+  se usan si la consigna pide simplificar, o para reducir a ¬, ∧ y ∨ antes de un circuito.
 - Debajo de la tabla, en azul: «fórmula: Tautología» (o Contingencia, o Contradicción),
   aunque la consigna no pida clasificar.
 - Si no entra a lo ancho: receta C6.
@@ -771,8 +783,8 @@ mismo bloque de pasos que la tabla. Antes de la segunda tabla va
   [premisas] → conclusión: es válido si es tautología. Si es inválido, se muestra la
   fila que es contraejemplo y se nombra la falacia.
 
-**Nombres de las leyes** (la nota lleva el nombre y la ley escrita: «Ley de
-complemento: q ∨ ¬q ≡ V»)
+**Nombres de las leyes** (la nota lleva **solo el nombre**, «Ley de complemento», sin la
+fórmula genérica de la ley; vale en todos los temas)
 
 - Sacar factor común (p ∧ q) ∨ (p ∧ r) ≡ p ∧ (q ∨ r): **inversa distributiva** (no
   «distributiva»). «Distributiva» es solo el sentido en que se reparte.
@@ -786,11 +798,11 @@ complemento: q ∨ ¬q ≡ V»)
 - **Sin variables auxiliares**: no se reemplaza una parte por una letra («se llama
   X = p ⊻ q») para acortar los renglones *(validador)*. Se trabaja siempre la
   expresión completa, un paso por renglón. Si es larga, el bloque va con
-  `"notas": "arriba"` y `"tam": "S"`: la ley arriba y la expresión entera en un
-  renglón debajo.
-- **Disyunción excluyente**: primero «Ley de la disyunción excluyente: a ⊻ b ≡ ¬(a ↔ b)»,
-  después «Ley del bicondicional: a ↔ b ≡ (a → b) ∧ (b → a)» y después la «Ley del
-  condicional» en cada condicional; con las leyes de De Morgan y de involución se
+  `"notas": "arriba"` y `"tam": "S"`: el nombre de la ley arriba y la expresión entera
+  en un renglón debajo.
+- **Disyunción excluyente**: primero «Ley de la disyunción excluyente» (a ⊻ b pasa a
+  ¬(a ↔ b)), después «Ley del bicondicional» (a ↔ b pasa a (a → b) ∧ (b → a)) y después
+  la «Ley del condicional» en cada condicional; con las leyes de De Morgan y de involución se
   llega a la forma más simple con solo ¬, ∧ y ∨ (¬(p ↔ q) queda
   (p ∧ ¬q) ∨ (q ∧ ¬p)). No se usan a ⊻ b ≡ (a ∧ ¬b) ∨ (¬a ∧ b) ni
   a ↔ b ≡ (a ∧ b) ∨ (¬a ∧ ¬b) *(validador)*.
@@ -1039,7 +1051,7 @@ nombre**, sin escribir la ley)
   dejan a lo sumo el ancho de un carácter de margen a cada lado (la tabla queda
   angosta). Si aun así no entra a lo ancho: receta C6.
 - **Simplificaciones**: un paso por renglón, lo que cambia en violeta y la nota con el
-  nombre de la ley y la ley escrita («Absorción parcial: A + A'·B = A + B»).
+  nombre de la ley, sin la fórmula («Absorción parcial»).
 - **Nombres de las leyes: los del manual complementario**, que en este tema reemplazan
   a los de conjuntos (D2): identidad, complemento, idempotencia, conmutatividad,
   asociatividad, distributividad, inversa distributiva, De Morgan, elementos
@@ -1126,6 +1138,10 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
   aplica en los dos miembros la función inversa, el logaritmo en la base de la
   potencia (log₂), y se usa log₂(2ⁿ) = n. No se igualan exponentes por tener la misma
   base: el estudiante aprende a despejar con funciones.
+- **Inecuaciones con valor absoluto**: con la propiedad, que es más corta que separar en
+  casos según el signo de lo de adentro: |u| ≥ k pasa a u ≥ k ∨ u ≤ −k, y |u| ≤ k pasa a
+  −k ≤ u ∧ u ≤ k (valen aunque k tenga la variable). La nota es «Propiedad del valor
+  absoluto». Las dos inecuaciones se resuelven lado a lado.
 - **Progresiones: primero la fórmula general con dos términos cualesquiera, aₖ y aₙ**,
   y recién después se reemplazan k y n por los términos del ejercicio. Nunca se empieza
   por la fórmula ya escrita con a₁:
@@ -1220,6 +1236,8 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
   entre hojas: así el bloque del gráfico entra en lo que queda de la hoja.
 - **Módulo y argumento lado a lado**: la frase del cuadrante va antes y debajo, el
   cálculo del módulo (ρ o |z|) a la izquierda y el del argumento (α, φ) a la derecha.
+- **Productos, cocientes y potencias**: si un factor ya está en forma trigonométrica y la
+  del otro se pide en el mismo ejercicio, se opera en forma trigonométrica (B1).
 - **Raíces n-ésimas** con el generador `raicesC`, con `"partir": true` (el cálculo se
   reparte entre hojas) y `"columnas": 2` (las raíces en dos columnas, si entran).
 - **Cociente**: se multiplican el numerador y el denominador por el conjugado del

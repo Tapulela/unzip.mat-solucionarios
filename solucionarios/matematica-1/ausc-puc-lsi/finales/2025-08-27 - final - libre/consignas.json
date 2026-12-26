@@ -1,0 +1,150 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Consignas · 27 de agosto de 2025",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 27/08/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final libre",
+  "fuente": "Imagen del examen final libre del 27/08/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Tabla de verdad, clasificación y circuito lógico",
+   "enunciado": "Determinar si las siguientes sentencias son tautologías, contingencias o contradicciones y hacer el circuito lógico correspondiente. Construya una tabla de verdad:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: (p → q) ↔ ∼p ∨ q",
+     "enunciado": "(p → q) ↔ ∼p ∨ q",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: [(p ∨ q) ∧ ∼p] → q",
+     "enunciado": "[(p ∨ q) ∧ ∼p] → q",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Operaciones con conjuntos",
+   "enunciado": [
+    "A = {números naturales < 20, divisibles por 2};",
+    "B = {números naturales / 6 < x < 18, divisibles por 2}.",
+    "Halle A ∪ B; A ∩ B; A′; B′.",
+    "A = {números enteros mayores que −4 y menores a 6};",
+    "B = {números enteros / 1 < x < 9, impar}.",
+    "Halle A ∪ B; A ∩ B; A′; B′."
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "2.a: E = ℕ < 20",
+     "enunciado": "E = ℕ < 20",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "2.b: E = ℤ < 10",
+     "enunciado": "E = ℤ < 10",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Inecuaciones",
+   "enunciado": "Resuelva las siguientes inecuaciones, expresar el conjunto solución y representarlo en la recta numérica.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "3.a: |2 − 3x| ≥ 1 − x",
+     "enunciado": "|2 − 3x| ≥ 1 − x",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "3.b: (3 − 4x)/(2x + 1) < −2",
+     "enunciado": [
+      [
+       {
+        "frac": [
+         "3 − 4x",
+         "2x + 1"
+        ]
+       },
+       " < −2"
+      ]
+     ],
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Factorizar P y Q",
+   "enunciado": [
+    "Factorizar los polinomios P por factorización compuesta y Q mediante el método de completar el cuadrado:",
+    "P(x) = 3x² − 3x − 6",
+    "Q(x) = −2x² − 2x + 12"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Producto, forma trigonométrica y raíces cuartas",
+   "enunciado": "Sean w = −1 + i√3 ; z = 3(cos 60° + i sen 60°)",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: z · w",
+     "enunciado": "Halle z · w",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: Forma trigonométrica de w",
+     "enunciado": "Exprese w en forma trigonométrica",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "5.c: Raíces cuartas de w",
+     "enunciado": "Halle y grafique las 4 raíces cuartas de w",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

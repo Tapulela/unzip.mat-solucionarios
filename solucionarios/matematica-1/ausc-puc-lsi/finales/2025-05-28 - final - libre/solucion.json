@@ -479,7 +479,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Absorción total: X·(X + Y) = X, con X = c' + d",
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -495,7 +495,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Conmutatividad: X + Y = Y + X",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         },
         {
@@ -506,7 +506,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Inversa distributiva: (X + Y)·(X + Z) = X + Y·Z, con X = d",
+         "nota": "Inversa distributiva",
          "notaColor": "producto"
         },
         {
@@ -530,7 +530,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Complemento: X·X' = 0",
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -541,7 +541,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Identidad: X + 0 = X",
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -552,7 +552,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Conmutatividad: X + Y = Y + X",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         }
        ]
@@ -1098,7 +1098,7 @@
         },
         "] → (p ∨ q)"
        ],
-       "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+       "nota": "Ley del condicional",
        "notaColor": "producto"
       },
       {
@@ -1111,7 +1111,7 @@
         },
         " ∨ q] → (p ∨ q)"
        ],
-       "nota": "Ley de De Morgan: ¬(a ∨ b) ≡ ¬a ∧ ¬b",
+       "nota": "Ley de De Morgan",
        "notaColor": "producto"
       },
       {
@@ -1124,7 +1124,7 @@
         },
         " ∧ ¬q) ∨ q] → (p ∨ q)"
        ],
-       "nota": "Ley de involución: ¬¬a ≡ a",
+       "nota": "Ley de involución",
        "notaColor": "producto"
       },
       {
@@ -1150,7 +1150,7 @@
         },
         "] → (p ∨ q)"
        ],
-       "nota": "Ley distributiva: a ∨ (b ∧ c) ≡ (a ∨ b) ∧ (a ∨ c)",
+       "nota": "Ley distributiva",
        "notaColor": "producto"
       },
       {
@@ -1163,7 +1163,7 @@
         },
         "] → (p ∨ q)"
        ],
-       "nota": "Ley de complemento: a ∨ ¬a ≡ V",
+       "nota": "Ley de complemento",
        "notaColor": "producto"
       },
       {
@@ -1175,7 +1175,7 @@
         },
         " → (p ∨ q)"
        ],
-       "nota": "Ley de identidad: a ∧ V ≡ a",
+       "nota": "Ley de identidad",
        "notaColor": "producto"
       },
       {
@@ -1199,7 +1199,7 @@
         },
         " (p ∨ q)"
        ],
-       "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+       "nota": "Ley del condicional",
        "notaColor": "producto"
       },
       {
@@ -1210,7 +1210,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Ley de complemento: ¬a ∨ a ≡ V",
+       "nota": "Ley de complemento",
        "notaColor": "producto"
       },
       {
@@ -1225,7 +1225,7 @@
      "color": "azul"
     },
     {
-     "texto": "Nota para el estudiante: también se puede comprobar con una tabla de verdad (la última columna da V en las cuatro filas). Se eligió la simplificación con las leyes del álgebra proposicional porque la consigna pide simplificar.",
+     "texto": "Nota para el estudiante: se simplifica porque lo pide la consigna. Con la tabla de verdad es más corto: la última columna da V en las cuatro filas.",
      "color": "gris",
      "tam": "S"
     }

@@ -920,11 +920,11 @@
    ],
    "bloques": [
     {
-     "texto": "Por el ejercicio 8, demostrar que p implica lógicamente p ∨ q (y que p ∧ q implica lógicamente p) es lo mismo que demostrar que el condicional es una tautología. Se simplifica cada condicional con las leyes del álgebra proposicional hasta llegar a V.",
+     "texto": "Por el ejercicio 8, demostrar que p implica lógicamente p ∨ q (y que p ∧ q implica lógicamente p) es lo mismo que demostrar que el condicional es una tautología. Se arma la tabla de verdad de cada condicional.",
      "color": "azul"
     },
     {
-     "texto": "Nota para el estudiante: también se puede demostrar con la tabla de verdad, con un razonamiento deductivo (analizando cuándo cada lado es V o F) o mostrando que el condicional es una tautología con las leyes del álgebra proposicional, que es el método que se usa acá.",
+     "texto": "Nota para el estudiante: también se puede demostrar simplificando con las leyes del álgebra proposicional hasta llegar a V, o con un razonamiento deductivo. Se eligió la tabla de verdad porque es más corta.",
      "color": "gris",
      "tam": "S"
     }
@@ -935,92 +935,37 @@
      "enunciado": "Adición: p → (p ∨ q)",
      "bloques": [
       {
-       "pasos": [
-        {
-         "der": "p → (p ∨ q)"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          {
-           "t": "¬p ∨",
-           "color": "producto"
-          },
-          " (p ∨ q)"
-         ],
-         "nota": [
-          "Ley del condicional:",
-          "a → b ≡ ¬a ∨ b"
-         ],
-         "notaColor": "producto"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          {
-           "t": "¬p ∨ p ∨ q",
-           "color": "producto"
-          }
-         ],
-         "nota": [
-          "Propiedad asociativa:",
-          "quitar paréntesis"
-         ],
-         "notaColor": "producto"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          {
-           "t": "(¬p ∨ p)",
-           "color": "producto"
-          },
-          " ∨ q"
-         ],
-         "nota": [
-          "Propiedad asociativa:",
-          "agregar paréntesis"
-         ],
-         "notaColor": "producto"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          {
-           "t": "V",
-           "color": "producto"
-          },
-          " ∨ q"
-         ],
-         "nota": [
-          "Ley de complemento:",
-          "¬p ∨ p ≡ V"
-         ],
-         "notaColor": "producto"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          {
-           "t": "V",
-           "color": "producto"
-          }
-         ],
-         "nota": [
-          "Ley de dominación:",
-          "V ∨ a ≡ V"
-         ],
-         "notaColor": "producto"
-        },
-        {
-         "der": "p → (p ∨ q) ≡ V",
-         "caja": "azul",
-         "color": "azul"
-        }
-       ]
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ∨ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "p → (p ∨ q)",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
       },
       {
-       "texto": "Es una tautología, por lo tanto p ⇒ p ∨ q (adición).",
+       "texto": "La última columna es siempre V: es una tautología, por lo tanto p ⇒ p ∨ q (adición).",
        "color": "azul"
       }
      ]
@@ -1030,119 +975,37 @@
      "enunciado": "Simplificación: (p ∧ q) → p",
      "bloques": [
       {
-       "pasos": [
-        {
-         "der": "(p ∧ q) → p"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          {
-           "t": "¬(p ∧ q) ∨",
-           "color": "producto"
-          },
-          " p"
-         ],
-         "nota": [
-          "Ley del condicional:",
-          "a → b ≡ ¬a ∨ b"
-         ],
-         "notaColor": "producto"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          {
-           "t": "(¬p ∨ ¬q)",
-           "color": "producto"
-          },
-          " ∨ p"
-         ],
-         "nota": [
-          "Ley de De Morgan:",
-          "¬(a ∧ b) ≡ ¬a ∨ ¬b"
-         ],
-         "notaColor": "producto"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          {
-           "t": "¬p ∨ ¬q ∨ p",
-           "color": "producto"
-          }
-         ],
-         "nota": [
-          "Propiedad asociativa:",
-          "quitar paréntesis"
-         ],
-         "notaColor": "producto"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          "¬p ∨ ",
-          {
-           "t": "p ∨ ¬q",
-           "color": "producto"
-          }
-         ],
-         "nota": "Propiedad conmutativa",
-         "notaColor": "producto"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          {
-           "t": "(¬p ∨ p)",
-           "color": "producto"
-          },
-          " ∨ ¬q"
-         ],
-         "nota": [
-          "Propiedad asociativa:",
-          "agregar paréntesis"
-         ],
-         "notaColor": "producto"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          {
-           "t": "V",
-           "color": "producto"
-          },
-          " ∨ ¬q"
-         ],
-         "nota": [
-          "Ley de complemento:",
-          "¬p ∨ p ≡ V"
-         ],
-         "notaColor": "producto"
-        },
-        {
-         "rel": "≡",
-         "der": [
-          {
-           "t": "V",
-           "color": "producto"
-          }
-         ],
-         "nota": [
-          "Ley de dominación:",
-          "V ∨ a ≡ V"
-         ],
-         "notaColor": "producto"
-        },
-        {
-         "der": "(p ∧ q) → p ≡ V",
-         "caja": "azul",
-         "color": "azul"
-        }
-       ]
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ∧ q",
+          "color": "#1e1e1e"
+         },
+         {
+          "texto": "(p ∧ q) → p",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, q",
+        "valores": "VF",
+        "primero": "V",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "lineasFilas": true,
+        "colorResultado": true,
+        "clasificar": false,
+        "ocultar": false,
+        "mostrarTabla": true,
+        "simplificar": false,
+        "interruptores": false,
+        "titulos": false
+       }
       },
       {
-       "texto": "Es una tautología, por lo tanto p ∧ q ⇒ p (simplificación).",
+       "texto": "La última columna es siempre V: es una tautología, por lo tanto p ∧ q ⇒ p (simplificación).",
        "color": "azul"
       }
      ]
@@ -1326,6 +1189,11 @@
      "texto": "Nota para el estudiante: T representa una tautología (siempre V) y C una contradicción (siempre F).",
      "color": "gris",
      "tam": "S"
+    },
+    {
+     "texto": "Nota para el estudiante: la consigna pide simplificar. Si se pudiera elegir, la tabla de verdad es más corta.",
+     "color": "gris",
+     "tam": "S"
     }
    ],
    "items": [
@@ -1347,10 +1215,7 @@
           },
           " p"
          ],
-         "nota": [
-          "Ley del condicional:",
-          "a → b ≡ ¬a ∨ b"
-         ],
+         "nota": "Ley del condicional",
          "notaColor": "producto"
         },
         {
@@ -1362,10 +1227,7 @@
           },
           " ∨ p"
          ],
-         "nota": [
-          "Ley de De Morgan:",
-          "¬(a ∧ b) ≡ ¬a ∨ ¬b"
-         ],
+         "nota": "Ley de De Morgan",
          "notaColor": "producto"
         },
         {
@@ -1418,10 +1280,7 @@
           },
           " ∨ ¬q"
          ],
-         "nota": [
-          "Ley de complemento:",
-          "¬p ∨ p ≡ V"
-         ],
+         "nota": "Ley de complemento",
          "notaColor": "producto"
         },
         {
@@ -1432,10 +1291,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Ley de dominación:",
-          "V ∨ a ≡ V"
-         ],
+         "nota": "Ley de dominación",
          "notaColor": "producto"
         },
         {
@@ -1470,10 +1326,7 @@
           },
           ")"
          ],
-         "nota": [
-          "Ley del condicional:",
-          "a → b ≡ ¬a ∨ b"
-         ],
+         "nota": "Ley del condicional",
          "notaColor": "producto"
         },
         {
@@ -1486,10 +1339,7 @@
           },
           " ∨ ¬p)"
          ],
-         "nota": [
-          "Ley de involución:",
-          "¬¬a ≡ a"
-         ],
+         "nota": "Ley de involución",
          "notaColor": "producto"
         },
         {
@@ -1547,10 +1397,7 @@
           },
           " ∨ q)"
          ],
-         "nota": [
-          "Ley de complemento:",
-          "p ∨ ¬p ≡ V"
-         ],
+         "nota": "Ley de complemento",
          "notaColor": "producto"
         },
         {
@@ -1562,10 +1409,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Ley de dominación:",
-          "V ∨ a ≡ V"
-         ],
+         "nota": "Ley de dominación",
          "notaColor": "producto"
         },
         {
@@ -1576,10 +1420,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Negación:",
-          "¬V ≡ F"
-         ],
+         "nota": "Negación",
          "notaColor": "producto"
         },
         {

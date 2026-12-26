@@ -6310,7 +6310,7 @@
            ]
           }
          ],
-         "nota": "Potencia de exponente negativo: a⁻ⁿ = 1/aⁿ",
+         "nota": "Potencia de exponente negativo",
          "notaColor": "producto"
         },
         {
@@ -6611,7 +6611,7 @@
            ]
           }
          ],
-         "nota": "Potencia de exponente negativo: a⁻ⁿ = 1/aⁿ",
+         "nota": "Potencia de exponente negativo",
          "notaColor": "producto"
         },
         {
@@ -7222,7 +7222,7 @@
            ]
           }
          ],
-         "nota": "Potencia de exponente negativo: a⁻ⁿ = 1/aⁿ",
+         "nota": "Potencia de exponente negativo",
          "notaColor": "producto"
         },
         {
@@ -17330,7 +17330,7 @@
          "der": [
           "[(√2)⁴; 4 · 315°]"
          ],
-         "nota": "De Moivre: [ρ; φ]ⁿ = [ρⁿ; n · φ]",
+         "nota": "De Moivre",
          "notaColor": "producto"
         },
         {
@@ -18517,7 +18517,7 @@
          "der": [
           "[4⁶; 6 · 120°]"
          ],
-         "nota": "De Moivre: [ρ; φ]ⁿ = [ρⁿ; n · φ]",
+         "nota": "De Moivre",
          "notaColor": "producto"
         },
         {
@@ -18858,7 +18858,7 @@
          "der": [
           "[8³; 3 · 300°]"
          ],
-         "nota": "De Moivre: [ρ; φ]ⁿ = [ρⁿ; n · φ]",
+         "nota": "De Moivre",
          "notaColor": "producto"
         },
         {
@@ -19064,7 +19064,7 @@
          "der": [
           "[4⁴; 4 · 120°]"
          ],
-         "nota": "De Moivre: [ρ; φ]ⁿ = [ρⁿ; n · φ]",
+         "nota": "De Moivre",
          "notaColor": "producto"
         },
         {
@@ -19562,7 +19562,7 @@
          "der": [
           "3⁴ · i⁴"
          ],
-         "nota": "Potencia de un producto: (a · b)ⁿ = aⁿ · bⁿ",
+         "nota": "Potencia de un producto",
          "notaColor": "producto"
         },
         {

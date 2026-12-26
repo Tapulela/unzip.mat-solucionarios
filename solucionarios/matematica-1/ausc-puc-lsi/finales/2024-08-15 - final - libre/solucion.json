@@ -1944,7 +1944,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Ley de De Morgan: ¬(a ∧ b) ≡ ¬a ∨ ¬b",
+       "nota": "Ley de De Morgan",
        "notaColor": "producto"
       },
       {
@@ -1962,7 +1962,7 @@
         },
         ")"
        ],
-       "nota": "Ley de involución: ¬¬a ≡ a",
+       "nota": "Ley de involución",
        "notaColor": "producto"
       },
       {
@@ -1975,7 +1975,7 @@
         },
         "] ∧ (p ∨ q)"
        ],
-       "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+       "nota": "Ley del condicional",
        "notaColor": "producto"
       },
       {
@@ -2010,7 +2010,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Absorción parcial: a ∧ (¬a ∨ b) ≡ a ∧ b",
+       "nota": "Absorción parcial",
        "notaColor": "producto"
       },
       {
@@ -2035,7 +2035,7 @@
      ]
     },
     {
-     "texto": "Nota para el estudiante: en la absorción parcial, a es toda la disyunción p ∨ q y b es ¬r.",
+     "texto": "Nota para el estudiante: en la absorción parcial, la disyunción p ∨ q se toma entera, como si fuera una sola proposición.",
      "color": "gris",
      "tam": "S"
     }

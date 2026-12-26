@@ -1092,7 +1092,7 @@
                               "color": "producto"
                             }
                           ],
-                          "nota": "Inversa distributiva: X·Y + X·Z = X·(Y + Z)",
+                          "nota": "Inversa distributiva",
                           "notaColor": "producto"
                         },
                         {
@@ -1104,7 +1104,7 @@
                               "color": "producto"
                             }
                           ],
-                          "nota": "Complemento: X + X' = 1",
+                          "nota": "Complemento",
                           "notaColor": "producto"
                         },
                         {
@@ -1113,7 +1113,7 @@
                             "t": "a",
                             "color": "producto"
                           },
-                          "nota": "Identidad: X·1 = X",
+                          "nota": "Identidad",
                           "notaColor": "producto"
                         }
                       ]
@@ -1304,7 +1304,7 @@
                             },
                             " b·b'"
                           ],
-                          "nota": "Inversa distributiva: (X + Y)·(X + Z) = X + Y·Z",
+                          "nota": "Inversa distributiva",
                           "notaColor": "producto"
                         },
                         {
@@ -1316,7 +1316,7 @@
                               "color": "producto"
                             }
                           ],
-                          "nota": "Complemento: X·X' = 0",
+                          "nota": "Complemento",
                           "notaColor": "producto"
                         },
                         {
@@ -1325,7 +1325,7 @@
                             "t": "a",
                             "color": "producto"
                           },
-                          "nota": "Identidad: X + 0 = X",
+                          "nota": "Identidad",
                           "notaColor": "producto"
                         }
                       ]

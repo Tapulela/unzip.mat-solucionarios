@@ -2268,7 +2268,7 @@
         },
         ")"
        ],
-       "nota": "Identidad: X + 0 = X",
+       "nota": "Identidad",
        "notaColor": "producto"
       },
       {
@@ -2281,7 +2281,7 @@
         },
         ")"
        ],
-       "nota": "Complemento: X·X' = 0",
+       "nota": "Complemento",
        "notaColor": "producto"
       },
       {
@@ -2334,7 +2334,7 @@
         },
         "·(A' + C)·(A' + C + B)"
        ],
-       "nota": "Absorción total: X·(X + Y) = X, con X = A + B",
+       "nota": "Absorción total",
        "notaColor": "producto"
       },
       {
@@ -2346,7 +2346,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Absorción total: X·(X + Y) = X, con X = A' + C",
+       "nota": "Absorción total",
        "notaColor": "producto"
       }
      ]

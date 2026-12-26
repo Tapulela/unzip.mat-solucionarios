@@ -1974,10 +1974,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "De Moivre: [ρ(cos φ + i sen φ)]ⁿ",
-          "= ρⁿ[cos (n · φ) + i sen (n · φ)]"
-         ],
+         "nota": "De Moivre",
          "notaColor": "producto"
         },
         {
@@ -2168,10 +2165,7 @@
             },
             " ↔ (¬p ∨ q)"
            ],
-           "nota": [
-            "Ley del condicional:",
-            "a → b ≡ ¬a ∨ b"
-           ],
+           "nota": "Ley del condicional",
            "notaColor": "producto"
           },
           {
@@ -2182,10 +2176,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Ley del bicondicional:",
-            "a ↔ b ≡ (a → b) ∧ (b → a)"
-           ],
+           "nota": "Ley del bicondicional",
            "notaColor": "producto"
           },
           {
@@ -2196,10 +2187,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Ley del condicional:",
-            "a → b ≡ ¬a ∨ b"
-           ],
+           "nota": "Ley del condicional",
            "notaColor": "producto"
           },
           {
@@ -2217,10 +2205,7 @@
             },
             " ∨ (¬p ∨ q)]"
            ],
-           "nota": [
-            "Ley de De Morgan:",
-            "¬(a ∨ b) ≡ ¬a ∧ ¬b"
-           ],
+           "nota": "Ley de De Morgan",
            "notaColor": "producto"
           },
           {
@@ -2238,10 +2223,7 @@
             },
             " ∧ ¬q) ∨ (¬p ∨ q)]"
            ],
-           "nota": [
-            "Ley de involución:",
-            "¬¬a ≡ a"
-           ],
+           "nota": "Ley de involución",
            "notaColor": "producto"
           }
          ]
@@ -2290,157 +2272,46 @@
        "seccion": "Clasificación",
        "bloques": [
         {
-         "pasos": [
-          {
-           "der": "[(p ∨ q) ∧ ¬p] → q"
-          },
-          {
-           "rel": "≡",
-           "der": [
-            "[",
-            {
-             "t": "¬p ∧ (p ∨ q)",
-             "color": "producto"
-            },
-            "] → q"
-           ],
-           "nota": "Propiedad conmutativa",
-           "notaColor": "producto"
-          },
-          {
-           "rel": "≡",
-           "der": [
-            {
-             "t": "(¬p ∧ q)",
-             "color": "producto"
-            },
-            " → q"
-           ],
-           "nota": [
-            "Absorción parcial:",
-            "¬a ∧ (a ∨ b) ≡ ¬a ∧ b"
-           ],
-           "notaColor": "producto"
-          },
-          {
-           "rel": "≡",
-           "der": [
-            {
-             "t": "¬(¬p ∧ q) ∨",
-             "color": "producto"
-            },
-            " q"
-           ],
-           "nota": [
-            "Ley del condicional:",
-            "a → b ≡ ¬a ∨ b"
-           ],
-           "notaColor": "producto"
-          },
-          {
-           "rel": "≡",
-           "der": [
-            {
-             "t": "(¬¬p ∨ ¬q)",
-             "color": "producto"
-            },
-            " ∨ q"
-           ],
-           "nota": [
-            "Ley de De Morgan:",
-            "¬(a ∧ b) ≡ ¬a ∨ ¬b"
-           ],
-           "notaColor": "producto"
-          },
-          {
-           "rel": "≡",
-           "der": [
-            "(",
-            {
-             "t": "p",
-             "color": "producto"
-            },
-            " ∨ ¬q) ∨ q"
-           ],
-           "nota": [
-            "Ley de involución:",
-            "¬¬a ≡ a"
-           ],
-           "notaColor": "producto"
-          },
-          {
-           "rel": "≡",
-           "der": [
-            {
-             "t": "p ∨ ¬q ∨ q",
-             "color": "producto"
-            }
-           ],
-           "nota": [
-            "Propiedad asociativa:",
-            "quitar paréntesis"
-           ],
-           "notaColor": "producto"
-          },
-          {
-           "rel": "≡",
-           "der": [
-            "p ∨ ",
-            {
-             "t": "(¬q ∨ q)",
-             "color": "producto"
-            }
-           ],
-           "nota": [
-            "Propiedad asociativa:",
-            "agregar paréntesis"
-           ],
-           "notaColor": "producto"
-          },
-          {
-           "rel": "≡",
-           "der": [
-            "p ∨ ",
-            {
-             "t": "V",
-             "color": "producto"
-            }
-           ],
-           "nota": [
-            "Ley de complemento:",
-            "¬q ∨ q ≡ V"
-           ],
-           "notaColor": "producto"
-          },
-          {
-           "rel": "≡",
-           "der": [
-            {
-             "t": "V",
-             "color": "producto"
-            }
-           ],
-           "nota": [
-            "Ley de dominación:",
-            "a ∨ V ≡ V"
-           ],
-           "notaColor": "producto"
-          },
-          {
-           "der": "[(p ∨ q) ∧ ¬p] → q ≡ V",
-           "caja": "azul",
-           "color": "azul"
-          }
-         ]
+         "generador": "tabla",
+         "op": {
+          "filas": [
+           {
+            "texto": "p ∨ q",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "¬p",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "(p ∨ q) ∧ ¬p",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "[(p ∨ q) ∧ ¬p] → q",
+            "color": "#1971c2"
+           }
+          ],
+          "nVars": 2,
+          "nombres": "p, q",
+          "valores": "VF",
+          "primero": "V",
+          "tamTexto": "M",
+          "fuente": "normal",
+          "intermedias": false,
+          "lineasFilas": true,
+          "colorResultado": true,
+          "clasificar": false,
+          "ocultar": false,
+          "mostrarTabla": true,
+          "simplificar": false,
+          "interruptores": false,
+          "titulos": false
+         }
         },
         {
          "texto": "[(p ∨ q) ∧ ¬p] → q: Tautología",
          "color": "azul"
-        },
-        {
-         "texto": "Nota para el estudiante: acá se clasificó con las leyes del álgebra proposicional y en el ítem 5.a, con la tabla de verdad. Los dos métodos sirven para los dos ítems.",
-         "color": "gris",
-         "tam": "S"
         }
        ],
        "marcador": "Clasificación"
@@ -2467,10 +2338,7 @@
             },
             " q"
            ],
-           "nota": [
-            "Ley del condicional:",
-            "a → b ≡ ¬a ∨ b"
-           ],
+           "nota": "Ley del condicional",
            "notaColor": "producto"
           },
           {
@@ -2482,10 +2350,7 @@
             },
             " ∨ q"
            ],
-           "nota": [
-            "Ley de De Morgan:",
-            "¬(a ∧ b) ≡ ¬a ∨ ¬b"
-           ],
+           "nota": "Ley de De Morgan",
            "notaColor": "producto"
           },
           {
@@ -2498,10 +2363,7 @@
             },
             " ∨ ¬¬p] ∨ q"
            ],
-           "nota": [
-            "Ley de De Morgan:",
-            "¬(a ∨ b) ≡ ¬a ∧ ¬b"
-           ],
+           "nota": "Ley de De Morgan",
            "notaColor": "producto"
           },
           {
@@ -2514,10 +2376,7 @@
             },
             "] ∨ q"
            ],
-           "nota": [
-            "Ley de involución:",
-            "¬¬a ≡ a"
-           ],
+           "nota": "Ley de involución",
            "notaColor": "producto"
           }
          ]

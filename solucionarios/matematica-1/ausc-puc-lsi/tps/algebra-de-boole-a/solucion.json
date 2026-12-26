@@ -77,7 +77,7 @@
          ],
          "rel": "=",
          "der": "0",
-         "nota": "Identidad: x·1 = x",
+         "nota": "Identidad",
          "notaColor": "producto"
         }
        ]
@@ -118,7 +118,7 @@
          ],
          "rel": "=",
          "der": "0",
-         "nota": "Idempotencia: x + x = x",
+         "nota": "Idempotencia",
          "notaColor": "producto"
         }
        ]
@@ -159,7 +159,7 @@
          ],
          "rel": "=",
          "der": "x",
-         "nota": "Identidad: x·1 = x",
+         "nota": "Identidad",
          "notaColor": "producto"
         }
        ]
@@ -200,7 +200,7 @@
          ],
          "rel": "=",
          "der": "1",
-         "nota": "Complemento: x·x' = 0",
+         "nota": "Complemento",
          "notaColor": "producto"
         }
        ]
@@ -252,7 +252,7 @@
           },
           " + A·B'·C"
          ],
-         "nota": "Absorción total: A + A·B = A",
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -263,10 +263,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Absorción total: A + A·X = A",
-          "con X = B'·C"
-         ],
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -316,7 +313,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Conmutatividad: A·B·C = B·C·A",
+         "nota": "Conmutatividad",
          "notaColor": "producto"
         },
         {
@@ -328,10 +325,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Absorción total: X + X·A = X",
-          "con X = B·C"
-         ],
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -415,10 +409,7 @@
           },
           "·C·D + A·B'·C·C·D·E + A·C'"
          ],
-         "nota": [
-          "Complemento:",
-          "B·B' = 0"
-         ],
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -430,19 +421,13 @@
           },
           " + A·B'·C·C·D·E + A·C'"
          ],
-         "nota": [
-          "Elementos dominantes:",
-          "X·0 = 0"
-         ],
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
          "rel": "=",
          "der": "A·B'·C·C·D·E + A·C'",
-         "nota": [
-          "Identidad:",
-          "0 + X = X"
-         ],
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -455,10 +440,7 @@
           },
           "·D·E + A·C'"
          ],
-         "nota": [
-          "Idempotencia:",
-          "C·C = C"
-         ],
+         "nota": "Idempotencia",
          "notaColor": "producto"
         },
         {
@@ -499,11 +481,7 @@
           },
           ")"
          ],
-         "nota": [
-          "Absorción parcial:",
-          "C' + C·X = C' + X",
-          "con X = B'·D·E"
-         ],
+         "nota": "Absorción parcial",
          "notaColor": "producto"
         },
         {
@@ -558,10 +536,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Identidad:",
-            "X·1 = X"
-           ],
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {
@@ -578,10 +553,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Complemento:",
-            "X + X' = 1"
-           ],
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -633,7 +605,7 @@
              "color": "producto"
             }
            ],
-           "nota": "Identidad: X·1 = X",
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {
@@ -645,7 +617,7 @@
              "color": "producto"
             }
            ],
-           "nota": "Complemento: C + C' = 1",
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -692,7 +664,7 @@
              "color": "producto"
             }
            ],
-           "nota": "Identidad: X·1 = X",
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {
@@ -704,7 +676,7 @@
              "color": "producto"
             }
            ],
-           "nota": "Complemento: B + B' = 1",
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -805,7 +777,7 @@
              "color": "producto"
             }
            ],
-           "nota": "Identidad: X·1 = X",
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {
@@ -817,7 +789,7 @@
              "color": "producto"
             }
            ],
-           "nota": "Complemento: B + B' = 1",
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -945,10 +917,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Identidad:",
-            "X + 0 = X"
-           ],
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {
@@ -960,10 +929,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Complemento:",
-            "B·B' = 0"
-           ],
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -996,10 +962,7 @@
             },
             ")"
            ],
-           "nota": [
-            "Identidad:",
-            "X + 0 = X"
-           ],
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {
@@ -1017,10 +980,7 @@
             },
             ")"
            ],
-           "nota": [
-            "Complemento:",
-            "C·C' = 0"
-           ],
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -1073,7 +1033,7 @@
              "color": "producto"
             }
            ],
-           "nota": "Identidad: X + 0 = X",
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {
@@ -1085,7 +1045,7 @@
              "color": "producto"
             }
            ],
-           "nota": "Complemento: B·B' = 0",
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -1132,7 +1092,7 @@
              "color": "producto"
             }
            ],
-           "nota": "Identidad: X + 0 = X",
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {
@@ -1144,7 +1104,7 @@
              "color": "producto"
             }
            ],
-           "nota": "Complemento: C·C' = 0",
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -1630,10 +1590,7 @@
           },
           " + (A + B)' + (A + B + C)'·D"
          ],
-         "nota": [
-          "Absorción parcial:",
-          "A + A'·B = A + B"
-         ],
+         "nota": "Absorción parcial",
          "notaColor": "producto"
         },
         {
@@ -1645,11 +1602,7 @@
           },
           " + (A + B + C)'·D"
          ],
-         "nota": [
-          "Complemento:",
-          "X + X' = 1",
-          "con X = A + B"
-         ],
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -1660,10 +1613,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Elementos dominantes:",
-          "1 + X = 1"
-         ],
+         "nota": "Elementos dominantes",
          "notaColor": "producto"
         },
         {
@@ -1713,10 +1663,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Absorción parcial: D' + D·X = D' + X",
-          "con X = B·C"
-         ],
+         "nota": "Absorción parcial",
          "notaColor": "producto"
         },
         {
@@ -1781,7 +1728,7 @@
           },
           " + B·C·D' + B·D'"
          ],
-         "nota": "Absorción parcial: A + A'·X = A + X",
+         "nota": "Absorción parcial",
          "notaColor": "producto"
         },
         {
@@ -1805,10 +1752,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Absorción total: X + X·C = X",
-          "con X = B·D'"
-         ],
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -1820,7 +1764,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Absorción parcial: B' + B·D' = B' + D'",
+         "nota": "Absorción parcial",
          "notaColor": "producto"
         },
         {
@@ -1875,10 +1819,7 @@
           },
           " + B·C + D)"
          ],
-         "nota": [
-          "Complemento:",
-          "B + B' = 1"
-         ],
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -1891,10 +1832,7 @@
           },
           " + B·C + D)"
          ],
-         "nota": [
-          "Identidad:",
-          "A·1 = A"
-         ],
+         "nota": "Identidad",
          "notaColor": "producto"
         },
         {
@@ -1905,11 +1843,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Absorción total:",
-          "X·(X + D) = X",
-          "con X = A + B·C"
-         ],
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -2883,10 +2817,7 @@
             },
             "·A'·B"
            ],
-           "nota": [
-            "Idempotencia:",
-            "X·X = X"
-           ],
+           "nota": "Idempotencia",
            "notaColor": "producto"
           },
           {
@@ -2914,10 +2845,7 @@
             },
             " + B'·A')·B"
            ],
-           "nota": [
-            "Complemento:",
-            "A·A' = 0"
-           ],
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -2930,10 +2858,7 @@
             },
             "·B"
            ],
-           "nota": [
-            "Identidad:",
-            "0 + X = X"
-           ],
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {
@@ -2959,10 +2884,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Complemento:",
-            "B'·B = 0"
-           ],
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -2973,10 +2895,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Elementos dominantes:",
-            "X·0 = 0"
-           ],
+           "nota": "Elementos dominantes",
            "notaColor": "producto"
           }
          ]
@@ -3066,10 +2985,7 @@
             },
             " + B')·(A·B + A'·C + A·C)"
            ],
-           "nota": [
-            "Absorción total:",
-            "A + A·B' = A"
-           ],
+           "nota": "Absorción total",
            "notaColor": "producto"
           },
           {
@@ -3097,10 +3013,7 @@
             },
             ")"
            ],
-           "nota": [
-            "Complemento:",
-            "A' + A = 1"
-           ],
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -3113,10 +3026,7 @@
             },
             ")"
            ],
-           "nota": [
-            "Identidad:",
-            "C·1 = C"
-           ],
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {
@@ -3141,10 +3051,7 @@
             },
             " + A·C + B'·A·B + B'·C"
            ],
-           "nota": [
-            "Idempotencia:",
-            "A·A = A"
-           ],
+           "nota": "Idempotencia",
            "notaColor": "producto"
           },
           {
@@ -3172,10 +3079,7 @@
             },
             " + B'·C"
            ],
-           "nota": [
-            "Complemento:",
-            "B'·B = 0"
-           ],
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
@@ -3188,19 +3092,13 @@
             },
             " + B'·C"
            ],
-           "nota": [
-            "Elementos dominantes:",
-            "A·0 = 0"
-           ],
+           "nota": "Elementos dominantes",
            "notaColor": "producto"
           },
           {
            "rel": "=",
            "der": "A·B + A·C + B'·C",
-           "nota": [
-            "Identidad:",
-            "X + 0 = X"
-           ],
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {
@@ -3268,10 +3166,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Identidad y complemento:",
-            "X + X' = 1"
-           ],
+           "nota": "Identidad y complemento",
            "notaColor": "producto"
           },
           {
@@ -3310,7 +3205,7 @@
             },
             " + A·B'·C'"
            ],
-           "nota": "Identidad y complemento: X + X' = 1",
+           "nota": "Identidad y complemento",
            "notaColor": "producto"
           },
           {
@@ -3391,11 +3286,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Absorción total:",
-            "X·(X + E) = X",
-            "con X = C + D'"
-           ],
+           "nota": "Absorción total",
            "notaColor": "producto"
           },
           {
@@ -3450,19 +3341,13 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Complemento:",
-            "D·D' = 0"
-           ],
+           "nota": "Complemento",
            "notaColor": "producto"
           },
           {
            "rel": "=",
            "der": "C + A·B·D'",
-           "nota": [
-            "Identidad:",
-            "X + 0 = X"
-           ],
+           "nota": "Identidad",
            "notaColor": "producto"
           },
           {

@@ -270,10 +270,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Propiedad del valor absoluto:",
-          "|u| < k ⇔ −k < u < k (k > 0)"
-         ],
+         "nota": "Propiedad del valor absoluto",
          "notaColor": "producto"
         },
         {
@@ -1270,7 +1267,7 @@
        "der": [
         "[8³; 3 · 300°]"
        ],
-       "nota": "De Moivre: [ρ; φ]ⁿ = [ρⁿ; n · φ]",
+       "nota": "De Moivre",
        "notaColor": "producto"
       },
       {
@@ -1400,10 +1397,7 @@
           },
           " ∨ (¬p ∧ q)"
          ],
-         "nota": [
-          "Ley de De Morgan:",
-          "¬(p ∨ q) ≡ ¬p ∧ ¬q"
-         ],
+         "nota": "Ley de De Morgan",
          "notaColor": "producto"
         },
         {
@@ -1414,10 +1408,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Inversa distributiva:",
-          "(a ∧ b) ∨ (a ∧ c) ≡ a ∧ (b ∨ c)"
-         ],
+         "nota": "Inversa distributiva",
          "notaColor": "producto"
         },
         {
@@ -1429,10 +1420,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Ley de complemento:",
-          "¬q ∨ q ≡ V"
-         ],
+         "nota": "Ley de complemento",
          "notaColor": "producto"
         },
         {
@@ -1443,10 +1431,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Ley de identidad:",
-          "a ∧ V ≡ a"
-         ],
+         "nota": "Ley de identidad",
          "notaColor": "producto"
         },
         {

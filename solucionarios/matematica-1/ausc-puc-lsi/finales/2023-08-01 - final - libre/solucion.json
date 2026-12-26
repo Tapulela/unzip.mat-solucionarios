@@ -128,7 +128,7 @@
         },
         " + ((A + B)' + C)')'"
        ],
-       "nota": "Idempotencia: A + A = A",
+       "nota": "Idempotencia",
        "notaColor": "producto"
       },
       {
@@ -147,7 +147,7 @@
          "color": "producto"
         }
        ],
-       "nota": "De Morgan: (X + Y)' = X'·Y'",
+       "nota": "De Morgan",
        "notaColor": "producto"
       },
       {
@@ -163,7 +163,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Involución: X'' = X",
+       "nota": "Involución",
        "notaColor": "producto"
       },
       {
@@ -187,7 +187,7 @@
         },
         " + A·C"
        ],
-       "nota": "De Morgan: (A + B)' = A'·B'",
+       "nota": "De Morgan",
        "notaColor": "producto"
       },
       {
@@ -199,7 +199,7 @@
         },
         "·B' + A·C"
        ],
-       "nota": "Complemento: A·A' = 0",
+       "nota": "Complemento",
        "notaColor": "producto"
       },
       {
@@ -211,7 +211,7 @@
         },
         " + A·C"
        ],
-       "nota": "Elementos dominantes: 0·X = 0",
+       "nota": "Elementos dominantes",
        "notaColor": "producto"
       },
       {
@@ -222,7 +222,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Identidad: 0 + X = X",
+       "nota": "Identidad",
        "notaColor": "producto"
       }
      ]

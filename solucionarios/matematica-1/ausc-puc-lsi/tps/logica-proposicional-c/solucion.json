@@ -2900,6 +2900,11 @@
      "texto": "Nota para el estudiante: en los ejercicios 12, 13 y 14 el enunciado usa ⇒, ⇔ y ∼ para el condicional, el bicondicional y la negación. En la resolución se escriben →, ↔ y ¬, como en el resto del trabajo práctico.",
      "color": "gris",
      "tam": "S"
+    },
+    {
+     "texto": "Nota para el estudiante: la consigna pide usar las leyes. Si se pudiera elegir, la tabla de verdad es más corta: es tautología si la última columna es siempre V.",
+     "color": "gris",
+     "tam": "S"
     }
    ],
    "items": [
@@ -2922,10 +2927,7 @@
           },
           " ∧ p] → q"
          ],
-         "nota": [
-          "Ley del condicional:",
-          "a → b ≡ ¬a ∨ b"
-         ],
+         "nota": "Ley del condicional",
          "notaColor": "producto"
         },
         {
@@ -2950,10 +2952,7 @@
           },
           " → q"
          ],
-         "nota": [
-          "Absorción parcial:",
-          "a ∧ (¬a ∨ b) ≡ a ∧ b"
-         ],
+         "nota": "Absorción parcial",
          "notaColor": "producto"
         },
         {
@@ -2965,10 +2964,7 @@
           },
           " q"
          ],
-         "nota": [
-          "Ley del condicional:",
-          "a → b ≡ ¬a ∨ b"
-         ],
+         "nota": "Ley del condicional",
          "notaColor": "producto"
         },
         {
@@ -2980,10 +2976,7 @@
           },
           " ∨ q"
          ],
-         "nota": [
-          "Ley de De Morgan:",
-          "¬(a ∧ b) ≡ ¬a ∨ ¬b"
-         ],
+         "nota": "Ley de De Morgan",
          "notaColor": "producto"
         },
         {
@@ -3024,10 +3017,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Ley de complemento:",
-          "¬q ∨ q ≡ V"
-         ],
+         "nota": "Ley de complemento",
          "notaColor": "producto"
         },
         {
@@ -3038,10 +3028,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Ley de dominación:",
-          "a ∨ V ≡ V"
-         ],
+         "nota": "Ley de dominación",
          "notaColor": "producto"
         },
         {
@@ -3075,10 +3062,7 @@
           },
           " ¬p"
          ],
-         "nota": [
-          "Ley del condicional:",
-          "a → b ≡ ¬a ∨ b"
-         ],
+         "nota": "Ley del condicional",
          "notaColor": "producto"
         },
         {
@@ -3090,10 +3074,7 @@
           },
           " ∨ ¬p"
          ],
-         "nota": [
-          "Ley de De Morgan:",
-          "¬(a ∧ b) ≡ ¬a ∨ ¬b"
-         ],
+         "nota": "Ley de De Morgan",
          "notaColor": "producto"
         },
         {
@@ -3106,10 +3087,7 @@
           },
           "] ∨ ¬p"
          ],
-         "nota": [
-          "Ley de involución:",
-          "¬¬a ≡ a"
-         ],
+         "nota": "Ley de involución",
          "notaColor": "producto"
         },
         {
@@ -3150,10 +3128,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Ley de complemento:",
-          "p ∨ ¬p ≡ V"
-         ],
+         "nota": "Ley de complemento",
          "notaColor": "producto"
         },
         {
@@ -3164,10 +3139,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Ley de dominación:",
-          "a ∨ V ≡ V"
-         ],
+         "nota": "Ley de dominación",
          "notaColor": "producto"
         },
         {
@@ -3212,7 +3184,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Ley del condicional en los tres paréntesis: a → b ≡ ¬a ∨ b",
+         "nota": "Ley del condicional en los tres paréntesis",
          "notaColor": "producto"
         },
         {
@@ -3224,7 +3196,7 @@
           },
           " (¬p ∨ r)"
          ],
-         "nota": "Ley del condicional: a → b ≡ ¬a ∨ b",
+         "nota": "Ley del condicional",
          "notaColor": "producto"
         },
         {
@@ -3236,7 +3208,7 @@
           },
           " ∨ (¬p ∨ r)"
          ],
-         "nota": "Ley de De Morgan: ¬(a ∧ b) ≡ ¬a ∨ ¬b",
+         "nota": "Ley de De Morgan",
          "notaColor": "producto"
         },
         {
@@ -3254,7 +3226,7 @@
           },
           "] ∨ (¬p ∨ r)"
          ],
-         "nota": "Ley de De Morgan: ¬(a ∨ b) ≡ ¬a ∧ ¬b",
+         "nota": "Ley de De Morgan",
          "notaColor": "producto"
         },
         {
@@ -3272,7 +3244,7 @@
           },
           " ∧ ¬r)] ∨ (¬p ∨ r)"
          ],
-         "nota": "Ley de involución: ¬¬a ≡ a",
+         "nota": "Ley de involución",
          "notaColor": "producto"
         },
         {
@@ -3323,7 +3295,7 @@
           },
           " ∨ [(q ∧ ¬r) ∨ r]"
          ],
-         "nota": "Absorción parcial: ¬p ∨ (p ∧ ¬q) ≡ ¬p ∨ ¬q",
+         "nota": "Absorción parcial",
          "notaColor": "producto"
         },
         {
@@ -3347,7 +3319,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Absorción parcial: r ∨ (¬r ∧ q) ≡ r ∨ q",
+         "nota": "Absorción parcial",
          "notaColor": "producto"
         },
         {
@@ -3395,7 +3367,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Ley de complemento: ¬q ∨ q ≡ V",
+         "nota": "Ley de complemento",
          "notaColor": "producto"
         },
         {
@@ -3406,7 +3378,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Ley de dominación: a ∨ V ≡ V",
+         "nota": "Ley de dominación",
          "notaColor": "producto"
         },
         {

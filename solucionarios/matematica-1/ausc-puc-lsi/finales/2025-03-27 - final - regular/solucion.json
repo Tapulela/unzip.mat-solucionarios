@@ -641,10 +641,7 @@
           },
           " + b·c'"
          ],
-         "nota": [
-          "Complemento:",
-          "X·X' = 0"
-         ],
+         "nota": "Complemento",
          "notaColor": "producto"
         },
         {
@@ -655,10 +652,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Identidad:",
-          "X + 0 = X"
-         ],
+         "nota": "Identidad",
          "notaColor": "producto"
         }
        ]

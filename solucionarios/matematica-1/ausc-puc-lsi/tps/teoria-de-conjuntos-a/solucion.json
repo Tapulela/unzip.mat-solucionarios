@@ -589,10 +589,10 @@
       { "texto": "Nota para el estudiante: E es el espacio universo (E = U). Simplificamos el primer miembro hasta llegar a A.", "color": "gris", "tam": "S" },
       { "pasos": [
         { "der": "[(A − B) ∪ A] ∩ [(E ∩ A) ∪ B]" },
-        { "rel": "=", "der": [ "[", { "t": "(A ∩ Bᶜ)", "color": "producto" }, " ∪ A] ∩ [(E ∩ A) ∪ B]" ], "nota": ["Definición de diferencia:", "A − B = A ∩ Bᶜ"], "notaColor": "producto" },
-        { "rel": "=", "der": [ { "t": "A", "color": "producto" }, " ∩ [(E ∩ A) ∪ B]" ], "nota": ["Absorción total:", "(A ∩ Bᶜ) ∪ A = A"], "notaColor": "producto" },
-        { "rel": "=", "der": [ "A ∩ [", { "t": "A", "color": "producto" }, " ∪ B]" ], "nota": ["Identidad (E es el universo):", "E ∩ A = A"], "notaColor": "producto" },
-        { "rel": "=", "der": { "t": "A", "color": "producto" }, "nota": ["Absorción total:", "A ∩ (A ∪ B) = A"], "notaColor": "producto" },
+        { "rel": "=", "der": [ "[", { "t": "(A ∩ Bᶜ)", "color": "producto" }, " ∪ A] ∩ [(E ∩ A) ∪ B]" ], "nota": "Definición de diferencia", "notaColor": "producto" },
+        { "rel": "=", "der": [ { "t": "A", "color": "producto" }, " ∩ [(E ∩ A) ∪ B]" ], "nota": "Absorción total", "notaColor": "producto" },
+        { "rel": "=", "der": [ "A ∩ [", { "t": "A", "color": "producto" }, " ∪ B]" ], "nota": "Identidad (E es el universo)", "notaColor": "producto" },
+        { "rel": "=", "der": { "t": "A", "color": "producto" }, "nota": "Absorción total", "notaColor": "producto" },
         { "seccion": true, "der": "[(A − B) ∪ A] ∩ [(E ∩ A) ∪ B] = A", "color": "azul", "caja": "azul" }
       ] }
      ]
@@ -609,7 +609,7 @@
       { "pasos": [
         { "izq": "x ∈ A ∪ B", "rel": "⇒", "der": "x ∈ A  ∨  x ∈ B" },
         { "rel": "⇒", "der": [ { "t": "x ∈ C", "color": "producto" }, "  ∨  ", { "t": "x ∈ C", "color": "producto" } ], "nota": ["Hipótesis: A ⊆ C y B ⊆ C"], "notaColor": "producto" },
-        { "rel": "⇒", "der": "x ∈ C", "nota": "Idempotencia: p ∨ p ≡ p" }
+        { "rel": "⇒", "der": "x ∈ C", "nota": "Idempotencia" }
       ] },
       { "texto": "Todo elemento de A ∪ B está en C, entonces A ∪ B ⊆ C.", "color": "azul" },
       { "pasos": [ { "der": "[(A ⊆ C) ∧ (B ⊆ C)] ⇒ [(A ∪ B) ⊆ C]", "color": "azul", "caja": "azul" } ] }
@@ -623,7 +623,7 @@
       { "pasos": [
         { "izq": "x ∈ (A ∩ B)ᶜ", "rel": "⇔", "der": "x ∉ A ∩ B" },
         { "rel": "⇔", "der": "¬(x ∈ A  ∧  x ∈ B)", "nota": "Definición de intersección" },
-        { "rel": "⇔", "der": "x ∉ A  ∨  x ∉ B", "nota": "De Morgan: ¬(p ∧ q) ≡ ¬p ∨ ¬q" },
+        { "rel": "⇔", "der": "x ∉ A  ∨  x ∉ B", "nota": "Ley de De Morgan" },
         { "rel": "⇔", "der": "x ∈ Aᶜ  ∨  x ∈ Bᶜ", "nota": "Definición de complemento" },
         { "rel": "⇔", "der": "x ∈ Aᶜ ∪ Bᶜ", "nota": "Definición de unión" }
       ] },

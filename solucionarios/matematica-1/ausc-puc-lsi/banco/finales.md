@@ -2,28 +2,37 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 19. Ejercicios: 116. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 20. Ejercicios: 121. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 17 |
-| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 9 |
+| [Lógica proposicional](#tema-logica-proposicional) | 18 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 10 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 8 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 8 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 8 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
 | [Inducción](#tema-induccion) | 10 |
 | [Números racionales y reales](#tema-racionales-y-reales) | 1 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 7 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 8 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 7 |
 | [Combinatoria](#tema-combinatoria) | 13 |
 | [Funciones](#tema-funciones) | 14 |
-| [Polinomios](#tema-polinomios) | 2 |
-| [Números complejos](#tema-numeros-complejos) | 16 |
+| [Polinomios](#tema-polinomios) | 3 |
+| [Números complejos](#tema-numeros-complejos) | 17 |
 
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final libre · 27 de agosto de 2025 · Ejercicio 1
+
+Determinar si las siguientes sentencias son tautologías, contingencias o contradicciones y hacer el circuito lógico correspondiente. Construya una tabla de verdad: a) (p → q) ↔ ∼p ∨ q b) \[(p ∨ q) ∧ ∼p\] → q
+
+- **1.a** (p → q) ↔ ∼p ∨ q
+- **1.b** \[(p ∨ q) ∧ ∼p\] → q
+
+[Resolución](../finales/2025-08-27%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 13 de agosto de 2025 · Ejercicio 5
 
@@ -137,6 +146,15 @@ Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a 
 <a id="tema-teoria-de-conjuntos"></a>
 
 ## Teoría de conjuntos
+
+### Examen final libre · 27 de agosto de 2025 · Ejercicio 2
+
+a) Si E = ℕ \< 20; A = {números naturales \< 20, divisibles por 2}; B = {números naturales / 6 \< x \< 18, divisibles por 2}. Halle A ∪ B; A ∩ B; A′; B′. b) Si E = ℤ \< 10; A = {números enteros mayores que −4 y menores a 6}; B = {números enteros / 1 \< x \< 9, impar}. Halle A ∪ B; A ∩ B; A′; B′.
+
+- **2.a** E = ℕ \< 20
+- **2.b** E = ℤ \< 10
+
+[Resolución](../finales/2025-08-27%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 13 de agosto de 2025 · Ejercicio 2
 
@@ -467,6 +485,15 @@ Hallar k en z si 1/((k + 4)) − 1/((k − 7)) = 11/30 con k ≠ −4, 7
 
 ## Desigualdades e inecuaciones
 
+### Examen final libre · 27 de agosto de 2025 · Ejercicio 3
+
+Resuelva las siguientes inecuaciones, expresar el conjunto solución y representarlo en la recta numérica. a) \|2 − 3x\| ≥ 1 − x b) (3 − 4x)/(2x + 1) \< −2
+
+- **3.a** \|2 − 3x\| ≥ 1 − x
+- **3.b** (3 − 4x)/(2x + 1) \< −2
+
+[Resolución](../finales/2025-08-27%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final libre · 13 de agosto de 2025 · Ejercicio 3
 
 Resolver y graficar la solución de 1/(x² − 2x − 15) ≥ 1/(x² − x − 2)
@@ -761,6 +788,12 @@ Dadas las funciones: a) determine el dominio de definición, b) la composición 
 
 ## Polinomios
 
+### Examen final libre · 27 de agosto de 2025 · Ejercicio 4
+
+Factorizar los polinomios P por factorización compuesta y Q mediante el método de completar el cuadrado: P(x) = 3x² − 3x − 6 Q(x) = −2x² − 2x + 12
+
+[Resolución](../finales/2025-08-27%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 13 de agosto de 2025 · Ejercicio 1
 
 Dada una ecuación polinómica de grado 4 de coeficientes reales, ¿cuántas soluciones imaginarias puede tener si una de sus raíces es real?
@@ -782,6 +815,16 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 Demostrar que \|z + w\|² + \|z − w\|² = 2(\|z\|² + \|w\|²) e interpretar geométricamente la igualdad
 
 [Resolución](../finales/2025-08-27%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 27 de agosto de 2025 · Ejercicio 5
+
+Sean w = −1 + i√3 ; z = 3(cos 60° + i sen 60°) a) Halle z · w b) Exprese w en forma trigonométrica c) Halle y grafique las 4 raíces cuartas de w
+
+- **5.a** Halle z · w
+- **5.b** Exprese w en forma trigonométrica
+- **5.c** Halle y grafique las 4 raíces cuartas de w
+
+[Resolución](../finales/2025-08-27%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 13 de agosto de 2025 · Ejercicio 1
 
