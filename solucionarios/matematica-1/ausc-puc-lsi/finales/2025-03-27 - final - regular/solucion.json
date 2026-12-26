@@ -860,10 +860,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Diferencia de cuadrados:",
-          "(u + v)(u − v) = u² − v²"
-         ],
+         "nota": "Diferencia de cuadrados",
          "notaColor": "producto"
         },
         {

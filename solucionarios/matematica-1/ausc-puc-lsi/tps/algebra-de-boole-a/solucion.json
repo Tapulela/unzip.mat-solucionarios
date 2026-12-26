@@ -1677,16 +1677,77 @@
         {
          "rel": "=",
          "der": [
+          "A'·B + A·C + ",
           {
-           "t": "A'·B + A·C",
+           "t": "1·",
+           "color": "producto"
+          },
+          "B·C + D'"
+         ],
+         "nota": "Identidad",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "A'·B + A·C + ",
+          {
+           "t": "(A + A')",
+           "color": "producto"
+          },
+          "·B·C + D'"
+         ],
+         "nota": "Complemento",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "A'·B + A·C + ",
+          {
+           "t": "A·B·C + A'·B·C",
            "color": "producto"
           },
           " + D'"
          ],
-         "nota": [
-          "Teorema del consenso: B·C es el",
-          "consenso de A'·B y A·C"
+         "nota": "Distributividad",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "A'·B + A'·B·C + A·C + A·C·B",
+           "color": "producto"
+          },
+          " + D'"
          ],
+         "nota": "Conmutatividad",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "A'·B",
+           "color": "producto"
+          },
+          " + A·C + A·C·B + D'"
+         ],
+         "nota": "Absorción total",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "A'·B + ",
+          {
+           "t": "A·C",
+           "color": "producto"
+          },
+          " + D'"
+         ],
+         "nota": "Absorción total",
          "notaColor": "producto"
         },
         {
@@ -3096,32 +3157,13 @@
            "der": "A·B + A·C + B'·C",
            "nota": "Identidad",
            "notaColor": "producto"
-          },
-          {
-           "rel": "=",
-           "der": [
-            "A·B + B'·C + ",
-            {
-             "t": "A·C",
-             "color": "producto"
-            }
-           ],
-           "nota": [
-            "Conmutatividad"
-           ],
-           "notaColor": "producto"
-          },
-          {
-           "rel": "=",
-           "der": "A·B + B'·C",
-           "nota": [
-            "Teorema del consenso:",
-            "A·C es el",
-            "consenso de A·B y B'·C"
-           ],
-           "notaColor": "producto"
           }
          ]
+        },
+        {
+         "texto": "Nota para el estudiante: no hace falta simplificar más, porque para comparar los dos miembros se los escribe en forma estándar.",
+         "color": "gris",
+         "tam": "S"
         }
        ]
       },
@@ -3146,7 +3188,7 @@
          "pasos": [
           {
            "rel": "",
-           "der": "A·B + B'·C"
+           "der": "A·B + A·C + B'·C"
           },
           {
            "rel": "=",
@@ -3154,6 +3196,11 @@
             "A·B·",
             {
              "t": "(C + C')",
+             "color": "producto"
+            },
+            " + A·C·",
+            {
+             "t": "(B + B')",
              "color": "producto"
             },
             " + B'·C·",
@@ -3169,13 +3216,30 @@
            "rel": "=",
            "der": [
             {
-             "t": "A·B·C + A·B·C' + A·B'·C + A'·B'·C",
+             "t": "A·B·C + A·B·C' + A·B·C + A·B'·C + A·B'·C + A'·B'·C",
              "color": "producto"
             }
            ],
            "nota": [
             "Distributividad y conmutatividad"
            ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "A·B·C",
+             "color": "producto"
+            },
+            " + A·B·C' + ",
+            {
+             "t": "A·B'·C",
+             "color": "producto"
+            },
+            " + A'·B'·C"
+           ],
+           "nota": "Conmutatividad e idempotencia",
            "notaColor": "producto"
           }
          ]

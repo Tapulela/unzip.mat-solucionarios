@@ -2188,10 +2188,7 @@
          ],
          "rel": "=",
          "der": "0",
-         "nota": [
-          "Diferencia de cuadrados:",
-          "x² − a² = (x + a) · (x − a)"
-         ],
+         "nota": "Diferencia de cuadrados",
          "notaColor": "producto"
         },
         {

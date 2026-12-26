@@ -119,7 +119,7 @@
           ]
         },
         {
-          "texto": "Nota para el estudiante: es la ley de De Morgan, ∼(p ∧ q) ≡ ∼p ∨ ∼q. También se puede mostrar que es una tautología simplificando con las leyes del álgebra proposicional.",
+          "texto": "Nota para el estudiante: es la ley de De Morgan. También se puede mostrar que es una tautología simplificando con las leyes del álgebra proposicional.",
           "color": "gris",
           "tam": "S"
         }
@@ -3202,10 +3202,7 @@
                       "color": "producto"
                     }
                   ],
-                  "nota": [
-                    "Diferencia de cuadrados:",
-                    "(u + v)(u − v) = u² − v²"
-                  ],
+                  "nota": "Diferencia de cuadrados",
                   "notaColor": "producto"
                 },
                 {

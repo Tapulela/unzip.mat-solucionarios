@@ -56,7 +56,7 @@
    ],
    "bloques": [
     {
-     "texto": "Se usan las propiedades del módulo: el módulo de un cociente es el cociente de los módulos (se demuestra en el ejercicio 8), el de un producto es el producto de los módulos y el de una potencia es la potencia del módulo.",
+     "texto": "Se usan las propiedades del módulo de un cociente (se demuestra en el ejercicio 8), de un producto y de una potencia.",
      "unir": true
     },
     {
@@ -104,7 +104,7 @@
          ]
         }
        ],
-       "nota": "Módulo de un cociente: |z/w| = |z|/|w|",
+       "nota": "Módulo de un cociente",
        "notaColor": "producto"
       },
       {
@@ -132,7 +132,7 @@
          ]
         }
        ],
-       "nota": "Módulo de un producto: |z · w| = |z| · |w|",
+       "nota": "Módulo de un producto",
        "notaColor": "producto"
       },
       {
@@ -155,7 +155,7 @@
          ]
         }
        ],
-       "nota": "Módulo de una potencia: |zⁿ| = |z|ⁿ",
+       "nota": "Módulo de una potencia",
        "notaColor": "producto"
       }
      ]
@@ -2156,7 +2156,7 @@
      "entero": true
     },
     {
-     "texto": "Nota para el estudiante: este ejercicio es un caso especial del teorema del consenso, en su forma para productos de sumas: (X + Y)·(X' + Z)·(Y + Z) = (X + Y)·(X' + Z), con X = A, Y = B y Z = C. El factor B + C es el consenso de A + B y A' + C, y por eso se puede quitar. El desarrollo de arriba es la demostración de ese teorema.",
+     "texto": "Nota para el estudiante: este desarrollo es la demostración del teorema del consenso para este caso. El teorema no se puede aplicar directamente: hay que hacerlo paso a paso.",
      "color": "gris",
      "tam": "S"
     }
@@ -2802,7 +2802,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados, (c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -3055,7 +3055,7 @@
            }
           }
          ],
-         "nota": "Cuadrado de un binomio: (u ± v)² = u² ± 2uv + v²",
+         "nota": "Cuadrado de un binomio",
          "notaColor": "producto"
         },
         {

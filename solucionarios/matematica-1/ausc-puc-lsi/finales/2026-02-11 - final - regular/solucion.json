@@ -327,38 +327,116 @@
    ],
    "bloques": [
     {
+     "notas": "arriba",
      "pasos": [
       {
+       "der": "(A + B)·(A' + C)·(B + C)"
+      },
+      {
+       "rel": "=",
        "der": [
+        "(A + B)·(A' + C)·(B + C",
         {
-         "t": "(A + B)·(A' + C)·(B + C)",
+         "t": " + 0",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Identidad",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A + B)·(A' + C)·(B + C + ",
+        {
+         "t": "A·A'",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Complemento",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A + B)·(A' + C)·",
+        {
+         "t": "[(B + C + A)·(B + C + A')]",
          "color": "producto"
         }
-       ]
+       ],
+       "nota": "Distributividad",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A + B)·(A' + C)·",
+        {
+         "t": "(B + C + A)·(B + C + A')",
+         "color": "producto"
+        }
+       ],
+       "nota": "Asociatividad: quitar los corchetes",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A + B)·",
+        {
+         "t": "(A + B + C)",
+         "color": "producto"
+        },
+        "·(A' + C)·",
+        {
+         "t": "(A' + C + B)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Conmutatividad: ordenar los términos y los factores",
+       "notaColor": "producto"
       },
       {
        "rel": "=",
        "der": [
         {
-         "t": "(A + B)·(A' + C)",
+         "t": "(A + B)",
+         "color": "producto"
+        },
+        "·(A' + C)·(A' + C + B)"
+       ],
+       "nota": "Absorción total",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A + B)·",
+        {
+         "t": "(A' + C)",
          "color": "producto"
         }
        ],
-       "nota": [
-        "Teorema del consenso: B + C es el",
-        "consenso de A + B y A' + C"
-       ],
+       "nota": "Absorción total",
        "notaColor": "producto"
-      },
+      }
+     ]
+    },
+    {
+     "pasos": [
       {
        "der": "(A + B)·(A' + C)·(B + C) = (A + B)·(A' + C)",
        "color": "azul",
        "caja": "azul"
       }
-     ]
+     ],
+     "entero": true
     },
     {
-     "texto": "Nota para el estudiante: sin el teorema del consenso se llega a lo mismo, pero es más largo: se suma A·A' (que vale 0) al factor B + C, se aplica la distributividad y después la absorción total dos veces.",
+     "texto": "Nota para el estudiante: este desarrollo es la demostración del teorema del consenso para este caso. El teorema no se puede aplicar directamente: hay que hacerlo paso a paso.",
      "color": "gris",
      "tam": "S"
     }

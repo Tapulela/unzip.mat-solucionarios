@@ -92,7 +92,8 @@ Antes de entregar, cada resolución cumple:
   corto es con menos trabajo, no salteando pasos: sigue yendo un paso por renglón (B5).
   Si después de resolver se ve que había una forma más corta, se cambia la resolución; y
   si no se puede cambiar (la consigna obliga a usar otro método), una nota para el
-  estudiante dice cuál es la forma más corta.
+  estudiante dice cuál es la forma más corta. Excepción: el teorema del consenso no se
+  aplica nunca directamente, aunque acorte (D5).
 - **Primero la consigna completa, después la resolución.** La consigna de un ejercicio
   se escribe entera al principio, con todos sus incisos, antes de cualquier nota o
   desarrollo: nunca una nota para el estudiante o un desarrollo en el medio de la
@@ -1055,8 +1056,15 @@ nombre**, sin escribir la ley)
 - **Nombres de las leyes: los del manual complementario**, que en este tema reemplazan
   a los de conjuntos (D2): identidad, complemento, idempotencia, conmutatividad,
   asociatividad, distributividad, inversa distributiva, De Morgan, elementos
-  dominantes, absorción total, absorción parcial, involución y teorema del consenso.
+  dominantes, absorción total, absorción parcial e involución.
   Absorción, siempre con su tipo.
+- **El teorema del consenso nunca se aplica directamente** *(validador)*: la profesora no
+  lo permite, aunque sea más corto (excepción a B1). En su lugar se quita el término paso a
+  paso: identidad, complemento (con la variable que falta), distributividad,
+  conmutatividad y absorción total dos veces. Vale también en lógica proposicional. El
+  teorema solo se puede nombrar en una nota para el estudiante, que aclare que no se
+  puede aplicar directamente. Si no hace falta quitar el término (por ejemplo, porque
+  después se pasa a la forma estándar), no se quita.
 - **Forma estándar**: a cada producto que le falta una variable X se lo multiplica por
   1 (identidad) y el 1 se cambia por X + X' (complemento); en un producto de sumas, se
   suma 0 y se cambia por X·X'. Al final, la forma con Σm(…) o ΠM(…).
@@ -1243,8 +1251,8 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
 - **Cociente**: se multiplican el numerador y el denominador por el conjugado del
   denominador. Después, en un solo renglón, la distributiva en el numerador y la
   diferencia de cuadrados en el denominador, con una nota de dos partes:
-  «Numerador: distributiva» y «Denominador: diferencia de cuadrados,
-  (c + di)(c − di) = c² − (di)²» (si el denominador es imaginario puro,
+  «Numerador: distributiva» y «Denominador: diferencia de cuadrados»
+  (si el denominador es imaginario puro,
   «Denominador: multiplicar»). Desde ahí, el denominador sigue en renglones
   sucesivos, uno por paso:
   1. distribuir la potencia: (di)² = d² · i² (si d = ±1 queda i², y no hace falta);

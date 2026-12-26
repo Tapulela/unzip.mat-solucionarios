@@ -3254,13 +3254,77 @@
       {
        "rel": "≡",
        "der": [
+        "(p ∨ ¬q) ∧ (¬p ∨ s) ∧ (¬q ∨ s",
         {
-         "t": "(p ∨ ¬q) ∧ (¬p ∨ s)",
+         "t": " ∨ F",
+         "color": "producto"
+        },
+        ") ∧ (¬p ∨ r) ∧ ((¬r ∨ ¬s) ∨ p)"
+       ],
+       "nota": "Ley de identidad",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "(p ∨ ¬q) ∧ (¬p ∨ s) ∧ (¬q ∨ s ∨ ",
+        {
+         "t": "(p ∧ ¬p)",
+         "color": "producto"
+        },
+        ") ∧ (¬p ∨ r) ∧ ((¬r ∨ ¬s) ∨ p)"
+       ],
+       "nota": "Ley de complemento",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "(p ∨ ¬q) ∧ (¬p ∨ s) ∧ ",
+        {
+         "t": "(¬q ∨ s ∨ p) ∧ (¬q ∨ s ∨ ¬p)",
          "color": "producto"
         },
         " ∧ (¬p ∨ r) ∧ ((¬r ∨ ¬s) ∨ p)"
        ],
-       "nota": "Teorema del consenso",
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        {
+         "t": "(p ∨ ¬q) ∧ (p ∨ ¬q ∨ s) ∧ (¬p ∨ s) ∧ (¬p ∨ s ∨ ¬q)",
+         "color": "producto"
+        },
+        " ∧ (¬p ∨ r) ∧ ((¬r ∨ ¬s) ∨ p)"
+       ],
+       "nota": "Propiedad conmutativa",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        {
+         "t": "(p ∨ ¬q)",
+         "color": "producto"
+        },
+        " ∧ (¬p ∨ s) ∧ (¬p ∨ s ∨ ¬q) ∧ (¬p ∨ r) ∧ ((¬r ∨ ¬s) ∨ p)"
+       ],
+       "nota": "Absorción total",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "(p ∨ ¬q) ∧ ",
+        {
+         "t": "(¬p ∨ s)",
+         "color": "producto"
+        },
+        " ∧ (¬p ∨ r) ∧ ((¬r ∨ ¬s) ∨ p)"
+       ],
+       "nota": "Absorción total",
        "notaColor": "producto"
       },
       {
@@ -3319,7 +3383,7 @@
      "entero": true
     },
     {
-     "texto": "Nota para el estudiante: en el teorema del consenso, la cláusula (¬q ∨ s) se puede quitar porque es el consenso de (p ∨ ¬q) y (¬p ∨ s): si p es verdadera, tiene que serlo s; si p es falsa, tiene que serlo ¬q; en los dos casos ¬q ∨ s es verdadera. Es la misma ley que en el álgebra de Boole.",
+     "texto": "Nota para el estudiante: los pasos que quitan (¬q ∨ s) son la demostración del teorema del consenso para este caso. El teorema no se puede aplicar directamente: hay que hacerlo paso a paso.",
      "color": "gris",
      "tam": "S"
     },

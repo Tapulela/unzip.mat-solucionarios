@@ -534,10 +534,7 @@
            ],
            "rel": "=",
            "der": "0",
-           "nota": [
-            "Logaritmo de una potencia:",
-            "log₃(uᵏ) = k · log₃(u)"
-           ],
+           "nota": "Logaritmo de una potencia",
            "notaColor": "producto"
           },
           {
@@ -2621,10 +2618,7 @@
                ]
               }
              ],
-             "nota": [
-              "Denominador: diferencia de cuadrados,",
-              "(u + v)(u − v) = u² − v²"
-             ],
+             "nota": "Denominador: diferencia de cuadrados",
              "notaColor": "producto"
             },
             {
@@ -4089,10 +4083,7 @@
          ],
          "rel": "=",
          "der": "9 · (r³ − 1)",
-         "nota": [
-          "Diferencia de cuadrados:",
-          "u² − v² = (u − v)(u + v)"
-         ],
+         "nota": "Diferencia de cuadrados",
          "notaColor": "producto"
         },
         {
