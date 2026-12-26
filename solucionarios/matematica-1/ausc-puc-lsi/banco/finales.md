@@ -2,25 +2,24 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 16. Ejercicios: 101. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 17. Ejercicios: 106. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
 | [Lógica proposicional](#tema-logica-proposicional) | 16 |
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 8 |
-| [Relaciones binarias](#tema-relaciones-binarias) | 7 |
+| [Relaciones binarias](#tema-relaciones-binarias) | 8 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 7 |
-| [Álgebra de Boole](#tema-algebra-de-boole) | 7 |
+| [Álgebra de Boole](#tema-algebra-de-boole) | 8 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
-| [Inducción](#tema-induccion) | 8 |
+| [Inducción](#tema-induccion) | 9 |
+| [Números racionales y reales](#tema-racionales-y-reales) | 1 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 6 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 7 |
 | [Combinatoria](#tema-combinatoria) | 12 |
 | [Funciones](#tema-funciones) | 12 |
-| [Polinomios](#tema-polinomios) | 1 |
-| [Números complejos](#tema-numeros-complejos) | 13 |
-
-Todavía sin ejercicios: Números racionales y reales.
+| [Polinomios](#tema-polinomios) | 2 |
+| [Números complejos](#tema-numeros-complejos) | 14 |
 
 <a id="tema-logica-proposicional"></a>
 
@@ -190,6 +189,12 @@ En una empresa trabajan 20 personas de las cuales 13 son casadas y 11 son profes
 
 ## Relaciones binarias
 
+### Examen final regular · 13 de agosto de 2025 · Ejercicio 3
+
+Sea M = {1, 3, 4} y N = {3, 4, 6} se define las relaciones R₁ = {(x, y) ∈ M × N / x + y = 7} y R₂ = {(x, y) ∈ M × N / y = 6} Calcular la suma de los elementos de Dominio(R₁ − R₂) ∪ Rango(R₁ − R₂)
+
+[Resolución](../finales/2025-08-13%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 4
 
 Sea A = ℝ, xRy si y sólo si x² + y = y² + x a) Clasificar la relación según propiedades. b) Determinar si es de equivalencia u orden. c) Si es posible, hallar el conjunto cociente.
@@ -290,6 +295,12 @@ Sean S = {a + b · √2 / a, b ∈ ℚ} y las operaciones de adición y multipli
 
 ## Álgebra de Boole
 
+### Examen final regular · 13 de agosto de 2025 · Ejercicio 4
+
+Dibujar el circuito lógico A·B + (A'·B')' + (A + B), armar la tabla de verdad y simplificar
+
+[Resolución](../finales/2025-08-13%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final libre · 30 de julio de 2025 · Ejercicio 3
 
 Demostrar las siguientes proposiciones válidas para la estructura de álgebra de Boole: a) ab + ab' = a b) (a + b)(a + b') = a y verificar para a = 111001, b = 101100
@@ -355,6 +366,12 @@ También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final
 
 ## Inducción
 
+### Examen final regular · 13 de agosto de 2025 · Ejercicio 5
+
+Demostrar por inducción 1 · 2 + 2 · 3 + … + n(n + 1) = (n(n + 1)(n + 2))/3
+
+[Resolución](../finales/2025-08-13%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular (mesa extraordinaria) · 28 de mayo de 2025 · Ejercicio 5
 
 Demostrar si n ∈ ℕ⁺, donde 3⁴ⁿ + 9 es múltiplo de 10, si se cumple la inducción verificar para n = 5.
@@ -402,6 +419,16 @@ Demostrar por inducción Σ(i = 1 → n) i³ = (n²(n + 1)²)/4
 Demostrar por inducción matemática que 7 · 16ⁿ⁻¹ + 3 es divisible entre 5, para todo n ∈ ℕ.
 
 [Resolución](../finales/2023-08-01%20-%20final%20-%20libre/solucion.json)
+
+<a id="tema-racionales-y-reales"></a>
+
+## Números racionales y reales
+
+### Examen final regular · 13 de agosto de 2025 · Ejercicio 2
+
+Hallar k en z si 1/((k + 4)) − 1/((k − 7)) = 11/30 con k ≠ −4, 7
+
+[Resolución](../finales/2025-08-13%20-%20final%20-%20regular/solucion.json)
 
 <a id="tema-desigualdades"></a>
 
@@ -673,6 +700,12 @@ Dadas las funciones: a) determine el dominio de definición, b) la composición 
 
 ## Polinomios
 
+### Examen final regular · 13 de agosto de 2025 · Ejercicio 1
+
+Dada una ecuación polinómica de grado 4 de coeficientes reales, ¿cuántas soluciones imaginarias puede tener si una de sus raíces es real?
+
+También: Números complejos. [Resolución](../finales/2025-08-13%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 12 de marzo de 2025 · Ejercicio 3
 
 Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²), n \> 0, y además con los datos P(0) = 2n³, Q(0) = 0, Q(3) = −120, calcular R = MCM/MCD
@@ -682,6 +715,12 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final regular · 13 de agosto de 2025 · Ejercicio 1
+
+Dada una ecuación polinómica de grado 4 de coeficientes reales, ¿cuántas soluciones imaginarias puede tener si una de sus raíces es real?
+
+También: Polinomios. [Resolución](../finales/2025-08-13%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 30 de julio de 2025 · Ejercicio 4
 
