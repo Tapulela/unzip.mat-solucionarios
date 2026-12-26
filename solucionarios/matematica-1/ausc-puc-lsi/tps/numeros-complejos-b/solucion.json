@@ -9154,7 +9154,7 @@
              ]
             }
            ],
-           "nota": "a⁻ⁿ = 1/aⁿ",
+           "nota": "Potencia de exponente negativo",
            "notaColor": "producto"
           },
           {
@@ -10242,7 +10242,7 @@
            "color": "producto"
           }
          ],
-         "nota": "√(−a) = √a · √(−1)",
+         "nota": "Raíz de un producto",
          "notaColor": "producto"
         },
         {
@@ -18200,7 +18200,7 @@
           },
           ")³"
          ],
-         "nota": "a⁻ⁿ = 1/aⁿ",
+         "nota": "Potencia de exponente negativo",
          "notaColor": "producto"
         },
         {
@@ -18598,7 +18598,7 @@
            ]
           }
          ],
-         "nota": "a⁻ⁿ = 1/aⁿ",
+         "nota": "Potencia de exponente negativo",
          "notaColor": "producto"
         },
         {

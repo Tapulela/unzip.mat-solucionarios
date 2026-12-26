@@ -7266,7 +7266,7 @@
            "color": "producto"
           }
          ],
-         "nota": "√(−a) = √a · √(−1)",
+         "nota": "Raíz de un producto",
          "notaColor": "producto"
         },
         {
@@ -7387,7 +7387,7 @@
            "color": "producto"
           }
          ],
-         "nota": "√(−a) = √a · √(−1)",
+         "nota": "Raíz de un producto",
          "notaColor": "producto"
         },
         {
@@ -7532,7 +7532,7 @@
            "color": "producto"
           }
          ],
-         "nota": "√(−a) = √a · √(−1)",
+         "nota": "Raíz de un producto",
          "notaColor": "producto"
         },
         {
@@ -7629,7 +7629,7 @@
            "color": "producto"
           }
          ],
-         "nota": "√(−a) = √a · √(−1)",
+         "nota": "Raíz de un producto",
          "notaColor": "producto"
         },
         {
@@ -7787,7 +7787,7 @@
            "color": "producto"
           }
          ],
-         "nota": "√(−a) = √a · √(−1)",
+         "nota": "Raíz de un producto",
          "notaColor": "producto"
         },
         {
@@ -7954,7 +7954,7 @@
            "color": "producto"
           }
          ],
-         "nota": "√(−a) = √a · √(−1)",
+         "nota": "Raíz de un producto",
          "notaColor": "producto"
         },
         {
@@ -13298,17 +13298,14 @@
       {
        "pasos": [
         {
-         "rel": "",
-         "der": [
+         "izq": [
           {
            "frac": [
             "z₂",
             "z₃"
            ]
           }
-         ]
-        },
-        {
+         ],
          "rel": "=",
          "der": [
           "[",
@@ -13326,12 +13323,7 @@
            ]
           },
           "]"
-         ],
-         "nota": [
-          "[ρ₁; φ₁] : [ρ₂; φ₂] =",
-          "[ρ₁ : ρ₂; φ₁ − φ₂]"
-         ],
-         "notaColor": "producto"
+         ]
         },
         {
          "rel": "=",
@@ -13622,7 +13614,7 @@
          "der": [
           "[4⁴; 4π]"
          ],
-         "nota": "[ρ; φ]ⁿ = [ρⁿ; n · φ]",
+         "nota": "De Moivre",
          "notaColor": "producto"
         },
         {

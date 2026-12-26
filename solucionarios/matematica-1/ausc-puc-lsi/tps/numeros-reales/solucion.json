@@ -434,7 +434,7 @@
                     "± ",
                     "1"
                   ],
-                  "nota": "|a| = k ⇔ a = k ∨ a = −k",
+                  "nota": "Propiedad del valor absoluto",
                   "llave": true
                 },
                 {
@@ -801,7 +801,7 @@
                       ]
                     }
                   ],
-                  "nota": "|a| = k ⇔ a = k ∨ a = −k",
+                  "nota": "Propiedad del valor absoluto",
                   "llave": true
                 },
                 {
@@ -970,7 +970,7 @@
                     "± ",
                     "√27"
                   ],
-                  "nota": "|a| = k ⇔ a = k ∨ a = −k",
+                  "nota": "Propiedad del valor absoluto",
                   "llave": true
                 },
                 {
@@ -1309,7 +1309,7 @@
                       ]
                     }
                   ],
-                  "nota": "|a| = k ⇔ a = k ∨ a = −k",
+                  "nota": "Propiedad del valor absoluto",
                   "llave": true
                 },
                 {
@@ -1605,7 +1605,7 @@
                       ]
                     }
                   ],
-                  "nota": "|a| = k ⇔ a = k ∨ a = −k",
+                  "nota": "Propiedad del valor absoluto",
                   "llave": true
                 },
                 {
@@ -1888,7 +1888,7 @@
                       ]
                     }
                   ],
-                  "nota": "|a| = k ⇔ a = k ∨ a = −k",
+                  "nota": "Propiedad del valor absoluto",
                   "llave": true
                 },
                 {
@@ -2311,7 +2311,7 @@
                       ]
                     }
                   ],
-                  "nota": "|a| = k ⇔ a = k ∨ a = −k",
+                  "nota": "Propiedad del valor absoluto",
                   "llave": true
                 },
                 {
