@@ -2,21 +2,21 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 22. Ejercicios: 131. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 23. Ejercicios: 136. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 20 |
+| [Lógica proposicional](#tema-logica-proposicional) | 21 |
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 12 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 8 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 10 |
-| [Álgebra de Boole](#tema-algebra-de-boole) | 9 |
-| [Números naturales y enteros](#tema-naturales-y-enteros) | 3 |
+| [Álgebra de Boole](#tema-algebra-de-boole) | 10 |
+| [Números naturales y enteros](#tema-naturales-y-enteros) | 4 |
 | [Inducción](#tema-induccion) | 11 |
 | [Números racionales y reales](#tema-racionales-y-reales) | 1 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 8 |
-| [Sucesiones y progresiones](#tema-sucesiones) | 7 |
-| [Combinatoria](#tema-combinatoria) | 13 |
+| [Sucesiones y progresiones](#tema-sucesiones) | 8 |
+| [Combinatoria](#tema-combinatoria) | 14 |
 | [Funciones](#tema-funciones) | 15 |
 | [Polinomios](#tema-polinomios) | 3 |
 | [Números complejos](#tema-numeros-complejos) | 18 |
@@ -24,6 +24,12 @@ Exámenes: 22. Ejercicios: 131. Un ejercicio que junta varios temas aparece en c
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final regular · 11 de febrero de 2026 · Ejercicio 2
+
+Demuestre que p ↔ q NO implica lógicamente p → q
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 17 de diciembre de 2025 · Ejercicio 5
 
@@ -379,6 +385,12 @@ Sean S = {a + b · √2 / a, b ∈ ℚ} y las operaciones de adición y multipli
 
 ## Álgebra de Boole
 
+### Examen final regular · 11 de febrero de 2026 · Ejercicio 4
+
+Simplificar con leyes del álgebra de Boole. Indicar leyes aplicadas (A + B)(A' + C)(B + C)
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 17 de diciembre de 2025 · Ejercicio 3
 
 Si A es un conjunto y P(A) = {X / X ⊆ A} entonces la operación ∪, ∩ definida en P(A) determine la estructura algebraica en ambas operaciones.
@@ -439,6 +451,12 @@ Dado el siguiente esquema obtenga la función de salida (S) y simplifíquela
 <a id="tema-naturales-y-enteros"></a>
 
 ## Números naturales y enteros
+
+### Examen final regular · 11 de febrero de 2026 · Ejercicio 1
+
+Sea x + a = b con (a, b) ∈ ℤ, mostrar que x = b + (−a)
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 8 de octubre de 2025 · Ejercicio 5
 
@@ -603,6 +621,12 @@ Resolver la siguiente desigualdad: x² − x − 2 \> 0 y graficar el conjunto s
 
 ## Sucesiones y progresiones
 
+### Examen final regular · 11 de febrero de 2026 · Ejercicio 5
+
+La suma de tres términos de una P.A. es 45 y su producto es 2640 ¿Cuál es la razón positiva de la progresión?
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 30 de julio de 2025 · Ejercicio 1
 
 En una urbanización realizaron la instalación del gas natural en el año 1999. Consideramos que en ese momento se hizo la primera revisión. Sabiendo que las revisiones sucesivas se realizan cada 3 años, responde: a) ¿En qué año se realizará la décima revisión? b) ¿Cuál es el número de revisión que se realizará en el año 2035?
@@ -653,6 +677,12 @@ La suma de los 6 primeros términos de una es 9 veces la suma de los tres primer
 <a id="tema-combinatoria"></a>
 
 ## Combinatoria
+
+### Examen final regular · 11 de febrero de 2026 · Ejercicio 3
+
+Encuentre n si V₂ⁿ = 72
+
+[Resolución](../finales/2026-02-11%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 27 de agosto de 2025 · Ejercicio 2
 

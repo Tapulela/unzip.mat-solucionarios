@@ -12,6 +12,10 @@ Los ejercicios por tema están en el [banco de preguntas](../banco/finales.md).
 
 ## Índice
 
+- [Resuelto] [2026-02-11 - Final regular](2026-02-11%20-%20final%20-%20regular/) — tomado el 11/02/2026
+  - [Consigna](2026-02-11%20-%20final%20-%20regular/consigna.png)
+  - [Resolución](2026-02-11%20-%20final%20-%20regular/solucion.json)
+  - [Solo consignas](2026-02-11%20-%20final%20-%20regular/consignas.json)
 - [Resuelto] [2025-12-17 - Final regular](2025-12-17%20-%20final%20-%20regular/) — tomado el 17/12/2025
   - [Consigna](2025-12-17%20-%20final%20-%20regular/consigna.png)
   - [Resolución](2025-12-17%20-%20final%20-%20regular/solucion.json)

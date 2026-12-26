@@ -1,0 +1,74 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 11 de febrero de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 11/02/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Imagen del examen final regular del 11/02/2026 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Si x + a = b, entonces x = b + (−a)",
+   "enunciado": "Sea x + a = b con (a, b) ∈ ℤ, mostrar que x = b + (−a)",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: p ↔ q implica lógicamente p → q",
+   "enunciado": "Demuestre que p ↔ q NO implica lógicamente p → q",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Encontrar n si V₂ⁿ = 72",
+   "enunciado": "Encuentre n si V₂ⁿ = 72",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Simplificar (A + B)·(A' + C)·(B + C)",
+   "enunciado": [
+    "Simplificar con leyes del álgebra de Boole. Indicar leyes aplicadas",
+    "(A + B)(A' + C)(B + C)"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Progresión aritmética con suma 45 y producto 2640",
+   "enunciado": "La suma de tres términos de una P.A. es 45 y su producto es 2640 ¿Cuál es la razón positiva de la progresión?",
+   "bloques": []
+  }
+ ]
+}

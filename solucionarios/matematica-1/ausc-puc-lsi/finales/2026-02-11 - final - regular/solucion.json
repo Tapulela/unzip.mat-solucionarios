@@ -1,0 +1,790 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 11 de febrero de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 11/02/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Imagen del examen final regular del 11/02/2026 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "naturales-y-enteros"
+   ],
+   "marcador": "Ejercicio 1: Si x + a = b, entonces x = b + (−a)",
+   "enunciado": "Sea x + a = b con (a, b) ∈ ℤ, mostrar que x = b + (−a)",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la consigna está mal escrita: (a, b) es un par ordenado y no un número entero. Se interpreta que a y b son enteros.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "der": "Hipótesis:  x + a = b,  con a ∈ ℤ  y  b ∈ ℤ",
+       "color": "azul"
+      },
+      {
+       "der": "Tesis:  x = b + (−a)",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Como a ∈ ℤ, existe su inverso aditivo −a ∈ ℤ. Partiendo de la hipótesis:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "x + a",
+       "rel": "=",
+       "der": "b"
+      },
+      {
+       "izq": [
+        "(x + a)",
+        {
+         "t": " + (−a)",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "b",
+        {
+         "t": " + (−a)",
+         "color": "suma"
+        }
+       ],
+       "nota": "Sumar −a en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        "x + ",
+        {
+         "t": "[a + (−a)]",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": "b + (−a)",
+       "nota": "Propiedad asociativa",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "x + ",
+        {
+         "t": "0",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": "b + (−a)",
+       "nota": "Inverso aditivo",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "t": "x",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": "b + (−a)",
+       "nota": "Elemento neutro de la suma",
+       "notaColor": "suma"
+      }
+     ]
+    },
+    {
+     "texto": "Partiendo de la hipótesis se llegó a la tesis:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "Si x + a = b, entonces x = b + (−a)",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 2: p ↔ q implica lógicamente p → q",
+   "enunciado": "Demuestre que p ↔ q NO implica lógicamente p → q",
+   "bloques": [
+    {
+     "texto": "No se puede demostrar, porque p ↔ q sí implica lógicamente p → q. Una proposición implica lógicamente a otra si el condicional entre ellas es una tautología. Se arma su tabla de verdad:",
+     "color": "azul"
+    },
+    {
+     "generador": "tabla",
+     "op": {
+      "filas": [
+       {
+        "texto": "p ↔ q",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "p → q",
+        "color": "#1e1e1e"
+       },
+       {
+        "texto": "(p ↔ q) → (p → q)",
+        "color": "#1971c2"
+       }
+      ],
+      "nVars": 2,
+      "nombres": "p, q",
+      "valores": "VF",
+      "primero": "V",
+      "tamTexto": "M",
+      "fuente": "normal",
+      "intermedias": false,
+      "lineasFilas": true,
+      "colorResultado": true,
+      "clasificar": false,
+      "ocultar": false,
+      "mostrarTabla": true,
+      "simplificar": false,
+      "interruptores": false,
+      "titulos": false
+     }
+    },
+    {
+     "texto": "La última columna es siempre V: (p ↔ q) → (p → q) es una tautología. Por lo tanto, lo que afirma la consigna es falso:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "p ↔ q sí implica lógicamente p → q",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "combinatoria"
+   ],
+   "marcador": "Ejercicio 3: Encontrar n si V₂ⁿ = 72",
+   "enunciado": "Encuentre n si V₂ⁿ = 72",
+   "bloques": [
+    {
+     "texto": "V₂ⁿ son las variaciones sin repetición de n elementos tomados de a 2, con n ∈ ℕ y n ≥ 2:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "V₂ⁿ",
+       "rel": "=",
+       "der": "72"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "n!",
+          "(n − 2)!"
+         ],
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": "72",
+       "nota": "Fórmula de las variaciones",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           {
+            "t": "n · (n − 1) · ",
+            "color": "producto"
+           },
+           {
+            "t": "(n − 2)!",
+            "color": "producto",
+            "tachar": true
+           }
+          ],
+          {
+           "t": "(n − 2)!",
+           "tachar": true
+          }
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": "72",
+       "nota": "Escribir n! = n · (n − 1) · (n − 2)!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "n · (n − 1)",
+       "rel": "=",
+       "der": "72",
+       "nota": "Simplificar (n − 2)!",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "n · (n − 1)",
+       "rel": "=",
+       "der": [
+        {
+         "t": "9 · 8",
+         "color": "producto"
+        }
+       ],
+       "nota": "Escribir 72 como producto de dos naturales consecutivos",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "texto": "n y n − 1 también son naturales consecutivos, y su producto crece cuando crece n, así que hay un solo n posible:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "n = 9",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede resolver la ecuación n² − n − 72 = 0, que es más largo. Sus raíces son 9 y −8, y −8 se descarta porque n es natural.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "algebra-de-boole"
+   ],
+   "marcador": "Ejercicio 4: Simplificar (A + B)·(A' + C)·(B + C)",
+   "enunciado": [
+    "Simplificar con leyes del álgebra de Boole. Indicar leyes aplicadas",
+    "(A + B)(A' + C)(B + C)"
+   ],
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": [
+        {
+         "t": "(A + B)·(A' + C)·(B + C)",
+         "color": "producto"
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "(A + B)·(A' + C)",
+         "color": "producto"
+        }
+       ],
+       "nota": [
+        "Teorema del consenso: B + C es el",
+        "consenso de A + B y A' + C"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "der": "(A + B)·(A' + C)·(B + C) = (A + B)·(A' + C)",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: sin el teorema del consenso se llega a lo mismo, pero es más largo: se suma A·A' (que vale 0) al factor B + C, se aplica la distributividad y después la absorción total dos veces.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "sucesiones"
+   ],
+   "marcador": "Ejercicio 5: Progresión aritmética con suma 45 y producto 2640",
+   "enunciado": "La suma de tres términos de una P.A. es 45 y su producto es 2640 ¿Cuál es la razón positiva de la progresión?",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: P.A. es progresión aritmética. La consigna no dice cuáles son los tres términos: se asume que son seguidos.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Sean a₁, a₂ y a₃ los tres términos y d la razón. Como cada término es el anterior más d, se tiene que a₁ = a₂ − d y a₃ = a₂ + d.",
+     "color": "azul"
+    },
+    {
+     "seccion": "La suma es 45",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": [
+          "a₁",
+          " + a₂ + ",
+          "a₃"
+         ],
+         "der": "45",
+         "reemplazos": [
+          {
+           "de": 0,
+           "hacia": {
+            "de": 0,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 2,
+           "hacia": {
+            "de": 2,
+            "en": "izq"
+           },
+           "en": "izq"
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "t": "(a₂ − d)",
+           "color": "producto"
+          },
+          " + a₂ + ",
+          {
+           "t": "(a₂ + d)",
+           "color": "producto"
+          }
+         ],
+         "der": "45",
+         "nota": "Reemplazar a₁ = a₂ − d y a₃ = a₂ + d",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "a₂ ",
+          {
+           "t": "− d",
+           "color": "suma",
+           "tachar": true
+          },
+          " + a₂ + a₂ ",
+          {
+           "t": "+ d",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "der": "45",
+         "nota": "Quitar los paréntesis"
+        },
+        {
+         "izq": "a₂ + a₂ + a₂",
+         "der": "45",
+         "nota": "Cancelar − d + d",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "3a₂",
+           "color": "suma"
+          }
+         ],
+         "der": "45",
+         "nota": "Sumar a₂ + a₂ + a₂",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "3",
+              "tachar": true
+             },
+             "a₂"
+            ],
+            {
+             "t": "3",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            "45",
+            {
+             "t": "3",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 3 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₂",
+         "der": "15"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "El producto es 2640",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": [
+          "a₁",
+          " · a₂ · ",
+          "a₃"
+         ],
+         "der": "2640",
+         "reemplazos": [
+          {
+           "de": 0,
+           "hacia": {
+            "de": 0,
+            "a": 2,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 2,
+           "hacia": {
+            "de": 4,
+            "a": 6,
+            "en": "izq"
+           },
+           "en": "izq"
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          {
+           "t": "a₂",
+           "color": "producto"
+          },
+          {
+           "t": " − d)",
+           "color": "producto"
+          },
+          " · a₂ · ",
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          {
+           "t": "a₂",
+           "color": "producto"
+          },
+          {
+           "t": " + d)",
+           "color": "producto"
+          }
+         ],
+         "der": "2640",
+         "nota": "Reemplazar a₁ = a₂ − d y a₃ = a₂ + d",
+         "notaColor": "producto",
+         "reemplazos": [
+          {
+           "de": 1,
+           "hacia": {
+            "de": 1,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 3,
+           "hacia": {
+            "de": 3,
+            "en": "izq"
+           },
+           "en": "izq"
+          },
+          {
+           "de": 5,
+           "hacia": {
+            "de": 5,
+            "en": "izq"
+           },
+           "en": "izq"
+          }
+         ]
+        },
+        {
+         "izq": [
+          "(",
+          {
+           "t": "15",
+           "color": "producto"
+          },
+          " − d) · ",
+          {
+           "t": "15",
+           "color": "producto"
+          },
+          " · (",
+          {
+           "t": "15",
+           "color": "producto"
+          },
+          " + d)"
+         ],
+         "der": "2640",
+         "nota": "Reemplazar a₂ = 15",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "15 · ",
+           "color": "producto"
+          },
+          "(15 − d) · (15 + d)"
+         ],
+         "der": "2640",
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "15 · ",
+          {
+           "t": "(15² − d²)",
+           "color": "producto"
+          }
+         ],
+         "der": "2640",
+         "nota": "Diferencia de cuadrados",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "15 · (",
+          {
+           "t": "225",
+           "color": "producto"
+          },
+          " − d²)"
+         ],
+         "der": "2640",
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "15",
+              "tachar": true
+             },
+             " · (225 − d²)"
+            ],
+            {
+             "t": "15",
+             "color": "producto",
+             "tachar": true
+            }
+           ]
+          }
+         ],
+         "der": [
+          {
+           "frac": [
+            "2640",
+            {
+             "t": "15",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Dividir por 15 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "225 − d²",
+         "der": "176"
+        },
+        {
+         "izq": [
+          "225 − d² ",
+          {
+           "t": "− 225",
+           "color": "suma"
+          }
+         ],
+         "der": [
+          "176 ",
+          {
+           "t": "− 225",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 225 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "−d²",
+         "der": "−49"
+        },
+        {
+         "izq": [
+          "−d² · ",
+          {
+           "t": "(−1)",
+           "color": "producto"
+          }
+         ],
+         "der": [
+          "−49 · ",
+          {
+           "t": "(−1)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar por −1 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "d²",
+         "der": "49"
+        },
+        {
+         "izq": [
+          {
+           "raiz": "d²"
+          }
+         ],
+         "der": [
+          {
+           "raiz": "49"
+          }
+         ],
+         "nota": "Raíz cuadrada en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "|d|",
+         "der": "7",
+         "nota": "√(d²) = |d|",
+         "llave": true
+        },
+        {
+         "rama": "d₁",
+         "der": "7"
+        },
+        {
+         "rama": "d₂",
+         "der": "−7"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "La razón positiva de la progresión es d = 7.",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: con d = 7, los términos son 8, 15 y 22, que suman 45 y su producto es 2640. Con d = −7 son los mismos en el orden inverso.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  }
+ ]
+}
