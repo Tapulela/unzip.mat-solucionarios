@@ -1,0 +1,2562 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Resolución · 13 de agosto de 2025",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 13/08/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final libre",
+  "fuente": "Imagen del examen final libre del 13/08/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "funciones"
+   ],
+   "marcador": "Ejercicio 1: f(x) = raíz cúbica de 8x − 64",
+   "enunciado": [
+    [
+     "Para la siguiente función: f(x) = ",
+     {
+      "raiz": "8x − 64",
+      "indice": "3"
+     }
+    ],
+    "a) Determinar el dominio e imagen.",
+    "b) Intersecciones con los ejes coordenados,",
+    "c) si es par o impar."
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "Dominio e imagen",
+     "marcador": "1.a: Dominio e imagen",
+     "bloques": [
+      {
+       "seccion": "Dominio",
+       "bloques": [
+        {
+         "texto": "La raíz tiene índice 3, que es impar, así que existe para cualquier radicando, sea positivo, negativo o cero. El radicando 8x − 64 es un polinomio, que está definido para todo x real.",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "der": "Dom f = ℝ",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": "Dominio"
+      },
+      {
+       "seccion": "Imagen",
+       "bloques": [
+        {
+         "texto": "La imagen se halla con el dominio de la relación inversa. Se despeja x en función de y:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "y",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "8x − 64",
+             "indice": "3"
+            }
+           ]
+          },
+          {
+           "izq": [
+            {
+             "t": "(",
+             "color": "producto"
+            },
+            "y",
+            {
+             "t": ")³",
+             "color": "producto"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "t": "(",
+             "color": "producto"
+            },
+            {
+             "raiz": "8x − 64",
+             "indice": "3"
+            },
+            {
+             "t": ")³",
+             "color": "producto"
+            }
+           ],
+           "nota": "Elevar al cubo en ambos miembros",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "y³",
+           "rel": "=",
+           "der": "8x − 64",
+           "nota": "Simplificar la raíz y la potencia",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            "y³",
+            {
+             "t": " + 64",
+             "color": "suma"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            "8x − 64",
+            {
+             "t": " + 64",
+             "color": "suma"
+            }
+           ],
+           "nota": "Sumar 64 en ambos miembros",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "y³ + 64",
+           "rel": "=",
+           "der": "8x"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "y³ + 64",
+              {
+               "t": "8",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               {
+                "t": "8",
+                "tachar": true
+               },
+               "x"
+              ],
+              {
+               "t": "8",
+               "color": "producto",
+               "tachar": true
+              }
+             ]
+            }
+           ],
+           "nota": "Dividir ambos miembros por 8",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "y³ + 64",
+              "8"
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": "x"
+          }
+         ]
+        },
+        {
+         "texto": "Esa cuenta se puede hacer para todo y real, así que cada y real es la imagen de algún x del dominio.",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "der": "Im f = ℝ",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": "Imagen"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Intersecciones con los ejes coordenados",
+     "marcador": "1.b: Intersecciones con los ejes",
+     "bloques": [
+      {
+       "seccion": "Intersección con el eje x",
+       "bloques": [
+        {
+         "texto": "En el eje x vale y = 0, así que se resuelve f(x) = 0:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": [
+            {
+             "raiz": "8x − 64",
+             "indice": "3"
+            }
+           ],
+           "rel": "=",
+           "der": "0"
+          },
+          {
+           "izq": [
+            {
+             "t": "(",
+             "color": "producto"
+            },
+            {
+             "raiz": "8x − 64",
+             "indice": "3"
+            },
+            {
+             "t": ")³",
+             "color": "producto"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            "0",
+            {
+             "t": "³",
+             "color": "producto"
+            }
+           ],
+           "nota": "Elevar al cubo en ambos miembros",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "8x − 64",
+           "rel": "=",
+           "der": "0",
+           "nota": "Simplificar la raíz y la potencia",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            "8x − 64",
+            {
+             "t": " + 64",
+             "color": "suma"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            "0",
+            {
+             "t": " + 64",
+             "color": "suma"
+            }
+           ],
+           "nota": "Sumar 64 en ambos miembros",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "8x",
+           "rel": "=",
+           "der": "64"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              [
+               {
+                "t": "8",
+                "tachar": true
+               },
+               "x"
+              ],
+              {
+               "t": "8",
+               "color": "producto",
+               "tachar": true
+              }
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "64",
+              {
+               "t": "8",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Dividir ambos miembros por 8",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "x",
+           "rel": "=",
+           "der": "8"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "Intersección con el eje x: (8, 0)",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": "Intersección con el eje x"
+      },
+      {
+       "seccion": "Intersección con el eje y",
+       "bloques": [
+        {
+         "texto": "En el eje y vale x = 0, así que se calcula f(0):",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "f(0)",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": [
+              "8 · ",
+              {
+               "t": "0",
+               "color": "producto"
+              },
+              " − 64"
+             ],
+             "indice": "3"
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "−64",
+             "indice": "3"
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": "−4",
+           "nota": "(−4)³ = −64",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "Intersección con el eje y: (0, −4)",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": "Intersección con el eje y"
+      },
+      {
+       "texto": "Las dos intersecciones en el gráfico de f:",
+       "unir": true
+      },
+      {
+       "generador": "funcion",
+       "op": {
+        "filas": [
+         {
+          "nombre": "f",
+          "texto": "x => Math.cbrt(8*x - 64)",
+          "color": "#1971c2",
+          "puntos": "0, 8"
+         }
+        ],
+        "xMin": "-4",
+        "xMax": "12",
+        "yAuto": false,
+        "yMin": "-5",
+        "yMax": "4",
+        "tamano": "mini",
+        "escalaIgual": false,
+        "tamNumeros": "S",
+        "fuente": "normal",
+        "grosor": "normal",
+        "cuadricula": true,
+        "cuadrada": true,
+        "soloEnteros": true,
+        "ocultarNumeros": false,
+        "referencia": false,
+        "posReferencia": "arriba",
+        "marcarExtremos": false,
+        "titulos": false
+       }
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "Si es par o impar",
+     "marcador": "1.c: Paridad",
+     "bloques": [
+      {
+       "seccion": "¿Es par?",
+       "bloques": [
+        {
+         "texto": "Definición general de función par:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "texto": " ∀x: x ∈ Dom f → f(−x) = f(x)",
+         "color": "azul"
+        },
+        {
+         "texto": "Definición aplicada en el contexto de este ejercicio:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "∀x: x ∈ ℝ → ",
+            {
+             "raiz": "8 · (−x) − 64",
+             "indice": "3"
+            },
+            " = ",
+            {
+             "raiz": "8x − 64",
+             "indice": "3"
+            }
+           ],
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "texto": "Se calculan f(8) y f(−8):",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "f(8)",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": [
+              "8 · ",
+              {
+               "t": "8",
+               "color": "producto"
+              },
+              " − 64"
+             ],
+             "indice": "3"
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "0",
+             "indice": "3"
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": "0"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "izq": "f(−8)",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": [
+              "8 · ",
+              {
+               "t": "(−8)",
+               "color": "producto"
+              },
+              " − 64"
+             ],
+             "indice": "3"
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "−128",
+             "indice": "3"
+            }
+           ]
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 8  ⇒  8 ∈ ℝ → f(−8) = f(8)"
+          },
+          {
+           "rel": "",
+           "der": [
+            "x = 8  ⇒  8 ∈ ℝ → ",
+            {
+             "raiz": "−128",
+             "indice": "3"
+            },
+            " = 0"
+           ],
+           "valores": [
+            "V",
+            "F"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Para x = 8 la proposición es falsa, por lo tanto f no es par.",
+         "color": "azul"
+        }
+       ],
+       "marcador": "¿Es par?"
+      },
+      {
+       "seccion": "¿Es impar?",
+       "bloques": [
+        {
+         "texto": "Definición general de función impar:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "texto": " ∀x: x ∈ Dom f → f(−x) = −f(x)",
+         "color": "azul"
+        },
+        {
+         "texto": "Definición aplicada en el contexto de este ejercicio:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "∀x: x ∈ ℝ → ",
+            {
+             "raiz": "8 · (−x) − 64",
+             "indice": "3"
+            },
+            " = −",
+            {
+             "raiz": "8x − 64",
+             "indice": "3"
+            }
+           ],
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "texto": "Se usa x = 0, porque f(0) = −4 ya está calculado en el ítem 1.b:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "x = 0  ⇒  0 ∈ ℝ → f(−0) = −f(0)"
+          },
+          {
+           "rel": "",
+           "der": "x = 0  ⇒  0 ∈ ℝ → −4 = −(−4)"
+          },
+          {
+           "rel": "",
+           "der": "x = 0  ⇒  0 ∈ ℝ → −4 = 4",
+           "valores": [
+            "V",
+            "F"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Para x = 0 la proposición es falsa, por lo tanto f no es impar.",
+         "color": "azul"
+        }
+       ],
+       "marcador": "¿Es impar?"
+      },
+      {
+       "pasos": [
+        {
+         "der": "f no es par ni impar",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 2: Operaciones con A, B y C",
+   "enunciado": [
+    "Sean",
+    "U = {x / x ∈ ℕ ∧ x dígito},",
+    "A = {x ∈ ℕ / x impar, x < 6},",
+    "B = {x ∈ ℕ, x impar ∧ x ≥ 5} y",
+    "C = {2, 3, 5, 10}.",
+    "Hallar",
+    {
+     "grilla": [
+      "a) A ∪ B",
+      "b) B′",
+      "c) A ∩ B",
+      "d) (A ∪ B) ∩ C",
+      "e) (A ∩ C)′"
+     ]
+    }
+   ],
+   "bloques": [
+    {
+     "seccion": "Los conjuntos por extensión",
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: los dígitos son 0, 1, 2, …, 9. En este ejercicio se toma ℕ con el 0 incluido (ℕ = {0, 1, 2, 3, …}, que también se escribe ℕ₀), así que el 0 está en U.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "pasos": [
+        {
+         "der": "U = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "A son los naturales impares menores que 6. B son los elementos de U que son impares y mayores o iguales que 5:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = {1, 3, 5}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {5, 7, 9}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "texto": "Nota para el estudiante: la consigna está mal escrita, porque el universal debe contener a todos los conjuntos y 10 ∈ C pero 10 ∉ U. No cambia ningún resultado: C solo aparece en intersecciones con A o con A ∪ B, donde el 10 no está.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ],
+     "marcador": "Los conjuntos por extensión"
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "A ∪ B",
+     "marcador": "2.a: A ∪ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∪ B",
+         "rel": "=",
+         "der": "{1, 3, 5} ∪ {5, 7, 9}"
+        },
+        {
+         "rel": "=",
+         "der": "{1, 3, 5, 7, 9}",
+         "nota": "Elementos de A o de B",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∪ B = {1, 3, 5, 7, 9}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "B′",
+     "marcador": "2.b: B′",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "B′",
+         "rel": "=",
+         "der": "{x ∈ U / x ∉ B}"
+        },
+        {
+         "rel": "=",
+         "der": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9} − {5, 7, 9}",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "{0, 1, 2, 3, 4, 6, 8}",
+         "nota": "Sacar 5, 7 y 9 de U",
+         "notaColor": "producto"
+        },
+        {
+         "der": "B′ = {0, 1, 2, 3, 4, 6, 8}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "A ∩ B",
+     "marcador": "2.c: A ∩ B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A ∩ B",
+         "rel": "=",
+         "der": "{1, 3, 5} ∩ {5, 7, 9}"
+        },
+        {
+         "rel": "=",
+         "der": "{5}",
+         "nota": "Elementos comunes",
+         "notaColor": "producto"
+        },
+        {
+         "der": "A ∩ B = {5}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "enunciado": "(A ∪ B) ∩ C",
+     "marcador": "2.d: (A ∪ B) ∩ C",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "(A ∪ B) ∩ C",
+         "rel": "=",
+         "der": "{1, 3, 5, 7, 9} ∩ {2, 3, 5, 10}"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 5}",
+         "nota": "Elementos comunes",
+         "notaColor": "producto"
+        },
+        {
+         "der": "(A ∪ B) ∩ C = {3, 5}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: A ∪ B está calculado en el ítem 2.a.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "e",
+     "enunciado": "(A ∩ C)′",
+     "marcador": "2.e: (A ∩ C)′",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "(A ∩ C)′",
+         "rel": "=",
+         "der": "({1, 3, 5} ∩ {2, 3, 5, 10})′"
+        },
+        {
+         "rel": "=",
+         "der": "{3, 5}′",
+         "nota": "Elementos comunes",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9} − {3, 5}",
+         "nota": "Definición de complemento",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "{0, 1, 2, 4, 6, 7, 8, 9}",
+         "nota": "Sacar 3 y 5 de U",
+         "notaColor": "producto"
+        },
+        {
+         "der": "(A ∩ C)′ = {0, 1, 2, 4, 6, 7, 8, 9}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "desigualdades"
+   ],
+   "marcador": "Ejercicio 3: 1/(x² − 2x − 15) ≥ 1/(x² − x − 2)",
+   "enunciado": [
+    "Resolver y graficar la solución de",
+    [
+     {
+      "frac": [
+       "1",
+       "x² − 2x − 15"
+      ]
+     },
+     " ≥ ",
+     {
+      "frac": [
+       "1",
+       "x² − x − 2"
+      ]
+     }
+    ]
+   ],
+   "bloques": [
+    {
+     "seccion": "Una sola fracción",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "x² − 2x − 15"
+           ]
+          }
+         ],
+         "rel": "≥",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "x² − x − 2"
+           ]
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "x² − 2x − 15"
+           ]
+          },
+          {
+           "t": " − ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "suma"
+            },
+            {
+             "t": "x² − x − 2",
+             "color": "suma"
+            }
+           ],
+           "color": "suma"
+          }
+         ],
+         "rel": "≥",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "x² − x − 2"
+           ]
+          },
+          {
+           "t": " − ",
+           "color": "suma"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "suma"
+            },
+            {
+             "t": "x² − x − 2",
+             "color": "suma"
+            }
+           ],
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Restar la fracción de la",
+          "derecha en ambos miembros"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "x² − 2x − 15"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "1",
+            "x² − x − 2"
+           ]
+          }
+         ],
+         "rel": "≥",
+         "der": "0"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "(x² − x − 2)",
+              "color": "suma"
+             },
+             " − ",
+             {
+              "t": "(x² − 2x − 15)",
+              "color": "suma"
+             }
+            ],
+            {
+             "t": "(x² − 2x − 15)(x² − x − 2)",
+             "color": "suma"
+            }
+           ],
+           "color": "suma"
+          }
+         ],
+         "rel": "≥",
+         "der": "0",
+         "nota": "Denominador común",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "x²",
+              "tachar": true
+             },
+             " − x − 2 ",
+             {
+              "t": "− ",
+              "color": "producto"
+             },
+             {
+              "t": "x²",
+              "color": "producto",
+              "tachar": true
+             },
+             {
+              "t": " + 2x + 15",
+              "color": "producto"
+             }
+            ],
+            "(x² − 2x − 15)(x² − x − 2)"
+           ]
+          }
+         ],
+         "rel": "≥",
+         "der": "0",
+         "nota": "Distribuir el signo −",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            {
+             "t": "x + 13",
+             "color": "suma"
+            },
+            "(x² − 2x − 15)(x² − x − 2)"
+           ]
+          }
+         ],
+         "rel": "≥",
+         "der": "0",
+         "nota": "Simplificar y sumar",
+         "notaColor": "suma"
+        }
+       ]
+      }
+     ],
+     "marcador": "Una sola fracción"
+    },
+    {
+     "seccion": "Factorizar los denominadores",
+     "bloques": [
+      {
+       "texto": "Para factorizar x² − 2x − 15 se aplica descomposición, caso x² + bx + c: se buscan dos números con p + q = −2 y p · q = −15, que son 3 y −5:",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "x² − 2x − 15",
+         "rel": "=",
+         "der": "x² + (3 − 5)x − 15"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "x² ",
+          {
+           "t": "+ 3x − 5x",
+           "color": "b"
+          },
+          " − 15"
+         ],
+         "nota": "Aplicar la distributiva",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "x(",
+           "color": "caso"
+          },
+          "x ",
+          {
+           "t": "+",
+           "color": "caso"
+          },
+          " 3",
+          {
+           "t": ")",
+           "color": "caso"
+          },
+          " − 5x − 15"
+         ],
+         "nota": "Sacar factor común x en el primer grupo",
+         "notaColor": "caso"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "x(x + 3) ",
+          {
+           "t": "− 5(",
+           "color": "b"
+          },
+          "x ",
+          {
+           "t": "+",
+           "color": "b"
+          },
+          " 3",
+          {
+           "t": ")",
+           "color": "b"
+          }
+         ],
+         "nota": "Sacar factor común −5 en el segundo",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(x + 3)(",
+           "color": "producto"
+          },
+          "x ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " 5",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "nota": "Sacar factor común (x + 3)",
+         "notaColor": "producto"
+        },
+        {
+         "der": "x² − 2x − 15 = (x + 3)(x − 5)",
+         "caja": true
+        }
+       ]
+      },
+      {
+       "texto": "Para factorizar x² − x − 2 se aplica descomposición: el término lineal se arma con a y c (b = a + c, −1 = 1 + (−2)):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "x² − x − 2",
+         "rel": "=",
+         "der": "x² + (1 − 2)x − 2"
+        },
+        {
+         "rel": "=",
+         "der": "x² + x − 2x − 2",
+         "nota": "Aplicar la distributiva",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "x(",
+           "color": "caso"
+          },
+          "x ",
+          {
+           "t": "+",
+           "color": "caso"
+          },
+          " 1",
+          {
+           "t": ")",
+           "color": "caso"
+          },
+          " − 2x − 2"
+         ],
+         "nota": "Sacar factor común x en el primer grupo",
+         "notaColor": "caso"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "x(x + 1) ",
+          {
+           "t": "− 2(",
+           "color": "b"
+          },
+          "x ",
+          {
+           "t": "+",
+           "color": "b"
+          },
+          " 1",
+          {
+           "t": ")",
+           "color": "b"
+          }
+         ],
+         "nota": "Sacar factor común −2 en el segundo",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(x + 1)(",
+           "color": "producto"
+          },
+          "x ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " 2",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "nota": "Sacar factor común (x + 1)",
+         "notaColor": "producto"
+        },
+        {
+         "der": "x² − x − 2 = (x + 1)(x − 2)",
+         "caja": true
+        }
+       ]
+      }
+     ],
+     "marcador": "Factorizar los denominadores"
+    },
+    {
+     "seccion": "Signo del cociente",
+     "bloques": [
+      {
+       "texto": "Reemplazando las factorizaciones, la inecuación queda:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": [
+          {
+           "frac": [
+            "x + 13",
+            {
+             "t": "(x + 3)(x − 5)(x + 1)(x − 2)",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "rel": "≥",
+         "der": "0"
+        }
+       ]
+      },
+      {
+       "texto": "El numerador se anula en x = −13. El denominador se anula en x = −3, x = 5, x = −1 y x = 2, así que esos cuatro valores no pueden ser solución. Los cinco números dividen la recta en seis intervalos, y en cada uno se mira el signo de cada factor:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": {
+          "tabla": [
+           [
+            "",
+            "(−∞, −13)",
+            "(−13, −3)",
+            "(−3, −1)",
+            "(−1, 2)",
+            "(2, 5)",
+            "(5, ∞)"
+           ],
+           [
+            "x + 13",
+            "−",
+            "+",
+            "+",
+            "+",
+            "+",
+            "+"
+           ],
+           [
+            "x + 3",
+            "−",
+            "−",
+            "+",
+            "+",
+            "+",
+            "+"
+           ],
+           [
+            "x + 1",
+            "−",
+            "−",
+            "−",
+            "+",
+            "+",
+            "+"
+           ],
+           [
+            "x − 2",
+            "−",
+            "−",
+            "−",
+            "−",
+            "+",
+            "+"
+           ],
+           [
+            "x − 5",
+            "−",
+            "−",
+            "−",
+            "−",
+            "−",
+            "+"
+           ],
+           [
+            {
+             "t": "Cociente",
+             "color": "azul"
+            },
+            {
+             "t": "−",
+             "color": "azul"
+            },
+            {
+             "t": "+",
+             "color": "azul"
+            },
+            {
+             "t": "−",
+             "color": "azul"
+            },
+            {
+             "t": "+",
+             "color": "azul"
+            },
+            {
+             "t": "−",
+             "color": "azul"
+            },
+            {
+             "t": "+",
+             "color": "azul"
+            }
+           ]
+          ],
+          "lineas": true,
+          "alinear": "centro",
+          "columnasFijas": 1
+         }
+        }
+       ],
+       "entero": true,
+       "tam": "S"
+      },
+      {
+       "texto": "Nota para el estudiante: para saber el signo de un factor en un intervalo se reemplaza x por un número de ese intervalo. Por ejemplo, en (−1, 2) se usa x = 0, y x − 5 da 0 − 5 = −5, que es negativo. El cociente es positivo si la cantidad de factores negativos es par, y negativo si es impar.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "El cociente es mayor que 0 en (−13, −3), en (−1, 2) y en (5, ∞), y es igual a 0 en x = −13, que se incluye porque la desigualdad es ≥.",
+       "color": "azul"
+      }
+     ],
+     "marcador": "Signo del cociente"
+    },
+    {
+     "seccion": "Solución y gráfico",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "S = [−13, −3) ∪ (−1, 2) ∪ (5, ∞)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "[−13, −3) ∪ (−1, 2) ∪ (5, ∞)",
+          "color": "#1971c2"
+         }
+        ],
+        "operacion": "union",
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       }
+      },
+      {
+       "texto": "Nota para el estudiante: verificación en la inecuación de la consigna, con un valor que está en S y uno que no. Con x = 0 queda −1/15 ≥ −1/2, que es verdadero, y 0 está en S. Con x = 3 queda −1/12 ≥ 1/4, que es falso, y 3 no está en S.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ],
+     "marcador": "Solución y gráfico"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 4: Producto, forma trigonométrica y potencia",
+   "enunciado": [
+    "Dados los siguientes números complejos:",
+    [
+     "z₁ = 0,5 + i ",
+     {
+      "frac": [
+       "√3",
+       "2"
+      ]
+     },
+     " y z₂ = 2 − i 2√3"
+    ],
+    "se pide:",
+    "a) z₁ · z̅₂ resolver de forma cartesiana,",
+    "b) Representar los complejos en forma trigonométrica z₁ y z₂;",
+    "c) z₁⁴ por Moivre"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "z₁ · z̅₂ resolver de forma cartesiana",
+     "marcador": "4.a: z₁ · z₂ conjugado",
+     "bloques": [
+      {
+       "texto": "El conjugado de z₂ tiene la misma parte real y la parte imaginaria con el signo cambiado: z̅₂ = 2 + 2√3i. Además, 0,5 = 1/2."
+      },
+      {
+       "pasos": [
+        {
+         "izq": "z₁ · z̅₂",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " + ",
+          {
+           "frac": [
+            "√3",
+            "2"
+           ]
+          },
+          "i) · (2 + 2√3i)"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 + √3i + √3i + 3i²"
+         ],
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 + √3i + √3i + 3 · ",
+          {
+           "t": "(−1)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar i² = −1",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 + √3i + √3i ",
+          {
+           "t": "− 3",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(1 − 3) + (√3 + √3)i",
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Agrupar parte real",
+          "e imaginaria"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": "−2 + 2√3i"
+        },
+        {
+         "der": "z₁ · z̅₂ = −2 + 2√3i",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: los productos de la distributiva son 1/2 · 2 = 1, 1/2 · 2√3i = √3i, √3/2 i · 2 = √3i y √3/2 i · 2√3i = 3i², porque √3 · √3 = 3.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "Representar los complejos en forma trigonométrica z₁ y z₂",
+     "marcador": "4.b: Forma trigonométrica de z₁ y z₂",
+     "bloques": [
+      {
+       "seccion": "Forma trigonométrica de z₁",
+       "bloques": [
+        {
+         "texto": "Parte real a = 1/2 y parte imaginaria b = √3/2. Como a > 0 y b > 0, z₁ está en el primer cuadrante y φ = α."
+        },
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "|z₁|",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "a² + b²"
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "raiz": [
+              "(",
+              {
+               "frac": [
+                "1",
+                "2"
+               ]
+              },
+              ")² + (",
+              {
+               "frac": [
+                "√3",
+                "2"
+               ]
+              },
+              ")²"
+             ]
+            }
+           ],
+           "nota": "Reemplazar a y b",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "raiz": [
+              {
+               "frac": [
+                "1",
+                "4"
+               ]
+              },
+              " + ",
+              {
+               "frac": [
+                "3",
+                "4"
+               ]
+              }
+             ]
+            }
+           ],
+           "nota": "Resolver las potencias",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "√1"
+          },
+          {
+           "rel": "=",
+           "der": "1"
+          }
+         ]
+        },
+        {
+         "notas": "arriba",
+         "alLado": true,
+         "pasos": [
+          {
+           "izq": "α",
+           "rel": "=",
+           "der": [
+            "arctg ",
+            {
+             "frac": [
+              "|b|",
+              "|a|"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "arctg ",
+            {
+             "frac": [
+              [
+               {
+                "frac": [
+                 "√3",
+                 "2"
+                ]
+               }
+              ],
+              [
+               {
+                "frac": [
+                 "1",
+                 "2"
+                ]
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Reemplazar a y b",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "arctg ",
+            {
+             "frac": [
+              [
+               {
+                "frac": [
+                 "√3",
+                 {
+                  "t": "2",
+                  "tachar": true
+                 }
+                ]
+               },
+               {
+                "t": " · ",
+                "color": "suma"
+               },
+               {
+                "t": "2",
+                "color": "suma",
+                "tachar": true
+               }
+              ],
+              [
+               {
+                "frac": [
+                 "1",
+                 {
+                  "t": "2",
+                  "tachar": true
+                 }
+                ]
+               },
+               {
+                "t": " · ",
+                "color": "suma"
+               },
+               {
+                "t": "2",
+                "color": "suma",
+                "tachar": true
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Multiplicar numerador y denominador por 2",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": "arctg √3"
+          },
+          {
+           "rel": "=",
+           "der": "60°"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "z₁ = 1 · (cos 60° + i sen 60°)",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": "Forma trigonométrica de z₁"
+      },
+      {
+       "seccion": "Forma trigonométrica de z₂",
+       "bloques": [
+        {
+         "texto": "Parte real a = 2 y parte imaginaria b = −2√3. Como a > 0 y b < 0, z₂ está en el cuarto cuadrante y φ = 360° − α."
+        },
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "izq": "|z₂|",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "a² + b²"
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "2² + (−2√3)²"
+            }
+           ],
+           "nota": "Reemplazar a y b",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "4 + 12"
+            }
+           ],
+           "nota": "Resolver las potencias",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "√16"
+          },
+          {
+           "rel": "=",
+           "der": "4"
+          }
+         ]
+        },
+        {
+         "notas": "arriba",
+         "alLado": true,
+         "pasos": [
+          {
+           "izq": "α",
+           "rel": "=",
+           "der": [
+            "arctg ",
+            {
+             "frac": [
+              "|b|",
+              "|a|"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "arctg ",
+            {
+             "frac": [
+              "2√3",
+              "2"
+             ]
+            }
+           ],
+           "nota": "Reemplazar a y b",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "arctg √3"
+          },
+          {
+           "rel": "=",
+           "der": "60°"
+          },
+          {
+           "izq": "φ",
+           "rel": "=",
+           "der": "360° − α",
+           "seccion": true
+          },
+          {
+           "rel": "=",
+           "der": [
+            "360° − ",
+            {
+             "t": "60°",
+             "color": "producto"
+            }
+           ],
+           "nota": "Reemplazar α",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "300°"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "z₂ = 4 · (cos 300° + i sen 300°)",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ]
+        }
+       ],
+       "marcador": "Forma trigonométrica de z₂"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "enunciado": "z₁⁴ por Moivre",
+     "marcador": "4.c: z₁⁴ por De Moivre",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z₁⁴",
+         "rel": "=",
+         "der": "[1 · (cos 60° + i sen 60°)]⁴"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "1⁴ · [cos (4 · 60°) + i sen (4 · 60°)]",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "De Moivre: [ρ(cos φ + i sen φ)]ⁿ",
+          "= ρⁿ[cos (n · φ) + i sen (n · φ)]"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "1 · (cos 240° + i sen 240°)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "1 · (",
+          {
+           "t": "− ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          " + i · (",
+          {
+           "t": "− ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "√3",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          "))"
+         ],
+         "nota": "Reemplazar el coseno y el seno",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "− ",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "√3",
+            "2"
+           ]
+          },
+          "i"
+         ],
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "der": [
+          "z₁⁴ = cos 240° + i sen 240° = − ",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " − ",
+          {
+           "frac": [
+            "√3",
+            "2"
+           ]
+          },
+          "i"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 5: Clasificar y circuito lógico",
+   "enunciado": [
+    "Para las sentencias decidir si son tautologías, contingencias o contradicciones y simbolizar el circuito lógico:",
+    {
+     "grilla": [
+      "a) (p → q) ↔ ∼p ∨ q",
+      "b) [(p ∨ q) ∧ ∼p] → q"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "enunciado": "(p → q) ↔ ∼p ∨ q",
+     "marcador": "5.a: (p → q) ↔ ∼p ∨ q",
+     "bloques": [
+      {
+       "seccion": "Clasificación",
+       "bloques": [
+        {
+         "generador": "tabla",
+         "op": {
+          "filas": [
+           {
+            "texto": "p → q",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "¬p",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "¬p ∨ q",
+            "color": "#1e1e1e"
+           },
+           {
+            "texto": "(p → q) ↔ (¬p ∨ q)",
+            "color": "#1971c2"
+           }
+          ],
+          "nVars": 2,
+          "nombres": "p, q",
+          "valores": "VF",
+          "primero": "V",
+          "tamTexto": "M",
+          "fuente": "normal",
+          "intermedias": false,
+          "lineasFilas": true,
+          "colorResultado": true,
+          "clasificar": false,
+          "ocultar": false,
+          "mostrarTabla": true,
+          "simplificar": false,
+          "interruptores": false,
+          "titulos": false
+         }
+        },
+        {
+         "texto": "(p → q) ↔ (¬p ∨ q): Tautología",
+         "color": "azul"
+        }
+       ],
+       "marcador": "Clasificación"
+      },
+      {
+       "seccion": "Circuito lógico",
+       "bloques": [
+        {
+         "texto": "Los interruptores solo representan ¬, ∧ (en serie) y ∨ (en paralelo), así que primero se reduce la proposición a esos conectores:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "der": "(p → q) ↔ (¬p ∨ q)"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "(¬p ∨ q)",
+             "color": "producto"
+            },
+            " ↔ (¬p ∨ q)"
+           ],
+           "nota": [
+            "Ley del condicional:",
+            "a → b ≡ ¬a ∨ b"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "[(¬p ∨ q) → (¬p ∨ q)] ∧ [(¬p ∨ q) → (¬p ∨ q)]",
+             "color": "producto"
+            }
+           ],
+           "nota": [
+            "Ley del bicondicional:",
+            "a ↔ b ≡ (a → b) ∧ (b → a)"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "[¬(¬p ∨ q) ∨ (¬p ∨ q)] ∧ [¬(¬p ∨ q) ∨ (¬p ∨ q)]",
+             "color": "producto"
+            }
+           ],
+           "nota": [
+            "Ley del condicional:",
+            "a → b ≡ ¬a ∨ b"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "[",
+            {
+             "t": "(¬¬p ∧ ¬q)",
+             "color": "producto"
+            },
+            " ∨ (¬p ∨ q)] ∧ [",
+            {
+             "t": "(¬¬p ∧ ¬q)",
+             "color": "producto"
+            },
+            " ∨ (¬p ∨ q)]"
+           ],
+           "nota": [
+            "Ley de De Morgan:",
+            "¬(a ∨ b) ≡ ¬a ∧ ¬b"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "[(",
+            {
+             "t": "p",
+             "color": "producto"
+            },
+            " ∧ ¬q) ∨ (¬p ∨ q)] ∧ [(",
+            {
+             "t": "p",
+             "color": "producto"
+            },
+            " ∧ ¬q) ∨ (¬p ∨ q)]"
+           ],
+           "nota": [
+            "Ley de involución:",
+            "¬¬a ≡ a"
+           ],
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "texto": "Nota para el estudiante: el interruptor cerrado representa la variable y el abierto, la variable negada.",
+         "color": "gris",
+         "tam": "S",
+         "unir": true
+        },
+        {
+         "generador": "tabla",
+         "op": {
+          "filas": [
+           {
+            "texto": "[(p ∧ ¬q) ∨ (¬p ∨ q)] ∧ [(p ∧ ¬q) ∨ (¬p ∨ q)]",
+            "color": "#1e1e1e"
+           }
+          ],
+          "nVars": 2,
+          "nombres": "p, q",
+          "tamTexto": "M",
+          "fuente": "normal",
+          "intermedias": false,
+          "colorResultado": true,
+          "clasificar": false,
+          "mostrarTabla": false,
+          "simplificar": false,
+          "interruptores": true,
+          "diseno": "abierto",
+          "circuitoDe": "original",
+          "titulos": false
+         }
+        }
+       ],
+       "marcador": "Circuito lógico"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "enunciado": "[(p ∨ q) ∧ ∼p] → q",
+     "marcador": "5.b: [(p ∨ q) ∧ ∼p] → q",
+     "bloques": [
+      {
+       "seccion": "Clasificación",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "[(p ∨ q) ∧ ¬p] → q"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "[",
+            {
+             "t": "¬p ∧ (p ∨ q)",
+             "color": "producto"
+            },
+            "] → q"
+           ],
+           "nota": "Propiedad conmutativa",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "(¬p ∧ q)",
+             "color": "producto"
+            },
+            " → q"
+           ],
+           "nota": [
+            "Absorción parcial:",
+            "¬a ∧ (a ∨ b) ≡ ¬a ∧ b"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "¬(¬p ∧ q) ∨",
+             "color": "producto"
+            },
+            " q"
+           ],
+           "nota": [
+            "Ley del condicional:",
+            "a → b ≡ ¬a ∨ b"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "(¬¬p ∨ ¬q)",
+             "color": "producto"
+            },
+            " ∨ q"
+           ],
+           "nota": [
+            "Ley de De Morgan:",
+            "¬(a ∧ b) ≡ ¬a ∨ ¬b"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "(",
+            {
+             "t": "p",
+             "color": "producto"
+            },
+            " ∨ ¬q) ∨ q"
+           ],
+           "nota": [
+            "Ley de involución:",
+            "¬¬a ≡ a"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "p ∨ ¬q ∨ q",
+             "color": "producto"
+            }
+           ],
+           "nota": [
+            "Propiedad asociativa:",
+            "quitar paréntesis"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "p ∨ ",
+            {
+             "t": "(¬q ∨ q)",
+             "color": "producto"
+            }
+           ],
+           "nota": [
+            "Propiedad asociativa:",
+            "agregar paréntesis"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "p ∨ ",
+            {
+             "t": "V",
+             "color": "producto"
+            }
+           ],
+           "nota": [
+            "Ley de complemento:",
+            "¬q ∨ q ≡ V"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "V",
+             "color": "producto"
+            }
+           ],
+           "nota": [
+            "Ley de dominación:",
+            "a ∨ V ≡ V"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "der": "[(p ∨ q) ∧ ¬p] → q ≡ V",
+           "caja": "azul",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "[(p ∨ q) ∧ ¬p] → q: Tautología",
+         "color": "azul"
+        },
+        {
+         "texto": "Nota para el estudiante: acá se clasificó con las leyes del álgebra proposicional y en el ítem 5.a, con la tabla de verdad. Los dos métodos sirven para los dos ítems.",
+         "color": "gris",
+         "tam": "S"
+        }
+       ],
+       "marcador": "Clasificación"
+      },
+      {
+       "seccion": "Circuito lógico",
+       "bloques": [
+        {
+         "texto": "Se reduce la proposición de la consigna a ¬, ∧ y ∨:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "der": "[(p ∨ q) ∧ ¬p] → q"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "¬[(p ∨ q) ∧ ¬p] ∨",
+             "color": "producto"
+            },
+            " q"
+           ],
+           "nota": [
+            "Ley del condicional:",
+            "a → b ≡ ¬a ∨ b"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            {
+             "t": "[¬(p ∨ q) ∨ ¬¬p]",
+             "color": "producto"
+            },
+            " ∨ q"
+           ],
+           "nota": [
+            "Ley de De Morgan:",
+            "¬(a ∧ b) ≡ ¬a ∨ ¬b"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "[",
+            {
+             "t": "(¬p ∧ ¬q)",
+             "color": "producto"
+            },
+            " ∨ ¬¬p] ∨ q"
+           ],
+           "nota": [
+            "Ley de De Morgan:",
+            "¬(a ∨ b) ≡ ¬a ∧ ¬b"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "≡",
+           "der": [
+            "[(¬p ∧ ¬q) ∨ ",
+            {
+             "t": "p",
+             "color": "producto"
+            },
+            "] ∨ q"
+           ],
+           "nota": [
+            "Ley de involución:",
+            "¬¬a ≡ a"
+           ],
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "generador": "tabla",
+         "op": {
+          "filas": [
+           {
+            "texto": "[(¬p ∧ ¬q) ∨ p] ∨ q",
+            "color": "#1e1e1e"
+           }
+          ],
+          "nVars": 2,
+          "nombres": "p, q",
+          "tamTexto": "M",
+          "fuente": "normal",
+          "intermedias": false,
+          "colorResultado": true,
+          "clasificar": false,
+          "mostrarTabla": false,
+          "simplificar": false,
+          "interruptores": true,
+          "diseno": "abierto",
+          "circuitoDe": "original",
+          "titulos": false
+         }
+        },
+        {
+         "texto": "Nota para el estudiante: como las dos proposiciones son tautologías, en los dos circuitos la corriente pasa siempre, para cualquier valor de p y q.",
+         "color": "gris",
+         "tam": "S"
+        }
+       ],
+       "marcador": "Circuito lógico"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

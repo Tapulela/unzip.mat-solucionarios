@@ -1,0 +1,198 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Consignas · 13 de agosto de 2025",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 13/08/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final libre",
+  "fuente": "Imagen del examen final libre del 13/08/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: f(x) = raíz cúbica de 8x − 64",
+   "enunciado": [
+    [
+     "Para la siguiente función: f(x) = ",
+     {
+      "raiz": "8x − 64",
+      "indice": "3"
+     }
+    ]
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: Dominio e imagen",
+     "enunciado": "Dominio e imagen",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: Intersecciones con los ejes",
+     "enunciado": "Intersecciones con los ejes coordenados",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "1.c: Paridad",
+     "enunciado": "Si es par o impar",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Operaciones con A, B y C",
+   "enunciado": [
+    "Sean",
+    "U = {x / x ∈ ℕ ∧ x dígito},",
+    "A = {x ∈ ℕ / x impar, x < 6},",
+    "B = {x ∈ ℕ, x impar ∧ x ≥ 5} y",
+    "C = {2, 3, 5, 10}.",
+    "Hallar"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "2.a: A ∪ B",
+     "enunciado": "A ∪ B",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "2.b: B′",
+     "enunciado": "B′",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "2.c: A ∩ B",
+     "enunciado": "A ∩ B",
+     "bloques": []
+    },
+    {
+     "numero": "d",
+     "marcador": "2.d: (A ∪ B) ∩ C",
+     "enunciado": "(A ∪ B) ∩ C",
+     "bloques": []
+    },
+    {
+     "numero": "e",
+     "marcador": "2.e: (A ∩ C)′",
+     "enunciado": "(A ∩ C)′",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: 1/(x² − 2x − 15) ≥ 1/(x² − x − 2)",
+   "enunciado": [
+    "Resolver y graficar la solución de",
+    [
+     {
+      "frac": [
+       "1",
+       "x² − 2x − 15"
+      ]
+     },
+     " ≥ ",
+     {
+      "frac": [
+       "1",
+       "x² − x − 2"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Producto, forma trigonométrica y potencia",
+   "enunciado": [
+    "Dados los siguientes números complejos:",
+    [
+     "z₁ = 0,5 + i ",
+     {
+      "frac": [
+       "√3",
+       "2"
+      ]
+     },
+     " y z₂ = 2 − i 2√3"
+    ],
+    "se pide:"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: z₁ · z₂ conjugado",
+     "enunciado": "z₁ · z̅₂ resolver de forma cartesiana",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: Forma trigonométrica de z₁ y z₂",
+     "enunciado": "Representar los complejos en forma trigonométrica z₁ y z₂",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "4.c: z₁⁴ por De Moivre",
+     "enunciado": "z₁⁴ por Moivre",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Clasificar y circuito lógico",
+   "enunciado": "Para las sentencias decidir si son tautologías, contingencias o contradicciones y simbolizar el circuito lógico:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: (p → q) ↔ ∼p ∨ q",
+     "enunciado": "(p → q) ↔ ∼p ∨ q",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: [(p ∨ q) ∧ ∼p] → q",
+     "enunciado": "[(p ∨ q) ∧ ∼p] → q",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

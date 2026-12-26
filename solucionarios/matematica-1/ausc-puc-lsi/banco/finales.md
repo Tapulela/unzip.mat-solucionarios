@@ -2,28 +2,37 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 17. Ejercicios: 106. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 18. Ejercicios: 111. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 16 |
-| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 8 |
+| [Lógica proposicional](#tema-logica-proposicional) | 17 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 9 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 8 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 7 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 8 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
 | [Inducción](#tema-induccion) | 9 |
 | [Números racionales y reales](#tema-racionales-y-reales) | 1 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 6 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 7 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 7 |
 | [Combinatoria](#tema-combinatoria) | 12 |
-| [Funciones](#tema-funciones) | 12 |
+| [Funciones](#tema-funciones) | 13 |
 | [Polinomios](#tema-polinomios) | 2 |
-| [Números complejos](#tema-numeros-complejos) | 14 |
+| [Números complejos](#tema-numeros-complejos) | 15 |
 
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final libre · 13 de agosto de 2025 · Ejercicio 5
+
+Para las sentencias decidir si son tautologías, contingencias o contradicciones y simbolizar el circuito lógico: a) (p → q) ↔ ∼p ∨ q b) \[(p ∨ q) ∧ ∼p\] → q
+
+- **5.a** (p → q) ↔ ∼p ∨ q
+- **5.b** \[(p ∨ q) ∧ ∼p\] → q
+
+[Resolución](../finales/2025-08-13%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 28 de mayo de 2025 · Ejercicio 6
 
@@ -128,6 +137,18 @@ Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a 
 <a id="tema-teoria-de-conjuntos"></a>
 
 ## Teoría de conjuntos
+
+### Examen final libre · 13 de agosto de 2025 · Ejercicio 2
+
+Sean U = {x / x ∈ ℕ ∧ x dígito}, A = {x ∈ ℕ / x impar, x \< 6}, B = {x ∈ ℕ, x impar ∧ x ≥ 5} y C = {2, 3, 5, 10}. Hallar a) A ∪ B b) B′ c) A ∩ B d) (A ∪ B) ∩ C e) (A ∩ C)′
+
+- **2.a** A ∪ B
+- **2.b** B′
+- **2.c** A ∩ B
+- **2.d** (A ∪ B) ∩ C
+- **2.e** (A ∩ C)′
+
+[Resolución](../finales/2025-08-13%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final libre · 27 de marzo de 2025 · Ejercicio 3
 
@@ -434,6 +455,12 @@ Hallar k en z si 1/((k + 4)) − 1/((k − 7)) = 11/30 con k ≠ −4, 7
 
 ## Desigualdades e inecuaciones
 
+### Examen final libre · 13 de agosto de 2025 · Ejercicio 3
+
+Resolver y graficar la solución de 1/(x² − 2x − 15) ≥ 1/(x² − x − 2)
+
+[Resolución](../finales/2025-08-13%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 30 de julio de 2025 · Ejercicio 5
 
 Probar que si 0 \< x \< y entonces x \< √xy \< (x + y)/2 \< y
@@ -612,6 +639,16 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 
 ## Funciones
 
+### Examen final libre · 13 de agosto de 2025 · Ejercicio 1
+
+Para la siguiente función: f(x) = √(8x − 64) a) Determinar el dominio e imagen. b) Intersecciones con los ejes coordenados, c) si es par o impar.
+
+- **1.a** Dominio e imagen
+- **1.b** Intersecciones con los ejes coordenados
+- **1.c** Si es par o impar
+
+[Resolución](../finales/2025-08-13%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 30 de julio de 2025 · Ejercicio 3
 
 Encontrar el dominio y el rango de la siguiente función definida por secciones
@@ -721,6 +758,16 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 Dada una ecuación polinómica de grado 4 de coeficientes reales, ¿cuántas soluciones imaginarias puede tener si una de sus raíces es real?
 
 También: Polinomios. [Resolución](../finales/2025-08-13%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 13 de agosto de 2025 · Ejercicio 4
+
+Dados los siguientes números complejos: z₁ = 0,5 + i (√3)/2 y z₂ = 2 − i 2√3 se pide: a) z₁ · z̅₂ resolver de forma cartesiana, b) Representar los complejos en forma trigonométrica z₁ y z₂; c) z₁⁴ por Moivre
+
+- **4.a** z₁ · z̅₂ resolver de forma cartesiana
+- **4.b** Representar los complejos en forma trigonométrica z₁ y z₂
+- **4.c** z₁⁴ por Moivre
+
+[Resolución](../finales/2025-08-13%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 30 de julio de 2025 · Ejercicio 4
 
