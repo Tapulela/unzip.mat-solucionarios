@@ -1137,7 +1137,7 @@
        "entero": true
       },
       {
-       "texto": "Los factores repetidos se escriben una sola vez, por idempotencia (X·X = X):",
+       "texto": "Los factores repetidos se escriben una sola vez, por idempotencia:",
        "color": "azul",
        "unir": true
       },

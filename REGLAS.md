@@ -785,7 +785,8 @@ mismo bloque de pasos que la tabla. Antes de la segunda tabla va
   fila que es contraejemplo y se nombra la falacia.
 
 **Nombres de las leyes** (la nota lleva **solo el nombre**, «Ley de complemento», sin la
-fórmula genérica de la ley; vale en todos los temas)
+fórmula genérica de la ley; vale en todos los temas: «Diferencia de cuadrados», sin
+«(u + v)(u − v) = u² − v²») *(validador)*
 
 - Sacar factor común (p ∧ q) ∨ (p ∧ r) ≡ p ∧ (q ∨ r): **inversa distributiva** (no
   «distributiva»). «Distributiva» es solo el sentido en que se reparte.
@@ -1255,7 +1256,8 @@ separada de la del máximo común divisor, así queda claro dónde empieza.
   (si el denominador es imaginario puro,
   «Denominador: multiplicar»). Desde ahí, el denominador sigue en renglones
   sucesivos, uno por paso:
-  1. distribuir la potencia: (di)² = d² · i² (si d = ±1 queda i², y no hace falta);
+  1. distribuir la potencia, (di)² = d² · i², con la nota «Distribuir la potencia» (si
+     d = ±1 queda i², y no hace falta);
   2. reemplazar i² = (−1), con el paréntesis;
   3. resolver las potencias, el producto y la suma (c² + d²).
   Nunca la fórmula c² + d² directamente. Después, agrupar y separar la parte real y la

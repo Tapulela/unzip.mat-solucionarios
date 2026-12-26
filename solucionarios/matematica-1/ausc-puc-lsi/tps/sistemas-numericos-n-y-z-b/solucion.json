@@ -1689,10 +1689,7 @@
           },
           ")²"
          ],
-         "nota": [
-          "Trinomio cuadrado perfecto con a = k y b = 1:",
-          "a² + 2ab + b² = (a + b)²"
-         ],
+         "nota": "Trinomio cuadrado perfecto",
          "notaColor": "producto",
          "caja": "azul"
         }
@@ -3912,10 +3909,7 @@
           },
           ")²"
          ],
-         "nota": [
-          "Trinomio cuadrado perfecto con a = k y b = 1:",
-          "a² + 2ab + b² = (a + b)²"
-         ],
+         "nota": "Trinomio cuadrado perfecto",
          "notaColor": "producto",
          "caja": "azul"
         }

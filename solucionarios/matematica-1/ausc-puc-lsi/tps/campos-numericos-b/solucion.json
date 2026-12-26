@@ -1133,10 +1133,7 @@
         },
         ")²"
        ],
-       "nota": [
-        "Trinomio cuadrado perfecto con a = k y b = 1:",
-        "a² + 2ab + b² = (a + b)²"
-       ],
+       "nota": "Trinomio cuadrado perfecto",
        "notaColor": "producto",
        "caja": "azul"
       }
@@ -1479,10 +1476,7 @@
          ]
         }
        ],
-       "nota": [
-        "Cuadrado de un binomio:",
-        "a² + 2ab + b² = (a + b)²"
-       ],
+       "nota": "Cuadrado de un binomio",
        "notaColor": "producto"
       },
       {
@@ -3650,10 +3644,7 @@
        "izq": "25x² + 20x + 4",
        "rel": "<",
        "der": "x(x − 6)",
-       "nota": [
-        "Cuadrado de un binomio:",
-        "(a + b)² = a² + 2ab + b²"
-       ],
+       "nota": "Cuadrado de un binomio",
        "notaColor": "producto"
       },
       {
@@ -5751,10 +5742,7 @@
          ],
          "rel": "<",
          "der": "0",
-         "nota": [
-          "Diferencia de cuadrados:",
-          "a² − b² = (a − b)(a + b)"
-         ],
+         "nota": "Diferencia de cuadrados",
          "notaColor": "producto"
         }
        ]

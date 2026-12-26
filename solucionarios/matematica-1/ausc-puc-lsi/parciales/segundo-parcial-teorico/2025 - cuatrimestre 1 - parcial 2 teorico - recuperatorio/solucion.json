@@ -549,10 +549,7 @@
           },
           " + 5"
          ],
-         "nota": [
-          "Trinomio cuadrado perfecto:",
-          "x² + 4x + 4 = (x + 2)²"
-         ],
+         "nota": "Trinomio cuadrado perfecto",
          "notaColor": "producto"
         }
        ]
@@ -1378,7 +1375,7 @@
           },
           " + b²"
          ],
-         "nota": "Cuadrado de un binomio: (u − v)² = u² − 2uv + v²",
+         "nota": "Cuadrado de un binomio",
          "notaColor": "producto"
         },
         {
@@ -2555,10 +2552,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Cuadrado de un binomio:",
-          "(u − v)² = u² − 2uv + v²"
-         ],
+         "nota": "Cuadrado de un binomio",
          "notaColor": "producto"
         },
         {
@@ -2608,10 +2602,7 @@
            "color": "producto"
           }
          ],
-         "nota": [
-          "Trinomio cuadrado perfecto:",
-          "u² + 2uv + v² = (u + v)²"
-         ],
+         "nota": "Trinomio cuadrado perfecto",
          "notaColor": "producto"
         },
         {

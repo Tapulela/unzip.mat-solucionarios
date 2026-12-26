@@ -1860,8 +1860,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -2159,8 +2158,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -2181,7 +2179,7 @@
            ]
           }
          ],
-         "nota": "Distribuir la potencia: (di)² = d² · i²",
+         "nota": "Distribuir la potencia",
          "notaColor": "producto"
         },
         {
@@ -2484,8 +2482,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -2759,8 +2756,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -3059,8 +3055,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: multiplicar",
-          "(di) · (−di) = −(di)²"
+          "Denominador: multiplicar"
          ],
          "notaColor": "producto"
         },
@@ -3260,8 +3255,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -3559,8 +3553,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -3581,7 +3574,7 @@
            ]
           }
          ],
-         "nota": "Distribuir la potencia: (di)² = d² · i²",
+         "nota": "Distribuir la potencia",
          "notaColor": "producto"
         },
         {
@@ -3867,8 +3860,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: multiplicar",
-          "(di) · (−di) = −(di)²"
+          "Denominador: multiplicar"
          ],
          "notaColor": "producto"
         },
@@ -4068,8 +4060,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -4338,8 +4329,7 @@
          ],
          "nota": [
           "Numerador: 1 · −3i",
-          "Denominador: multiplicar",
-          "(di) · (−di) = −(di)²"
+          "Denominador: multiplicar"
          ],
          "notaColor": "producto"
         },
@@ -4360,7 +4350,7 @@
            ]
           }
          ],
-         "nota": "Distribuir la potencia: (di)² = d² · i²",
+         "nota": "Distribuir la potencia",
          "notaColor": "producto"
         },
         {
@@ -4532,8 +4522,7 @@
          ],
          "nota": [
           "Numerador: 1 · (1 − i)",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -4742,8 +4731,7 @@
          ],
          "nota": [
           "Numerador: 1 · (2 − 3i)",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -4764,7 +4752,7 @@
            ]
           }
          ],
-         "nota": "Distribuir la potencia: (di)² = d² · i²",
+         "nota": "Distribuir la potencia",
          "notaColor": "producto"
         },
         {
@@ -4972,8 +4960,7 @@
          ],
          "nota": [
           "Numerador: 1 · (1 + i)",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -5182,8 +5169,7 @@
          ],
          "nota": [
           "Numerador: 1 · (−2 − i)",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -5393,8 +5379,7 @@
          ],
          "nota": [
           "Numerador: 1 · −i",
-          "Denominador: multiplicar",
-          "(di) · (−di) = −(di)²"
+          "Denominador: multiplicar"
          ],
          "notaColor": "producto"
         },
@@ -5948,8 +5933,7 @@
          ],
          "nota": [
           "Numerador: 1 · −i",
-          "Denominador: multiplicar",
-          "(di) · (−di) = −(di)²"
+          "Denominador: multiplicar"
          ],
          "notaColor": "producto"
         },
@@ -6215,8 +6199,7 @@
          ],
          "nota": [
           "Numerador: 1 · i",
-          "Denominador: multiplicar",
-          "(di) · (−di) = −(di)²"
+          "Denominador: multiplicar"
          ],
          "notaColor": "producto"
         },
@@ -6516,8 +6499,7 @@
          ],
          "nota": [
           "Numerador: 1 · −i",
-          "Denominador: multiplicar",
-          "(di) · (−di) = −(di)²"
+          "Denominador: multiplicar"
          ],
          "notaColor": "producto"
         },
@@ -7399,8 +7381,7 @@
          ],
          "nota": [
           "Numerador: 1 · i",
-          "Denominador: multiplicar",
-          "(di) · (−di) = −(di)²"
+          "Denominador: multiplicar"
          ],
          "notaColor": "producto"
         },
@@ -7665,8 +7646,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -7997,8 +7977,7 @@
            ],
            "nota": [
             "Numerador: distributiva",
-            "Denominador: multiplicar",
-            "(di) · (−di) = −(di)²"
+            "Denominador: multiplicar"
            ],
            "notaColor": "producto"
           },
@@ -8162,8 +8141,7 @@
            ],
            "nota": [
             "Numerador: distributiva",
-            "Denominador: diferencia de cuadrados",
-            "(c + di)(c − di) = c² − (di)²"
+            "Denominador: diferencia de cuadrados"
            ],
            "notaColor": "producto"
           },
@@ -8184,7 +8162,7 @@
              ]
             }
            ],
-           "nota": "Distribuir la potencia: (di)² = d² · i²",
+           "nota": "Distribuir la potencia",
            "notaColor": "producto"
           },
           {
@@ -8657,7 +8635,7 @@
            ],
            "nota": [
             "i¹² = (i⁴)³ y potencia de",
-            "exponente negativo: a⁻ⁿ = 1/aⁿ"
+            "exponente negativo"
            ],
            "notaColor": "producto"
           },
@@ -8787,8 +8765,7 @@
            ],
            "nota": [
             "Numerador: distributiva",
-            "Denominador: diferencia de cuadrados",
-            "(c + di)(c − di) = c² − (di)²"
+            "Denominador: diferencia de cuadrados"
            ],
            "notaColor": "producto"
           },
@@ -9307,8 +9284,7 @@
            ],
            "nota": [
             "Numerador: distributiva",
-            "Denominador: diferencia de cuadrados",
-            "(c + di)(c − di) = c² − (di)²"
+            "Denominador: diferencia de cuadrados"
            ],
            "notaColor": "producto"
           },
@@ -9820,8 +9796,7 @@
            ],
            "nota": [
             "Numerador: distributiva",
-            "Denominador: multiplicar",
-            "(di) · (−di) = −(di)²"
+            "Denominador: multiplicar"
            ],
            "notaColor": "producto"
           },
@@ -9842,7 +9817,7 @@
              ]
             }
            ],
-           "nota": "Distribuir la potencia: (di)² = d² · i²",
+           "nota": "Distribuir la potencia",
            "notaColor": "producto"
           },
           {
@@ -11060,8 +11035,7 @@
           "de": 1,
           "a": 3,
           "texto": [
-           "Diferencia de cuadrados:",
-           "(u − v)(u + v) = u² − v²"
+           "Diferencia de cuadrados"
           ],
           "color": "producto",
           "en": "izq"
@@ -11159,8 +11133,7 @@
           "de": 1,
           "a": 3,
           "texto": [
-           "Diferencia de cuadrados:",
-           "(u − v)(u + v) = u² − v²"
+           "Diferencia de cuadrados"
           ],
           "color": "producto",
           "en": "izq"
@@ -11358,7 +11331,7 @@
          "izq": "x² − i²",
          "rel": "=",
          "der": "0",
-         "nota": "Diferencia de cuadrados: (u − v)(u + v) = u² − v²",
+         "nota": "Diferencia de cuadrados",
          "notaColor": "producto"
         },
         {
@@ -17308,7 +17281,7 @@
      "enunciado": "(1 − i)⁴",
      "bloques": [
       {
-       "texto": "Método: forma polar, porque con De Moivre la potencia sale en un paso: [ρ; φ]ⁿ = [ρⁿ; n · φ]."
+       "texto": "Método: forma polar, porque con De Moivre la potencia sale en un paso."
       },
       {
        "pasos": [
@@ -17715,8 +17688,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -18011,8 +17983,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: multiplicar",
-          "(di) · (−di) = −(di)²"
+          "Denominador: multiplicar"
          ],
          "notaColor": "producto"
         },
@@ -18033,7 +18004,7 @@
            ]
           }
          ],
-         "nota": "Distribuir la potencia: (di)² = d² · i²",
+         "nota": "Distribuir la potencia",
          "notaColor": "producto"
         },
         {
@@ -18380,7 +18351,7 @@
      "enunciado": "(−2 + 2√3i)⁶",
      "bloques": [
       {
-       "texto": "Método: forma polar, porque con De Moivre la potencia sale en un paso: [ρ; φ]ⁿ = [ρⁿ; n · φ]."
+       "texto": "Método: forma polar, porque con De Moivre la potencia sale en un paso."
       },
       {
        "texto": "Primero se escribe −2 + 2√3i en forma polar:"
@@ -18721,7 +18692,7 @@
      "enunciado": "(4 − 4√3i)³",
      "bloques": [
       {
-       "texto": "Método: forma polar, porque con De Moivre la potencia sale en un paso: [ρ; φ]ⁿ = [ρⁿ; n · φ]."
+       "texto": "Método: forma polar, porque con De Moivre la potencia sale en un paso."
       },
       {
        "texto": "Primero se escribe 4 − 4√3i en forma polar:"
@@ -18927,7 +18898,7 @@
      "enunciado": "(−2 + 2√3i)⁴",
      "bloques": [
       {
-       "texto": "Método: forma polar, porque con De Moivre la potencia sale en un paso: [ρ; φ]ⁿ = [ρⁿ; n · φ]."
+       "texto": "Método: forma polar, porque con De Moivre la potencia sale en un paso."
       },
       {
        "texto": "Primero se escribe −2 + 2√3i en forma polar:"
@@ -19300,8 +19271,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -19921,8 +19891,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },
@@ -19941,7 +19910,7 @@
            ]
           }
          ],
-         "nota": "Distribuir la potencia: (di)² = d² · i²",
+         "nota": "Distribuir la potencia",
          "notaColor": "producto"
         },
         {
@@ -20273,8 +20242,7 @@
          ],
          "nota": [
           "Numerador: distributiva",
-          "Denominador: diferencia de cuadrados",
-          "(c + di)(c − di) = c² − (di)²"
+          "Denominador: diferencia de cuadrados"
          ],
          "notaColor": "producto"
         },

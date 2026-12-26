@@ -142,6 +142,9 @@ function reglas(sol, av) {
       if (m[1] === "premisas" || (t[m.index - 1] === "{" && /^\s*\//.test(t.slice(m.index + m[0].length)))) continue;
       av(donde, `clase de equivalencia «${m[0]}» sin la otra notación: escribir «${m[0]} = K_{${m[1]}}»` + R("D3"));
     }
+    // D1: las leyes y propiedades se nombran, sin la fórmula genérica
+    if (/^(Cuadrado de un binomio|Diferencia de cuadrados|Trinomio cuadrado perfecto|Distribuir la potencia|Módulo de un[a]? (cociente|producto|potencia))( con [^:]*)?:/.test(t) || /diferencia de cuadrados,$/.test(t))
+      av(donde, "la propiedad se nombra, sin la fórmula genérica" + R("D1"));
     // D5: el teorema del consenso no se aplica directamente (en una nota para el estudiante sí se nombra)
     if (/consenso/i.test(t) && /\.nota(\[\d+\])?$/.test(r)) av(donde, "el teorema del consenso no se aplica directamente: el término se quita paso a paso (identidad, complemento, distributividad, conmutatividad y absorción total)" + R("D5"));
     if (/absorci[óo]n(?! (total|parcial))/i.test(t)) av(donde, "la absorción lleva su tipo: «absorción total» o «absorción parcial»" + R("D1, D2"));

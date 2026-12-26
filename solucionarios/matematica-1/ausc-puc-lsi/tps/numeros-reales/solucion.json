@@ -412,10 +412,7 @@
                   "izq": "(x − 8)²",
                   "rel": "=",
                   "der": "−63 + 64",
-                  "nota": [
-                    "Trinomio cuadrado perfecto:",
-                    "a² − 2ab + b² = (a − b)²"
-                  ],
+                  "nota": "Trinomio cuadrado perfecto",
                   "notaColor": "producto"
                 },
                 {
@@ -706,10 +703,7 @@
                       ]
                     }
                   ],
-                  "nota": [
-                    "Trinomio cuadrado perfecto:",
-                    "a² − 2ab + b² = (a − b)²"
-                  ],
+                  "nota": "Trinomio cuadrado perfecto",
                   "notaColor": "producto"
                 },
                 {
@@ -954,10 +948,7 @@
                   "izq": "(x − 6)²",
                   "rel": "=",
                   "der": "−9 + 36",
-                  "nota": [
-                    "Trinomio cuadrado perfecto:",
-                    "a² − 2ab + b² = (a − b)²"
-                  ],
+                  "nota": "Trinomio cuadrado perfecto",
                   "notaColor": "producto"
                 },
                 {
@@ -1218,10 +1209,7 @@
                       ]
                     }
                   ],
-                  "nota": [
-                    "Trinomio cuadrado perfecto:",
-                    "a² + 2ab + b² = (a + b)²"
-                  ],
+                  "nota": "Trinomio cuadrado perfecto",
                   "notaColor": "producto"
                 },
                 {
@@ -1520,10 +1508,7 @@
                       ]
                     }
                   ],
-                  "nota": [
-                    "Trinomio cuadrado perfecto:",
-                    "a² − 2ab + b² = (a − b)²"
-                  ],
+                  "nota": "Trinomio cuadrado perfecto",
                   "notaColor": "producto"
                 },
                 {
@@ -1803,10 +1788,7 @@
                       ]
                     }
                   ],
-                  "nota": [
-                    "Trinomio cuadrado perfecto:",
-                    "a² + 2ab + b² = (a + b)²"
-                  ],
+                  "nota": "Trinomio cuadrado perfecto",
                   "notaColor": "producto"
                 },
                 {
@@ -2232,10 +2214,7 @@
                       ]
                     }
                   ],
-                  "nota": [
-                    "Trinomio cuadrado perfecto:",
-                    "a² − 2ab + b² = (a − b)²"
-                  ],
+                  "nota": "Trinomio cuadrado perfecto",
                   "notaColor": "producto"
                 },
                 {
@@ -3785,10 +3764,7 @@
               "izq": "9x² + 12x + 4",
               "rel": "<",
               "der": "x(x − 6)",
-              "nota": [
-                "Cuadrado de un binomio:",
-                "(a + b)² = a² + 2ab + b²"
-              ],
+              "nota": "Cuadrado de un binomio",
               "notaColor": "producto"
             },
             {
@@ -5925,10 +5901,7 @@
                   ],
                   "rel": "<",
                   "der": "0",
-                  "nota": [
-                    "Diferencia de cuadrados:",
-                    "a² − b² = (a − b)(a + b)"
-                  ],
+                  "nota": "Diferencia de cuadrados",
                   "notaColor": "producto"
                 }
               ]
