@@ -2,24 +2,24 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 24. Ejercicios: 141. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 25. Ejercicios: 146. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
 | [Lógica proposicional](#tema-logica-proposicional) | 22 |
-| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 13 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 14 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 9 |
-| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 10 |
+| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 11 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 10 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 4 |
-| [Inducción](#tema-induccion) | 11 |
+| [Inducción](#tema-induccion) | 12 |
 | [Números racionales y reales](#tema-racionales-y-reales) | 1 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 9 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 10 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 9 |
 | [Combinatoria](#tema-combinatoria) | 14 |
 | [Funciones](#tema-funciones) | 15 |
 | [Polinomios](#tema-polinomios) | 4 |
-| [Números complejos](#tema-numeros-complejos) | 19 |
+| [Números complejos](#tema-numeros-complejos) | 20 |
 
 <a id="tema-logica-proposicional"></a>
 
@@ -175,6 +175,12 @@ Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a 
 <a id="tema-teoria-de-conjuntos"></a>
 
 ## Teoría de conjuntos
+
+### Examen final regular · 25 de febrero de 2026 · Ejercicio 4
+
+Sean A, B y D subconjuntos del universo U, donde se cumple que: A ∩ Bᶜ = ∅ D ⊂ B Simplifique \[(A ∩ B) ∩ (A ∪ D)\] ∩ (D − B)
+
+[Resolución](../finales/2026-02-25%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 11 de febrero de 2026 · Ejercicio 1
 
@@ -348,6 +354,15 @@ En el conjunto de los números reales ℝ definimos la relación S por: aSb ⇔ 
 
 ## Estructuras algebraicas
 
+### Examen final regular · 25 de febrero de 2026 · Ejercicio 5
+
+Si a ∗ b = 3a + 2b + 1 y a # b = a² − ab + b² a) Determine las estructuras algebraicas de ∗ y # b) Halle n en 4 # n = 2 ∗ n
+
+- **5.a** Determine las estructuras algebraicas de ∗ y #
+- **5.b** Halle n en 4 # n = 2 ∗ n
+
+[Resolución](../finales/2026-02-25%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 17 de diciembre de 2025 · Ejercicio 3
 
 Si A es un conjunto y P(A) = {X / X ⊆ A} entonces la operación ∪, ∩ definida en P(A) determine la estructura algebraica en ambas operaciones.
@@ -507,6 +522,12 @@ También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final
 
 ## Inducción
 
+### Examen final regular · 25 de febrero de 2026 · Ejercicio 3
+
+Probar por inducción que ∀n ∈ ℕ: 1² + 2² + 3² + … + n² = (n(n + 1)(2n + 1))/6
+
+[Resolución](../finales/2026-02-25%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 17 de diciembre de 2025 · Ejercicio 2
 
 Probar que, ∀n ∈ ℕ: 1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2) = (n(n + 1)(2n + 7))/6
@@ -586,6 +607,12 @@ Hallar k en z si 1/((k + 4)) − 1/((k − 7)) = 11/30 con k ≠ −4, 7
 <a id="tema-desigualdades"></a>
 
 ## Desigualdades e inecuaciones
+
+### Examen final regular · 25 de febrero de 2026 · Ejercicio 1
+
+Si −1 ≤ 2x + 3 \< 5, halle la variación de 5x − 4
+
+[Resolución](../finales/2026-02-25%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 11 de febrero de 2026 · Ejercicio 4
 
@@ -951,6 +978,12 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final regular · 25 de febrero de 2026 · Ejercicio 2
+
+Determine m, n ∈ ℝ tal que z = 1 + i sea raíz de la ecuación z⁵ + mz³ + n = 0
+
+[Resolución](../finales/2026-02-25%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 11 de febrero de 2026 · Ejercicio 5
 

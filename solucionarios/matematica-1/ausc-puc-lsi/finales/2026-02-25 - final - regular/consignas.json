@@ -1,0 +1,107 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 25 de febrero de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 25/02/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Imagen del examen final regular del 25/02/2026 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Variación de 5x − 4 si −1 ≤ 2x + 3 < 5",
+   "enunciado": "Si −1 ≤ 2x + 3 < 5, halle la variación de 5x − 4",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: m y n para que 1 + i sea raíz de z⁵ + mz³ + n = 0",
+   "enunciado": [
+    "Determine m, n ∈ ℝ tal que z = 1 + i sea raíz de la ecuación",
+    "z⁵ + mz³ + n = 0"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Inducción, 1² + 2² + 3² + … + n²",
+   "enunciado": [
+    "Probar por inducción que ∀n ∈ ℕ:",
+    [
+     "1² + 2² + 3² + … + n² = ",
+     {
+      "frac": [
+       "n(n + 1)(2n + 1)",
+       "6"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Simplificar [(A ∩ B) ∩ (A ∪ D)] ∩ (D − B)",
+   "enunciado": [
+    "Sean A, B y D subconjuntos del universo U, donde se cumple que:",
+    "A ∩ Bᶜ = ∅",
+    "D ⊂ B",
+    "Simplifique [(A ∩ B) ∩ (A ∪ D)] ∩ (D − B)"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: a ∗ b = 3a + 2b + 1 y a # b = a² − ab + b²",
+   "enunciado": [
+    "Si",
+    "a ∗ b = 3a + 2b + 1",
+    "y a # b = a² − ab + b²"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: Estructuras de ∗ y #",
+     "enunciado": "Determine las estructuras algebraicas de ∗ y #",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: 4 # n = 2 ∗ n",
+     "enunciado": "Halle n en 4 # n = 2 ∗ n",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}
