@@ -1,0 +1,107 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 11 de marzo de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 11/03/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen final regular del 11/03/2026 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Transeúntes de la calle Florida",
+   "enunciado": "De una muestra de 200 transeúntes en la calle Florida se determinó lo siguiente: 60 eran mudos, 70 cantantes callejeros y 90 eran ciegos, de estos últimos 20 eran mudos y 30 eran cantantes callejeros. ¿Cuántos de los que son cantantes callejeros no eran ni mudos ni ciegos?",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Rango de R = {(x, y) ∈ ℝ² : x² − 3y − x²y = 0}",
+   "enunciado": [
+    "Hallar el rango de la relación",
+    "R = {(x, y) ∈ ℝ² : x² − 3y − x²y = 0}"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Valor de verdad con P(∅)",
+   "enunciado": "Determine el valor de verdad y justifique:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "3.a: P(∅) = {{∅}}",
+     "enunciado": "P(∅) = {{∅}}",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "3.b: ∅ ∈ P(∅)",
+     "enunciado": "∅ ∈ P(∅)",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "3.c: ∅ ⊂ P(∅)",
+     "enunciado": "∅ ⊂ P(∅)",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: x² − √(k − 3)x + 5 > 0 para todo x ∈ ℤ",
+   "enunciado": [
+    "Determine cuántos valores enteros de k satisfacen la siguiente inecuación para que se verifique para todo x ∈ ℤ.",
+    "x² − √(k − 3)x + 5 > 0"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Inducción, 1² + 3² + 5² + … + (2n − 1)²",
+   "enunciado": [
+    "Verifique por inducción que",
+    [
+     "1² + 3² + 5² + … + (2n − 1)² = ",
+     {
+      "frac": [
+       "n(4n² − 1)",
+       "3"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  }
+ ]
+}

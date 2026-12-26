@@ -2,19 +2,19 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 25. Ejercicios: 146. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 26. Ejercicios: 151. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
 | [Lógica proposicional](#tema-logica-proposicional) | 22 |
-| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 14 |
-| [Relaciones binarias](#tema-relaciones-binarias) | 9 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 16 |
+| [Relaciones binarias](#tema-relaciones-binarias) | 10 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 11 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 10 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 4 |
-| [Inducción](#tema-induccion) | 12 |
+| [Inducción](#tema-induccion) | 13 |
 | [Números racionales y reales](#tema-racionales-y-reales) | 1 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 10 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 11 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 9 |
 | [Combinatoria](#tema-combinatoria) | 14 |
 | [Funciones](#tema-funciones) | 15 |
@@ -176,6 +176,22 @@ Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a 
 
 ## Teoría de conjuntos
 
+### Examen final regular · 11 de marzo de 2026 · Ejercicio 1
+
+De una muestra de 200 transeúntes en la calle Florida se determinó lo siguiente: 60 eran mudos, 70 cantantes callejeros y 90 eran ciegos, de estos últimos 20 eran mudos y 30 eran cantantes callejeros. ¿Cuántos de los que son cantantes callejeros no eran ni mudos ni ciegos?
+
+[Resolución](../finales/2026-03-11%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 11 de marzo de 2026 · Ejercicio 3
+
+Determine el valor de verdad y justifique: a) P(∅) = {{∅}} b) ∅ ∈ P(∅) c) ∅ ⊂ P(∅)
+
+- **3.a** P(∅) = {{∅}}
+- **3.b** ∅ ∈ P(∅)
+- **3.c** ∅ ⊂ P(∅)
+
+[Resolución](../finales/2026-03-11%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 25 de febrero de 2026 · Ejercicio 4
 
 Sean A, B y D subconjuntos del universo U, donde se cumple que: A ∩ Bᶜ = ∅ D ⊂ B Simplifique \[(A ∩ B) ∩ (A ∪ D)\] ∩ (D − B)
@@ -282,6 +298,12 @@ En una empresa trabajan 20 personas de las cuales 13 son casadas y 11 son profes
 <a id="tema-relaciones-binarias"></a>
 
 ## Relaciones binarias
+
+### Examen final regular · 11 de marzo de 2026 · Ejercicio 2
+
+Hallar el rango de la relación R = {(x, y) ∈ ℝ² : x² − 3y − x²y = 0}
+
+[Resolución](../finales/2026-03-11%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 11 de febrero de 2026 · Ejercicio 2
 
@@ -522,6 +544,12 @@ También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final
 
 ## Inducción
 
+### Examen final regular · 11 de marzo de 2026 · Ejercicio 5
+
+Verifique por inducción que 1² + 3² + 5² + … + (2n − 1)² = (n(4n² − 1))/3
+
+[Resolución](../finales/2026-03-11%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 25 de febrero de 2026 · Ejercicio 3
 
 Probar por inducción que ∀n ∈ ℕ: 1² + 2² + 3² + … + n² = (n(n + 1)(2n + 1))/6
@@ -607,6 +635,12 @@ Hallar k en z si 1/((k + 4)) − 1/((k − 7)) = 11/30 con k ≠ −4, 7
 <a id="tema-desigualdades"></a>
 
 ## Desigualdades e inecuaciones
+
+### Examen final regular · 11 de marzo de 2026 · Ejercicio 4
+
+Determine cuántos valores enteros de k satisfacen la siguiente inecuación para que se verifique para todo x ∈ ℤ. x² − √(k − 3)x + 5 \> 0
+
+[Resolución](../finales/2026-03-11%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 25 de febrero de 2026 · Ejercicio 1
 
