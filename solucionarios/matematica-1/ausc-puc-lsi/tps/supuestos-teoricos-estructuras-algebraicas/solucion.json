@@ -6168,14 +6168,10 @@
            ]
           },
           {
-           "texto": "Por lo tanto a ∗ b = 3(3kl) − 1 ∈ S₂.",
+           "texto": "Por lo tanto a ∗ b = 3(3kl) − 1 ∈ S₂, y se cumple la condición de subanillo.",
            "color": "azul"
           }
          ]
-        },
-        {
-         "texto": "Se cumple la condición de subanillo. Queda demostrado que S₂ es un subanillo de (ℤ, ∘, ∗).",
-         "color": "azul"
         },
         {
          "pasos": [

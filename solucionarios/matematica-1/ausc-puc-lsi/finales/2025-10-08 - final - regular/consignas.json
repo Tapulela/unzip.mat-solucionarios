@@ -1,0 +1,71 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 8 de octubre de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 08/10/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Imagen del examen final regular del 08/10/2025, mesa extraordinaria (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Simplificar ¬[p ∨ (¬q ∧ s)] ∨ [p ∧ (¬p ∨ q)]",
+   "enunciado": "Mediante el álgebra de proposiciones simplificar la siguiente proposición compuesta y realice circuito resultante:\n¬[p ∨ (¬q ∧ s)] ∨ [p ∧ (¬p ∨ q)]",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Estructura con a ∗ b = a − b + 8 y a # b = a · b en ℤ",
+   "enunciado": "Estudiar en (ℤ, ∗) la estructura considerando que\na ∗ b = a − b + 8\ny a # b = a · b",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Cantidad de elementos de A × B",
+   "enunciado": "Dados dos conjuntos A y B, donde (A ∪ B) tiene 28 subconjuntos más que (A ∩ B) que tiene 2 elementos, además (B − A) tiene 3 subconjuntos propios ¿Cuántos elementos tiene A × B?",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Dominio de f(x) = √(2 + x − x²) y de su inversa",
+   "enunciado": "Sea la función f(x) = √(2 + x − x²) Hallar el dominio de f y f⁻¹, si es posible (sino explique)",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Número capicúa de tres cifras",
+   "enunciado": "Calcular la suma de las tres cifras de un número capicúa de tres cifras, que es igual a 23 veces la suma de sus cifras diferentes.",
+   "bloques": []
+  }
+ ]
+}

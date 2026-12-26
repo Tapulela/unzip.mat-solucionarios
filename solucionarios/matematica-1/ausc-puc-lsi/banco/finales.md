@@ -2,28 +2,34 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 20. Ejercicios: 121. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 21. Ejercicios: 126. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 18 |
-| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 10 |
+| [Lógica proposicional](#tema-logica-proposicional) | 19 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 11 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 8 |
-| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 8 |
+| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 9 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 8 |
-| [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
+| [Números naturales y enteros](#tema-naturales-y-enteros) | 3 |
 | [Inducción](#tema-induccion) | 10 |
 | [Números racionales y reales](#tema-racionales-y-reales) | 1 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 8 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 7 |
 | [Combinatoria](#tema-combinatoria) | 13 |
-| [Funciones](#tema-funciones) | 14 |
+| [Funciones](#tema-funciones) | 15 |
 | [Polinomios](#tema-polinomios) | 3 |
 | [Números complejos](#tema-numeros-complejos) | 17 |
 
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final regular · 8 de octubre de 2025 · Ejercicio 1
+
+Mediante el álgebra de proposiciones simplificar la siguiente proposición compuesta y realice circuito resultante: ¬\[p ∨ (¬q ∧ s)\] ∨ \[p ∧ (¬p ∨ q)\]
+
+[Resolución](../finales/2025-10-08%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 27 de agosto de 2025 · Ejercicio 1
 
@@ -146,6 +152,12 @@ Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a 
 <a id="tema-teoria-de-conjuntos"></a>
 
 ## Teoría de conjuntos
+
+### Examen final regular · 8 de octubre de 2025 · Ejercicio 3
+
+Dados dos conjuntos A y B, donde (A ∪ B) tiene 28 subconjuntos más que (A ∩ B) que tiene 2 elementos, además (B − A) tiene 3 subconjuntos propios ¿Cuántos elementos tiene A × B?
+
+[Resolución](../finales/2025-10-08%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 27 de agosto de 2025 · Ejercicio 2
 
@@ -288,6 +300,12 @@ En el conjunto de los números reales ℝ definimos la relación S por: aSb ⇔ 
 
 ## Estructuras algebraicas
 
+### Examen final regular · 8 de octubre de 2025 · Ejercicio 2
+
+Estudiar en (ℤ, ∗) la estructura considerando que a ∗ b = a − b + 8 y a # b = a · b
+
+[Resolución](../finales/2025-10-08%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 27 de agosto de 2025 · Ejercicio 3
 
 (ℝ × ℝ, +, ∗) tal que (a, b) + (c, d) = (a + c, b + d) y (a, b) ∗ (c, d) = (ac, bd) Determine la estructura dadas las leyes
@@ -394,6 +412,12 @@ Dado el siguiente esquema obtenga la función de salida (S) y simplifíquela
 <a id="tema-naturales-y-enteros"></a>
 
 ## Números naturales y enteros
+
+### Examen final regular · 8 de octubre de 2025 · Ejercicio 5
+
+Calcular la suma de las tres cifras de un número capicúa de tres cifras, que es igual a 23 veces la suma de sus cifras diferentes.
+
+[Resolución](../finales/2025-10-08%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 12 de febrero de 2025 · Ejercicio 3
 
@@ -683,6 +707,12 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 <a id="tema-funciones"></a>
 
 ## Funciones
+
+### Examen final regular · 8 de octubre de 2025 · Ejercicio 4
+
+Sea la función f(x) = √(2 + x − x²) Hallar el dominio de f y f⁻¹, si es posible (sino explique)
+
+[Resolución](../finales/2025-10-08%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 27 de agosto de 2025 · Ejercicio 1
 

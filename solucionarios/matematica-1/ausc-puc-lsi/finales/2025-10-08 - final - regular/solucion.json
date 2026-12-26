@@ -1,0 +1,1876 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 8 de octubre de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 08/10/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Imagen del examen final regular del 08/10/2025, mesa extraordinaria (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 1: Simplificar ¬[p ∨ (¬q ∧ s)] ∨ [p ∧ (¬p ∨ q)]",
+   "enunciado": "Mediante el álgebra de proposiciones simplificar la siguiente proposición compuesta y realice circuito resultante:\n¬[p ∨ (¬q ∧ s)] ∨ [p ∧ (¬p ∨ q)]",
+   "bloques": [
+    {
+     "seccion": "Simplificación",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "¬[p ∨ (¬q ∧ s)] ∨ [p ∧ (¬p ∨ q)]"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "¬[p ∨ (¬q ∧ s)] ∨ ",
+          {
+           "t": "(p ∧ q)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Absorción parcial",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "[¬p ∧ ¬(¬q ∧ s)]",
+           "color": "producto"
+          },
+          " ∨ (p ∧ q)"
+         ],
+         "nota": "Ley de De Morgan",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "[¬p ∧ ",
+          {
+           "t": "(¬¬q ∨ ¬s)",
+           "color": "producto"
+          },
+          "] ∨ (p ∧ q)"
+         ],
+         "nota": "Ley de De Morgan",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "[¬p ∧ (",
+          {
+           "t": "q",
+           "color": "producto"
+          },
+          " ∨ ¬s)] ∨ (p ∧ q)"
+         ],
+         "nota": "Ley de involución",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "(¬p ∧ q) ∨ (¬p ∧ ¬s)",
+           "color": "producto"
+          },
+          " ∨ (p ∧ q)"
+         ],
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "(¬p ∧ q) ∨ ",
+          {
+           "t": "(p ∧ q) ∨ (¬p ∧ ¬s)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "[(¬p ∨ p) ∧ q]",
+           "color": "producto"
+          },
+          " ∨ (¬p ∧ ¬s)"
+         ],
+         "nota": "Inversa distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "(",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ q) ∨ (¬p ∧ ¬s)"
+         ],
+         "nota": "Ley de complemento",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "q",
+           "color": "producto"
+          },
+          " ∨ (¬p ∧ ¬s)"
+         ],
+         "nota": "Ley de identidad",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "¬[p ∨ (¬q ∧ s)] ∨ [p ∧ (¬p ∨ q)] ≡ q ∨ (¬p ∧ ¬s)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ],
+     "marcador": true
+    },
+    {
+     "seccion": "Circuito resultante",
+     "bloques": [
+      {
+       "texto": "El interruptor q va en paralelo con el bloque ¬p ∧ ¬s (¬p en serie con ¬s).",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Nota para el estudiante: el interruptor cerrado representa la variable y el abierto, la variable negada.",
+       "color": "gris",
+       "tam": "S",
+       "unir": true
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "q ∨ (¬p ∧ ¬s)",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, q, s",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "colorResultado": true,
+        "clasificar": false,
+        "mostrarTabla": false,
+        "simplificar": false,
+        "interruptores": true,
+        "diseno": "abierto",
+        "circuitoDe": "original",
+        "titulos": false
+       }
+      }
+     ],
+     "marcador": true
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "estructuras-algebraicas"
+   ],
+   "marcador": "Ejercicio 2: Estructura con a ∗ b = a − b + 8 y a # b = a · b en ℤ",
+   "enunciado": "Estudiar en (ℤ, ∗) la estructura considerando que\na ∗ b = a − b + 8\ny a # b = a · b",
+   "bloques": [
+    {
+     "texto": "La consigna nombra (ℤ, ∗) pero define dos operaciones, así que se estudia la terna (ℤ, ∗, #): cada operación por separado y la propiedad distributiva de # con respecto de ∗.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: (A, +, ∗) es un anillo si (A, +) es un grupo abeliano, (A, ∗) es un semigrupo y ∗ es distributiva con respecto de +. Para ver que (ℤ, ∗, #) no es un anillo alcanza con mostrar que ∗ no es asociativa, que es más corto. Acá se analizan todas las propiedades porque la consigna pide estudiar la estructura.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Primera parte: (ℤ, ∗) con a ∗ b = a − b + 8",
+     "bloques": [
+      {
+       "seccion": "Análisis de la ley de composición interna",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y: x ∈ A ∧ y ∈ A → x ∗ y ∈ A",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀a, b: a ∈ ℤ ∧ b ∈ ℤ → a ∗ b ∈ ℤ",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Es decir:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀a, b: a ∈ ℤ ∧ b ∈ ℤ → a − b + 8 ∈ ℤ",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "La propiedad se cumple y debe demostrarse.",
+         "color": "azul"
+        },
+        {
+         "seccion": "Demostración",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "der": "Hipótesis:  a ∈ ℤ  y  b ∈ ℤ",
+             "color": "azul"
+            },
+            {
+             "der": "Tesis:  a − b + 8 ∈ ℤ",
+             "color": "azul"
+            }
+           ]
+          },
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "a ∗ b"
+            },
+            {
+             "rel": "=",
+             "der": "a − b + 8",
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true
+          },
+          {
+           "pasos": [
+            {
+             "der": "→ a y b son enteros, por hipótesis.",
+             "color": "azul"
+            },
+            {
+             "der": "→ a − b va a ser entero, dado que la resta de enteros es entera.",
+             "color": "azul"
+            },
+            {
+             "der": "→ 8 es entero.",
+             "color": "azul"
+            },
+            {
+             "der": "→ a − b + 8 también será entero, porque la suma de enteros es entera.",
+             "color": "azul"
+            }
+           ]
+          },
+          {
+           "texto": "Por lo tanto a ∗ b ∈ ℤ. Queda demostrado que ∗ es ley de composición interna en ℤ. Se cumple.",
+           "color": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la propiedad asociativa",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y, z ∈ A: x ∗ (y ∗ z) = (x ∗ y) ∗ z",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀a, b, c ∈ ℤ: a ∗ (b ∗ c) = (a ∗ b) ∗ c",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Miembro izquierdo",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "a ∗ (b ∗ c)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "a ∗ ",
+              {
+               "t": "(b − c + 8)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de ∗ en b ∗ c",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "a ",
+              {
+               "t": "− (b − c + 8) + 8",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "a ",
+              {
+               "t": "− b + c − 8",
+               "color": "producto"
+              },
+              " + 8"
+             ],
+             "nota": "Quitar el paréntesis",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "a − b + c",
+             "nota": "Resolver −8 + 8",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ]
+        },
+        {
+         "seccion": "Miembro derecho",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "(a ∗ b) ∗ c"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(a − b + 8)",
+               "color": "producto"
+              },
+              " ∗ c"
+             ],
+             "nota": "Definición de ∗ en a ∗ b",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "(a − b + 8) ",
+              {
+               "t": "− c + 8",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "a − b + 8 − c + 8",
+             "nota": "Quitar el paréntesis",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "a − b − c + 16",
+             "nota": "Resolver 8 + 8",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a − b + c ≠ a − b − c + 16"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Los dos miembros son distintos, por lo tanto ∗ no es asociativa. No se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la propiedad conmutativa",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y ∈ A: x ∗ y = y ∗ x",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀a, b ∈ ℤ: a ∗ b = b ∗ a",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Miembro izquierdo",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "a ∗ b"
+            },
+            {
+             "rel": "=",
+             "der": "a − b + 8",
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ]
+        },
+        {
+         "seccion": "Miembro derecho",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "b ∗ a"
+            },
+            {
+             "rel": "=",
+             "der": "b − a + 8",
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "a − b + 8 ≠ b − a + 8"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Los dos miembros son distintos, por lo tanto ∗ no es conmutativa. No se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la existencia de elemento neutro",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∃e ∈ A / ∀x ∈ A: x ∗ e = e ∗ x = x",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∃e ∈ ℤ / ∀a ∈ ℤ: a ∗ e = e ∗ a = a",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Elemento neutro por derecha",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "a ∗ e",
+             "rel": "=",
+             "der": "a"
+            },
+            {
+             "izq": "a − e + 8",
+             "rel": "=",
+             "der": "a",
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            },
+            {
+             "izq": [
+              "a − e + 8 ",
+              {
+               "t": "− a + e",
+               "color": "suma"
+              }
+             ],
+             "rel": "=",
+             "der": [
+              "a ",
+              {
+               "t": "− a + e",
+               "color": "suma"
+              }
+             ],
+             "nota": "Restar a y sumar e en los dos miembros",
+             "notaColor": "suma"
+            },
+            {
+             "izq": "8",
+             "rel": "=",
+             "der": "e"
+            }
+           ],
+           "entero": true
+          }
+         ]
+        },
+        {
+         "texto": "Elemento neutro por izquierda: ∗ no es conmutativa, así que se analiza en su propia sección.",
+         "color": "azul"
+        },
+        {
+         "seccion": "Elemento neutro por izquierda",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "e ∗ a",
+             "rel": "=",
+             "der": "a"
+            },
+            {
+             "izq": "e − a + 8",
+             "rel": "=",
+             "der": "a",
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            },
+            {
+             "izq": [
+              "e − a + 8 ",
+              {
+               "t": "+ a − 8",
+               "color": "suma"
+              }
+             ],
+             "rel": "=",
+             "der": [
+              "a ",
+              {
+               "t": "+ a − 8",
+               "color": "suma"
+              }
+             ],
+             "nota": "Sumar a y restar 8 en los dos miembros",
+             "notaColor": "suma"
+            },
+            {
+             "izq": "e",
+             "rel": "=",
+             "der": "2a − 8"
+            }
+           ],
+           "entero": true
+          }
+         ]
+        },
+        {
+         "texto": "Por izquierda, e depende de a, así que no hay neutro por izquierda. e = 8 solo es neutro por derecha, por lo tanto ∗ no tiene elemento neutro. No se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la existencia de elemento inverso",
+       "bloques": [
+        {
+         "texto": "Como no existe elemento neutro, el elemento inverso no está definido. No se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "(ℤ, ∗) es un monoide",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": {
+      "titulo": "Primera parte: (ℤ, ∗)",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Segunda parte: (ℤ, #) con a # b = a · b",
+     "bloques": [
+      {
+       "texto": "# es el producto usual de los números enteros, y se cumplen sus propiedades: es ley de composición interna, asociativa, conmutativa y tiene elemento neutro e = 1.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Análisis de la existencia de elemento inverso",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x ∈ A, ∃x' ∈ A / x ∗ x' = x' ∗ x = e",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀a ∈ ℤ, ∃a' ∈ ℤ / a # a' = a' # a = 1",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "La propiedad no se cumple. Se muestra con a = 2:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "2 # a'",
+           "rel": "=",
+           "der": "1"
+          },
+          {
+           "izq": "2 · a'",
+           "rel": "=",
+           "der": "1",
+           "nota": "Definición de #",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            {
+             "t": "2",
+             "tachar": true
+            },
+            " · a'",
+            {
+             "t": " · ",
+             "color": "producto"
+            },
+            {
+             "frac": [
+              "1",
+              {
+               "t": "2",
+               "tachar": true
+              }
+             ],
+             "color": "producto"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            "1",
+            {
+             "t": " · ",
+             "color": "producto"
+            },
+            {
+             "frac": [
+              "1",
+              "2"
+             ],
+             "color": "producto"
+            }
+           ],
+           "nota": "Multiplicar los dos miembros por 1/2",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "a'",
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "1",
+              "2"
+             ]
+            }
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "El único valor posible no es entero, así que 2 no tiene inverso en ℤ. No se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "(ℤ, #) es un semigrupo conmutativo con elemento neutro",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ],
+     "marcador": {
+      "titulo": "Segunda parte: (ℤ, #)",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Tercera parte: # es distributiva con respecto de ∗",
+     "bloques": [
+      {
+       "seccion": "Análisis de la propiedad distributiva por izquierda",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y, z ∈ A: x ∗ (y + z) = (x ∗ y) + (x ∗ z)",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀a, b, c ∈ ℤ: a # (b ∗ c) = (a # b) ∗ (a # c)",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Miembro izquierdo",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "a # (b ∗ c)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "a # ",
+              {
+               "t": "(b − c + 8)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de ∗ en b ∗ c",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "a · (b − c + 8)",
+             "nota": "Definición de #",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "ab − ac + 8a",
+             "nota": "Propiedad distributiva",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ]
+        },
+        {
+         "seccion": "Miembro derecho",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "(a # b) ∗ (a # c)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "ab",
+               "color": "producto"
+              },
+              " ∗ ",
+              {
+               "t": "ac",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de #",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "ab − ac + 8",
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "ab − ac + 8a ≠ ab − ac + 8"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Los dos miembros son distintos, por lo tanto # no es distributiva por izquierda con respecto de ∗. No se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Análisis de la propiedad distributiva por derecha: como # es conmutativa, los dos miembros son los mismos que por izquierda, así que tampoco se cumple.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Tercera parte: distributividad",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Estructura",
+     "bloques": [
+      {
+       "texto": "Resumen de propiedades:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "(ℤ, ∗):   ",
+          {
+           "marca": "ok"
+          },
+          " L.C.I.   ",
+          {
+           "marca": "mal"
+          },
+          " Asociativa   ",
+          {
+           "marca": "mal"
+          },
+          " Conmutativa   ",
+          {
+           "marca": "mal"
+          },
+          " Neutro   ",
+          {
+           "marca": "mal"
+          },
+          " Inverso"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          "(ℤ, #):   ",
+          {
+           "marca": "ok"
+          },
+          " L.C.I.   ",
+          {
+           "marca": "ok"
+          },
+          " Asociativa   ",
+          {
+           "marca": "ok"
+          },
+          " Conmutativa   ",
+          {
+           "marca": "ok"
+          },
+          " Neutro   ",
+          {
+           "marca": "mal"
+          },
+          " Inverso"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "mal"
+          },
+          " # es distributiva con respecto de ∗"
+         ]
+        }
+       ],
+       "entero": true,
+       "tam": "S"
+      },
+      {
+       "texto": "(ℤ, ∗) no es un grupo abeliano y # no es distributiva con respecto de ∗, así que la terna no es un anillo (ni un cuerpo).",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "(ℤ, ∗) es un monoide, y (ℤ, ∗, #) no es un anillo",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ],
+     "marcador": {
+      "titulo": "Estructura",
+      "nivel": 2
+     }
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 3: Cantidad de elementos de A × B",
+   "enunciado": "Dados dos conjuntos A y B, donde (A ∪ B) tiene 28 subconjuntos más que (A ∩ B) que tiene 2 elementos, además (B − A) tiene 3 subconjuntos propios ¿Cuántos elementos tiene A × B?",
+   "bloques": [
+    {
+     "texto": "Un conjunto con n elementos tiene 2ⁿ subconjuntos.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Elementos de A ∪ B",
+     "bloques": [
+      {
+       "texto": "A ∩ B tiene 2 elementos, así que tiene 2² = 4 subconjuntos. A ∪ B tiene 28 más: 4 + 28 = 32 subconjuntos. Si n = |A ∪ B|:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "2ⁿ",
+         "rel": "=",
+         "der": "32"
+        },
+        {
+         "izq": "2ⁿ",
+         "rel": "=",
+         "der": [
+          {
+           "t": "2⁵",
+           "color": "producto"
+          }
+         ],
+         "nota": "Escribir 32 = 2⁵",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "log₂",
+           "color": "producto"
+          },
+          "(2ⁿ)"
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "log₂",
+           "color": "producto"
+          },
+          "(2⁵)"
+         ],
+         "nota": "Aplicar log₂ en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n",
+         "rel": "=",
+         "der": "5"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "|A ∪ B| = 5",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Elementos de B − A",
+     "bloques": [
+      {
+       "texto": "Los subconjuntos propios de un conjunto son todos sus subconjuntos salvo él mismo. B − A tiene 3 subconjuntos propios, así que tiene 3 + 1 = 4 subconjuntos. Si m = |B − A|:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "2ᵐ",
+         "rel": "=",
+         "der": "4"
+        },
+        {
+         "izq": "2ᵐ",
+         "rel": "=",
+         "der": [
+          {
+           "t": "2²",
+           "color": "producto"
+          }
+         ],
+         "nota": "Escribir 4 = 2²",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "log₂",
+           "color": "producto"
+          },
+          "(2ᵐ)"
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "log₂",
+           "color": "producto"
+          },
+          "(2²)"
+         ],
+         "nota": "Aplicar log₂ en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "m",
+         "rel": "=",
+         "der": "2"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "|B − A| = 2",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Elementos de A × B",
+     "bloques": [
+      {
+       "texto": "A son los elementos de A ∪ B que no están en B − A, y B se forma con los de A ∩ B y los de B − A:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|A|",
+         "rel": "=",
+         "der": "|A ∪ B| − |B − A|"
+        },
+        {
+         "rel": "=",
+         "der": "5 − 2"
+        },
+        {
+         "rel": "=",
+         "der": "3"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|B|",
+         "rel": "=",
+         "der": "|A ∩ B| + |B − A|"
+        },
+        {
+         "rel": "=",
+         "der": "2 + 2"
+        },
+        {
+         "rel": "=",
+         "der": "4"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "generador": "venn",
+       "op": {
+        "nombres": "A, B",
+        "filas": [
+         {
+          "texto": "solo A = 1"
+         },
+         {
+          "texto": "|A ∩ B| = 2"
+         },
+         {
+          "texto": "solo B = 2"
+         }
+        ],
+        "variables": "",
+        "mostrar": "planteo",
+        "tamano": "chico",
+        "tamTexto": "M",
+        "cardinales": "no",
+        "trazos": "distintos",
+        "colores": false,
+        "datos": false,
+        "referencias": false,
+        "ecuaciones": false,
+        "pasos": false,
+        "textos": "debajo",
+        "titulos": false
+       }
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|A × B|",
+         "rel": "=",
+         "der": "|A| · |B|"
+        },
+        {
+         "rel": "=",
+         "der": "3 · 4"
+        },
+        {
+         "rel": "=",
+         "der": "12"
+        },
+        {
+         "der": "A × B tiene 12 elementos.",
+         "color": "azul",
+         "caja": "azul",
+         "libre": true
+        }
+       ],
+       "alLado": "centro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "funciones"
+   ],
+   "marcador": "Ejercicio 4: Dominio de f(x) = √(2 + x − x²) y de su inversa",
+   "enunciado": "Sea la función f(x) = √(2 + x − x²) Hallar el dominio de f y f⁻¹, si es posible (sino explique)",
+   "bloques": [
+    {
+     "seccion": "Dominio de f",
+     "bloques": [
+      {
+       "texto": "El radicando de una raíz cuadrada no puede ser negativo:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "2 + x − x²",
+         "rel": "≥",
+         "der": "0"
+        },
+        {
+         "izq": [
+          {
+           "t": "−x² + x + 2",
+           "color": "producto"
+          }
+         ],
+         "rel": "≥",
+         "der": "0",
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Para factorizar −x² + x + 2 se aplica descomposición: el término lineal se arma con a y c\n(b = a + c, 1 = −1 + 2):",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "−x² + x + 2"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−x² ",
+          {
+           "t": "+ (−1 + 2)x",
+           "color": "suma"
+          },
+          " + 2"
+         ],
+         "nota": "Escribir x como (−1 + 2)x",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−x² ",
+          {
+           "t": "− x + 2x",
+           "color": "b"
+          },
+          " + 2"
+         ],
+         "nota": "Aplicar la propiedad distributiva",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "−x(",
+           "color": "caso"
+          },
+          "x ",
+          {
+           "t": "+",
+           "color": "caso"
+          },
+          " 1",
+          {
+           "t": ")",
+           "color": "caso"
+          },
+          " + 2x + 2"
+         ],
+         "nota": "Sacar factor común −x",
+         "notaColor": "caso"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "−x(x + 1) ",
+          {
+           "t": "+ 2(",
+           "color": "b"
+          },
+          "x ",
+          {
+           "t": "+",
+           "color": "b"
+          },
+          " 1",
+          {
+           "t": ")",
+           "color": "b"
+          }
+         ],
+         "nota": "Sacar factor común 2",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(x + 1)(",
+           "color": "producto"
+          },
+          "−x ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " 2",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "nota": "Sacar factor común (x + 1)",
+         "notaColor": "producto",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Reemplazando la factorización, la inecuación queda:",
+       "unir": true
+      },
+      {
+       "generador": "inecuaciones2",
+       "op": {
+        "filas": [
+         {
+          "texto": "(x + 1)(−x + 2) ≥ 0",
+          "color": "#1971c2"
+         }
+        ],
+        "notas": false,
+        "recta": true,
+        "estiloRecta": "lineas",
+        "colorLineas": true,
+        "tamTexto": "S",
+        "fuente": "normal"
+       }
+      },
+      {
+       "pasos": [
+        {
+         "der": "Dom f = [−1, 2]",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "generador": "recta",
+       "op": {
+        "filas": [
+         {
+          "texto": "[−1, 2]",
+          "color": "#1971c2"
+         }
+        ],
+        "estilo": "lineas",
+        "mostrarUnion": false,
+        "mostrarResultado": false,
+        "titulos": false,
+        "referencia": false,
+        "largo": "corta",
+        "tamExtremos": "M",
+        "margenIzq": 10,
+        "margenDer": 10
+       },
+       "alLado": "centro"
+      }
+     ],
+     "marcador": true
+    },
+    {
+     "seccion": "Dominio de f⁻¹",
+     "bloques": [
+      {
+       "texto": "Una función tiene inversa si es biyectiva; en particular, tiene que ser inyectiva:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a, b ∈ Dom f ∧ f(a) = f(b) → a = b",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a, b ∈ [−1, 2] ∧ f(a) = f(b) → a = b",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a, b ∈ [−1, 2] ∧ √(2 + a − a²) = √(2 + b − b²) → a = b",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(−1)",
+         "rel": "=",
+         "der": "√(2 + (−1) − (−1)²)"
+        },
+        {
+         "rel": "=",
+         "der": "√(2 − 1 − 1)",
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "√0"
+        },
+        {
+         "rel": "=",
+         "der": "0"
+        }
+       ],
+       "notas": "arriba"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(2)",
+         "rel": "=",
+         "der": "√(2 + 2 − 2²)"
+        },
+        {
+         "rel": "=",
+         "der": "√(2 + 2 − 4)",
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "√0"
+        },
+        {
+         "rel": "=",
+         "der": "0"
+        }
+       ],
+       "notas": "arriba",
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "a = −1, b = 2  ⇒  −1, 2 ∈ [−1, 2] ∧ f(−1) = f(2) → −1 = 2"
+        },
+        {
+         "rel": "",
+         "der": "a = −1, b = 2  ⇒  −1, 2 ∈ [−1, 2] ∧ 0 = 0 → −1 = 2",
+         "valores": [
+          "V",
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para a = −1 y b = 2 la proposición es falsa: f no es inyectiva, por lo tanto no es biyectiva y no tiene función inversa. Como f⁻¹ no existe, no es posible hallar su dominio.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "f no tiene función inversa: no existe el dominio de f⁻¹",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ],
+     "marcador": true
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "naturales-y-enteros"
+   ],
+   "marcador": "Ejercicio 5: Número capicúa de tres cifras",
+   "enunciado": "Calcular la suma de las tres cifras de un número capicúa de tres cifras, que es igual a 23 veces la suma de sus cifras diferentes.",
+   "bloques": [
+    {
+     "texto": "Un número capicúa de tres cifras tiene la forma aba: la primera y la última cifra son iguales. a y b son cifras distintas, con a entre 1 y 9 y b entre 0 y 9. Su valor es 100a + 10b + a, y es igual a 23 veces la suma de a y b:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "100a + 10b + a",
+       "rel": "=",
+       "der": "23 · (a + b)"
+      },
+      {
+       "izq": [
+        {
+         "t": "101a",
+         "color": "suma"
+        },
+        " + 10b"
+       ],
+       "rel": "=",
+       "der": "23 · (a + b)",
+       "nota": "Sumar 100a + a",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "101a + 10b",
+       "rel": "=",
+       "der": [
+        {
+         "t": "23a + 23b",
+         "color": "producto"
+        }
+       ],
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "101a + 10b ",
+        {
+         "t": "− 23a − 10b",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "23a + 23b ",
+        {
+         "t": "− 23a − 10b",
+         "color": "suma"
+        }
+       ],
+       "nota": "Restar 23a y 10b en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "78a",
+       "rel": "=",
+       "der": "13b"
+      },
+      {
+       "izq": [
+        "78a",
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "frac": [
+          "1",
+          "13"
+         ],
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "t": "13",
+         "tachar": true
+        },
+        "b",
+        {
+         "t": " · ",
+         "color": "producto"
+        },
+        {
+         "frac": [
+          "1",
+          {
+           "t": "13",
+           "tachar": true
+          }
+         ],
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar los dos miembros por 1/13",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "6a",
+       "rel": "=",
+       "der": "b"
+      }
+     ]
+    },
+    {
+     "texto": "Si a = 1, b = 6 · 1 = 6. Si a es 2 o más, 6a es 12 o más y b no es una cifra. El número es 161, y la suma de sus tres cifras es:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "1 + 6 + 1",
+       "rel": "=",
+       "der": "8"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "La suma de las tres cifras del número capicúa (161) es 8.",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: verificación: las cifras diferentes de 161 son 1 y 6, y 23 · (1 + 6) = 23 · 7 = 161.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  }
+ ]
+}

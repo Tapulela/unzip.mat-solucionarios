@@ -940,11 +940,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Distributividad:",
-            "X + Y·Z =",
-            "(X + Y)·(X + Z)"
-           ],
+           "nota": "Distributividad",
            "notaColor": "producto"
           },
           {
@@ -3312,10 +3308,7 @@
              "color": "producto"
             }
            ],
-           "nota": [
-            "Distributividad:",
-            "(C + X)·(C + Y) = C + X·Y"
-           ],
+           "nota": "Inversa distributiva",
            "notaColor": "producto"
           },
           {

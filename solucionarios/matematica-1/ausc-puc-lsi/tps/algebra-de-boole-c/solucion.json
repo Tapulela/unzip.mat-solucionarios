@@ -2340,10 +2340,7 @@
          "color": "producto"
         }
        ],
-       "nota": [
-        "Distributividad:",
-        "X + Y·Z = (X + Y)·(X + Z)"
-       ],
+       "nota": "Distributividad",
        "notaColor": "producto"
       },
       {
@@ -2457,7 +2454,7 @@
           },
           "·(c + a)"
          ],
-         "nota": "Distributividad: (X + Y)·(X + Z) = X + Y·Z",
+         "nota": "Inversa distributiva",
          "notaColor": "producto"
         },
         {
@@ -2480,7 +2477,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Distributividad: X·(Y + Z) = X·Y + X·Z",
+         "nota": "Distributividad",
          "notaColor": "producto"
         },
         {
@@ -2492,7 +2489,7 @@
           },
           " + (b + a·c)·c"
          ],
-         "nota": "Distributividad: (Y + Z)·X = Y·X + Z·X",
+         "nota": "Distributividad",
          "notaColor": "producto"
         },
         {
@@ -2504,7 +2501,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Distributividad: (Y + Z)·X = Y·X + Z·X",
+         "nota": "Distributividad",
          "notaColor": "producto"
         },
         {
@@ -2659,7 +2656,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Distributividad: X·(Y + Z) = X·Y + X·Z",
+         "nota": "Distributividad",
          "notaColor": "producto"
         },
         {
@@ -3230,7 +3227,7 @@
            "color": "producto"
           }
          ],
-         "nota": "Distributividad: (X + Y)·(X + Z) = X + Y·Z",
+         "nota": "Inversa distributiva",
          "notaColor": "producto"
         },
         {
@@ -4734,7 +4731,7 @@
         },
         " + a·b'·c"
        ],
-       "nota": "Distributividad: X·(Y + Z + W) = X·Y + X·Z + X·W",
+       "nota": "Distributividad",
        "notaColor": "producto"
       },
       {
@@ -5006,7 +5003,7 @@
          "color": "producto"
         }
        ],
-       "nota": "Distributividad: X·(Y + Z) = X·Y + X·Z",
+       "nota": "Distributividad",
        "notaColor": "producto"
       },
       {
