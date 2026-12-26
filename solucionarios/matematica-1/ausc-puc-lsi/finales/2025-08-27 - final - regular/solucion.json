@@ -1,0 +1,3509 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 27 de agosto de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 27/08/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Imagen del examen final regular del 27/08/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "funciones"
+   ],
+   "marcador": "Ejercicio 1: ¿Es inyectiva f(x) = x + √(x² + 7)?",
+   "enunciado": "Dada la función f(x) = x + √(x² + 7) si x ∈ [−3, 3] ¿Es inyectiva?",
+   "bloques": [
+    {
+     "seccion": "Definición",
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a, b ∈ Dom f ∧ f(a) = f(b) → a = b",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a, b ∈ [−3, 3] ∧ f(a) = f(b) → a = b",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀a, b: a, b ∈ [−3, 3] ∧ a + √(a² + 7) = b + √(b² + 7) → a = b",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      }
+     ],
+     "marcador": "Definición"
+    },
+    {
+     "seccion": "Demostración",
+     "bloques": [
+      {
+       "texto": "Se parte del antecedente: sean a, b ∈ [−3, 3] tales que f(a) = f(b).",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "f(a)",
+         "rel": "=",
+         "der": "f(b)"
+        },
+        {
+         "izq": [
+          {
+           "t": "a + ",
+           "color": "producto"
+          },
+          {
+           "raiz": {
+            "t": "a² + 7",
+            "color": "producto"
+           }
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "b + ",
+           "color": "producto"
+          },
+          {
+           "raiz": {
+            "t": "b² + 7",
+            "color": "producto"
+           }
+          }
+         ],
+         "nota": "Reemplazar en f(x)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "a + ",
+          {
+           "raiz": "a² + 7"
+          },
+          {
+           "t": " − b",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "b",
+           "tachar": true
+          },
+          " + ",
+          {
+           "raiz": "b² + 7"
+          },
+          {
+           "t": " − b",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Restar b en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "(a − b)",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "raiz": "a² + 7"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "b² + 7"
+          }
+         ],
+         "nota": "Agrupar a − b",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "[",
+           "color": "producto"
+          },
+          "(a − b) + ",
+          {
+           "raiz": "a² + 7"
+          },
+          {
+           "t": "]²",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          {
+           "raiz": "b² + 7"
+          },
+          {
+           "t": ")²",
+           "color": "producto"
+          }
+         ],
+         "nota": "Elevar al cuadrado los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(a − b)² + 2(a − b)",
+           "color": "producto"
+          },
+          {
+           "raiz": {
+            "t": "a² + 7",
+            "color": "producto"
+           }
+          },
+          {
+           "t": " + (",
+           "color": "producto"
+          },
+          {
+           "raiz": {
+            "t": "a² + 7",
+            "color": "producto"
+           }
+          },
+          {
+           "t": ")²",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "b² + 7",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Izquierdo: cuadrado de un binomio.",
+          "Derecho: simplificar la raíz y el cuadrado"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "a² − 2ab + b²",
+           "color": "producto"
+          },
+          " + 2(a − b)",
+          {
+           "raiz": "a² + 7"
+          },
+          " + ",
+          {
+           "t": "a² + 7",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "b² + 7",
+         "nota": "Resolver los cuadrados",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "a² − 2ab + ",
+          {
+           "t": "b²",
+           "tachar": true
+          },
+          " + 2(a − b)",
+          {
+           "raiz": "a² + 7"
+          },
+          " + a² + ",
+          {
+           "t": "7",
+           "tachar": true
+          },
+          {
+           "t": " − b²",
+           "color": "suma",
+           "tachar": true
+          },
+          {
+           "t": " − 7",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "b²",
+           "tachar": true
+          },
+          " + ",
+          {
+           "t": "7",
+           "tachar": true
+          },
+          {
+           "t": " − b²",
+           "color": "suma",
+           "tachar": true
+          },
+          {
+           "t": " − 7",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Restar b² + 7 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "2a²",
+           "color": "suma"
+          },
+          " − 2ab + 2(a − b)",
+          {
+           "raiz": "a² + 7"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Sumar a² + a²",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "2a(",
+           "color": "producto"
+          },
+          "a ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " b",
+          {
+           "t": ")",
+           "color": "producto"
+          },
+          " + 2(a − b)",
+          {
+           "raiz": "a² + 7"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Sacar factor común 2a",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "2(a − b)(",
+           "color": "producto"
+          },
+          "a ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " ",
+          {
+           "raiz": "a² + 7"
+          },
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Sacar factor común 2(a − b)",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Un producto es 0 cuando alguno de sus factores es 0. El factor 2 no es 0. El último factor tampoco: a² + 7 > a², y al sacar raíz cuadrada queda √(a² + 7) > |a|. Como |a| ≥ −a, se tiene √(a² + 7) > −a, es decir, a + √(a² + 7) > 0.",
+       "color": "azul"
+      },
+      {
+       "texto": "Entonces el factor que vale 0 es a − b:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "a − b",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          "a ",
+          {
+           "t": "− b",
+           "tachar": true
+          },
+          {
+           "t": " + b",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "0",
+          {
+           "t": " + b",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar b en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "a",
+         "rel": "=",
+         "der": "b"
+        }
+       ]
+      },
+      {
+       "texto": "Partiendo de f(a) = f(b) se llegó a a = b.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "f es inyectiva",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": "Demostración"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "combinatoria"
+   ],
+   "marcador": "Ejercicio 2: Simplificar una expresión con (2n)!",
+   "enunciado": [
+    [
+     "Simplificar ",
+     {
+      "frac": [
+       "2⁻ⁿ · (2n)!",
+       "1 · 3 · 5 · … · (2n − 1)"
+      ]
+     }
+    ]
+   ],
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la consigna no dice qué valores toma n. Se asume n ∈ ℕ, porque (2n)! es el producto de los naturales desde 1 hasta 2n y el denominador es el producto de los impares desde 1 hasta 2n − 1.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "notas": "arriba",
+     "pasos": [
+      {
+       "der": [
+        {
+         "frac": [
+          "2⁻ⁿ · (2n)!",
+          "1 · 3 · 5 · … · (2n − 1)"
+         ]
+        }
+       ]
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "2⁻ⁿ · ",
+           {
+            "t": "1 · 2 · 3 · 4 · 5 · … · (2n − 1) · 2n",
+            "color": "producto"
+           }
+          ],
+          "1 · 3 · 5 · … · (2n − 1)"
+         ]
+        }
+       ],
+       "nota": "Definición de factorial",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "2⁻ⁿ · ",
+           {
+            "t": "[1 · 3 · 5 · … · (2n − 1)]",
+            "color": "producto",
+            "tachar": true
+           },
+           {
+            "t": " · [2 · 4 · 6 · … · 2n]",
+            "color": "producto"
+           }
+          ],
+          {
+           "t": "1 · 3 · 5 · … · (2n − 1)",
+           "tachar": true
+          }
+         ]
+        }
+       ],
+       "nota": "Agrupar los factores impares y los factores pares",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "2⁻ⁿ · 2 · 4 · 6 · … · 2n",
+       "nota": "Simplificar el producto de los impares",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2⁻ⁿ · ",
+        {
+         "t": "(2 · 1) · (2 · 2) · (2 · 3) · … · (2 · n)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Escribir cada factor par como 2 por un natural (son n factores)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2⁻ⁿ · ",
+        {
+         "t": "(2 · 2 · 2 · … · 2)",
+         "color": "producto"
+        },
+        " · ",
+        {
+         "t": "(1 · 2 · 3 · … · n)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Agrupar los n factores 2 y los demás factores",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2⁻ⁿ · ",
+        {
+         "t": "2ⁿ",
+         "color": "producto"
+        },
+        " · ",
+        {
+         "t": "n!",
+         "color": "producto"
+        }
+       ],
+       "nota": "El 2 multiplicado n veces es 2ⁿ, y 1 · 2 · 3 · … · n = n!",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "2⁻ⁿ⁺ⁿ",
+         "color": "producto"
+        },
+        " · n!"
+       ],
+       "nota": "Producto de potencias de igual base: se suman los exponentes",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "2⁰",
+         "color": "suma"
+        },
+        " · n!"
+       ],
+       "nota": "Sumar −n + n",
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " · n!"
+       ],
+       "nota": "2⁰ = 1",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": "n!"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        {
+         "frac": [
+          "2⁻ⁿ · (2n)!",
+          "1 · 3 · 5 · … · (2n − 1)"
+         ]
+        },
+        " = n!"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Verificación con n = 3:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": [
+        {
+         "frac": [
+          "2⁻³ · (2 · 3)!",
+          "1 · 3 · 5"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": "3!"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           {
+            "t": "2⁻³ · 720",
+            "color": "producto"
+           }
+          ],
+          [
+           {
+            "t": "15",
+            "color": "producto"
+           }
+          ]
+         ],
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": {
+        "t": "6",
+        "color": "producto"
+       },
+       "nota": "Resolver los factoriales y el producto",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          {
+           "t": "90",
+           "color": "producto"
+          },
+          "15"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": "6",
+       "nota": "2⁻³ · 720 = 720 dividido 8 = 90",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "6",
+       "rel": "=",
+       "der": [
+        "6 ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Dividir",
+       "notaColor": "producto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "estructuras-algebraicas"
+   ],
+   "marcador": "Ejercicio 3: Estructura de (ℝ × ℝ, +, ∗)",
+   "enunciado": [
+    "(ℝ × ℝ, +, ∗) tal que",
+    "(a, b) + (c, d) = (a + c, b + d) y",
+    "(a, b) ∗ (c, d) = (ac, bd)",
+    "Determine la estructura dadas las leyes"
+   ],
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: los elementos de ℝ × ℝ son pares ordenados. Se escriben x = (x₁, x₂), y = (y₁, y₂) y z = (z₁, z₂), con todas las componentes reales, para no confundir una componente con el elemento neutro e. El signo + entre dos pares es la operación de la consigna, y el + entre dos componentes es la suma de números reales.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Primera parte: (ℝ × ℝ, +) es un grupo abeliano",
+     "bloques": [
+      {
+       "seccion": "Análisis de la ley de composición interna",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y: x ∈ A ∧ y ∈ A → x ∗ y ∈ A",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y: x ∈ ℝ × ℝ ∧ y ∈ ℝ × ℝ → x + y ∈ ℝ × ℝ",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Es decir:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y: x ∈ ℝ × ℝ ∧ y ∈ ℝ × ℝ → (x₁ + y₁, x₂ + y₂) ∈ ℝ × ℝ",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "La propiedad se cumple y debe demostrarse.",
+         "color": "azul"
+        },
+        {
+         "seccion": "Demostración",
+         "bloques": [
+          {
+           "texto": "Demostrar que + es ley de composición interna en ℝ × ℝ equivale a demostrar que x₁ + y₁ y x₂ + y₂ son números reales.",
+           "color": "azul"
+          },
+          {
+           "pasos": [
+            {
+             "der": "Hipótesis:  x = (x₁, x₂) ∈ ℝ × ℝ  e  y = (y₁, y₂) ∈ ℝ × ℝ",
+             "color": "azul"
+            },
+            {
+             "der": "Tesis:  (x₁ + y₁, x₂ + y₂) ∈ ℝ × ℝ",
+             "color": "azul"
+            }
+           ]
+          },
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "(x₁, x₂) + (y₁, y₂)"
+            },
+            {
+             "rel": "=",
+             "der": "(x₁ + y₁, x₂ + y₂)",
+             "nota": "Definición de +",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true
+          },
+          {
+           "pasos": [
+            {
+             "der": "→ x₁, x₂, y₁ e y₂ son reales, por hipótesis.",
+             "color": "azul"
+            },
+            {
+             "der": "→ x₁ + y₁ va a ser real, dado que la suma de reales es real.",
+             "color": "azul"
+            },
+            {
+             "der": "→ x₂ + y₂ va a ser real, por la misma razón.",
+             "color": "azul"
+            }
+           ]
+          },
+          {
+           "texto": "Por lo tanto x + y ∈ ℝ × ℝ. Queda demostrado que + es ley de composición interna en ℝ × ℝ. Se cumple.",
+           "color": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la propiedad asociativa",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y, z ∈ A: x ∗ (y ∗ z) = (x ∗ y) ∗ z",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y, z ∈ ℝ × ℝ: x + (y + z) = (x + y) + z",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Miembro izquierdo",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "(x₁, x₂) + [(y₁, y₂) + (z₁, z₂)]"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "(x₁, x₂) + ",
+              {
+               "t": "(y₁ + z₁, y₂ + z₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de + en y + z",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(x₁ + (y₁ + z₁), x₂ + (y₂ + z₂))",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de +",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "(x₁ + y₁ + z₁, x₂ + y₂ + z₂)",
+             "nota": "Quitar los paréntesis"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ]
+        },
+        {
+         "seccion": "Miembro derecho",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "[(x₁, x₂) + (y₁, y₂)] + (z₁, z₂)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(x₁ + y₁, x₂ + y₂)",
+               "color": "producto"
+              },
+              " + (z₁, z₂)"
+             ],
+             "nota": "Definición de + en x + y",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "((x₁ + y₁) + z₁, (x₂ + y₂) + z₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de +",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "(x₁ + y₁ + z₁, x₂ + y₂ + z₂)",
+             "nota": "Quitar los paréntesis"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "(x₁ + y₁ + z₁, x₂ + y₂ + z₂) = (x₁ + y₁ + z₁, x₂ + y₂ + z₂) ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Los dos miembros son iguales, por lo tanto + es asociativa. Se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la propiedad conmutativa",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y ∈ A: x ∗ y = y ∗ x",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y ∈ ℝ × ℝ: x + y = y + x",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Miembro izquierdo",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "(x₁, x₂) + (y₁, y₂)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(x₁ + y₁, x₂ + y₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de +",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ]
+        },
+        {
+         "seccion": "Miembro derecho",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "(y₁, y₂) + (x₁, x₂)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(y₁ + x₁, y₂ + x₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de +",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "(x₁ + y₁, x₂ + y₂)",
+             "nota": "Conmutatividad de la suma de reales"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "(x₁ + y₁, x₂ + y₂) = (x₁ + y₁, x₂ + y₂) ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Los dos miembros son iguales, por lo tanto + es conmutativa. Se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la existencia de elemento neutro",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∃e ∈ A / ∀x ∈ A: x ∗ e = e ∗ x = x",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∃e ∈ ℝ × ℝ / ∀x ∈ ℝ × ℝ: x + e = e + x = x",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Elemento neutro por derecha",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "(x₁, x₂) + (e₁, e₂)",
+             "rel": "=",
+             "der": "(x₁, x₂)"
+            },
+            {
+             "izq": [
+              {
+               "t": "(x₁ + e₁, x₂ + e₂)",
+               "color": "producto"
+              }
+             ],
+             "rel": "=",
+             "der": "(x₁, x₂)",
+             "nota": "Definición de +",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true
+          },
+          {
+           "texto": "Dos pares ordenados son iguales si son iguales sus primeras componentes y también las segundas:",
+           "color": "azul",
+           "unir": true
+          },
+          {
+           "notas": "arriba",
+           "pasos": [
+            {
+             "izq": "x₁ + e₁",
+             "rel": "=",
+             "der": "x₁"
+            },
+            {
+             "izq": [
+              {
+               "t": "x₁",
+               "tachar": true
+              },
+              " + e₁",
+              {
+               "t": " − x₁",
+               "color": "suma",
+               "tachar": true
+              }
+             ],
+             "rel": "=",
+             "der": [
+              {
+               "t": "x₁",
+               "tachar": true
+              },
+              {
+               "t": " − x₁",
+               "color": "suma",
+               "tachar": true
+              }
+             ],
+             "nota": "Restar x₁ en los dos miembros",
+             "notaColor": "suma"
+            },
+            {
+             "izq": "e₁",
+             "rel": "=",
+             "der": "0"
+            }
+           ],
+           "entero": true
+          },
+          {
+           "notas": "arriba",
+           "pasos": [
+            {
+             "izq": "x₂ + e₂",
+             "rel": "=",
+             "der": "x₂"
+            },
+            {
+             "izq": [
+              {
+               "t": "x₂",
+               "tachar": true
+              },
+              " + e₂",
+              {
+               "t": " − x₂",
+               "color": "suma",
+               "tachar": true
+              }
+             ],
+             "rel": "=",
+             "der": [
+              {
+               "t": "x₂",
+               "tachar": true
+              },
+              {
+               "t": " − x₂",
+               "color": "suma",
+               "tachar": true
+              }
+             ],
+             "nota": "Restar x₂ en los dos miembros",
+             "notaColor": "suma"
+            },
+            {
+             "izq": "e₂",
+             "rel": "=",
+             "der": "0"
+            }
+           ],
+           "entero": true,
+           "alLado": true
+          }
+         ]
+        },
+        {
+         "texto": "Elemento neutro por izquierda: como + es conmutativa, por esa propiedad no hace falta analizarlo por izquierda.",
+         "color": "azul"
+        },
+        {
+         "texto": "El neutro es e = (0, 0) ∈ ℝ × ℝ. Se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la existencia de elemento inverso",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x ∈ A, ∃x' ∈ A / x ∗ x' = x' ∗ x = e",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x ∈ ℝ × ℝ, ∃x' ∈ ℝ × ℝ / x + x' = x' + x = (0, 0)",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Elemento inverso por derecha",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "(x₁, x₂) + (x₁', x₂')",
+             "rel": "=",
+             "der": "(0, 0)"
+            },
+            {
+             "izq": [
+              {
+               "t": "(x₁ + x₁', x₂ + x₂')",
+               "color": "producto"
+              }
+             ],
+             "rel": "=",
+             "der": "(0, 0)",
+             "nota": "Definición de +",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true
+          },
+          {
+           "texto": "Dos pares ordenados son iguales si son iguales sus primeras componentes y también las segundas:",
+           "color": "azul",
+           "unir": true
+          },
+          {
+           "notas": "arriba",
+           "pasos": [
+            {
+             "izq": "x₁ + x₁'",
+             "rel": "=",
+             "der": "0"
+            },
+            {
+             "izq": [
+              {
+               "t": "x₁",
+               "tachar": true
+              },
+              " + x₁'",
+              {
+               "t": " − x₁",
+               "color": "suma",
+               "tachar": true
+              }
+             ],
+             "rel": "=",
+             "der": [
+              "0",
+              {
+               "t": " − x₁",
+               "color": "suma"
+              }
+             ],
+             "nota": "Restar x₁ en los dos miembros",
+             "notaColor": "suma"
+            },
+            {
+             "izq": "x₁'",
+             "rel": "=",
+             "der": "−x₁"
+            }
+           ],
+           "entero": true
+          },
+          {
+           "notas": "arriba",
+           "pasos": [
+            {
+             "izq": "x₂ + x₂'",
+             "rel": "=",
+             "der": "0"
+            },
+            {
+             "izq": [
+              {
+               "t": "x₂",
+               "tachar": true
+              },
+              " + x₂'",
+              {
+               "t": " − x₂",
+               "color": "suma",
+               "tachar": true
+              }
+             ],
+             "rel": "=",
+             "der": [
+              "0",
+              {
+               "t": " − x₂",
+               "color": "suma"
+              }
+             ],
+             "nota": "Restar x₂ en los dos miembros",
+             "notaColor": "suma"
+            },
+            {
+             "izq": "x₂'",
+             "rel": "=",
+             "der": "−x₂"
+            }
+           ],
+           "entero": true,
+           "alLado": true
+          }
+         ]
+        },
+        {
+         "texto": "Elemento inverso por izquierda: como + es conmutativa, por esa propiedad no hace falta analizarlo por izquierda.",
+         "color": "azul"
+        },
+        {
+         "texto": "Todo x = (x₁, x₂) tiene inverso x' = (−x₁, −x₂) ∈ ℝ × ℝ. Se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "+ es ley de composición interna, asociativa, conmutativa, con neutro y con inverso para todo elemento. Por lo tanto (ℝ × ℝ, +) es un grupo abeliano.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Primera parte: (ℝ × ℝ, +)",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Segunda parte: (ℝ × ℝ, ∗) es un semigrupo conmutativo con neutro",
+     "bloques": [
+      {
+       "seccion": "Análisis de la ley de composición interna",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y: x ∈ A ∧ y ∈ A → x ∗ y ∈ A",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y: x ∈ ℝ × ℝ ∧ y ∈ ℝ × ℝ → x ∗ y ∈ ℝ × ℝ",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Es decir:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y: x ∈ ℝ × ℝ ∧ y ∈ ℝ × ℝ → (x₁y₁, x₂y₂) ∈ ℝ × ℝ",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "La propiedad se cumple y debe demostrarse.",
+         "color": "azul"
+        },
+        {
+         "seccion": "Demostración",
+         "bloques": [
+          {
+           "texto": "Demostrar que ∗ es ley de composición interna en ℝ × ℝ equivale a demostrar que x₁y₁ y x₂y₂ son números reales.",
+           "color": "azul"
+          },
+          {
+           "pasos": [
+            {
+             "der": "Hipótesis:  x = (x₁, x₂) ∈ ℝ × ℝ  e  y = (y₁, y₂) ∈ ℝ × ℝ",
+             "color": "azul"
+            },
+            {
+             "der": "Tesis:  (x₁y₁, x₂y₂) ∈ ℝ × ℝ",
+             "color": "azul"
+            }
+           ]
+          },
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "(x₁, x₂) ∗ (y₁, y₂)"
+            },
+            {
+             "rel": "=",
+             "der": "(x₁y₁, x₂y₂)",
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true
+          },
+          {
+           "pasos": [
+            {
+             "der": "→ x₁, x₂, y₁ e y₂ son reales, por hipótesis.",
+             "color": "azul"
+            },
+            {
+             "der": "→ x₁y₁ va a ser real, dado que el producto de reales es real.",
+             "color": "azul"
+            },
+            {
+             "der": "→ x₂y₂ va a ser real, por la misma razón.",
+             "color": "azul"
+            }
+           ]
+          },
+          {
+           "texto": "Por lo tanto x ∗ y ∈ ℝ × ℝ. Queda demostrado que ∗ es ley de composición interna en ℝ × ℝ. Se cumple.",
+           "color": "azul"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la propiedad asociativa",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y, z ∈ A: x ∗ (y ∗ z) = (x ∗ y) ∗ z",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y, z ∈ ℝ × ℝ: x ∗ (y ∗ z) = (x ∗ y) ∗ z",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Miembro izquierdo",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "(x₁, x₂) ∗ [(y₁, y₂) ∗ (z₁, z₂)]"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "(x₁, x₂) ∗ ",
+              {
+               "t": "(y₁z₁, y₂z₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de ∗ en y ∗ z",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(x₁(y₁z₁), x₂(y₂z₂))",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "(x₁y₁z₁, x₂y₂z₂)",
+             "nota": "Quitar los paréntesis"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ]
+        },
+        {
+         "seccion": "Miembro derecho",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "[(x₁, x₂) ∗ (y₁, y₂)] ∗ (z₁, z₂)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(x₁y₁, x₂y₂)",
+               "color": "producto"
+              },
+              " ∗ (z₁, z₂)"
+             ],
+             "nota": "Definición de ∗ en x ∗ y",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "((x₁y₁)z₁, (x₂y₂)z₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "(x₁y₁z₁, x₂y₂z₂)",
+             "nota": "Quitar los paréntesis"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "(x₁y₁z₁, x₂y₂z₂) = (x₁y₁z₁, x₂y₂z₂) ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Los dos miembros son iguales, por lo tanto ∗ es asociativa. Se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la propiedad conmutativa",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y ∈ A: x ∗ y = y ∗ x",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y ∈ ℝ × ℝ: x ∗ y = y ∗ x",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Miembro izquierdo",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "(x₁, x₂) ∗ (y₁, y₂)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(x₁y₁, x₂y₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ]
+        },
+        {
+         "seccion": "Miembro derecho",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "(y₁, y₂) ∗ (x₁, x₂)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(y₁x₁, y₂x₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": "(x₁y₁, x₂y₂)",
+             "nota": "Conmutatividad del producto de reales"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "(x₁y₁, x₂y₂) = (x₁y₁, x₂y₂) ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Los dos miembros son iguales, por lo tanto ∗ es conmutativa. Se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la existencia de elemento neutro",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∃e ∈ A / ∀x ∈ A: x ∗ e = e ∗ x = x",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∃e ∈ ℝ × ℝ / ∀x ∈ ℝ × ℝ: x ∗ e = e ∗ x = x",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Elemento neutro por derecha",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "(x₁, x₂) ∗ (e₁, e₂)",
+             "rel": "=",
+             "der": "(x₁, x₂)"
+            },
+            {
+             "izq": [
+              {
+               "t": "(x₁e₁, x₂e₂)",
+               "color": "producto"
+              }
+             ],
+             "rel": "=",
+             "der": "(x₁, x₂)",
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true
+          },
+          {
+           "texto": "Dos pares ordenados son iguales si son iguales sus primeras componentes y también las segundas:",
+           "color": "azul",
+           "unir": true
+          },
+          {
+           "notas": "arriba",
+           "pasos": [
+            {
+             "izq": "x₁e₁",
+             "rel": "=",
+             "der": "x₁"
+            },
+            {
+             "izq": [
+              "x₁e₁",
+              {
+               "t": " − x₁",
+               "color": "suma"
+              }
+             ],
+             "rel": "=",
+             "der": [
+              {
+               "t": "x₁",
+               "tachar": true
+              },
+              {
+               "t": " − x₁",
+               "color": "suma",
+               "tachar": true
+              }
+             ],
+             "nota": "Restar x₁ en los dos miembros",
+             "notaColor": "suma"
+            },
+            {
+             "izq": [
+              {
+               "t": "x₁(",
+               "color": "producto"
+              },
+              "e₁ ",
+              {
+               "t": "−",
+               "color": "producto"
+              },
+              " 1",
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "rel": "=",
+             "der": "0",
+             "nota": "Sacar factor común x₁",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true
+          },
+          {
+           "notas": "arriba",
+           "pasos": [
+            {
+             "izq": "x₂e₂",
+             "rel": "=",
+             "der": "x₂"
+            },
+            {
+             "izq": [
+              "x₂e₂",
+              {
+               "t": " − x₂",
+               "color": "suma"
+              }
+             ],
+             "rel": "=",
+             "der": [
+              {
+               "t": "x₂",
+               "tachar": true
+              },
+              {
+               "t": " − x₂",
+               "color": "suma",
+               "tachar": true
+              }
+             ],
+             "nota": "Restar x₂ en los dos miembros",
+             "notaColor": "suma"
+            },
+            {
+             "izq": [
+              {
+               "t": "x₂(",
+               "color": "producto"
+              },
+              "e₂ ",
+              {
+               "t": "−",
+               "color": "producto"
+              },
+              " 1",
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "rel": "=",
+             "der": "0",
+             "nota": "Sacar factor común x₂",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true,
+           "alLado": true
+          },
+          {
+           "texto": "Las dos igualdades deben cumplirse para todo x₁ y todo x₂ reales, también para los que no son 0, así que el factor que vale 0 es el otro: e₁ − 1 = 0 y e₂ − 1 = 0. Entonces e₁ = 1 y e₂ = 1.",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "Elemento neutro por izquierda: como ∗ es conmutativa, por esa propiedad no hace falta analizarlo por izquierda.",
+         "color": "azul"
+        },
+        {
+         "texto": "El neutro es e = (1, 1) ∈ ℝ × ℝ. Se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis de la existencia de elemento inverso",
+       "bloques": [
+        {
+         "texto": "Nota para el estudiante: en una terna, el inverso para la segunda operación se analiza sin el neutro de la primera, que acá es (0, 0).",
+         "color": "gris",
+         "tam": "S"
+        },
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x ∈ A − {e₊}, ∃x' ∈ A / x ∗ x' = x' ∗ x = e",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x ∈ ℝ × ℝ − {(0, 0)}, ∃x' ∈ ℝ × ℝ / x ∗ x' = x' ∗ x = (1, 1)",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Elemento inverso por derecha",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "izq": "(x₁, x₂) ∗ (x₁', x₂')",
+             "rel": "=",
+             "der": "(1, 1)"
+            },
+            {
+             "izq": [
+              {
+               "t": "(x₁x₁', x₂x₂')",
+               "color": "producto"
+              }
+             ],
+             "rel": "=",
+             "der": "(1, 1)",
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true
+          },
+          {
+           "texto": "Tienen que cumplirse x₁x₁' = 1 y x₂x₂' = 1. Eso solo es posible si x₁ ≠ 0 y x₂ ≠ 0. Pero hay pares distintos de (0, 0) con una componente igual a 0. Por ejemplo, para (1, 0) la segunda igualdad queda 0 · x₂' = 1, es decir, 0 = 1, que es falso.",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "El par (1, 0) no tiene inverso, así que no se cumple la existencia de elemento inverso.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "∗ es ley de composición interna, asociativa, conmutativa y con neutro, pero no todo elemento tiene inverso. Por lo tanto (ℝ × ℝ, ∗) es un semigrupo; además es conmutativa y tiene neutro, pero no es grupo.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Segunda parte: (ℝ × ℝ, ∗)",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Tercera parte: ∗ es distributiva con respecto de +",
+     "bloques": [
+      {
+       "seccion": "Análisis de la propiedad distributiva por izquierda",
+       "bloques": [
+        {
+         "texto": "Definición general:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀a, b, c ∈ A: a ∗ (b + c) = (a ∗ b) + (a ∗ c)",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "texto": "Definición aplicada:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "∀x, y, z ∈ ℝ × ℝ: x ∗ (y + z) = (x ∗ y) + (x ∗ z)",
+           "color": "azul"
+          }
+         ],
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "seccion": "Miembro izquierdo",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "(x₁, x₂) ∗ [(y₁, y₂) + (z₁, z₂)]"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "(x₁, x₂) ∗ ",
+              {
+               "t": "(y₁ + z₁, y₂ + z₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de + en y + z",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(x₁(y₁ + z₁), x₂(y₂ + z₂))",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(x₁y₁ + x₁z₁, x₂y₂ + x₂z₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Propiedad distributiva en ℝ",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ]
+        },
+        {
+         "seccion": "Miembro derecho",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "[(x₁, x₂) ∗ (y₁, y₂)] + [(x₁, x₂) ∗ (z₁, z₂)]"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(x₁y₁, x₂y₂)",
+               "color": "producto"
+              },
+              " + ",
+              {
+               "t": "(x₁z₁, x₂z₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de ∗",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(x₁y₁ + x₁z₁, x₂y₂ + x₂z₂)",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de +",
+             "notaColor": "producto"
+            }
+           ],
+           "entero": true,
+           "notas": "arriba"
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "(x₁y₁ + x₁z₁, x₂y₂ + x₂z₂) = (x₁y₁ + x₁z₁, x₂y₂ + x₂z₂) ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Los dos miembros son iguales, por lo tanto ∗ es distributiva por izquierda con respecto de +. Se cumple.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Análisis de la propiedad distributiva por derecha: como ∗ es conmutativa, (y + z) ∗ x = x ∗ (y + z) y (y ∗ x) + (z ∗ x) = (x ∗ y) + (x ∗ z), así que por esa propiedad también se cumple por derecha.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Tercera parte: distributividad",
+      "nivel": 2
+     }
+    },
+    {
+     "seccion": "Estructura",
+     "bloques": [
+      {
+       "texto": "Resumen de propiedades:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          " (ℝ × ℝ, +) es un grupo abeliano"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          " (ℝ × ℝ, ∗) es un semigrupo"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          " ∗ es distributiva con respecto de +, por izquierda y por derecha"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          " ∗ es conmutativa"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "ok"
+          },
+          " ∗ tiene elemento neutro, (1, 1)"
+         ]
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "marca": "mal"
+          },
+          " Todo elemento distinto de (0, 0) tiene inverso para ∗"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "(ℝ × ℝ, +, ∗) es un anillo abeliano con unidad",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "No es un cuerpo, porque (1, 0) no tiene inverso para ∗.",
+       "color": "azul"
+      }
+     ],
+     "marcador": {
+      "titulo": "Estructura",
+      "nivel": 2
+     }
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "induccion"
+   ],
+   "marcador": "Ejercicio 4: Inducción, 1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2)",
+   "enunciado": [
+    "Probar por inducción que ∀n ∈ ℕ:",
+    [
+     "1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2) = ",
+     {
+      "frac": [
+       "n(n + 1)(2n + 7)",
+       "6"
+      ]
+     }
+    ]
+   ],
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 1: Probar para n = 1",
+        "color": "azul"
+       }
+      },
+      {
+       "izq": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " · (",
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " + 2)"
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "1",
+            "color": "producto"
+           },
+           " · (",
+           {
+            "t": "1",
+            "color": "producto"
+           },
+           " + 1)(2 · ",
+           {
+            "t": "1",
+            "color": "producto"
+           },
+           " + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Reemplazar n = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "1 · ",
+        {
+         "t": "3",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "1 · ",
+           {
+            "t": "2",
+            "color": "suma"
+           },
+           "(2 · 1 + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Resolver las sumas 1 + 2 y 1 + 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "1 · 3",
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "1 · 2(",
+           {
+            "t": "2",
+            "color": "producto"
+           },
+           " + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Multiplicar 2 · 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "1 · 3",
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           "1 · 2 · ",
+           {
+            "t": "9",
+            "color": "suma"
+           }
+          ],
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sumar 2 + 7",
+       "notaColor": "suma"
+      },
+      {
+       "izq": {
+        "t": "3",
+        "color": "producto"
+       },
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          {
+           "t": "18",
+           "color": "producto"
+          },
+          "6"
+         ]
+        }
+       ],
+       "nota": "Multiplicar",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "3",
+       "rel": "=",
+       "der": [
+        {
+         "t": "3",
+         "color": "producto"
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Dividir",
+       "notaColor": "producto"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 2: Plantear para n = k (hipótesis de inducción)",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": [
+        "1 · 3 + 2 · 4 + 3 · 5 + … + k(k + 2) = ",
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ]
+        }
+       ],
+       "caja": "#e8590c"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 3: Probar para n = k + 1",
+        "color": "azul"
+       }
+      },
+      {
+       "der": [
+        "1 · 3 + 2 · 4 + 3 · 5 + … + k(k + 2)",
+        " + ",
+        "(",
+        {
+         "t": "k + 1",
+         "color": "producto"
+        },
+        ")(",
+        {
+         "t": "k + 1",
+         "color": "producto"
+        },
+        " + 2)",
+        " = ",
+        {
+         "frac": [
+          [
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           "(",
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           " + 1)(2",
+           {
+            "t": "(k + 1)",
+            "color": "producto"
+           },
+           " + 7)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "libre": true,
+       "nota": "Reemplazar n = k + 1",
+       "notaColor": "producto",
+       "arriba": [
+        {
+         "de": 0,
+         "a": 0,
+         "texto": "k términos",
+         "color": "suma"
+        },
+        {
+         "de": 2,
+         "a": 6,
+         "texto": "término k + 1",
+         "color": "suma"
+        }
+       ],
+       "marcar": {
+        "de": 0,
+        "a": 0,
+        "texto": [
+         "Aplicar hipótesis de inducción"
+        ],
+        "color": "#e8590c"
+       }
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ],
+         "color": "#e8590c"
+        },
+        " + (k + 1)((k + 1) + 2)"
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ]
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ]
+        },
+        " + (k + 1)",
+        {
+         "t": "(k + 3)",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Resolver el paréntesis",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "k(k + 1)(2k + 7)",
+          "6"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          [
+           {
+            "t": "6 · ",
+            "color": "producto"
+           },
+           "(k + 1)(k + 3)"
+          ],
+          {
+           "t": "6",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": [
+        "Denominador común 6: multiplicar",
+        "numerador y denominador por 6"
+       ],
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "k(k + 1)(2k + 7)",
+           {
+            "t": " + ",
+            "color": "suma"
+           },
+           "6(k + 1)(k + 3)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sumar las fracciones",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           {
+            "t": "(k + 1)[",
+            "color": "producto"
+           },
+           "k(2k + 7)",
+           {
+            "t": " + ",
+            "color": "producto"
+           },
+           "6(k + 3)",
+           {
+            "t": "]",
+            "color": "producto"
+           }
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sacar factor común (k + 1)",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)[",
+           {
+            "t": "2k² + 7k",
+            "color": "producto"
+           },
+           " + 6(k + 3)]"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)[2k² + 7k + ",
+           {
+            "t": "6k + 18",
+            "color": "producto"
+           },
+           "]"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)[2k² + ",
+           {
+            "t": "13k",
+            "color": "suma"
+           },
+           " + 18]"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Sumar 7k + 6k",
+       "notaColor": "suma"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "texto": "Para factorizar 2k² + 13k + 18 se aplica descomposición, caso ax² + bx + c: se buscan dos números con p + q = 13 y p · q = 2 · 18 = 36, que son 4 y 9:",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "2k² + 13k + 18"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2k² + ",
+        {
+         "t": "(4 + 9)",
+         "color": "b"
+        },
+        "k + 18"
+       ],
+       "nota": "Escribir 13k como (4 + 9)k",
+       "notaColor": "b"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2k² + ",
+        {
+         "t": "4k + 9k",
+         "color": "b"
+        },
+        " + 18"
+       ],
+       "nota": "Aplicar la distributiva",
+       "notaColor": "b"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "2k(",
+         "color": "caso"
+        },
+        "k ",
+        {
+         "t": "+",
+         "color": "caso"
+        },
+        " 2",
+        {
+         "t": ")",
+         "color": "caso"
+        },
+        " + 9k + 18"
+       ],
+       "nota": "Sacar factor común 2k en el primer grupo",
+       "notaColor": "caso"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "2k(k + 2) ",
+        {
+         "t": "+ 9(",
+         "color": "b"
+        },
+        "k ",
+        {
+         "t": "+",
+         "color": "b"
+        },
+        " 2",
+        {
+         "t": ")",
+         "color": "b"
+        }
+       ],
+       "nota": "Sacar factor común 9 en el segundo",
+       "notaColor": "b"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "(k + 2)(",
+         "color": "producto"
+        },
+        "2k ",
+        {
+         "t": "+",
+         "color": "producto"
+        },
+        " 9",
+        {
+         "t": ")",
+         "color": "producto"
+        }
+       ],
+       "nota": "Sacar factor común (k + 2)",
+       "notaColor": "producto"
+      },
+      {
+       "der": "2k² + 13k + 18 = (k + 2)(2k + 9)",
+       "caja": true
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede factorizar con la fórmula cuadrática (raíces k₁ = −2 y k₂ = −9/2). Para verificar, se desarrolla (k + 2)(2k + 9) = 2k² + 9k + 4k + 18 = 2k² + 13k + 18.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "izq": [
+        {
+         "frac": [
+          "(k + 1)[2k² + 13k + 18]",
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ]
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)",
+           {
+            "t": "(k + 2)(2k + 9)",
+            "color": "producto"
+           }
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Reemplazar la factorización",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)(",
+           {
+            "t": "(k + 1) + 1",
+            "color": "suma"
+           },
+           ")(2k + 9)"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        }
+       ],
+       "nota": "Escribir k + 2 = (k + 1) + 1",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          [
+           "(k + 1)((k + 1) + 1)(",
+           {
+            "t": "2(k + 1) + 7",
+            "color": "suma"
+           },
+           ")"
+          ],
+          "6"
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "(k + 1)((k + 1) + 1)(2(k + 1) + 7)",
+          "6"
+         ]
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Escribir 2k + 9 = 2(k + 1) + 7",
+       "notaColor": "suma"
+      }
+     ],
+     "tam": "S"
+    },
+    {
+     "texto": "Los dos miembros son iguales: vale para n = k + 1. Como vale para n = 1 y P(k) → P(k + 1), por inducción vale para todo n ∈ ℕ:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2) = ",
+        {
+         "frac": [
+          "n(n + 1)(2n + 7)",
+          "6"
+         ]
+        },
+        ", para todo n ∈ ℕ"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 5: |z + w|² + |z − w|² = 2(|z|² + |w|²)",
+   "enunciado": "Demostrar que |z + w|² + |z − w|² = 2(|z|² + |w|²) e interpretar geométricamente la igualdad",
+   "bloques": [
+    {
+     "seccion": "Demostración",
+     "bloques": [
+      {
+       "texto": "Hipótesis: z = a + bi y w = c + di, con a, b, c, d ∈ ℝ.",
+       "color": "azul"
+      },
+      {
+       "texto": "Tesis: |z + w|² + |z − w|² = 2(|z|² + |w|²)",
+       "color": "azul"
+      },
+      {
+       "texto": "Se usa la definición de módulo: |a + bi| = √(a² + b²). Se desarrolla cada miembro de la tesis."
+      },
+      {
+       "seccion": "Miembro izquierdo",
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "der": "|z + w|² + |z − w|²"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "|",
+            {
+             "t": "(a + bi) + (c + di)",
+             "color": "producto"
+            },
+            "|² + |",
+            {
+             "t": "(a + bi) − (c + di)",
+             "color": "producto"
+            },
+            "|²"
+           ],
+           "nota": "Reemplazar z y w",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "|",
+            {
+             "t": "(a + c) + (b + d)i",
+             "color": "suma"
+            },
+            "|² + |",
+            {
+             "t": "(a − c) + (b − d)i",
+             "color": "suma"
+            },
+            "|²"
+           ],
+           "nota": "Agrupar la parte real y la parte imaginaria",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "(",
+            {
+             "raiz": {
+              "t": "(a + c)² + (b + d)²",
+              "color": "producto"
+             }
+            },
+            ")² + (",
+            {
+             "raiz": {
+              "t": "(a − c)² + (b − d)²",
+              "color": "producto"
+             }
+            },
+            ")²"
+           ],
+           "nota": "Definición de módulo",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "(a + c)² + (b + d)² + (a − c)² + (b − d)²",
+           "nota": "Simplificar cada raíz con su cuadrado",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "a² ",
+             "color": "producto"
+            },
+            {
+             "t": "+ 2ac",
+             "color": "producto",
+             "tachar": true
+            },
+            {
+             "t": " + c² + b² ",
+             "color": "producto"
+            },
+            {
+             "t": "+ 2bd",
+             "color": "producto",
+             "tachar": true
+            },
+            {
+             "t": " + d² + a² ",
+             "color": "producto"
+            },
+            {
+             "t": "− 2ac",
+             "color": "producto",
+             "tachar": true
+            },
+            {
+             "t": " + c² + b² ",
+             "color": "producto"
+            },
+            {
+             "t": "− 2bd",
+             "color": "producto",
+             "tachar": true
+            },
+            {
+             "t": " + d²",
+             "color": "producto"
+            }
+           ],
+           "nota": "Cuadrado de un binomio: (u ± v)² = u² ± 2uv + v²",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "2a² + 2b² + 2c² + 2d²",
+             "color": "suma"
+            }
+           ],
+           "nota": "Cancelar 2ac y 2bd, y sumar los términos semejantes",
+           "notaColor": "suma"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Miembro derecho",
+       "bloques": [
+        {
+         "notas": "arriba",
+         "pasos": [
+          {
+           "der": "2(|z|² + |w|²)"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "2[(",
+            {
+             "raiz": {
+              "t": "a² + b²",
+              "color": "producto"
+             }
+            },
+            ")² + (",
+            {
+             "raiz": {
+              "t": "c² + d²",
+              "color": "producto"
+             }
+            },
+            ")²]"
+           ],
+           "nota": "Definición de módulo",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "2(a² + b² + c² + d²)",
+           "nota": "Simplificar cada raíz con su cuadrado",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "2a² + 2b² + 2c² + 2d²",
+             "color": "producto"
+            }
+           ],
+           "nota": "Propiedad distributiva",
+           "notaColor": "producto"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "2a² + 2b² + 2c² + 2d² = 2a² + 2b² + 2c² + 2d² ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los dos miembros son iguales. Queda demostrado:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "|z + w|² + |z − w|² = 2(|z|² + |w|²)  para todo z, w ∈ ℂ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ]
+      }
+     ],
+     "marcador": "Demostración"
+    },
+    {
+     "seccion": "Interpretación geométrica",
+     "bloques": [
+      {
+       "texto": "En el plano, z y w son dos vectores que salen del origen y forman dos lados consecutivos de un paralelogramo. Los cuatro lados miden |z|, |w|, |z| y |w|.",
+       "color": "azul"
+      },
+      {
+       "texto": "El vector z + w es la diagonal que sale del origen, así que esa diagonal mide |z + w|. La otra diagonal une los extremos de w y de z. El vector que va de w a z es z − w, así que mide |z − w|.",
+       "color": "azul"
+      },
+      {
+       "texto": "Por ejemplo, con z = 4 + i y w = 1 + 3i, la suma es z + w = 5 + 4i y la resta es z − w = 3 − 2i. A la izquierda están z, w y la diagonal s = z + w. A la derecha, el mismo paralelogramo con las dos diagonales: z + w en rojo y z − w en naranja.",
+       "unir": true
+      },
+      {
+       "generador": "complejos",
+       "op": {
+        "filas": [
+         {
+          "nombre": "z",
+          "texto": "4 + i",
+          "color": "#1971c2"
+         },
+         {
+          "nombre": "w",
+          "texto": "1 + 3i",
+          "color": "#2f9e44"
+         },
+         {
+          "nombre": "s",
+          "texto": "z + w",
+          "color": "#e03131"
+         }
+        ],
+        "fBinomica": true,
+        "fPar": false,
+        "fPolar": false,
+        "fTrig": false,
+        "grafico": true,
+        "soloGrafico": true,
+        "angulosC": false,
+        "paralelogramo": true,
+        "cuadriculaC": true,
+        "tamGrafico": "chico",
+        "posGrafico": "derecha",
+        "titulos": false
+       }
+      },
+      {
+       "generador": "funcion",
+       "op": {
+        "filas": [
+         {
+          "nombre": "z",
+          "texto": "x => x/4",
+          "color": "#1971c2",
+          "dominio": "[0, 4]"
+         },
+         {
+          "nombre": "w",
+          "texto": "x => 3*x",
+          "color": "#2f9e44",
+          "dominio": "[0, 1]"
+         },
+         {
+          "nombre": "p",
+          "texto": "x => 3 + (x - 1)/4",
+          "color": "#1971c2",
+          "dominio": "[1, 5]"
+         },
+         {
+          "nombre": "q",
+          "texto": "x => 1 + 3*(x - 4)",
+          "color": "#2f9e44",
+          "dominio": "[4, 5]"
+         },
+         {
+          "nombre": "s",
+          "texto": "x => 4*x/5",
+          "color": "#e03131",
+          "dominio": "[0, 5]"
+         },
+         {
+          "nombre": "d",
+          "texto": "x => 3 - 2*(x - 1)/3",
+          "color": "#e8590c",
+          "dominio": "[1, 4]"
+         }
+        ],
+        "xMin": "-1",
+        "xMax": "6",
+        "yAuto": false,
+        "yMin": "-1",
+        "yMax": "5",
+        "tamano": "mini",
+        "escalaIgual": true,
+        "tamNumeros": "S",
+        "fuente": "normal",
+        "grosor": "normal",
+        "cuadricula": true,
+        "cuadrada": true,
+        "soloEnteros": true,
+        "ocultarNumeros": false,
+        "referencia": false,
+        "posReferencia": "arriba",
+        "marcarExtremos": false,
+        "titulos": false
+       },
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "En todo paralelogramo, la suma de los cuadrados de las diagonales"
+         ],
+         "color": "azul"
+        },
+        {
+         "der": [
+          "es igual a la suma de los cuadrados de sus cuatro lados."
+         ],
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: en ese ejemplo los cuadrados de las diagonales son |5 + 4i|² = 25 + 16 = 41 y |3 − 2i|² = 9 + 4 = 13, que suman 54. Los cuadrados de los lados son 17, 10, 17 y 10, que también suman 54. Esta propiedad se llama ley del paralelogramo.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ],
+     "marcador": "Interpretación geométrica"
+    }
+   ]
+  }
+ ]
+}

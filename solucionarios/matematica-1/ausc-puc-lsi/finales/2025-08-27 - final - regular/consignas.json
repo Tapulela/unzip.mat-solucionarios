@@ -1,0 +1,97 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 27 de agosto de 2025",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 27/08/2025",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2025,
+  "tp": "Examen final regular",
+  "fuente": "Imagen del examen final regular del 27/08/2025 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: ¿Es inyectiva f(x) = x + √(x² + 7)?",
+   "enunciado": "Dada la función f(x) = x + √(x² + 7) si x ∈ [−3, 3] ¿Es inyectiva?",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Simplificar una expresión con (2n)!",
+   "enunciado": [
+    [
+     "Simplificar ",
+     {
+      "frac": [
+       "2⁻ⁿ · (2n)!",
+       "1 · 3 · 5 · … · (2n − 1)"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Estructura de (ℝ × ℝ, +, ∗)",
+   "enunciado": [
+    "(ℝ × ℝ, +, ∗) tal que",
+    "(a, b) + (c, d) = (a + c, b + d) y",
+    "(a, b) ∗ (c, d) = (ac, bd)",
+    "Determine la estructura dadas las leyes"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Inducción, 1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2)",
+   "enunciado": [
+    "Probar por inducción que ∀n ∈ ℕ:",
+    [
+     "1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2) = ",
+     {
+      "frac": [
+       "n(n + 1)(2n + 7)",
+       "6"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: |z + w|² + |z − w|² = 2(|z|² + |w|²)",
+   "enunciado": "Demostrar que |z + w|² + |z − w|² = 2(|z|² + |w|²) e interpretar geométricamente la igualdad",
+   "bloques": []
+  }
+ ]
+}

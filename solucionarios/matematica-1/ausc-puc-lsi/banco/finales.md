@@ -2,24 +2,24 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 18. Ejercicios: 111. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 19. Ejercicios: 116. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
 | [Lógica proposicional](#tema-logica-proposicional) | 17 |
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 9 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 8 |
-| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 7 |
+| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 8 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 8 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 2 |
-| [Inducción](#tema-induccion) | 9 |
+| [Inducción](#tema-induccion) | 10 |
 | [Números racionales y reales](#tema-racionales-y-reales) | 1 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 7 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 7 |
-| [Combinatoria](#tema-combinatoria) | 12 |
-| [Funciones](#tema-funciones) | 13 |
+| [Combinatoria](#tema-combinatoria) | 13 |
+| [Funciones](#tema-funciones) | 14 |
 | [Polinomios](#tema-polinomios) | 2 |
-| [Números complejos](#tema-numeros-complejos) | 15 |
+| [Números complejos](#tema-numeros-complejos) | 16 |
 
 <a id="tema-logica-proposicional"></a>
 
@@ -270,6 +270,12 @@ En el conjunto de los números reales ℝ definimos la relación S por: aSb ⇔ 
 
 ## Estructuras algebraicas
 
+### Examen final regular · 27 de agosto de 2025 · Ejercicio 3
+
+(ℝ × ℝ, +, ∗) tal que (a, b) + (c, d) = (a + c, b + d) y (a, b) ∗ (c, d) = (ac, bd) Determine la estructura dadas las leyes
+
+[Resolución](../finales/2025-08-27%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 30 de julio de 2025 · Ejercicio 2
 
 En ℝ⁺ definimos las operaciones binarias internas ∗ y ∘ tal que a ∗ b = ba y a ∘ b = ab. Demuestre la estructura de (ℝ⁺, ∗, ∘)
@@ -386,6 +392,12 @@ También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final
 <a id="tema-induccion"></a>
 
 ## Inducción
+
+### Examen final regular · 27 de agosto de 2025 · Ejercicio 4
+
+Probar por inducción que ∀n ∈ ℕ: 1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2) = (n(n + 1)(2n + 7))/6
+
+[Resolución](../finales/2025-08-27%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 13 de agosto de 2025 · Ejercicio 5
 
@@ -558,6 +570,12 @@ La suma de los 6 primeros términos de una es 9 veces la suma de los tres primer
 
 ## Combinatoria
 
+### Examen final regular · 27 de agosto de 2025 · Ejercicio 2
+
+Simplificar (2⁻ⁿ · (2n)!)/(1 · 3 · 5 · … · (2n − 1))
+
+[Resolución](../finales/2025-08-27%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final libre · 30 de julio de 2025 · Ejercicio 2
 
 a) En una progresión geométrica, sabemos que el primer término es 6 y el cuarto es 48. Calcular el término general y la suma de los primeros 5 términos. b) En un concurso de cocina, 7 participantes preparan un platillo, pero solo 4 avanzarán a la final. ¿De cuántas formas posibles pueden seleccionarse los 4 finalistas?
@@ -638,6 +656,12 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 <a id="tema-funciones"></a>
 
 ## Funciones
+
+### Examen final regular · 27 de agosto de 2025 · Ejercicio 1
+
+Dada la función f(x) = x + √(x² + 7) si x ∈ \[−3, 3\] ¿Es inyectiva?
+
+[Resolución](../finales/2025-08-27%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 13 de agosto de 2025 · Ejercicio 1
 
@@ -752,6 +776,12 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final regular · 27 de agosto de 2025 · Ejercicio 5
+
+Demostrar que \|z + w\|² + \|z − w\|² = 2(\|z\|² + \|w\|²) e interpretar geométricamente la igualdad
+
+[Resolución](../finales/2025-08-27%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 13 de agosto de 2025 · Ejercicio 1
 
