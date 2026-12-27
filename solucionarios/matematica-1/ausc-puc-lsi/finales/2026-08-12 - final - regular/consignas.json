@@ -1,0 +1,74 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 12 de agosto de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 12/08/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: z a partir de una raíz octava",
+   "enunciado": "Una de las raíces octavas de un número complejo, z, es −1 + i. Halla el valor de z de polar y trigonométrica.",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: ¿Por qué no toda función tiene inversa?",
+   "enunciado": "¿Por qué no toda función tiene inversa? ¿Cuál es la condición necesaria? ¿Cuál es la condición necesaria? Incluya la interpretación gráfica.",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Dos primos con MCM 330 y diferencia 7",
+   "enunciado": "Hallar dos números primos cuyo MCM sea 330 y su diferencia es 7",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Propiedades del producto cartesiano",
+   "enunciado": "¿Cuáles son las propiedades del producto cartesiano dados dos conjuntos A y B?",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Ahorro al simplificar un circuito",
+   "enunciado": [
+    "El siguiente circuito tiene un valor de 352 $. ¿Cuál es el ahorro si simplificamos el circuito?",
+    "{[(p ∨ q) ∧ p] ∨ [(q ∨ r) ∧ p]} ∨ {[(q ∨ ¬p) ∧ r] ∨ (p ∧ q)}"
+   ],
+   "bloques": []
+  }
+ ]
+}

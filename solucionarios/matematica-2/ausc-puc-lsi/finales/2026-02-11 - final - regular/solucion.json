@@ -1,0 +1,3249 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 2 — Examen final regular",
+ "subtitulo": "Resolución · 11 de febrero de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 2\nExamen final regular - 11/02/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 2",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "matrices"
+   ],
+   "marcador": "Ejercicio 1: Operaciones con matrices",
+   "enunciado": [
+    [
+     "Sean A = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "1",
+        "0"
+       ],
+       [
+        "2",
+        "1"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")",
+     "  B = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "3",
+        "4"
+       ],
+       [
+        "−1",
+        "2"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")",
+     "  C = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "0",
+        "1"
+       ],
+       [
+        "5",
+        "−2"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")"
+    ],
+    "Calcular:",
+    {
+     "grilla": [
+      "a) A − B",
+      "b) A − 2C",
+      "c) C · (A + B)"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: A − B",
+     "enunciado": "A − B",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A − B",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "0"
+            ],
+            [
+             "2",
+             "1"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          " − ",
+          "(",
+          {
+           "tabla": [
+            [
+             "3",
+             "4"
+            ],
+            [
+             "−1",
+             "2"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(",
+           "color": "suma"
+          },
+          {
+           "tabla": [
+            [
+             {
+              "t": "1 − 3",
+              "color": "suma"
+             },
+             {
+              "t": "0 − 4",
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "t": "2 − (−1)",
+              "color": "suma"
+             },
+             {
+              "t": "1 − 2",
+              "color": "suma"
+             }
+            ]
+           ],
+           "alinear": "centro"
+          },
+          {
+           "t": ")",
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Restar elemento",
+          "a elemento"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "−2",
+             "−4"
+            ],
+            [
+             "3",
+             "−1"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "A − B = ",
+          "(",
+          {
+           "tabla": [
+            [
+             "−2",
+             "−4"
+            ],
+            [
+             "3",
+             "−1"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: A − 2C",
+     "enunciado": "A − 2C",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A − 2C",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "0"
+            ],
+            [
+             "2",
+             "1"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          " − 2 · ",
+          "(",
+          {
+           "tabla": [
+            [
+             "0",
+             "1"
+            ],
+            [
+             "5",
+             "−2"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "0"
+            ],
+            [
+             "2",
+             "1"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          " − ",
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          {
+           "tabla": [
+            [
+             {
+              "t": "0",
+              "color": "producto"
+             },
+             {
+              "t": "2",
+              "color": "producto"
+             }
+            ],
+            [
+             {
+              "t": "10",
+              "color": "producto"
+             },
+             {
+              "t": "−4",
+              "color": "producto"
+             }
+            ]
+           ],
+           "alinear": "centro"
+          },
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Multiplicar cada",
+          "elemento de C por 2"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(",
+           "color": "suma"
+          },
+          {
+           "tabla": [
+            [
+             {
+              "t": "1 − 0",
+              "color": "suma"
+             },
+             {
+              "t": "0 − 2",
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "t": "2 − 10",
+              "color": "suma"
+             },
+             {
+              "t": "1 − (−4)",
+              "color": "suma"
+             }
+            ]
+           ],
+           "alinear": "centro"
+          },
+          {
+           "t": ")",
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Restar elemento",
+          "a elemento"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "−2"
+            ],
+            [
+             "−8",
+             "5"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "A − 2C = ",
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "−2"
+            ],
+            [
+             "−8",
+             "5"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "1.c: C · (A + B)",
+     "enunciado": "C · (A + B)",
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "C · (A + B)",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "0",
+             "1"
+            ],
+            [
+             "5",
+             "−2"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          " · [ ",
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "0"
+            ],
+            [
+             "2",
+             "1"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          " + ",
+          "(",
+          {
+           "tabla": [
+            [
+             "3",
+             "4"
+            ],
+            [
+             "−1",
+             "2"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          " ]"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "0",
+             "1"
+            ],
+            [
+             "5",
+             "−2"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          " · ",
+          {
+           "t": "(",
+           "color": "suma"
+          },
+          {
+           "tabla": [
+            [
+             {
+              "t": "4",
+              "color": "suma"
+             },
+             {
+              "t": "4",
+              "color": "suma"
+             }
+            ],
+            [
+             {
+              "t": "1",
+              "color": "suma"
+             },
+             {
+              "t": "3",
+              "color": "suma"
+             }
+            ]
+           ],
+           "alinear": "centro"
+          },
+          {
+           "t": ")",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar elemento a elemento",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          {
+           "tabla": [
+            [
+             {
+              "t": "0 · 4 + 1 · 1",
+              "color": "producto"
+             },
+             {
+              "t": "0 · 4 + 1 · 3",
+              "color": "producto"
+             }
+            ],
+            [
+             {
+              "t": "5 · 4 + (−2) · 1",
+              "color": "producto"
+             },
+             {
+              "t": "5 · 4 + (−2) · 3",
+              "color": "producto"
+             }
+            ]
+           ],
+           "alinear": "centro"
+          },
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar cada fila por cada columna",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             [
+              {
+               "t": "1",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "3",
+               "color": "suma"
+              }
+             ]
+            ],
+            [
+             [
+              {
+               "t": "18",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "14",
+               "color": "suma"
+              }
+             ]
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "nota": "Resolver",
+         "notaColor": "suma"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "C · (A + B) = ",
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "3"
+            ],
+            [
+             "18",
+             "14"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "matrices"
+   ],
+   "marcador": "Ejercicio 2: Hallar A a partir de A⁻¹",
+   "enunciado": [
+    "Hallar A considerando",
+    [
+     "A⁻¹ = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        [
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        [
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        "0"
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        [
+         "−",
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        [
+         {
+          "frac": [
+           "3",
+           "10"
+          ]
+         }
+        ],
+        "1"
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        [
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        [
+         "−",
+         {
+          "frac": [
+           "3",
+           "10"
+          ]
+         }
+        ],
+        "0"
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")"
+    ]
+   ],
+   "bloques": [
+    {
+     "texto": "A es la inversa de A⁻¹, porque (A⁻¹)⁻¹ = A. Entonces se calcula la inversa de la matriz dada con el método de Gauss-Jordan: se escribe la matriz con la identidad al lado y se hacen operaciones entre filas hasta que la identidad quede a la izquierda. Lo que queda a la derecha es A.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Gauss-Jordan",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "",
+             "",
+             "",
+             "│",
+             "",
+             "",
+             ""
+            ],
+            [
+             [
+              {
+               "frac": [
+                "1",
+                "5"
+               ]
+              }
+             ],
+             [
+              {
+               "frac": [
+                "1",
+                "5"
+               ]
+              }
+             ],
+             "0",
+             "│",
+             "1",
+             "0",
+             "0"
+            ],
+            [
+             "",
+             "",
+             "",
+             "│",
+             "",
+             "",
+             ""
+            ],
+            [
+             [
+              "−",
+              {
+               "frac": [
+                "1",
+                "5"
+               ]
+              }
+             ],
+             [
+              {
+               "frac": [
+                "3",
+                "10"
+               ]
+              }
+             ],
+             "1",
+             "│",
+             "0",
+             "1",
+             "0"
+            ],
+            [
+             "",
+             "",
+             "",
+             "│",
+             "",
+             "",
+             ""
+            ],
+            [
+             [
+              {
+               "frac": [
+                "1",
+                "5"
+               ]
+              }
+             ],
+             [
+              "−",
+              {
+               "frac": [
+                "3",
+                "10"
+               ]
+              }
+             ],
+             "0",
+             "│",
+             "0",
+             "0",
+             "1"
+            ],
+            [
+             "",
+             "",
+             "",
+             "│",
+             "",
+             "",
+             ""
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ]
+        },
+        {
+         "rel": "∼",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             [
+              {
+               "t": "1",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "1",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             "│",
+             [
+              {
+               "t": "5",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ]
+            ],
+            [
+             [
+              {
+               "t": "−2",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "3",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "producto"
+              }
+             ],
+             "│",
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ]
+            ],
+            [
+             [
+              {
+               "t": "2",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "−3",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             "│",
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "producto"
+              }
+             ]
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "nota": [
+          "F₁ → 5 · F₁",
+          "F₂ → 10 · F₂",
+          "F₃ → 10 · F₃"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "∼",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "1",
+             "0",
+             "│",
+             "5",
+             "0",
+             "0"
+            ],
+            [
+             [
+              {
+               "t": "0",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "5",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "suma"
+              }
+             ],
+             "│",
+             [
+              {
+               "t": "10",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "suma"
+              }
+             ]
+            ],
+            [
+             [
+              {
+               "t": "0",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "−5",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "suma"
+              }
+             ],
+             "│",
+             [
+              {
+               "t": "−10",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "suma"
+              }
+             ]
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "nota": [
+          "F₂ → F₂ + 2 · F₁",
+          "F₃ → F₃ − 2 · F₁"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "∼",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "1",
+             "0",
+             "│",
+             "5",
+             "0",
+             "0"
+            ],
+            [
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "−5",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             "│",
+             [
+              {
+               "t": "−10",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "producto"
+              }
+             ]
+            ],
+            [
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "5",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "producto"
+              }
+             ],
+             "│",
+             [
+              {
+               "t": "10",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ]
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "nota": "F₂ ↔ F₃",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "∼",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "1",
+             "0",
+             "│",
+             "5",
+             "0",
+             "0"
+            ],
+            [
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "1",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             "│",
+             [
+              {
+               "t": "2",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "−2",
+               "color": "producto"
+              }
+             ]
+            ],
+            [
+             "0",
+             "5",
+             "10",
+             "│",
+             "10",
+             "10",
+             "0"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "nota": "F₂ → −1/5 · F₂",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "∼",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             [
+              {
+               "t": "1",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "suma"
+              }
+             ],
+             "│",
+             [
+              {
+               "t": "3",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "2",
+               "color": "suma"
+              }
+             ]
+            ],
+            [
+             "0",
+             "1",
+             "0",
+             "│",
+             "2",
+             "0",
+             "−2"
+            ],
+            [
+             [
+              {
+               "t": "0",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "suma"
+              }
+             ],
+             "│",
+             [
+              {
+               "t": "0",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "suma"
+              }
+             ],
+             [
+              {
+               "t": "10",
+               "color": "suma"
+              }
+             ]
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "nota": [
+          "F₁ → F₁ − F₂",
+          "F₃ → F₃ − 5 · F₂"
+         ],
+         "notaColor": "suma"
+        },
+        {
+         "rel": "∼",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "0",
+             "0",
+             "│",
+             "3",
+             "0",
+             "2"
+            ],
+            [
+             "0",
+             "1",
+             "0",
+             "│",
+             "2",
+             "0",
+             "−2"
+            ],
+            [
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "1",
+               "color": "producto"
+              }
+             ],
+             "│",
+             [
+              {
+               "t": "0",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "1",
+               "color": "producto"
+              }
+             ],
+             [
+              {
+               "t": "1",
+               "color": "producto"
+              }
+             ]
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "nota": "F₃ → 1/10 · F₃",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "A = ",
+          "(",
+          {
+           "tabla": [
+            [
+             "3",
+             "0",
+             "2"
+            ],
+            [
+             "2",
+             "0",
+             "−2"
+            ],
+            [
+             "0",
+             "1",
+             "1"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Verificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "El producto A · A⁻¹ tiene que dar la identidad:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A · A⁻¹",
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "3",
+             "0",
+             "2"
+            ],
+            [
+             "2",
+             "0",
+             "−2"
+            ],
+            [
+             "0",
+             "1",
+             "1"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          " · ",
+          "(",
+          {
+           "tabla": [
+            [
+             "",
+             "",
+             ""
+            ],
+            [
+             [
+              {
+               "frac": [
+                "1",
+                "5"
+               ]
+              }
+             ],
+             [
+              {
+               "frac": [
+                "1",
+                "5"
+               ]
+              }
+             ],
+             "0"
+            ],
+            [
+             "",
+             "",
+             ""
+            ],
+            [
+             [
+              "−",
+              {
+               "frac": [
+                "1",
+                "5"
+               ]
+              }
+             ],
+             [
+              {
+               "frac": [
+                "3",
+                "10"
+               ]
+              }
+             ],
+             "1"
+            ],
+            [
+             "",
+             "",
+             ""
+            ],
+            [
+             [
+              {
+               "frac": [
+                "1",
+                "5"
+               ]
+              }
+             ],
+             [
+              "−",
+              {
+               "frac": [
+                "3",
+                "10"
+               ]
+              }
+             ],
+             "0"
+            ],
+            [
+             "",
+             "",
+             ""
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "",
+             "",
+             ""
+            ],
+            [
+             [
+              {
+               "frac": [
+                "3",
+                "5"
+               ]
+              },
+              " + ",
+              {
+               "frac": [
+                "2",
+                "5"
+               ]
+              }
+             ],
+             [
+              {
+               "frac": [
+                "3",
+                "5"
+               ]
+              },
+              " − ",
+              {
+               "frac": [
+                "6",
+                "10"
+               ]
+              }
+             ],
+             "0"
+            ],
+            [
+             "",
+             "",
+             ""
+            ],
+            [
+             [
+              {
+               "frac": [
+                "2",
+                "5"
+               ]
+              },
+              " − ",
+              {
+               "frac": [
+                "2",
+                "5"
+               ]
+              }
+             ],
+             [
+              {
+               "frac": [
+                "2",
+                "5"
+               ]
+              },
+              " + ",
+              {
+               "frac": [
+                "6",
+                "10"
+               ]
+              }
+             ],
+             "0"
+            ],
+            [
+             "",
+             "",
+             ""
+            ],
+            [
+             [
+              "−",
+              {
+               "frac": [
+                "1",
+                "5"
+               ]
+              },
+              " + ",
+              {
+               "frac": [
+                "1",
+                "5"
+               ]
+              }
+             ],
+             [
+              {
+               "frac": [
+                "3",
+                "10"
+               ]
+              },
+              " − ",
+              {
+               "frac": [
+                "3",
+                "10"
+               ]
+              }
+             ],
+             "1"
+            ],
+            [
+             "",
+             "",
+             ""
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ],
+         "nota": "Multiplicar cada fila por cada columna",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "tabla": [
+            [
+             "1",
+             "0",
+             "0"
+            ],
+            [
+             "0",
+             "1",
+             "0"
+            ],
+            [
+             "0",
+             "0",
+             "1"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          " ",
+          {
+           "marca": "ok"
+          }
+         ],
+         "nota": "Resolver",
+         "notaColor": "suma"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "planos"
+   ],
+   "marcador": "Ejercicio 3: Plano por P perpendicular a una recta",
+   "enunciado": [
+    "Hallar la ecuación general del plano que pasa por el punto P(−1, 3, 2) y que es perpendicular a la recta",
+    [
+     {
+      "frac": [
+       "x + 1",
+       "−2"
+      ]
+     },
+     " = ",
+     {
+      "frac": [
+       "y − 4",
+       "1"
+      ]
+     },
+     " = ",
+     {
+      "frac": [
+       "z + 3",
+       "5"
+      ]
+     }
+    ]
+   ],
+   "bloques": [
+    {
+     "seccion": "Vector normal",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "En la ecuación simétrica de una recta, los denominadores son las componentes de su vector director: v⃗ = (−2, 1, 5). Como el plano es perpendicular a la recta, ese vector es perpendicular al plano y sirve como vector normal:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "n⃗ = (−2, 1, 5)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Ecuación del plano",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Un punto X = (x, y, z) está en el plano si PX⃗ es perpendicular a n⃗, es decir, n⃗ · (X − P) = 0:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "n⃗ · (X − P)",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          {
+           "t": "(−2, 1, 5) · (x + 1, y − 3, z − 2)",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Reemplazar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "−2 · (x + 1) + 1 · (y − 3) + 5 · (z − 2)",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Multiplicar componente a componente y sumar",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "−2x − 2 + y − 3 + 5z − 10",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "−2x + y + 5z ",
+          {
+           "t": "− 15",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Sumar −2 − 3 − 10",
+         "notaColor": "suma"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "π: −2x + y + 5z − 15 = 0",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Verificación con P: −2 · (−1) + 3 + 5 · 2 − 15 = 2 + 3 + 10 − 15 = 0, así que P ∈ π.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "aplicaciones-lineales"
+   ],
+   "marcador": "Ejercicio 4: L: M₂(ℝ) → M₂(ℝ)",
+   "enunciado": [
+    "Sea la aplicación lineal L: M₂(ℝ) → M₂(ℝ) definida por",
+    [
+     "L ",
+     "(",
+     {
+      "tabla": [
+       [
+        "a",
+        "b"
+       ],
+       [
+        "c",
+        "d"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")",
+     " = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "0",
+        "a − d"
+       ],
+       [
+        "−a",
+        "a + 2c"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")"
+    ],
+    "a) Probar si se trata de una aplicación lineal",
+    "b) Determinar núcleo e imagen",
+    "c) Analizar si es inyectiva, sobreyectiva o biyectiva"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: ¿Es lineal?",
+     "enunciado": "Probar si se trata de una aplicación lineal",
+     "bloques": [
+      {
+       "texto": "L es lineal si conserva la suma, L(u⃗ + v⃗) = L(u⃗) + L(v⃗), y el producto por un escalar, L(k · u⃗) = k · L(u⃗). Los vectores de este espacio son matrices de 2 × 2:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "u⃗ = ",
+          "(",
+          {
+           "tabla": [
+            [
+             "a₁",
+             "b₁"
+            ],
+            [
+             "c₁",
+             "d₁"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          ",  v⃗ = ",
+          "(",
+          {
+           "tabla": [
+            [
+             "a₂",
+             "b₂"
+            ],
+            [
+             "c₂",
+             "d₂"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "seccion": "Análisis de la suma",
+       "marcador": true,
+       "bloques": [
+        {
+         "seccion": "Miembro izquierdo",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "L(u⃗ + v⃗)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "L ",
+              {
+               "t": "(",
+               "color": "suma"
+              },
+              {
+               "tabla": [
+                [
+                 {
+                  "t": "a₁ + a₂",
+                  "color": "suma"
+                 },
+                 {
+                  "t": "b₁ + b₂",
+                  "color": "suma"
+                 }
+                ],
+                [
+                 {
+                  "t": "c₁ + c₂",
+                  "color": "suma"
+                 },
+                 {
+                  "t": "d₁ + d₂",
+                  "color": "suma"
+                 }
+                ]
+               ],
+               "alinear": "centro"
+              },
+              {
+               "t": ")",
+               "color": "suma"
+              }
+             ],
+             "nota": "Sumar las matrices",
+             "notaColor": "suma"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(",
+               "color": "producto"
+              },
+              {
+               "tabla": [
+                [
+                 {
+                  "t": "0",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "(a₁ + a₂) − (d₁ + d₂)",
+                  "color": "producto"
+                 }
+                ],
+                [
+                 {
+                  "t": "−(a₁ + a₂)",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "(a₁ + a₂) + 2(c₁ + c₂)",
+                  "color": "producto"
+                 }
+                ]
+               ],
+               "alinear": "centro"
+              },
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de L",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "(",
+              {
+               "tabla": [
+                [
+                 "0",
+                 "a₁ + a₂ − d₁ − d₂"
+                ],
+                [
+                 "−a₁ − a₂",
+                 "a₁ + a₂ + 2c₁ + 2c₂"
+                ]
+               ],
+               "alinear": "centro"
+              },
+              ")"
+             ],
+             "nota": "Quitar los paréntesis",
+             "notaColor": "producto"
+            }
+           ],
+           "notas": "arriba",
+           "entero": true
+          }
+         ]
+        },
+        {
+         "seccion": "Miembro derecho",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "L(u⃗) + L(v⃗)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(",
+               "color": "producto"
+              },
+              {
+               "tabla": [
+                [
+                 {
+                  "t": "0",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "a₁ − d₁",
+                  "color": "producto"
+                 }
+                ],
+                [
+                 {
+                  "t": "−a₁",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "a₁ + 2c₁",
+                  "color": "producto"
+                 }
+                ]
+               ],
+               "alinear": "centro"
+              },
+              {
+               "t": ")",
+               "color": "producto"
+              },
+              " + ",
+              {
+               "t": "(",
+               "color": "producto"
+              },
+              {
+               "tabla": [
+                [
+                 {
+                  "t": "0",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "a₂ − d₂",
+                  "color": "producto"
+                 }
+                ],
+                [
+                 {
+                  "t": "−a₂",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "a₂ + 2c₂",
+                  "color": "producto"
+                 }
+                ]
+               ],
+               "alinear": "centro"
+              },
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de L",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(",
+               "color": "suma"
+              },
+              {
+               "tabla": [
+                [
+                 {
+                  "t": "0",
+                  "color": "suma"
+                 },
+                 {
+                  "t": "a₁ − d₁ + a₂ − d₂",
+                  "color": "suma"
+                 }
+                ],
+                [
+                 {
+                  "t": "−a₁ − a₂",
+                  "color": "suma"
+                 },
+                 {
+                  "t": "a₁ + 2c₁ + a₂ + 2c₂",
+                  "color": "suma"
+                 }
+                ]
+               ],
+               "alinear": "centro"
+              },
+              {
+               "t": ")",
+               "color": "suma"
+              }
+             ],
+             "nota": "Sumar elemento a elemento",
+             "notaColor": "suma"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "(",
+              {
+               "tabla": [
+                [
+                 "0",
+                 "a₁ + a₂ − d₁ − d₂"
+                ],
+                [
+                 "−a₁ − a₂",
+                 "a₁ + a₂ + 2c₁ + 2c₂"
+                ]
+               ],
+               "alinear": "centro"
+              },
+              ")"
+             ],
+             "nota": "Propiedad conmutativa",
+             "notaColor": "producto"
+            }
+           ],
+           "notas": "arriba",
+           "entero": true
+          }
+         ]
+        },
+        {
+         "texto": "Los dos miembros son iguales: L conserva la suma.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Análisis del producto por un escalar",
+       "marcador": true,
+       "bloques": [
+        {
+         "seccion": "Miembro izquierdo",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "L(k · u⃗)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "L ",
+              {
+               "t": "(",
+               "color": "producto"
+              },
+              {
+               "tabla": [
+                [
+                 {
+                  "t": "ka₁",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "kb₁",
+                  "color": "producto"
+                 }
+                ],
+                [
+                 {
+                  "t": "kc₁",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "kd₁",
+                  "color": "producto"
+                 }
+                ]
+               ],
+               "alinear": "centro"
+              },
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "nota": "Multiplicar cada elemento por k",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(",
+               "color": "producto"
+              },
+              {
+               "tabla": [
+                [
+                 {
+                  "t": "0",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "ka₁ − kd₁",
+                  "color": "producto"
+                 }
+                ],
+                [
+                 {
+                  "t": "−ka₁",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "ka₁ + 2kc₁",
+                  "color": "producto"
+                 }
+                ]
+               ],
+               "alinear": "centro"
+              },
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de L",
+             "notaColor": "producto"
+            }
+           ],
+           "notas": "arriba",
+           "entero": true
+          }
+         ]
+        },
+        {
+         "seccion": "Miembro derecho",
+         "bloques": [
+          {
+           "pasos": [
+            {
+             "rel": "",
+             "der": "k · L(u⃗)"
+            },
+            {
+             "rel": "=",
+             "der": [
+              "k · ",
+              {
+               "t": "(",
+               "color": "producto"
+              },
+              {
+               "tabla": [
+                [
+                 {
+                  "t": "0",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "a₁ − d₁",
+                  "color": "producto"
+                 }
+                ],
+                [
+                 {
+                  "t": "−a₁",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "a₁ + 2c₁",
+                  "color": "producto"
+                 }
+                ]
+               ],
+               "alinear": "centro"
+              },
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "nota": "Definición de L",
+             "notaColor": "producto"
+            },
+            {
+             "rel": "=",
+             "der": [
+              {
+               "t": "(",
+               "color": "producto"
+              },
+              {
+               "tabla": [
+                [
+                 {
+                  "t": "0",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "ka₁ − kd₁",
+                  "color": "producto"
+                 }
+                ],
+                [
+                 {
+                  "t": "−ka₁",
+                  "color": "producto"
+                 },
+                 {
+                  "t": "ka₁ + 2kc₁",
+                  "color": "producto"
+                 }
+                ]
+               ],
+               "alinear": "centro"
+              },
+              {
+               "t": ")",
+               "color": "producto"
+              }
+             ],
+             "nota": "Multiplicar cada elemento por k",
+             "notaColor": "producto"
+            }
+           ],
+           "notas": "arriba",
+           "entero": true
+          }
+         ],
+         "alLado": true
+        },
+        {
+         "texto": "Los dos miembros son iguales: L conserva el producto por un escalar.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "L es una aplicación lineal",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: Núcleo e imagen",
+     "enunciado": "Determinar núcleo e imagen",
+     "bloques": [
+      {
+       "seccion": "Núcleo",
+       "marcador": true,
+       "bloques": [
+        {
+         "texto": "El núcleo son las matrices cuya imagen es la matriz nula:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "a − d"
+              ],
+              [
+               "−a",
+               "a + 2c"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " = ",
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "0"
+              ],
+              [
+               "0",
+               "0"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Se igualan elemento a elemento:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "sistema": [
+              "a − d = 0",
+              "−a = 0",
+              "a + 2c = 0"
+             ]
+            }
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "De la segunda ecuación, a = 0. Reemplazando en la primera, 0 − d = 0, entonces d = 0. Reemplazando en la tercera, 0 + 2c = 0, entonces c = 0. b no aparece en ninguna ecuación, así que puede ser cualquier número real:",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "der": [
+            "Nu(L) = { ",
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "b"
+              ],
+              [
+               "0",
+               "0"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " / b ∈ ℝ }"
+           ],
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Una base del núcleo tiene una sola matriz, así que dim Nu(L) = 1:",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "B_{Nu} = { ",
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "1"
+              ],
+              [
+               "0",
+               "0"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " }"
+           ]
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "Imagen",
+       "marcador": true,
+       "bloques": [
+        {
+         "texto": "Se separan a, c y d en la expresión de L (b no aparece):",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "a − d"
+              ],
+              [
+               "−a",
+               "a + 2c"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " = a · ",
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "1"
+              ],
+              [
+               "−1",
+               "1"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " + c · ",
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "0"
+              ],
+              [
+               "0",
+               "2"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " + d · ",
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "−1"
+              ],
+              [
+               "0",
+               "0"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Las tres matrices generan la imagen. Son linealmente independientes: si la combinación da la matriz nula, las ecuaciones son las mismas que en el núcleo y a = 0, c = 0 y d = 0. Forman una base de la imagen:",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "B_{Im} = { ",
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "1"
+              ],
+              [
+               "−1",
+               "1"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            ", ",
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "0"
+              ],
+              [
+               "0",
+               "2"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            ", ",
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "−1"
+              ],
+              [
+               "0",
+               "0"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " }"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Entonces dim Im(L) = 3. Todas las matrices de la imagen tienen un 0 en la fila 1, columna 1. Las matrices con esa forma también son un subespacio de dimensión 3, así que la imagen son todas ellas:",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "der": [
+            "Im(L) = { ",
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "p"
+              ],
+              [
+               "q",
+               "r"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " / p, q, r ∈ ℝ }"
+           ],
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Verificación con el teorema de la dimensión: dim Nu(L) + dim Im(L) = 1 + 3 = 4 = dim M₂(ℝ).",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "4.c: ¿Inyectiva, sobreyectiva o biyectiva?",
+     "enunciado": "Analizar si es inyectiva, sobreyectiva o biyectiva",
+     "bloques": [
+      {
+       "texto": "Inyectiva: una aplicación lineal es inyectiva si su núcleo tiene solo al vector nulo. Acá dim Nu(L) = 1, así que hay otras matrices en el núcleo.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "L no es inyectiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Sobreyectiva: es sobreyectiva si su imagen es todo el espacio de llegada. Acá dim Im(L) = 3 y dim M₂(ℝ) = 4: las matrices con un número distinto de 0 en la fila 1, columna 1 no son imagen de ninguna.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "L no es sobreyectiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Biyectiva: tendría que ser inyectiva y sobreyectiva a la vez.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "L no es biyectiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "vectores"
+   ],
+   "marcador": "Ejercicio 5: Productos entre vectores y paralelismo",
+   "enunciado": [
+    "Considere los vectores:",
+    "u⃗ = (2, −1/4, 7);  v⃗ = (−8, 1, 5)",
+    "Hallar",
+    "a) u⃗ · (v⃗ × v⃗)",
+    "b) (u⃗ · v⃗) × v⃗",
+    "c) Modifique una coordenada de u⃗ para que estos resulten paralelos"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: u⃗ · (v⃗ × v⃗)",
+     "enunciado": "u⃗ · (v⃗ × v⃗)",
+     "bloques": [
+      {
+       "texto": "Primero se resuelve el paréntesis:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "v⃗ × v⃗",
+         "rel": "=",
+         "der": [
+          "| ",
+          {
+           "tabla": [
+            [
+             "i",
+             "j",
+             "k"
+            ],
+            [
+             "−8",
+             "1",
+             "5"
+            ],
+            [
+             "−8",
+             "1",
+             "5"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          " |"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(1 · 5 − 5 · 1) i − ((−8) · 5 − 5 · (−8)) j",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Desarrollar por",
+          "la primera fila"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "+ ((−8) · 1 − 1 · (−8)) k",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(5 − 5) i − (−40 + 40) j + (−8 + 8) k",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(0, 0, 0)"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "izq": "u⃗ · (v⃗ × v⃗)",
+         "rel": "=",
+         "der": [
+          "(2, − ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ", 7) · ",
+          {
+           "t": "(0, 0, 0)",
+           "color": "producto"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2 · 0 + (− ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ") · 0 + 7 · 0"
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "0"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "u⃗ · (v⃗ × v⃗) = 0",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: el producto vectorial de un vector por sí mismo es siempre 0⃗, porque es paralelo a sí mismo.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: (u⃗ · v⃗) × v⃗",
+     "enunciado": "(u⃗ · v⃗) × v⃗",
+     "bloques": [
+      {
+       "texto": "u⃗ · v⃗ es un producto escalar: da un número, no un vector. El producto vectorial (×) solo está definido entre dos vectores de ℝ³, así que no se puede hacer entre un número y v⃗.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "(u⃗ · v⃗) × v⃗ no está definido.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "5.c: u⃗ paralelo a v⃗",
+     "enunciado": "Modifique una coordenada de u⃗ para que estos resulten paralelos",
+     "bloques": [
+      {
+       "texto": "Dos vectores son paralelos si uno es múltiplo del otro: v⃗ = k · u⃗. Se compara componente a componente:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Primera:  −8 = k · 2, entonces k = −4"
+        },
+        {
+         "der": [
+          "Segunda:  1 = k · (− ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "), entonces k = −4"
+         ]
+        },
+        {
+         "der": [
+          "Tercera:  5 = k · 7, entonces k = ",
+          {
+           "frac": [
+            "5",
+            "7"
+           ]
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Las dos primeras dan k = −4 y la tercera no: hay que cambiar la tercera coordenada de u⃗. Se llama z a la nueva coordenada:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "−4 · z",
+         "rel": "=",
+         "der": "5"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "−4",
+              "tachar": true
+             },
+             " · z"
+            ],
+            [
+             {
+              "t": "−4",
+              "color": "producto",
+              "tachar": true
+             }
+            ]
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "5",
+            [
+             {
+              "t": "−4",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Dividir por −4 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "z",
+         "rel": "=",
+         "der": [
+          "− ",
+          {
+           "frac": [
+            "5",
+            "4"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "u⃗ = (2, − ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          ", − ",
+          {
+           "frac": [
+            "5",
+            "4"
+           ]
+          },
+          ")"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Verificación: −4 · (2, −1/4, −5/4) = (−8, 1, 5) = v⃗.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 16 de diciembre de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 16/12/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Inducción 1 + 5 + 5² + … + 5ⁿ",
+   "enunciado": [
+    "Demostrar por inducción",
+    [
+     "1 + 5 + 5² + ⋯ + 5ⁿ = ",
+     {
+      "frac": [
+       "1",
+       "4"
+      ]
+     },
+     "(5ⁿ − 1)"
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Función con racionales e irracionales",
+   "enunciado": [
+    "Sea la aplicación f: ℝ → ℝ dada por",
+    [
+     "f(x) = ",
+     {
+      "sistema": [
+       "x si es racional",
+       "π si es irracional"
+      ]
+     }
+    ],
+    "Razonar si es inyectiva y si es sobreyectiva"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: k para que sea progresión aritmética",
+   "enunciado": [
+    "Hallar el valor de k tal que la sucesión sea una progresión aritmética",
+    "(k − 1), (k + 3), (3k − 1)"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: xRy ⇔ y es múltiplo de x en ℕ",
+   "enunciado": [
+    "En el conjunto de los ℕ (excluido el 0) definimos la relación",
+    "xRy: y es múltiplo de x.",
+    "Clasifique la relación"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Simplificar [(A ∪ D) ∪ (A − D)] ∩ (A ∪ C) ∪ [B ∩ (B ∩ C)′]",
+   "enunciado": "Simplifique [(A ∪ D) ∪ (A − D)] ∩ (A ∪ C) ∪ [B ∩ (B ∩ C)′] usando las propiedades",
+   "bloques": []
+  }
+ ]
+}

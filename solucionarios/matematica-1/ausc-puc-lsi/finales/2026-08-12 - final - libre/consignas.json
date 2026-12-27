@@ -1,0 +1,146 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final libre",
+ "subtitulo": "Consignas · 12 de agosto de 2026",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 1\nExamen final libre - 12/08/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final libre",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Simplificar y clasificar",
+   "enunciado": "Simplificar y determinar si las siguientes proposiciones lógicas son tautología, contingencia o contradicción.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: Contradicción",
+     "enunciado": "[(p ↔ q) ∧ (q ↔ ¬r)] ∧ [(p ∧ r) ∨ (¬p ∧ ¬r)]",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: Contingencia",
+     "enunciado": "[(p → (q ∨ r)) ∧ (q → ¬p)] ↔ (r → p)",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Operaciones con A, B y C",
+   "enunciado": [
+    "Sea",
+    "U = {1, 2, …, 10},",
+    "A = {x < 7 ∧ x ≠ 5},",
+    "B = {x = 2k, con k ∈ ℕ},",
+    "C = {2 < x < 8}.",
+    "Realizar los siguientes cálculos"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "2.a: Aᶜ ∩ (B ∪ C)",
+     "enunciado": "Aᶜ ∩ (B ∪ C)",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "2.b: (A − B) ∪ (Cᶜ ∩ B)",
+     "enunciado": "(A − B) ∪ (Cᶜ ∩ B)",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "2.c: (A ∩ C)ᶜ − Bᶜ",
+     "enunciado": "(A ∩ C)ᶜ − Bᶜ",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Operaciones con z = 3 + 2i y w = 1 − 4i",
+   "enunciado": "Sea z = 3 + 2i, w = 1 − 4i. Realizar los siguientes cálculos",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "3.a: z + w",
+     "enunciado": "z + w",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "3.b: z − w",
+     "enunciado": "z − w",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "3.c: z · w",
+     "enunciado": "z · w",
+     "bloques": []
+    },
+    {
+     "numero": "d",
+     "marcador": "3.d: z / w",
+     "enunciado": [
+      {
+       "frac": [
+        "z",
+        "w"
+       ]
+      }
+     ],
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Ecuación cuadrática e inecuación con valor absoluto",
+   "enunciado": [
+    "Resolver por dos métodos distintos y expresar el conjunto solución de la inecuación con intervalo:",
+    "−3x² − 9x + 30 = 0",
+    "|2 − x| > 4 + 3x"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Comisión de 5 estudiantes",
+   "enunciado": "Una comisión universitaria está formada por 5 estudiantes elegidos de un grupo de 8 LSIC y 6 de ingeniería. ¿De cuántas maneras debe formarse la comisión si debe tener exactamente 3 estudiantes de LSIC y 2 de ingeniería?",
+   "bloques": []
+  }
+ ]
+}

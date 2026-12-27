@@ -1,0 +1,100 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 26 de agosto de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 26/08/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: aRb ⇔ a² + a = b² + b en ℝ",
+   "enunciado": [
+    "En los Reales analizar la relación",
+    "R = {(a, b) / a² + a = b² + b},",
+    "si es de orden o de equivalencia, si se puede hallar las clases."
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Simplificar (A ∪ B)′ ∩ (A ∪ B′)′",
+   "enunciado": "Simplificar utilizando las propiedades (A ∪ B)′ ∩ (A ∪ B′)′",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: ℕ y ℤ son equivalentes",
+   "enunciado": "Probar que los ℕ y los ℤ son equivalentes. ℕ ~ ℤ",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: ¿A = {x ∈ ℕ, x < 1} y B = {∅} son iguales o equivalentes?",
+   "enunciado": "Decidir si A = {x ∈ ℕ, x < 1} y B = {∅} son equivalentes o iguales",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Bacterias que se duplican cada hora",
+   "enunciado": "En un laboratorio se está estudiando una bacteria que se duplica cada hora. A las 08:00 AM se inicia el cultivo con 500 bacterias:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: Término general",
+     "enunciado": "Hallar la fórmula del término general que da la cantidad de bacterias después de n horas.",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: Bacterias a las 14:00",
+     "enunciado": "¿Cuántas bacterias habrá a las 02:00 PM del mismo día?",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "5.c: Costo del tratamiento",
+     "enunciado": "El tratamiento con antibiótico cuesta $ 200 por cada millón de bacterias que hay que eliminar. Si a las 08:00 PM se decide aplicar el tratamiento y eliminar toda la población, ¿cuánto costará?",
+     "bloques": []
+    },
+    {
+     "numero": "d",
+     "marcador": "5.d: ¿Cuándo supera las 100.000?",
+     "enunciado": "¿A qué hora la población supera por primera vez 100.000 bacterias?",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

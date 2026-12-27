@@ -1,0 +1,2099 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 2 — Examen final regular",
+ "subtitulo": "Resolución · 11 de marzo de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 2\nExamen final regular - 11/03/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 2",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "sistemas-de-ecuaciones",
+    "matrices"
+   ],
+   "marcador": "Ejercicio 1: Sistemas de ecuaciones lineales",
+   "enunciado": "En el contexto de sistemas de ecuaciones lineales:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: Definición y forma matricial",
+     "enunciado": "Defina sistema de ecuaciones lineales y exprese en forma matricial.",
+     "bloques": [
+      {
+       "texto": "Un sistema de m ecuaciones lineales con n incógnitas es un conjunto de m ecuaciones de primer grado en las mismas incógnitas x₁, x₂, …, xₙ, que se tienen que cumplir todas a la vez:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "sistema": [
+            "a₁₁x₁ + a₁₂x₂ + ⋯ + a₁ₙxₙ = b₁",
+            "a₂₁x₁ + a₂₂x₂ + ⋯ + a₂ₙxₙ = b₂",
+            "⋮",
+            "aₘ₁x₁ + aₘ₂x₂ + ⋯ + aₘₙxₙ = bₘ"
+           ]
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los números aᵢⱼ son los coeficientes y los bᵢ, los términos independientes. Una solución es una lista de n números que, reemplazados en las incógnitas, cumplen todas las ecuaciones. Si todos los bᵢ son 0, el sistema es homogéneo.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Forma matricial",
+       "marcador": true,
+       "bloques": [
+        {
+         "texto": "Los coeficientes forman la matriz A (de m × n), las incógnitas la columna X (de n × 1) y los términos independientes la columna B (de m × 1):",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "(",
+            {
+             "tabla": [
+              [
+               "a₁₁",
+               "a₁₂",
+               "⋯",
+               "a₁ₙ"
+              ],
+              [
+               "a₂₁",
+               "a₂₂",
+               "⋯",
+               "a₂ₙ"
+              ],
+              [
+               "⋮",
+               "⋮",
+               "⋱",
+               "⋮"
+              ],
+              [
+               "aₘ₁",
+               "aₘ₂",
+               "⋯",
+               "aₘₙ"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " · ",
+            "(",
+            {
+             "tabla": [
+              [
+               "x₁"
+              ],
+              [
+               "x₂"
+              ],
+              [
+               "⋮"
+              ],
+              [
+               "xₙ"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " = ",
+            "(",
+            {
+             "tabla": [
+              [
+               "b₁"
+              ],
+              [
+               "b₂"
+              ],
+              [
+               "⋮"
+              ],
+              [
+               "bₘ"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "der": "A · X = B",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "entero": true
+        },
+        {
+         "texto": "Al multiplicar cada fila de A por la columna X se obtiene el miembro izquierdo de cada ecuación, por eso las dos escrituras dicen lo mismo.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Ejemplo",
+       "marcador": true,
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            {
+             "sistema": [
+              "2x + y = 5",
+              "x + y = 3"
+             ]
+            },
+            "   ⇔   ",
+            "(",
+            {
+             "tabla": [
+              [
+               "2",
+               "1"
+              ],
+              [
+               "1",
+               "1"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " · ",
+            "(",
+            {
+             "tabla": [
+              [
+               "x"
+              ],
+              [
+               "y"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " = ",
+            "(",
+            {
+             "tabla": [
+              [
+               "5"
+              ],
+              [
+               "3"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")"
+           ]
+          }
+         ],
+         "entero": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: Resolución con la inversa",
+     "enunciado": "Explique cómo se resuelve utilizando la inversa y si es posible para cualquier sistema.",
+     "bloques": [
+      {
+       "texto": "Si A tiene inversa, se multiplican los dos miembros de A · X = B por A⁻¹ y queda X despejada. Se multiplica por la izquierda en los dos miembros, porque el producto de matrices no es conmutativo:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A · X",
+         "rel": "=",
+         "der": "B"
+        },
+        {
+         "izq": [
+          {
+           "t": "A⁻¹ · (",
+           "color": "producto"
+          },
+          "A · X",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "A⁻¹ ·",
+           "color": "producto"
+          },
+          " B"
+         ],
+         "nota": "Multiplicar por A⁻¹ a la izquierda",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(A⁻¹ · A)",
+           "color": "producto"
+          },
+          " · X"
+         ],
+         "rel": "=",
+         "der": "A⁻¹ · B",
+         "nota": "Propiedad asociativa",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "I",
+           "color": "producto"
+          },
+          " · X"
+         ],
+         "rel": "=",
+         "der": "A⁻¹ · B",
+         "nota": "Definición de inversa",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "X",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "A⁻¹ · B",
+         "nota": "I es el neutro del producto",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "X = A⁻¹ · B",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "seccion": "¿Es posible para cualquier sistema?",
+       "marcador": true,
+       "bloques": [
+        {
+         "texto": "No. Se necesita que A tenga inversa, y para eso se tienen que cumplir dos condiciones:",
+         "color": "azul"
+        },
+        {
+         "texto": "• A es cuadrada: el sistema tiene tantas ecuaciones como incógnitas (m = n).",
+         "color": "azul"
+        },
+        {
+         "texto": "• det(A) ≠ 0.",
+         "color": "azul"
+        },
+        {
+         "texto": "Si se cumplen, la inversa es única y el sistema tiene una única solución: es compatible determinado. Si no se cumplen, el sistema puede tener infinitas soluciones o ninguna, y se analiza con otro método, como el de Gauss.",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "der": "Solo es posible si A es cuadrada y det(A) ≠ 0.",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "Ejemplo",
+       "marcador": true,
+       "bloques": [
+        {
+         "texto": "En el sistema del ítem 1.a, det(A) = 2 · 1 − 1 · 1 = 1 ≠ 0, así que A tiene inversa:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "A⁻¹ = ",
+            "(",
+            {
+             "tabla": [
+              [
+               "1",
+               "−1"
+              ],
+              [
+               "−1",
+               "2"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "X",
+           "rel": "=",
+           "der": "A⁻¹ · B"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "(",
+             "color": "producto"
+            },
+            {
+             "tabla": [
+              [
+               {
+                "t": "1",
+                "color": "producto"
+               },
+               {
+                "t": "−1",
+                "color": "producto"
+               }
+              ],
+              [
+               {
+                "t": "−1",
+                "color": "producto"
+               },
+               {
+                "t": "2",
+                "color": "producto"
+               }
+              ]
+             ],
+             "alinear": "centro"
+            },
+            {
+             "t": ")",
+             "color": "producto"
+            },
+            " · ",
+            {
+             "t": "(",
+             "color": "producto"
+            },
+            {
+             "tabla": [
+              [
+               {
+                "t": "5",
+                "color": "producto"
+               }
+              ],
+              [
+               {
+                "t": "3",
+                "color": "producto"
+               }
+              ]
+             ],
+             "alinear": "centro"
+            },
+            {
+             "t": ")",
+             "color": "producto"
+            }
+           ],
+           "nota": "Reemplazar",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "(",
+             "color": "producto"
+            },
+            {
+             "tabla": [
+              [
+               {
+                "t": "1 · 5 + (−1) · 3",
+                "color": "producto"
+               }
+              ],
+              [
+               {
+                "t": "(−1) · 5 + 2 · 3",
+                "color": "producto"
+               }
+              ]
+             ],
+             "alinear": "centro"
+            },
+            {
+             "t": ")",
+             "color": "producto"
+            }
+           ],
+           "nota": "Multiplicar fila por columna",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "(",
+            {
+             "tabla": [
+              [
+               "2"
+              ],
+              [
+               "1"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")"
+           ]
+          }
+         ]
+        },
+        {
+         "texto": "La solución es x = 2, y = 1. Verificación: 2 · 2 + 1 = 5 y 2 + 1 = 3.",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "determinantes"
+   ],
+   "marcador": "Ejercicio 2: det(A⁻¹) = 1/det(A)",
+   "enunciado": [
+    "Siendo A invertible, demuestre que:",
+    [
+     "det(A⁻¹) = ",
+     {
+      "frac": [
+       "1",
+       "det(A)"
+      ]
+     }
+    ]
+   ],
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": "→ Hipótesis:  A es invertible, es decir, existe A⁻¹ con A · A⁻¹ = I",
+       "color": "azul"
+      },
+      {
+       "der": [
+        "→ Tesis:  det(A⁻¹) = ",
+        {
+         "frac": [
+          "1",
+          "det(A)"
+         ]
+        }
+       ],
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "texto": "Se usan dos propiedades de los determinantes: el determinante de un producto es el producto de los determinantes, y el determinante de la identidad es 1.",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "seccion": "Demostración",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "A · A⁻¹",
+         "rel": "=",
+         "der": "I"
+        },
+        {
+         "izq": [
+          {
+           "t": "det(",
+           "color": "producto"
+          },
+          "A · A⁻¹",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "det(",
+           "color": "producto"
+          },
+          "I",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "nota": "Aplicar determinante en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "det(A) · det(A⁻¹)",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "det(I)",
+         "nota": "Determinante de un producto",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "det(A) · det(A⁻¹)",
+         "rel": "=",
+         "der": [
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "nota": "Determinante de la identidad",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "El producto det(A) · det(A⁻¹) es 1, así que ninguno de los dos factores es 0. Entonces det(A) ≠ 0 y se puede dividir por det(A):",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "det(A) · det(A⁻¹)",
+         "rel": "=",
+         "der": "1"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "det(A)",
+              "tachar": true
+             },
+             " · det(A⁻¹)"
+            ],
+            [
+             {
+              "t": "det(A)",
+              "color": "producto",
+              "tachar": true
+             }
+            ]
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            [
+             {
+              "t": "det(A)",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Dividir por det(A) en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "det(A⁻¹)",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "det(A)"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "texto": "Partiendo de la hipótesis, se llegó a la tesis:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "det(A⁻¹) = ",
+          {
+           "frac": [
+            "1",
+            "det(A)"
+           ]
+          }
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Ejemplo",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Con una matriz de determinante 2:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "A = ",
+          "(",
+          {
+           "tabla": [
+            [
+             "2",
+             "0"
+            ],
+            [
+             "1",
+             "1"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          ",  A⁻¹ = ",
+          "(",
+          {
+           "tabla": [
+            [
+             "",
+             ""
+            ],
+            [
+             [
+              {
+               "frac": [
+                "1",
+                "2"
+               ]
+              }
+             ],
+             "0"
+            ],
+            [
+             "",
+             ""
+            ],
+            [
+             [
+              "−",
+              {
+               "frac": [
+                "1",
+                "2"
+               ]
+              }
+             ],
+             "1"
+            ],
+            [
+             "",
+             ""
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "det(A)",
+         "rel": "=",
+         "der": "2 · 1 − 0 · 1 = 2"
+        },
+        {
+         "izq": "det(A⁻¹)",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " · 1 − 0 · (−",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          ") = ",
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          },
+          " ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "vectores"
+   ],
+   "marcador": "Ejercicio 3: Producto escalar y producto vectorial",
+   "enunciado": "Defina producto escalar y vectorial entre vectores. Explique la utilidad de cada uno.",
+   "bloques": [
+    {
+     "seccion": "Producto escalar",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición: dados u⃗ = (u₁, u₂, u₃) y v⃗ = (v₁, v₂, v₃) en ℝ³, el producto escalar es el número real",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "u⃗ · v⃗ = u₁v₁ + u₂v₂ + u₃v₃",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "El resultado es un escalar (un número), no un vector. También se puede calcular con los módulos y el ángulo θ entre los vectores (0 ≤ θ ≤ π):",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "u⃗ · v⃗ = |u⃗| · |v⃗| · cos θ",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Ejemplo con u⃗ = (1, 2, 3) y v⃗ = (2, 0, 1):",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "u⃗ · v⃗",
+         "der": "1 · 2 + 2 · 0 + 3 · 1"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "3",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "5"
+        }
+       ]
+      },
+      {
+       "texto": "Utilidad:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "• Calcular el ángulo entre dos vectores: cos θ = (u⃗ · v⃗) / (|u⃗| · |v⃗|).",
+       "color": "azul"
+      },
+      {
+       "texto": "• Saber si dos vectores son ortogonales (perpendiculares): u⃗ ⊥ v⃗ ⇔ u⃗ · v⃗ = 0.",
+       "color": "azul"
+      },
+      {
+       "texto": "• Calcular el módulo de un vector: |u⃗|² = u⃗ · u⃗.",
+       "color": "azul"
+      },
+      {
+       "texto": "• Calcular la proyección de un vector sobre otro y, en física, el trabajo de una fuerza (W = F⃗ · d⃗).",
+       "color": "azul"
+      },
+      {
+       "texto": "• Escribir la ecuación de un plano a partir de su vector normal.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Producto vectorial",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición: dados u⃗ = (u₁, u₂, u₃) y v⃗ = (v₁, v₂, v₃) en ℝ³, el producto vectorial es el vector",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "u⃗ × v⃗ = (u₂v₃ − u₃v₂, u₃v₁ − u₁v₃, u₁v₂ − u₂v₁)",
+         "caja": "azul",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "que se obtiene desarrollando el determinante de la matriz con filas (i⃗, j⃗, k⃗), u⃗ y v⃗. Solo está definido en ℝ³ y el resultado es un vector con:",
+       "color": "azul"
+      },
+      {
+       "texto": "• dirección perpendicular a u⃗ y a v⃗ a la vez;",
+       "color": "azul"
+      },
+      {
+       "texto": "• sentido dado por la regla de la mano derecha;",
+       "color": "azul"
+      },
+      {
+       "texto": "• módulo |u⃗ × v⃗| = |u⃗| · |v⃗| · sen θ.",
+       "color": "azul"
+      },
+      {
+       "texto": "Ejemplo con u⃗ = (1, 2, 3) y v⃗ = (2, 0, 1):",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "u⃗ × v⃗",
+         "der": "(2 · 1 − 3 · 0, 3 · 2 − 1 · 1, 1 · 0 − 2 · 2)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          ", ",
+          {
+           "t": "6",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          ", ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          " − ",
+          {
+           "t": "4",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Resolver los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "(2, 5, −4)"
+        }
+       ]
+      },
+      {
+       "texto": "Es perpendicular a los dos: (2, 5, −4) · (1, 2, 3) = 2 + 10 − 12 = 0 y (2, 5, −4) · (2, 0, 1) = 4 + 0 − 4 = 0.",
+       "color": "azul"
+      },
+      {
+       "texto": "Utilidad:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "texto": "• Hallar un vector perpendicular a otros dos, por ejemplo el vector normal de un plano a partir de dos vectores del plano: n⃗ = u⃗ × v⃗.",
+       "color": "azul"
+      },
+      {
+       "texto": "• Calcular áreas: |u⃗ × v⃗| es el área del paralelogramo de lados u⃗ y v⃗, y la mitad es el área del triángulo.",
+       "color": "azul"
+      },
+      {
+       "texto": "• Saber si dos vectores son paralelos: u⃗ ∥ v⃗ ⇔ u⃗ × v⃗ = 0⃗.",
+       "color": "azul"
+      },
+      {
+       "texto": "• Con el producto mixto (u⃗ × v⃗) · w⃗, calcular el volumen de un paralelepípedo y saber si tres vectores son coplanares. En física, el momento de una fuerza.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "rectas"
+   ],
+   "marcador": "Ejercicio 4: Ecuaciones de L₁, paralela a L₂",
+   "enunciado": [
+    "Deducir la ecuación vectorial, paramétrica y simétrica de la recta L₁ que pasa por el punto P(x₀, y₀, z₀) y es paralela a la recta",
+    [
+     "L₂: ",
+     {
+      "frac": [
+       "x − x₁",
+       "a"
+      ]
+     },
+     " = ",
+     {
+      "frac": [
+       "y − y₁",
+       "b"
+      ]
+     },
+     " = ",
+     {
+      "frac": [
+       "z − z₁",
+       "c"
+      ]
+     }
+    ]
+   ],
+   "bloques": [
+    {
+     "seccion": "Vector director de L₁",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "En la ecuación simétrica de una recta, los denominadores son las componentes de su vector director. El de L₂ es v⃗ = (a, b, c), con a, b y c distintos de 0.",
+       "color": "azul"
+      },
+      {
+       "texto": "Dos rectas son paralelas si sus vectores directores son paralelos. Entonces el mismo v⃗ sirve como vector director de L₁:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "v⃗ = (a, b, c)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Ecuación vectorial",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Sea X(x, y, z) un punto cualquiera del espacio. X está en L₁ si y solo si el vector PX⃗ es paralelo a v⃗, es decir, si es un múltiplo de v⃗:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "PX⃗",
+         "rel": "=",
+         "der": "λ · v⃗"
+        },
+        {
+         "izq": "X − P",
+         "rel": "=",
+         "der": "λ · v⃗",
+         "nota": "Escribir PX⃗ = X − P"
+        },
+        {
+         "izq": [
+          "X − P",
+          {
+           "t": " + P",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "P +",
+           "color": "suma"
+          },
+          " λ · v⃗"
+         ],
+         "nota": "Sumar P en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "X",
+         "rel": "=",
+         "der": "P + λ · v⃗"
+        },
+        {
+         "izq": [
+          {
+           "t": "(x, y, z)",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "(x₀, y₀, z₀)",
+           "color": "producto"
+          },
+          " + λ · ",
+          {
+           "t": "(a, b, c)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar X, P y v⃗",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "L₁: (x, y, z) = (x₀, y₀, z₀) + λ · (a, b, c),  λ ∈ ℝ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Ecuaciones paramétricas",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "(x, y, z)",
+         "rel": "=",
+         "der": "(x₀, y₀, z₀) + λ · (a, b, c)"
+        },
+        {
+         "izq": "(x, y, z)",
+         "rel": "=",
+         "der": [
+          "(x₀, y₀, z₀) + ",
+          {
+           "t": "(λa, λb, λc)",
+           "color": "producto"
+          }
+         ],
+         "nota": [
+          "Multiplicar λ por",
+          "cada componente"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "izq": "(x, y, z)",
+         "rel": "=",
+         "der": [
+          {
+           "t": "(x₀ + λa, y₀ + λb, z₀ + λc)",
+           "color": "suma"
+          }
+         ],
+         "nota": [
+          "Sumar componente",
+          "a componente"
+         ],
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "Dos vectores son iguales si son iguales componente a componente:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "L₁: ",
+          {
+           "sistema": [
+            "x = x₀ + λa",
+            "y = y₀ + λb",
+            "z = z₀ + λc"
+           ]
+          },
+          "   λ ∈ ℝ"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Ecuación simétrica",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Se despeja λ en cada ecuación paramétrica:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "seccion": "De x",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "x",
+           "rel": "=",
+           "der": "x₀ + λa"
+          },
+          {
+           "izq": [
+            "x",
+            {
+             "t": " − x₀",
+             "color": "suma"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "t": "x₀",
+             "tachar": true
+            },
+            " + λa",
+            {
+             "t": " − x₀",
+             "color": "suma",
+             "tachar": true
+            }
+           ],
+           "nota": "Restar x₀",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "x − x₀",
+           "rel": "=",
+           "der": "λa"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "x − x₀",
+              [
+               {
+                "t": "a",
+                "color": "producto"
+               }
+              ]
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               "λ",
+               {
+                "t": "a",
+                "tachar": true
+               }
+              ],
+              [
+               {
+                "t": "a",
+                "color": "producto",
+                "tachar": true
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Dividir por a",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "x − x₀",
+              "a"
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": "λ"
+          }
+         ],
+         "notas": "arriba",
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "De y",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "y",
+           "rel": "=",
+           "der": "y₀ + λb"
+          },
+          {
+           "izq": [
+            "y",
+            {
+             "t": " − y₀",
+             "color": "suma"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "t": "y₀",
+             "tachar": true
+            },
+            " + λb",
+            {
+             "t": " − y₀",
+             "color": "suma",
+             "tachar": true
+            }
+           ],
+           "nota": "Restar y₀",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "y − y₀",
+           "rel": "=",
+           "der": "λb"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "y − y₀",
+              [
+               {
+                "t": "b",
+                "color": "producto"
+               }
+              ]
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               "λ",
+               {
+                "t": "b",
+                "tachar": true
+               }
+              ],
+              [
+               {
+                "t": "b",
+                "color": "producto",
+                "tachar": true
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Dividir por b",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "y − y₀",
+              "b"
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": "λ"
+          }
+         ],
+         "notas": "arriba",
+         "entero": true
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "seccion": "De z",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "z",
+           "rel": "=",
+           "der": "z₀ + λc"
+          },
+          {
+           "izq": [
+            "z",
+            {
+             "t": " − z₀",
+             "color": "suma"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "t": "z₀",
+             "tachar": true
+            },
+            " + λc",
+            {
+             "t": " − z₀",
+             "color": "suma",
+             "tachar": true
+            }
+           ],
+           "nota": "Restar z₀",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "z − z₀",
+           "rel": "=",
+           "der": "λc"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "z − z₀",
+              [
+               {
+                "t": "c",
+                "color": "producto"
+               }
+              ]
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               "λ",
+               {
+                "t": "c",
+                "tachar": true
+               }
+              ],
+              [
+               {
+                "t": "c",
+                "color": "producto",
+                "tachar": true
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Dividir por c",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "z − z₀",
+              "c"
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": "λ"
+          }
+         ],
+         "notas": "arriba",
+         "entero": true
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "texto": "Como las tres expresiones son iguales a λ, son iguales entre sí:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "L₁: ",
+          {
+           "frac": [
+            "x − x₀",
+            "a"
+           ]
+          },
+          " = ",
+          {
+           "frac": [
+            "y − y₀",
+            "b"
+           ]
+          },
+          " = ",
+          {
+           "frac": [
+            "z − z₀",
+            "c"
+           ]
+          }
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: si alguna componente de v⃗ es 0, no se puede dividir por ella: en la ecuación simétrica esa coordenada se escribe aparte. Por ejemplo, si c = 0, queda z = z₀.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "espacios-vectoriales"
+   ],
+   "marcador": "Ejercicio 5: Subespacio vectorial",
+   "enunciado": [
+    "a) Defina subespacio vectorial.",
+    "b) Determine si el subconjunto dado H del espacio vectorial V es un subespacio de V. Donde:",
+    [
+     "H = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "a",
+        "b"
+       ],
+       [
+        "−b",
+        "c"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")",
+     "  y  V = M₂₂"
+    ]
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: Definición",
+     "enunciado": "Defina subespacio vectorial.",
+     "bloques": [
+      {
+       "texto": "Sea V un espacio vectorial sobre ℝ y sea H un subconjunto de V. H es un subespacio de V si H, con las mismas operaciones de V, también es un espacio vectorial.",
+       "color": "azul"
+      },
+      {
+       "texto": "Para comprobarlo alcanza con ver tres condiciones:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "→ El vector nulo de V está en H:  0⃗ ∈ H",
+         "color": "azul"
+        },
+        {
+         "der": "→ H es cerrado para la suma:  ∀u⃗, v⃗ ∈ H: u⃗ + v⃗ ∈ H",
+         "color": "azul"
+        },
+        {
+         "der": "→ H es cerrado para el producto por un escalar:  ∀k ∈ ℝ, ∀u⃗ ∈ H: k · u⃗ ∈ H",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: las demás propiedades (asociativa, conmutativa, distributivas…) valen en H porque ya valen en todo V.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: H es subespacio de M₂₂",
+     "enunciado": "Determine si el subconjunto dado H del espacio vectorial V es un subespacio de V.",
+     "bloques": [
+      {
+       "texto": "H son las matrices de 2 × 2 en las que el elemento de la fila 2, columna 1 es el opuesto del de la fila 1, columna 2:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "H = { ",
+          "(",
+          {
+           "tabla": [
+            [
+             "a",
+             "b"
+            ],
+            [
+             "−b",
+             "c"
+            ]
+           ],
+           "alinear": "centro"
+          },
+          ")",
+          " / a, b, c ∈ ℝ }"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "seccion": "Vector nulo",
+       "marcador": true,
+       "bloques": [
+        {
+         "texto": "Con a = 0, b = 0 y c = 0:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "0"
+              ],
+              [
+               "−0",
+               "0"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " = ",
+            "(",
+            {
+             "tabla": [
+              [
+               "0",
+               "0"
+              ],
+              [
+               "0",
+               "0"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " ∈ H ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "Suma",
+       "marcador": true,
+       "bloques": [
+        {
+         "texto": "Sean u⃗ y v⃗ dos matrices de H:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": [
+            "u⃗ = ",
+            "(",
+            {
+             "tabla": [
+              [
+               "a₁",
+               "b₁"
+              ],
+              [
+               "−b₁",
+               "c₁"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            ",  v⃗ = ",
+            "(",
+            {
+             "tabla": [
+              [
+               "a₂",
+               "b₂"
+              ],
+              [
+               "−b₂",
+               "c₂"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")"
+           ]
+          }
+         ],
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "u⃗ + v⃗",
+           "rel": "=",
+           "der": [
+            "(",
+            {
+             "tabla": [
+              [
+               "a₁",
+               "b₁"
+              ],
+              [
+               "−b₁",
+               "c₁"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")",
+            " + ",
+            "(",
+            {
+             "tabla": [
+              [
+               "a₂",
+               "b₂"
+              ],
+              [
+               "−b₂",
+               "c₂"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "(",
+             "color": "suma"
+            },
+            {
+             "tabla": [
+              [
+               {
+                "t": "a₁ + a₂",
+                "color": "suma"
+               },
+               {
+                "t": "b₁ + b₂",
+                "color": "suma"
+               }
+              ],
+              [
+               {
+                "t": "−b₁ − b₂",
+                "color": "suma"
+               },
+               {
+                "t": "c₁ + c₂",
+                "color": "suma"
+               }
+              ]
+             ],
+             "alinear": "centro"
+            },
+            {
+             "t": ")",
+             "color": "suma"
+            }
+           ],
+           "nota": [
+            "Sumar elemento",
+            "a elemento"
+           ],
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "(",
+            {
+             "tabla": [
+              [
+               "a₁ + a₂",
+               "b₁ + b₂"
+              ],
+              [
+               [
+                {
+                 "t": "−(b₁ + b₂)",
+                 "color": "producto"
+                }
+               ],
+               "c₁ + c₂"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")"
+           ],
+           "nota": "Sacar factor común −1",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "texto": "El resultado tiene la forma de H, con a = a₁ + a₂, b = b₁ + b₂ y c = c₁ + c₂. Entonces u⃗ + v⃗ ∈ H.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "seccion": "Producto por un escalar",
+       "marcador": true,
+       "bloques": [
+        {
+         "texto": "Sean k ∈ ℝ y u⃗ ∈ H:",
+         "color": "azul",
+         "unir": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "k · u⃗",
+           "rel": "=",
+           "der": [
+            "k · ",
+            "(",
+            {
+             "tabla": [
+              [
+               "a₁",
+               "b₁"
+              ],
+              [
+               "−b₁",
+               "c₁"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")"
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "(",
+             "color": "producto"
+            },
+            {
+             "tabla": [
+              [
+               {
+                "t": "ka₁",
+                "color": "producto"
+               },
+               {
+                "t": "kb₁",
+                "color": "producto"
+               }
+              ],
+              [
+               {
+                "t": "k · (−b₁)",
+                "color": "producto"
+               },
+               {
+                "t": "kc₁",
+                "color": "producto"
+               }
+              ]
+             ],
+             "alinear": "centro"
+            },
+            {
+             "t": ")",
+             "color": "producto"
+            }
+           ],
+           "nota": [
+            "Multiplicar cada",
+            "elemento por k"
+           ],
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "(",
+            {
+             "tabla": [
+              [
+               "ka₁",
+               "kb₁"
+              ],
+              [
+               [
+                {
+                 "t": "−(kb₁)",
+                 "color": "producto"
+                }
+               ],
+               "kc₁"
+              ]
+             ],
+             "alinear": "centro"
+            },
+            ")"
+           ],
+           "nota": "Regla de los signos",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "texto": "El resultado tiene la forma de H, con a = ka₁, b = kb₁ y c = kc₁. Entonces k · u⃗ ∈ H.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "texto": "Se cumplen las tres condiciones:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "H es un subespacio de M₂₂",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: H tiene dimensión 3, porque cada matriz de H depende de tres números libres: a, b y c.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

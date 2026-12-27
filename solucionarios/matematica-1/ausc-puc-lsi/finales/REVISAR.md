@@ -1,14 +1,14 @@
 # Matemática 1 — finales: lo que hay que revisar
 
-Los 27 finales están resueltos y todos siguen en `estado: borrador`: hay que revisarlos antes de publicarlos.
+Los 34 finales están resueltos y todos siguen en `estado: borrador`: hay que revisarlos antes de publicarlos.
 
-Se comparó cada foto con su resolución y se rehicieron las cuentas principales (con SymPy o a mano). **No apareció ningún resultado final incorrecto.** Lo que sigue son correcciones de redacción o de formato (marcadas con **Corregido**: ya están aplicadas; falta mirarlas dibujadas) y decisiones que necesitan a un docente.
+En los 27 primeros (hasta el 25/03/2026) se comparó cada foto con su resolución y se rehicieron las cuentas principales (con SymPy o a mano). **No apareció ningún resultado final incorrecto.** Lo que sigue son correcciones de redacción o de formato (marcadas con **Corregido**: ya están aplicadas; falta mirarlas dibujadas) y decisiones que necesitan a un docente.
 
 **Las correcciones se hacen en el `solucion.json` de cada final.** Después de corregir: `node herramientas/validar.mjs`, `node herramientas/armar-consignas.mjs` y `node herramientas/armar-banco.mjs`.
 
 ## General
 
-- [ ] Mirar los 27 dibujados en la pizarra, hoja por hoja: notas que se pisan, renglones largos, fracciones o llaves cortadas entre hojas. En esta revisión solo se leyó el JSON.
+- [ ] Mirar los 27 primeros dibujados en la pizarra, hoja por hoja: notas que se pisan, renglones largos, fracciones o llaves cortadas entre hojas. En esta revisión solo se leyó el JSON.
 - [ ] Siete `consigna.png` son transcripciones y no fotos: 2025-03-27, 2025-07-30, 2025-08-13, 2025-08-27, 2026-02-11, 2026-02-25 y 2026-03-25, todas del regular. Compararlas con el examen original, si se consigue.
 - [ ] ℕ no es igual en todos: en 2025-08-13 libre ej. 2 incluye el 0, y en 2025-08-27 libre ej. 2 y en los demás empieza en 1. Elegir uno.
 - [ ] Notación de combinatoria: conviven C₇,₄ y V₆,₄ con las formas de subíndice y supraíndice (Cₙ₋₁ⁿ⁺⁵, V₂ⁿ). Elegir una.
@@ -181,3 +181,53 @@ Se comparó cada foto con su resolución y se rehicieron las cuentas principales
 - [ ] Ej. 3.a: supone x ≥ 0 y la raíz no negativa. Con otro signo cambia el resultado.
 - [ ] Ej. 3.b: se responde que en ℝ no tiene estructura, porque 4 Δ 2 da dos resultados. En [0, +∞) sería monoide. Confirmar cuál se espera.
 - [ ] Ej. 4: el numerador se tomó literal, 6a + 6b + 6c − 27abc · (…), y da 1/9. Confirmar los paréntesis con el original: agrupando la resta daría 5/9.
+
+---
+
+Los siete que siguen salen del Notion. Se resolvieron de nuevo a partir de la foto y se compararon con la resolución a mano que ya estaba ahí. Los pasos lógicos se comprobaron por tabla de verdad y los resultados principales con SymPy. Se miraron todas las hojas en un PDF armado con la pizarra al 80 %.
+
+## 2026-05-20 - regular
+
+- [ ] Ej. 1: hay dos respuestas, 2, 4, 8 y 8, 4, 2. En la resolución a mano está solo r = 2. Confirmar que se esperan las dos.
+- [ ] Ej. 2: «tiene como factor x − y» se tomó como «es (x − y) por un polinomio». A mano se usaba un m entero.
+- [ ] Ej. 3: la consigna no pone corchetes entre la unión y la diferencia. Se resolvió de izquierda a derecha; de la otra forma también da ℝ − ℤ.
+- [ ] Ej. 5: se tomó f(r) = πr² y g(t) = 18/(2t + 3). Confirmar cuál es f y cuál es g.
+
+## 2026-07-29 - regular
+
+- [ ] Ej. 1.b: da 19,13568 m contando la bajada que sigue al 5.º rebote. Sin ella serían 18,15 m. A mano decía 19,12. Confirmar qué se cuenta.
+- [ ] Ej. 1.c: n > 25,56 (a mano, 25,79). La respuesta es la misma: 25 rebotes.
+- [ ] Ej. 3: la inducción empieza en n = 0, porque la consigna dice n ≥ 0. A mano empezaba en 1.
+- [ ] Ej. 5: es el ej. 3 del 2026-05-20. Lo que se decida vale para los dos.
+
+## 2026-08-12 - libre
+
+- [ ] **Ej. 1.b: la resolución a mano llega a p ∨ ¬r y no es equivalente.** Acá da (¬p ∧ ¬r) ∨ (p ∧ ¬q ∧ r), comprobado por tabla. En los dos casos es una contingencia. Corregirlo también en el Notion.
+- [ ] Ej. 4: «por dos métodos distintos» se aplicó solo a la ecuación (descomposición y completar el cuadrado). Confirmar que no se piden dos métodos también para la inecuación.
+
+## 2026-08-12 - regular
+
+- [ ] Ej. 2: la consigna pregunta dos veces por la condición necesaria. Se respondieron la necesaria y la suficiente.
+- [ ] Ej. 3: no existen dos números primos con esos datos. Si la consigna quiso decir «primos entre sí», son 15 y 22 (está en una nota). Confirmar cuál se espera.
+- [ ] Ej. 4: es una lista de propiedades con una sola demostrada. Compararla con la teoría de la cátedra.
+- [ ] Ej. 5: comparar el circuito dibujado con el de la foto, interruptor por interruptor (son 11). El ahorro de $ 288 supone que todos valen lo mismo ($ 32).
+- [ ] Ej. 5: borrar a mano en la pizarra la fórmula que el generador escribe arriba de cada circuito.
+
+## 2026-08-26 - regular
+
+- [ ] Ej. 1: las clases son {a, −1 − a}. Revisar el gráfico y el conjunto cociente.
+- [ ] Ej. 3 y 4: se tomó ℕ sin el 0. **En el ej. 4 cambia la respuesta**: con el 0, A y B serían equivalentes. Confirmar qué ℕ usa la cátedra.
+- [ ] Ej. 3: la función biyectiva no es la misma que la de la resolución a mano. Sirven las dos.
+- [ ] Ej. 5.c: $ 409,60 es en proporción. Si se cobra por millón completo o empezado, son $ 600.
+- [ ] Ej. 5.d: se cuentan horas completas, por eso da las 16:00.
+
+## 2026-09-30 - regular
+
+- [ ] **Ej. 1: la igualdad es falsa como está escrita** (con n = 1 da 6 = 1). Se muestra el contraejemplo y se demuestra la corregida, con 5ⁿ⁻¹. Consultar a la cátedra qué esperaba.
+- [ ] Ej. 4: es de orden amplio y parcial. Confirmar que «clasifique» pide también si es parcial o total.
+- [ ] Ej. 5: faltan corchetes en la consigna. Se resolvió la intersección antes que la unión.
+
+## 2026-12-16 - regular
+
+- [ ] Tiene la misma consigna que el 2026-09-30 y lleva la misma resolución: lo que se corrija en uno va en los dos. El validador avisa que está repetido.
+- [ ] El Notion dice que es repetido del «Final LIBRE 11/02/2026», y no coincide con ese. Corregirlo allá.

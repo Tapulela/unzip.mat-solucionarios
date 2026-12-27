@@ -3,6 +3,18 @@
  "institucion": "AUSC-PUC-LSI",
  "temas": [
   {
+   "id": "matrices",
+   "nombre": "Matrices"
+  },
+  {
+   "id": "determinantes",
+   "nombre": "Determinantes"
+  },
+  {
+   "id": "sistemas-de-ecuaciones",
+   "nombre": "Sistemas de ecuaciones lineales"
+  },
+  {
    "id": "vectores",
    "nombre": "Vectores"
   },
@@ -21,6 +33,10 @@
   {
    "id": "aplicaciones-lineales",
    "nombre": "Aplicaciones lineales"
+  },
+  {
+   "id": "grafos",
+   "nombre": "Grafos"
   }
  ]
 }

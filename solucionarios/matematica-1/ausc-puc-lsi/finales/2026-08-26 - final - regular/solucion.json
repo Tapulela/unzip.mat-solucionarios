@@ -1,0 +1,2554 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 26 de agosto de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 26/08/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "relaciones-binarias"
+   ],
+   "marcador": "Ejercicio 1: aRb ⇔ a² + a = b² + b en ℝ",
+   "enunciado": [
+    "En los Reales analizar la relación",
+    "R = {(a, b) / a² + a = b² + b},",
+    "si es de orden o de equivalencia, si se puede hallar las clases."
+   ],
+   "bloques": [
+    {
+     "texto": "En palabras: x está relacionado con y cuando el cuadrado de x más x es igual al cuadrado de y más y. Se analizan las propiedades reflexiva, simétrica, transitiva y antisimétrica.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Análisis de la propiedad reflexiva",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x: x ∈ A → (x, x) ∈ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ": ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " ∈ ℝ → (",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ") ∈ R",
+           "color": "azul"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ": ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " ∈ ℝ → ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "→ Hipótesis:  x ∈ ℝ",
+           "color": "azul"
+          },
+          {
+           "der": "→ Tesis:  x² + x = x² + x",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "der": "→ x es real, por hipótesis.",
+           "color": "azul"
+          },
+          {
+           "der": "→ x² + x es real, porque el producto y la suma de reales son reales.",
+           "color": "azul"
+          },
+          {
+           "der": "→ Todo número real es igual a sí mismo (propiedad reflexiva de la igualdad).",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "texto": "Por lo tanto x² + x = x² + x, es decir, (x, x) ∈ R.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "R es reflexiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad simétrica",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ A: (x, y) ∈ R → (y, x) ∈ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∈ ℝ: (",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ") ∈ R → (",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ") ∈ R",
+           "color": "azul"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∈ ℝ: ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " → ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "→ Hipótesis:  x² + x = y² + y",
+           "color": "azul"
+          },
+          {
+           "der": "→ Tesis:  y² + y = x² + x",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "izq": "x² + x",
+           "rel": "=",
+           "der": "y² + y"
+          },
+          {
+           "izq": [
+            {
+             "t": "y² + y",
+             "color": "producto"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "t": "x² + x",
+             "color": "producto"
+            }
+           ],
+           "nota": "Propiedad simétrica de la igualdad",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "texto": "Partiendo de la hipótesis, se llegó a la tesis, es decir, (y, x) ∈ R.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "R es simétrica.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad transitiva",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y, z ∈ A: [(x, y) ∈ R ∧ (y, z) ∈ R] → (x, z) ∈ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "z",
+           "color": "suma"
+          },
+          {
+           "t": " ∈ ℝ: [(",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ") ∈ R ∧ (",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "z",
+           "color": "suma"
+          },
+          {
+           "t": ") ∈ R] → (",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "z",
+           "color": "suma"
+          },
+          {
+           "t": ") ∈ R",
+           "color": "azul"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "z",
+           "color": "suma"
+          },
+          {
+           "t": " ∈ ℝ: (",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∧ ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "z",
+           "color": "suma"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "z",
+           "color": "suma"
+          },
+          {
+           "t": ") → ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "z",
+           "color": "suma"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "z",
+           "color": "suma"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "→ Hipótesis:  x² + x = y² + y  y  y² + y = z² + z",
+           "color": "azul"
+          },
+          {
+           "der": "→ Tesis:  x² + x = z² + z",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "izq": "x² + x",
+           "rel": "=",
+           "der": "y² + y"
+          },
+          {
+           "izq": "x² + x",
+           "rel": "=",
+           "der": [
+            {
+             "t": "z² + z",
+             "color": "producto"
+            }
+           ],
+           "nota": "Reemplazar y² + y = z² + z (segunda hipótesis)",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "texto": "Partiendo de la hipótesis, se llegó a la tesis, es decir, (x, z) ∈ R.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "R es transitiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad antisimétrica",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ A: [(x, y) ∈ R ∧ (y, x) ∈ R] → x = y",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∈ ℝ: [(",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ") ∈ R ∧ (",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ") ∈ R] → ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∈ ℝ: (",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∧ ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "² + ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ") → ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x = 1, y = −2  ⇒  (1² + 1 = (−2)² + (−2) ∧ (−2)² + (−2) = 1² + 1) → 1 = −2"
+        },
+        {
+         "rel": "",
+         "der": "x = 1, y = −2  ⇒  (2 = 2 ∧ 2 = 2) → 1 = −2",
+         "valores": [
+          "V",
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Para x = 1 e y = −2 la proposición es falsa, por lo tanto R no es antisimétrica.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es antisimétrica.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "¿Equivalencia u orden?",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Una relación es de equivalencia si es reflexiva, simétrica y transitiva. R cumple las tres:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R es una relación de equivalencia en ℝ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Una relación es de orden amplio si es reflexiva, antisimétrica y transitiva, y de orden estricto si es arreflexiva, asimétrica y transitiva. R no es antisimétrica, así que no es de orden amplio; y como es reflexiva, no es arreflexiva, así que tampoco es de orden estricto.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es una relación de orden amplio ni de orden estricto",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Clases de equivalencia",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Es posible hallarlas, porque R es de equivalencia. La clase de un elemento a de ℝ es el conjunto de los x relacionados con a:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "[a] = K_{a} = {x ∈ ℝ / x R a} = {x ∈ ℝ / x² + x = a² + a}",
+           "color": "azul"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Se despeja x de la condición x² + x = a² + a:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "x² + x",
+         "rel": "=",
+         "der": "a² + a"
+        },
+        {
+         "izq": [
+          "x² + x",
+          {
+           "t": " − a² − a",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "a²",
+           "tachar": true
+          },
+          " + ",
+          {
+           "t": "a",
+           "tachar": true
+          },
+          {
+           "t": " − a²",
+           "color": "suma",
+           "tachar": true
+          },
+          {
+           "t": " − a",
+           "color": "suma",
+           "tachar": true
+          }
+         ],
+         "nota": "Restar a² + a en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "x² − a²",
+           "color": "producto"
+          },
+          " ",
+          {
+           "t": "+ x − a",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(x + a) · (x − a)",
+           "color": "producto"
+          },
+          " + x − a"
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Diferencia de cuadrados",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(x − a) · (",
+           "color": "producto"
+          },
+          "x + a ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " 1",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "llave": true,
+         "nota": "Sacar factor común (x − a)",
+         "notaColor": "producto"
+        },
+        {
+         "rama": "x₁",
+         "der": "a",
+         "nota": [
+          "Un producto es 0 si algún factor es 0:",
+          "x − a = 0 o x + a + 1 = 0"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rama": "x₂",
+         "der": "−1 − a"
+        }
+       ]
+      },
+      {
+       "texto": "Cada clase tiene los dos elementos a y −1 − a (si a = −1/2 son el mismo número, y la clase tiene un solo elemento):",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "[a] = K_{a} = {a, −1 − a}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Verificación: x = −1 − a cumple x² + x = a² + a.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(−1 − a)² + (−1 − a)",
+         "rel": "=",
+         "der": "a² + a"
+        },
+        {
+         "izq": [
+          {
+           "t": "1 + 2a + a²",
+           "color": "producto"
+          },
+          " − 1 − a"
+         ],
+         "rel": "=",
+         "der": "a² + a",
+         "nota": "Cuadrado de un binomio",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "a² + a",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "a² + a ",
+          {
+           "marca": "ok"
+          }
+         ],
+         "nota": "Sumar los términos semejantes",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "texto": "Por ejemplo: [0] = K_{0} = {0, −1}, [1] = K_{1} = {1, −2} y [−1/2] = K_{−1/2} = {−1/2}. Como a y −1 − a dan la misma clase, para nombrar cada clase una sola vez alcanza con los a ≥ −1/2.",
+       "color": "azul"
+      },
+      {
+       "texto": "El conjunto cociente es el conjunto de todas las clases:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "ℝ/R = {{a, −1 − a} / a ∈ ℝ ∧ a ≥ −1/2}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Gráfico de las clases de equivalencia: cada óvalo es una clase, con un lazo en cada elemento (reflexiva) y una flecha doble entre sus dos elementos (simétrica). Se dibujan tres clases; los «…» indican que hay infinitas.",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "generador": "relaciones",
+       "op": {
+        "filas": [
+         {
+          "nombre": "A",
+          "texto": "{0, -1, 1, -2, 2, -3}",
+          "color": "#1971c2"
+         },
+         {
+          "nombre": "R",
+          "texto": "(x, y) => x*x + x == y*y + y",
+          "base": "A × A",
+          "color": "#e03131"
+         }
+        ],
+        "tamTexto": "M",
+        "fuente": "normal",
+        "escribir": false,
+        "mostrarDef": false,
+        "traducirMod": false,
+        "dominio": false,
+        "propiedades": false,
+        "propDetalle": false,
+        "clases": true,
+        "clasesGrafo": true,
+        "clasesTexto": false,
+        "clasesSigue": true,
+        "clasesInvertir": true,
+        "cartesiano": false,
+        "sagital": false,
+        "grafo": false,
+        "hasse": false,
+        "titulos": false
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 2: Simplificar (A ∪ B)′ ∩ (A ∪ B′)′",
+   "enunciado": "Simplificar utilizando las propiedades (A ∪ B)′ ∩ (A ∪ B′)′",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": "(A ∪ B)′ ∩ (A ∪ B′)′"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "(A′ ∩ B′)",
+         "color": "producto"
+        },
+        " ∩ ",
+        {
+         "t": "(A′ ∩ B′′)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Ley de De Morgan",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(A′ ∩ B′) ∩ (A′ ∩ ",
+        {
+         "t": "B",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Ley de involución",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "(A′ ∩ A′) ∩ (B′ ∩ B)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Propiedades conmutativa y asociativa",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "A′",
+         "color": "producto"
+        },
+        " ∩ (B′ ∩ B)"
+       ],
+       "nota": "Ley de idempotencia",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "A′ ∩ ",
+        {
+         "t": "∅",
+         "color": "producto"
+        }
+       ],
+       "nota": "Ley de complemento",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "∅",
+         "color": "producto"
+        }
+       ],
+       "nota": "Ley de dominación",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "(A ∪ B)′ ∩ (A ∪ B′)′ = ∅",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "teoria-de-conjuntos",
+    "funciones"
+   ],
+   "marcador": "Ejercicio 3: ℕ y ℤ son equivalentes",
+   "enunciado": "Probar que los ℕ y los ℤ son equivalentes. ℕ ~ ℤ",
+   "bloques": [
+    {
+     "texto": "Dos conjuntos son equivalentes (coordinables) si existe una función biyectiva de uno en el otro. Se define una función f: ℕ → ℤ y se prueba que es inyectiva y sobreyectiva.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: se toma ℕ = {1, 2, 3, …}, sin el 0.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Definición de la función",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Los pares van a los enteros positivos y los impares, al 0 y a los negativos:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "f(n) = ",
+          {
+           "sistema": [
+            "",
+            [
+             {
+              "frac": [
+               "n",
+               "2"
+              ]
+             },
+             "  si n es par"
+            ],
+            "",
+            "",
+            [
+             {
+              "frac": [
+               "1 − n",
+               "2"
+              ]
+             },
+             "  si n es impar"
+            ],
+            ""
+           ]
+          }
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los primeros valores recorren ℤ alternando positivos y negativos:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "f(1) = 0,  f(2) = 1,  f(3) = −1,  f(4) = 2,  f(5) = −2,  f(6) = 3,  …"
+        }
+       ]
+      },
+      {
+       "texto": "f está bien definida: si n es par, n/2 es entero; si n es impar, 1 − n es par y (1 − n)/2 es entero.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "f es inyectiva",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀n, m ∈ ℕ: f(n) = f(m) → n = m",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Se analizan los tres casos posibles según la paridad de n y de m.",
+       "color": "azul"
+      },
+      {
+       "seccion": "n y m pares",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "f(n)",
+           "rel": "=",
+           "der": "f(m)"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "n",
+              "2"
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "m",
+              "2"
+             ]
+            }
+           ],
+           "nota": "Reemplazar f"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "n",
+              [
+               {
+                "t": "2",
+                "tachar": true
+               }
+              ]
+             ]
+            },
+            {
+             "t": " · ",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "m",
+              [
+               {
+                "t": "2",
+                "tachar": true
+               }
+              ]
+             ]
+            },
+            {
+             "t": " · ",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           "nota": "Multiplicar por 2 en los dos miembros",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "n",
+           "rel": "=",
+           "der": "m"
+          }
+         ],
+         "notas": "arriba"
+        }
+       ]
+      },
+      {
+       "seccion": "n y m impares",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "f(n)",
+           "rel": "=",
+           "der": "f(m)"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "1 − n",
+              "2"
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "1 − m",
+              "2"
+             ]
+            }
+           ],
+           "nota": "Reemplazar f"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              "1 − n",
+              [
+               {
+                "t": "2",
+                "tachar": true
+               }
+              ]
+             ]
+            },
+            {
+             "t": " · ",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "1 − m",
+              [
+               {
+                "t": "2",
+                "tachar": true
+               }
+              ]
+             ]
+            },
+            {
+             "t": " · ",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto",
+             "tachar": true
+            }
+           ],
+           "nota": "Multiplicar por 2 en los dos miembros",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "1 − n",
+           "rel": "=",
+           "der": "1 − m"
+          },
+          {
+           "izq": [
+            {
+             "t": "1",
+             "tachar": true
+            },
+            " − n",
+            {
+             "t": " − 1",
+             "color": "suma",
+             "tachar": true
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "t": "1",
+             "tachar": true
+            },
+            " − m",
+            {
+             "t": " − 1",
+             "color": "suma",
+             "tachar": true
+            }
+           ],
+           "nota": "Restar 1 en los dos miembros",
+           "notaColor": "suma"
+          },
+          {
+           "izq": "−n",
+           "rel": "=",
+           "der": "−m"
+          },
+          {
+           "izq": [
+            "−n",
+            {
+             "t": " · (−1)",
+             "color": "producto"
+            }
+           ],
+           "rel": "=",
+           "der": [
+            "−m",
+            {
+             "t": " · (−1)",
+             "color": "producto"
+            }
+           ],
+           "nota": "Multiplicar por −1 en los dos miembros",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "n",
+           "rel": "=",
+           "der": "m"
+          }
+         ],
+         "notas": "arriba"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "seccion": "Uno par y el otro impar",
+       "bloques": [
+        {
+         "texto": "Si n es par, f(n) = n/2 ≥ 1, porque n ≥ 2. Si m es impar, f(m) = (1 − m)/2 ≤ 0, porque m ≥ 1. Un número no puede ser a la vez mayor o igual que 1 y menor o igual que 0, así que f(n) = f(m) es falso y la implicación es verdadera.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "f es inyectiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "f es sobreyectiva",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀z ∈ ℤ, ∃n ∈ ℕ: f(n) = z",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Para cada entero z se busca un natural n con f(n) = z, en dos casos.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Si z > 0",
+       "bloques": [
+        {
+         "texto": "Se toma n = 2z, que es natural y par:",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "izq": "f(2z)",
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               {
+                "t": "2",
+                "tachar": true
+               },
+               "z"
+              ],
+              [
+               {
+                "t": "2",
+                "tachar": true
+               }
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "z ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "seccion": "Si z ≤ 0",
+       "bloques": [
+        {
+         "texto": "Se toma n = 1 − 2z, que es natural (n ≥ 1) e impar:",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "izq": "f(1 − 2z)",
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              "1 − (1 − 2z)",
+              "2"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               {
+                "t": "1",
+                "tachar": true
+               },
+               " ",
+               {
+                "t": "− 1",
+                "color": "suma",
+                "tachar": true
+               },
+               " ",
+               {
+                "t": "+ 2z",
+                "color": "suma"
+               }
+              ],
+              "2"
+             ]
+            }
+           ],
+           "nota": "Quitar el paréntesis",
+           "notaColor": "suma"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               {
+                "t": "2",
+                "tachar": true
+               },
+               "z"
+              ],
+              [
+               {
+                "t": "2",
+                "tachar": true
+               }
+              ]
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            "z ",
+            {
+             "marca": "ok"
+            }
+           ]
+          }
+         ],
+         "notas": "arriba"
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "f es sobreyectiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Conclusión",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "f es inyectiva y sobreyectiva, es decir, biyectiva. Por lo tanto:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "ℕ ~ ℤ",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: esto quiere decir que ℕ y ℤ tienen el mismo cardinal, aunque ℕ ⊂ ℤ y ℕ ≠ ℤ. En un conjunto finito eso no puede pasar. Como hay una biyección con ℕ, ℤ es numerable.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 4: ¿A = {x ∈ ℕ, x < 1} y B = {∅} son iguales o equivalentes?",
+   "enunciado": "Decidir si A = {x ∈ ℕ, x < 1} y B = {∅} son equivalentes o iguales",
+   "bloques": [
+    {
+     "seccion": "Los conjuntos por extensión",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Nota para el estudiante: se toma ℕ = {1, 2, 3, …}, sin el 0.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "texto": "El menor natural es 1, así que no hay naturales menores que 1: A no tiene elementos. B no es vacío: tiene un elemento, que es el conjunto vacío.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A = ∅, con |A| = 0",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "B = {∅}, con |B| = 1",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      }
+     ]
+    },
+    {
+     "seccion": "¿Son iguales?",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Dos conjuntos son iguales si tienen los mismos elementos. ∅ es un elemento de B y no es un elemento de A:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∅ ∈ B ∧ ∅ ∉ A"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "A y B no son iguales.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "¿Son equivalentes?",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Dos conjuntos finitos son equivalentes si tienen la misma cantidad de elementos, porque solo así existe una función biyectiva de uno en el otro. A tiene 0 elementos y B tiene 1:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "|A| ≠ |B|"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "A y B no son equivalentes.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "texto": "Nota para el estudiante: si ℕ se toma con el 0 (ℕ₀), entonces A = {0}. En ese caso A y B siguen sin ser iguales, porque 0 ≠ ∅, pero sí son equivalentes: los dos tienen un solo elemento. En el examen conviene aclarar qué ℕ se usa.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "sucesiones"
+   ],
+   "marcador": "Ejercicio 5: Bacterias que se duplican cada hora",
+   "enunciado": "En un laboratorio se está estudiando una bacteria que se duplica cada hora. A las 08:00 AM se inicia el cultivo con 500 bacterias:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: Término general",
+     "enunciado": "Hallar la fórmula del término general que da la cantidad de bacterias después de n horas.",
+     "bloques": [
+      {
+       "texto": "Cada hora la cantidad se multiplica por 2: es una progresión geométrica con r = 2. Se llama aₙ a la cantidad después de n horas, así que a las 8:00 (0 horas) hay a₀ = 500:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "rel": "=",
+         "der": "aₖ · rⁿ⁻ᵏ"
+        },
+        {
+         "izq": "aₙ",
+         "rel": "=",
+         "der": [
+          "a",
+          {
+           "t": "₀",
+           "color": "producto"
+          },
+          " · rⁿ⁻",
+          {
+           "t": "⁰",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar k = 0",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "aₙ",
+         "rel": "=",
+         "der": [
+          {
+           "t": "500",
+           "color": "producto"
+          },
+          " · ",
+          {
+           "t": "2",
+           "color": "producto"
+          },
+          "ⁿ⁻⁰"
+         ],
+         "nota": "Reemplazar a₀ = 500 y r = 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "aₙ",
+         "rel": "=",
+         "der": [
+          "500 · 2",
+          {
+           "t": "ⁿ",
+           "color": "suma"
+          }
+         ],
+         "nota": "Resolver la resta",
+         "notaColor": "suma"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "aₙ = 500 · 2ⁿ, con n en horas desde las 8:00",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: Bacterias a las 14:00",
+     "enunciado": "¿Cuántas bacterias habrá a las 02:00 PM del mismo día?",
+     "bloques": [
+      {
+       "texto": "Las 02:00 PM son las 14:00. Desde las 8:00 pasaron 6 horas:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "rel": "=",
+         "der": "500 · 2ⁿ"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₆",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "500 · 2",
+          {
+           "t": "⁶",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 6",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "500 · ",
+          {
+           "t": "64",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "32.000"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "A las 14:00 habrá 32.000 bacterias.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "5.c: Costo del tratamiento",
+     "enunciado": "El tratamiento con antibiótico cuesta $ 200 por cada millón de bacterias que hay que eliminar. Si a las 08:00 PM se decide aplicar el tratamiento y eliminar toda la población, ¿cuánto costará?",
+     "bloques": [
+      {
+       "texto": "Las 08:00 PM son las 20:00. Desde las 8:00 pasaron 12 horas:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "rel": "=",
+         "der": "500 · 2ⁿ"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₁₂",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "500 · 2",
+          {
+           "t": "¹²",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 12",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "500 · ",
+          {
+           "t": "4096",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "2.048.000"
+        }
+       ]
+      },
+      {
+       "texto": "Se pasa a millones y se multiplica por el precio de cada millón:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": [
+          {
+           "frac": [
+            "2.048.000",
+            "1.000.000"
+           ]
+          },
+          " · 200"
+         ],
+         "rel": "=",
+         "der": "2,048 · 200"
+        },
+        {
+         "rel": "=",
+         "der": "409,6"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "El tratamiento costará $ 409,60.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: se cobra en proporción a la cantidad de bacterias. Si se cobrara por millón completo o empezado, serían 3 millones y costaría $ 600.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "d",
+     "marcador": "5.d: ¿Cuándo supera las 100.000?",
+     "enunciado": "¿A qué hora la población supera por primera vez 100.000 bacterias?",
+     "bloques": [
+      {
+       "texto": "Se busca desde qué n la cantidad es mayor que 100.000:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "500 · 2ⁿ",
+         "rel": ">",
+         "der": "100.000"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "500",
+              "tachar": true
+             },
+             " · 2ⁿ"
+            ],
+            [
+             {
+              "t": "500",
+              "color": "producto",
+              "tachar": true
+             }
+            ]
+           ]
+          }
+         ],
+         "rel": ">",
+         "der": [
+          {
+           "frac": [
+            "100.000",
+            [
+             {
+              "t": "500",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Dividir por 500 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "2ⁿ",
+         "rel": ">",
+         "der": "200"
+        },
+        {
+         "izq": [
+          {
+           "t": "log",
+           "color": "producto"
+          },
+          " 2ⁿ"
+         ],
+         "rel": ">",
+         "der": [
+          {
+           "t": "log",
+           "color": "producto"
+          },
+          " 200"
+         ],
+         "nota": "Aplicar logaritmo en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "n ·",
+           "color": "producto"
+          },
+          " log 2"
+         ],
+         "rel": ">",
+         "der": "log 200",
+         "nota": "Logaritmo de una potencia",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             "n · ",
+             {
+              "t": "log 2",
+              "tachar": true
+             }
+            ],
+            [
+             {
+              "t": "log 2",
+              "color": "producto",
+              "tachar": true
+             }
+            ]
+           ]
+          }
+         ],
+         "rel": ">",
+         "der": [
+          {
+           "frac": [
+            "log 200",
+            [
+             {
+              "t": "log 2",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Dividir por log 2 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n",
+         "rel": ">",
+         "der": [
+          {
+           "t": "7,64…",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver el cociente",
+         "notaColor": "producto"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "texto": "El primer natural mayor que 7,64… es 8. Pasadas 8 horas desde las 8:00, son las 16:00:",
+       "color": "azul"
+      },
+      {
+       "texto": "Verificación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "a₇",
+         "rel": "=",
+         "der": "500 · 2⁷ = 64.000, no supera 100.000"
+        },
+        {
+         "izq": "a₈",
+         "rel": "=",
+         "der": [
+          "500 · 2⁸ = 128.000, supera 100.000 ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "Supera por primera vez las 100.000 bacterias a las 16:00.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: se cuentan horas completas, porque las bacterias se duplican una vez por hora.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

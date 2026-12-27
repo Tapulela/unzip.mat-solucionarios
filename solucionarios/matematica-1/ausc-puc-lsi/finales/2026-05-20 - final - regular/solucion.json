@@ -1,0 +1,2043 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 20 de mayo de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 20/05/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "sucesiones"
+   ],
+   "marcador": "Ejercicio 1: Progresión geométrica con suma 14",
+   "enunciado": "La suma de tres primeros términos en progresión geométrica es 14. Sabiendo que si se incrementan los dos primeros en una unidad y se disminuye en la misma cantidad el tercero, los números que resultan forman una progresión aritmética. Establecer la progresión geométrica",
+   "bloques": [
+    {
+     "texto": "Sean a₁, a₂ y a₃ los tres términos de la progresión geométrica. Los números a₁ + 1, a₂ + 1 y a₃ − 1 forman una progresión aritmética.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Condición de la progresión aritmética",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "En una progresión aritmética, la diferencia entre dos términos seguidos es siempre la misma:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(a₂ + 1) − (a₁ + 1)",
+         "rel": "=",
+         "der": "(a₃ − 1) − (a₂ + 1)"
+        },
+        {
+         "izq": [
+          "a₂ + ",
+          {
+           "t": "1",
+           "tachar": true
+          },
+          " − a₁ ",
+          {
+           "t": "− 1",
+           "tachar": true
+          }
+         ],
+         "rel": "=",
+         "der": "a₃ − 1 − a₂ − 1",
+         "nota": "Quitar los paréntesis"
+        },
+        {
+         "izq": "a₂ − a₁",
+         "rel": "=",
+         "der": [
+          "a₃ − a₂ ",
+          {
+           "t": "− 2",
+           "color": "suma"
+          }
+         ],
+         "nota": "Resolver −1 − 1",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          "a₂ − a₁",
+          {
+           "t": " + a₂ + 2",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "a₃ − a₂ − 2",
+          {
+           "t": " + a₂ + 2",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar a₂ + 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "2a₂",
+           "color": "suma"
+          },
+          " − a₁ + 2"
+         ],
+         "rel": "=",
+         "der": "a₃",
+         "nota": "Resolver las sumas",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          "2a₂ − a₁ + 2",
+          {
+           "t": " + a₁",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "a₃",
+          {
+           "t": " + a₁",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar a₁ en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "2a₂ + 2",
+         "rel": "=",
+         "der": [
+          {
+           "t": "a₁ + a₃",
+           "color": "suma"
+          }
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "suma"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Cálculo de a₂",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "La suma de los tres términos es 14:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "a₁ + a₂ + a₃",
+         "rel": "=",
+         "der": "14"
+        },
+        {
+         "izq": [
+          {
+           "t": "(a₁ + a₃)",
+           "color": "producto"
+          },
+          " + a₂"
+         ],
+         "rel": "=",
+         "der": "14",
+         "nota": "Propiedades conmutativa y asociativa",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(2a₂ + 2)",
+           "color": "producto"
+          },
+          " + a₂"
+         ],
+         "rel": "=",
+         "der": "14",
+         "nota": "Reemplazar a₁ + a₃ = 2a₂ + 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "3a₂",
+           "color": "suma"
+          },
+          " + 2"
+         ],
+         "rel": "=",
+         "der": "14",
+         "nota": "Sumar 2a₂ + a₂",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          "3a₂ + 2",
+          {
+           "t": " − 2",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "14",
+          {
+           "t": " − 2",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 2 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "3a₂",
+         "rel": "=",
+         "der": "12"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "3",
+              "tachar": true
+             },
+             "a₂"
+            ],
+            [
+             {
+              "t": "3",
+              "color": "producto",
+              "tachar": true
+             }
+            ]
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "12",
+            [
+             {
+              "t": "3",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Dividir por 3 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₂",
+         "rel": "=",
+         "der": "4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Cálculo de la razón",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "En una progresión geométrica cada término es el anterior por la razón r. Como a₂ = a₁ · r, se tiene que a₁ = a₂ · 1/r, y además a₃ = a₂ · r. Con a₂ = 4:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "a₁ + a₂ + a₃",
+         "rel": "=",
+         "der": "14"
+        },
+        {
+         "izq": [
+          {
+           "t": "4 · ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "r",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "4",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "4r",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "14",
+         "nota": "Reemplazar a₁, a₂ y a₃",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          "4 · ",
+          {
+           "frac": [
+            "1",
+            "r"
+           ]
+          },
+          " + 4 + 4r",
+          {
+           "t": ") · r",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "14",
+          {
+           "t": " · r",
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar por r en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "4 + 4r + 4r²",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "14r",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "4 + 4r + 4r²",
+          {
+           "t": " − 14r",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "14r",
+          {
+           "t": " − 14r",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 14r en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "4r² − 10r + 4",
+         "rel": "=",
+         "der": "0"
+        },
+        {
+         "izq": [
+          {
+           "t": "2(",
+           "color": "producto"
+          },
+          "2r² ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " 5r ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " 2",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "0",
+         "nota": "Sacar factor común 2",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          "2(2r² − 5r + 2)"
+         ],
+         "rel": "=",
+         "der": [
+          "0",
+          {
+           "t": " · ",
+           "color": "producto"
+          },
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          }
+         ],
+         "nota": "Multiplicar por 1/2 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "2r² − 5r + 2",
+         "rel": "=",
+         "der": "0"
+        }
+       ]
+      },
+      {
+       "texto": "Para factorizar 2r² − 5r + 2 se aplica descomposición, caso ax² + bx + c: se buscan dos números con p + q = −5 y p · q = 2 · 2 = 4, que son −4 y −1:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "2r² − 5r + 2"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2r² + ",
+          {
+           "t": "(−4 − 1)r",
+           "color": "b"
+          },
+          " + 2"
+         ],
+         "nota": "Escribir −5r como (−4 − 1)r",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2r² ",
+          {
+           "t": "− 4r − r",
+           "color": "b"
+          },
+          " + 2"
+         ],
+         "nota": "Propiedad distributiva",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "2r(",
+           "color": "caso"
+          },
+          "r ",
+          {
+           "t": "−",
+           "color": "caso"
+          },
+          " 2",
+          {
+           "t": ")",
+           "color": "caso"
+          },
+          " − r + 2"
+         ],
+         "nota": "Sacar factor común 2r en el primer grupo",
+         "notaColor": "caso"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2r(r − 2) ",
+          {
+           "t": "− 1(",
+           "color": "b"
+          },
+          "r ",
+          {
+           "t": "−",
+           "color": "b"
+          },
+          " 2",
+          {
+           "t": ")",
+           "color": "b"
+          }
+         ],
+         "nota": "Sacar factor común −1 en el segundo",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(r − 2)(",
+           "color": "producto"
+          },
+          "2r ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " 1",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "nota": "Sacar factor común (r − 2)",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Reemplazando la factorización en la ecuación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(r − 2)(2r − 1)",
+         "rel": "=",
+         "der": "0",
+         "llave": true
+        },
+        {
+         "rama": "r₁",
+         "der": "2",
+         "nota": [
+          "Un producto es 0 si algún factor es 0:",
+          "r − 2 = 0 o 2r − 1 = 0"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rama": "r₂",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "2"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Progresión geométrica",
+     "marcador": true,
+     "bloques": [
+      {
+       "seccion": "Con r = 2",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "a₁",
+           "rel": "=",
+           "der": [
+            "4 · ",
+            {
+             "frac": [
+              "1",
+              "2"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": "2"
+          },
+          {
+           "izq": "a₂",
+           "rel": "=",
+           "der": "4"
+          },
+          {
+           "izq": "a₃",
+           "rel": "=",
+           "der": "4 · 2"
+          },
+          {
+           "rel": "=",
+           "der": "8"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "Con r = 1/2",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "a₁",
+           "rel": "=",
+           "der": "4 · 2"
+          },
+          {
+           "rel": "=",
+           "der": "8"
+          },
+          {
+           "izq": "a₂",
+           "rel": "=",
+           "der": "4"
+          },
+          {
+           "izq": "a₃",
+           "rel": "=",
+           "der": [
+            "4 · ",
+            {
+             "frac": [
+              "1",
+              "2"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": "2"
+          }
+         ],
+         "entero": true
+        }
+       ],
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "La progresión geométrica es 2, 4, 8 (con r = 2) o 8, 4, 2 (con r = 1/2).",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: con r = 1/2 resulta a₁ = 8, porque dividir por 1/2 es multiplicar por 2.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "seccion": "Verificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": [
+          "2, 4, 8:  2 + 4 + 8 = 14, y los números 3, 5, 7 forman una progresión aritmética (d = 2) ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "der": [
+          "8, 4, 2:  8 + 4 + 2 = 14, y los números 9, 5, 1 forman una progresión aritmética (d = −4) ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "induccion",
+    "polinomios"
+   ],
+   "marcador": "Ejercicio 2: xⁿ − yⁿ tiene como factor x − y",
+   "enunciado": "Demostrar que xⁿ − yⁿ tiene como factor x − y para cualquier n natural",
+   "bloques": [
+    {
+     "texto": "Que x − y sea factor de xⁿ − yⁿ quiere decir que xⁿ − yⁿ es igual a (x − y) por otro polinomio en x e y. Se demuestra por inducción.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 1: Probar para n = 1",
+        "color": "azul"
+       }
+      },
+      {
+       "der": [
+        "x",
+        {
+         "t": "¹",
+         "color": "producto"
+        },
+        " − y",
+        {
+         "t": "¹",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar n = 1",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "x − y",
+         "color": "producto"
+        }
+       ],
+       "nota": "x¹ = x, y¹ = y",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "(",
+         "color": "producto"
+        },
+        "x − y",
+        {
+         "t": ") · 1",
+         "color": "producto"
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Multiplicar por 1",
+       "notaColor": "producto"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "x¹ − y¹ es igual a (x − y) por el polinomio 1, por lo tanto tiene como factor x − y.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 2: Probar que P(k) → P(k + 1)",
+        "color": "azul"
+       }
+      },
+      {
+       "der": {
+        "t": "Hipótesis de inducción, P(k):",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": "∃Q polinomio en x e y: xᵏ − yᵏ = (x − y) · Q",
+       "caja": "#e8590c"
+      },
+      {
+       "der": {
+        "t": "Tesis, P(k + 1):",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": "∃T polinomio en x e y: xᵏ⁺¹ − yᵏ⁺¹ = (x − y) · T"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Demostración, partiendo de la hipótesis:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "xᵏ − yᵏ",
+       "rel": "=",
+       "der": "(x − y) · Q"
+      },
+      {
+       "izq": [
+        "(xᵏ − yᵏ)",
+        {
+         "t": " · x",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "(x − y) · Q",
+        {
+         "t": " · x",
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar ambos miembros por x",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "xᵏ",
+        {
+         "t": " · x",
+         "color": "producto"
+        },
+        " − yᵏ",
+        {
+         "t": " · x",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": "(x − y) · Q · x",
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "x",
+        {
+         "t": "ᵏ⁺¹",
+         "color": "producto"
+        },
+        " − yᵏ · x"
+       ],
+       "rel": "=",
+       "der": "(x − y) · Q · x",
+       "nota": "Producto de potencias de igual base",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "xᵏ⁺¹ ",
+        {
+         "t": "− yᵏ · x",
+         "tachar": true
+        },
+        " ",
+        {
+         "t": "+ yᵏ · x",
+         "color": "suma",
+         "tachar": true
+        },
+        " ",
+        {
+         "t": "− yᵏ⁺¹",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "(x − y) · Q · x",
+        {
+         "t": " + yᵏ · x − yᵏ⁺¹",
+         "color": "suma"
+        }
+       ],
+       "nota": "Sumar yᵏ · x − yᵏ⁺¹ en ambos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "xᵏ⁺¹ − yᵏ⁺¹",
+       "rel": "=",
+       "der": [
+        "(x − y) · Q · x + yᵏ · x − ",
+        {
+         "t": "yᵏ · y",
+         "color": "producto"
+        }
+       ],
+       "nota": "Producto de potencias de igual base",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "xᵏ⁺¹ − yᵏ⁺¹",
+       "rel": "=",
+       "der": [
+        "(x − y) · Q · x + ",
+        {
+         "t": "yᵏ · (",
+         "color": "producto"
+        },
+        "x ",
+        {
+         "t": "−",
+         "color": "producto"
+        },
+        " y",
+        {
+         "t": ")",
+         "color": "producto"
+        }
+       ],
+       "nota": "Sacar factor común yᵏ",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "xᵏ⁺¹ − yᵏ⁺¹",
+       "rel": "=",
+       "der": [
+        {
+         "t": "(x − y) · (",
+         "color": "producto"
+        },
+        "Q · x ",
+        {
+         "t": "+",
+         "color": "producto"
+        },
+        " yᵏ",
+        {
+         "t": ")",
+         "color": "producto"
+        }
+       ],
+       "nota": "Sacar factor común (x − y)",
+       "notaColor": "producto"
+      }
+     ],
+     "notas": "arriba",
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "→ Q es un polinomio en x e y, por hipótesis.",
+       "color": "azul"
+      },
+      {
+       "der": "→ Q · x es un polinomio, porque el producto de polinomios es un polinomio.",
+       "color": "azul"
+      },
+      {
+       "der": "→ Q · x + yᵏ es un polinomio, porque la suma de polinomios es un polinomio.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "xᵏ⁺¹ − yᵏ⁺¹ = (x − y) · T, con T = Q · x + yᵏ",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Partiendo de la hipótesis, se llegó a la tesis: P(k) → P(k + 1). Como vale P(1), por inducción:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "xⁿ − yⁿ tiene como factor x − y para todo n ∈ ℕ",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: también se puede ver sin inducción, porque xⁿ − yⁿ = (x − y)(xⁿ⁻¹ + xⁿ⁻²y + ⋯ + xyⁿ⁻² + yⁿ⁻¹). Por ejemplo, x³ − y³ = (x − y)(x² + xy + y²).",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 3: Operaciones con ℕ, ℤ, ℚ, 𝕀 y ℝ",
+   "enunciado": [
+    "Sean los conjuntos de ℕ, ℤ, ℚ, 𝕀 e ℝ. Considerando al conjunto ℝ como el U, determinar el resultado",
+    "[(ℝ − ℚ) ∪ (𝕀 − ℤ)] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+   ],
+   "bloques": [
+    {
+     "texto": "Se usan las relaciones entre los conjuntos numéricos: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, 𝕀 = ℝ − ℚ (los reales que no son racionales) y ℚ ∩ 𝕀 = ∅.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: la consigna no pone corchetes entre la unión y la diferencia. Se resuelve primero la unión y después la diferencia, en el orden en que están escritas.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "[(ℝ − ℚ) ∪ (𝕀 − ℤ)] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "[",
+        {
+         "t": "𝕀",
+         "color": "producto"
+        },
+        " ∪ (𝕀 − ℤ)] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "ℝ − ℚ = 𝕀",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "[𝕀 ∪ ",
+        {
+         "t": "𝕀",
+         "color": "producto"
+        },
+        "] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "𝕀 − ℤ = 𝕀, porque ningún irracional es entero",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "𝕀",
+         "color": "producto"
+        },
+        " ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "Ley de idempotencia",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "𝕀 ∪ [",
+        {
+         "t": "∅",
+         "color": "producto"
+        },
+        " ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "ℚ ∩ 𝕀 = ∅",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "𝕀 ∪ [",
+        {
+         "t": "ℝ",
+         "color": "producto"
+        },
+        " ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "Ley de identidad",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "𝕀 ∪ ",
+        {
+         "t": "ℝ",
+         "color": "producto"
+        },
+        " − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "Ley de dominación (ℝ es el universal)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "ℝ",
+         "color": "producto"
+        },
+        " − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "Ley de dominación (ℝ es el universal)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "ℝ − [",
+        {
+         "t": "ℚ",
+         "color": "producto"
+        },
+        " ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "Ley de identidad (ℝ es el universal)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "ℝ − [ℚ ∩ ",
+        {
+         "t": "ℤ",
+         "color": "producto"
+        },
+        "]"
+       ],
+       "nota": "ℤ ∪ ℕ = ℤ, porque ℕ ⊂ ℤ",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "ℝ − ",
+        {
+         "t": "ℤ",
+         "color": "producto"
+        }
+       ],
+       "nota": "ℚ ∩ ℤ = ℤ, porque ℤ ⊂ ℚ",
+       "notaColor": "producto"
+      }
+     ],
+     "notas": "arriba",
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "[(ℝ − ℚ) ∪ (𝕀 − ℤ)] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)] = ℝ − ℤ",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "El resultado son todos los números reales que no son enteros, es decir, ℤ′.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: si se resuelve primero la diferencia de los dos últimos corchetes, queda 𝕀 ∪ (ℝ − ℤ), que también es ℝ − ℤ, porque todo irracional es un real que no es entero.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 4: Cociente en forma trigonométrica",
+   "enunciado": [
+    "Expresar en forma trigonométrica si z₁ = −i, z₂ = √3 + i, z₃ = √8 cis(45°) y z₄ = 2 · cis(180°)",
+    {
+     "frac": [
+      "4z̅₁ · z₂²",
+      "z₃ + z₄"
+     ]
+    }
+   ],
+   "bloques": [
+    {
+     "texto": "cis(φ) es una forma corta de escribir cos φ + i sen φ. Se resuelven por separado el numerador, en forma trigonométrica, y el denominador, en forma binómica, y después se dividen.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Numerador: 4z̅₁ · z₂²",
+     "marcador": true,
+     "bloques": [
+      {
+       "seccion": "4z̅₁ en forma trigonométrica",
+       "bloques": [
+        {
+         "texto": "El conjugado de z₁ = −i es z̅₁ = i, así que 4z̅₁ = 4i. Está en el semieje imaginario positivo: su módulo es 4 y su argumento, 90°.",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "der": "4z̅₁ = 4(cos 90° + i sen 90°)",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "z₂ en forma trigonométrica",
+       "bloques": [
+        {
+         "texto": "Parte real a = √3 y parte imaginaria b = 1. Como a > 0 y b > 0, z₂ está en el primer cuadrante y φ = α.",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "izq": "|z₂|",
+           "rel": "=",
+           "der": [
+            {
+             "raiz": "a² + b²"
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "raiz": [
+              {
+               "t": "(√3)² + 1²",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Reemplazar a y b",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "raiz": [
+              {
+               "t": "3 + 1",
+               "color": "producto"
+              }
+             ]
+            }
+           ],
+           "nota": "Resolver las potencias",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "√4"
+          },
+          {
+           "rel": "=",
+           "der": "2"
+          }
+         ],
+         "notas": "arriba",
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "izq": "α",
+           "rel": "=",
+           "der": [
+            "arctg ",
+            {
+             "frac": [
+              "1",
+              "√3"
+             ]
+            }
+           ]
+          },
+          {
+           "rel": "=",
+           "der": "30°"
+          }
+         ],
+         "notas": "arriba",
+         "entero": true,
+         "alLado": true
+        },
+        {
+         "pasos": [
+          {
+           "der": "z₂ = 2(cos 30° + i sen 30°)",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "Producto",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "izq": "4z̅₁ · z₂²",
+           "rel": "=",
+           "der": "4(cos 90° + i sen 90°) · [2(cos 30° + i sen 30°)]²"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "4(cos 90° + i sen 90°) · ",
+            {
+             "t": "2²[cos (2 · 30°) + i sen (2 · 30°)]",
+             "color": "producto"
+            }
+           ],
+           "nota": "De Moivre",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            "4(cos 90° + i sen 90°) · ",
+            {
+             "t": "4(cos 60° + i sen 60°)",
+             "color": "producto"
+            }
+           ],
+           "nota": "Resolver la potencia y los productos",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": [
+            {
+             "t": "4 · 4",
+             "color": "producto"
+            },
+            "[cos (",
+            {
+             "t": "90° + 60°",
+             "color": "producto"
+            },
+            ") + i sen (",
+            {
+             "t": "90° + 60°",
+             "color": "producto"
+            },
+            ")]"
+           ],
+           "nota": "Multiplicar los módulos y sumar los argumentos",
+           "notaColor": "producto"
+          },
+          {
+           "rel": "=",
+           "der": "16(cos 150° + i sen 150°)"
+          }
+         ],
+         "notas": "arriba",
+         "entero": true
+        },
+        {
+         "pasos": [
+          {
+           "der": "4z̅₁ · z₂² = 16(cos 150° + i sen 150°)",
+           "color": "azul",
+           "caja": "azul"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Denominador: z₃ + z₄",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Para sumar conviene la forma binómica. Se reemplazan los senos y los cosenos:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "z₃",
+         "rel": "=",
+         "der": "√8(cos 45° + i sen 45°)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "√8(",
+          {
+           "frac": [
+            {
+             "t": "√2",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          " + ",
+          {
+           "frac": [
+            {
+             "t": "√2",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          "i)"
+         ],
+         "nota": "Reemplazar el coseno y el seno",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "√16",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          " + ",
+          {
+           "frac": [
+            {
+             "t": "√16",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          "i"
+         ],
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "2 + 2i"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "z₄",
+         "rel": "=",
+         "der": "2(cos 180° + i sen 180°)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2(",
+          {
+           "t": "−1",
+           "color": "producto"
+          },
+          " + ",
+          {
+           "t": "0",
+           "color": "producto"
+          },
+          "i)"
+         ],
+         "nota": "Reemplazar el coseno y el seno",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "−2"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "z₃ + z₄",
+         "rel": "=",
+         "der": "2 + 2i + (−2)"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "2",
+           "tachar": true
+          },
+          " + 2i ",
+          {
+           "t": "− 2",
+           "tachar": true
+          }
+         ],
+         "nota": "Quitar el paréntesis"
+        },
+        {
+         "rel": "=",
+         "der": "2i"
+        }
+       ]
+      },
+      {
+       "texto": "2i está en el semieje imaginario positivo: su módulo es 2 y su argumento, 90°.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "z₃ + z₄ = 2(cos 90° + i sen 90°)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Cociente",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": [
+          {
+           "frac": [
+            "4z̅₁ · z₂²",
+            "z₃ + z₄"
+           ]
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "16(cos 150° + i sen 150°)",
+            "2(cos 90° + i sen 90°)"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            {
+             "t": "16",
+             "color": "producto"
+            },
+            {
+             "t": "2",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          "[cos (",
+          {
+           "t": "150° − 90°",
+           "color": "producto"
+          },
+          ") + i sen (",
+          {
+           "t": "150° − 90°",
+           "color": "producto"
+          },
+          ")]"
+         ],
+         "nota": "Dividir los módulos y restar los argumentos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "8(cos 60° + i sen 60°)"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          {
+           "frac": [
+            "4z̅₁ · z₂²",
+            "z₃ + z₄"
+           ]
+          },
+          " = 8(cos 60° + i sen 60°)"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: en forma binómica es 8(1/2 + √3/2 i) = 4 + 4√3i.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "funciones"
+   ],
+   "marcador": "Ejercicio 5: Charco de agua que se evapora",
+   "enunciado": [
+    "Un charco circular de agua se está evaporando y disminuye lentamente su tamaño. Después de t minutos, el radio del charco mide",
+    {
+     "frac": [
+      "18",
+      "2t + 3"
+     ]
+    },
+    "pulgadas; en otras palabras, el radio es una función del tiempo:"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: Área en función del radio",
+     "enunciado": "Exprese el área en función del radio",
+     "bloques": [
+      {
+       "texto": "El charco es un círculo de radio r. El área de un círculo es π por el radio al cuadrado:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "A(r) = πr²",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: Funciones f, g y f ∘ g",
+     "enunciado": "Exprese las funciones simples f, g y la compuesta f ∘ g",
+     "bloques": [
+      {
+       "texto": "f da el área a partir del radio y g da el radio a partir del tiempo. El tiempo no puede ser negativo, así que t ≥ 0:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "f(r) = πr²",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "g(t) = ",
+          {
+           "frac": [
+            "18",
+            "2t + 3"
+           ]
+          }
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La compuesta f ∘ g da el área a partir del tiempo:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(f ∘ g)(t)",
+         "rel": "=",
+         "der": "f(g(t))"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "f(",
+          {
+           "frac": [
+            {
+             "t": "18",
+             "color": "producto"
+            },
+            {
+             "t": "2t + 3",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Reemplazar g(t)",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "π · (",
+          {
+           "frac": [
+            {
+             "t": "18",
+             "color": "producto"
+            },
+            {
+             "t": "2t + 3",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          ")²"
+         ],
+         "nota": "Reemplazar r en f(r) = πr²",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "π · ",
+          {
+           "frac": [
+            {
+             "t": "324",
+             "color": "producto"
+            },
+            {
+             "t": "(2t + 3)²",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          }
+         ],
+         "nota": "Distribuir la potencia",
+         "notaColor": "producto"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "(f ∘ g)(t) = ",
+          {
+           "frac": [
+            "324π",
+            "(2t + 3)²"
+           ]
+          }
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "5.c: Área a los 10 minutos",
+     "enunciado": "El valor del área a los 10 minutos",
+     "bloques": [
+      {
+       "texto": "Se evalúa la compuesta en t = 10:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(f ∘ g)(t)",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "324π",
+            "(2t + 3)²"
+           ]
+          }
+         ]
+        },
+        {
+         "izq": [
+          "(f ∘ g)(",
+          {
+           "t": "10",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "324π",
+            [
+             "(2 · ",
+             {
+              "t": "10",
+              "color": "producto"
+             },
+             " + 3)²"
+            ]
+           ]
+          }
+         ],
+         "nota": "Reemplazar t = 10",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "324π",
+            [
+             "(",
+             {
+              "t": "20",
+              "color": "producto"
+             },
+             " + 3)²"
+            ]
+           ]
+          }
+         ],
+         "nota": "Resolver el producto",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "324π",
+            [
+             {
+              "t": "23",
+              "color": "suma"
+             },
+             "²"
+            ]
+           ]
+          }
+         ],
+         "nota": "Resolver la suma",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "324π",
+            [
+             {
+              "t": "529",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≈",
+         "der": "1,92"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "A los 10 minutos el área del charco es ",
+          {
+           "frac": [
+            "324π",
+            "529"
+           ]
+          },
+          " ≈ 1,92 pulgadas cuadradas."
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

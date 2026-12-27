@@ -1,0 +1,153 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 2 — Examen final regular",
+ "subtitulo": "Consignas · 11 de marzo de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 2\nExamen final regular - 11/03/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 2",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Sistemas de ecuaciones lineales",
+   "enunciado": "En el contexto de sistemas de ecuaciones lineales:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: Definición y forma matricial",
+     "enunciado": "Defina sistema de ecuaciones lineales y exprese en forma matricial.",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: Resolución con la inversa",
+     "enunciado": "Explique cómo se resuelve utilizando la inversa y si es posible para cualquier sistema.",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: det(A⁻¹) = 1/det(A)",
+   "enunciado": [
+    "Siendo A invertible, demuestre que:",
+    [
+     "det(A⁻¹) = ",
+     {
+      "frac": [
+       "1",
+       "det(A)"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Producto escalar y producto vectorial",
+   "enunciado": "Defina producto escalar y vectorial entre vectores. Explique la utilidad de cada uno.",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Ecuaciones de L₁, paralela a L₂",
+   "enunciado": [
+    "Deducir la ecuación vectorial, paramétrica y simétrica de la recta L₁ que pasa por el punto P(x₀, y₀, z₀) y es paralela a la recta",
+    [
+     "L₂: ",
+     {
+      "frac": [
+       "x − x₁",
+       "a"
+      ]
+     },
+     " = ",
+     {
+      "frac": [
+       "y − y₁",
+       "b"
+      ]
+     },
+     " = ",
+     {
+      "frac": [
+       "z − z₁",
+       "c"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Subespacio vectorial",
+   "enunciado": [
+    [
+     "H = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "a",
+        "b"
+       ],
+       [
+        "−b",
+        "c"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")",
+     "  y  V = M₂₂"
+    ]
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: Definición",
+     "enunciado": "Defina subespacio vectorial.",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: H es subespacio de M₂₂",
+     "enunciado": "Determine si el subconjunto dado H del espacio vectorial V es un subespacio de V.",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

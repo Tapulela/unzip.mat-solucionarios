@@ -1,0 +1,1362 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 29 de julio de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 29/07/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "sucesiones"
+   ],
+   "marcador": "Ejercicio 1: Pelota que rebota",
+   "enunciado": "Una pelota se deja caer desde 3 metros de altura. En cada rebote sube hasta el 80 % de la altura anterior.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: Altura del 5.º rebote",
+     "enunciado": "¿Qué altura alcanza en el 5to rebote?",
+     "bloques": [
+      {
+       "texto": "Cada altura es la anterior por 0,8 (el 80 %): es una progresión geométrica con r = 0,8. El primer término es la altura del primer rebote, a₁ = 3 · 0,8 = 2,4 metros.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "aₙ",
+         "rel": "=",
+         "der": "aₖ · rⁿ⁻ᵏ"
+        },
+        {
+         "izq": [
+          "a",
+          {
+           "t": "₅",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "a",
+          {
+           "t": "₁",
+           "color": "producto"
+          },
+          " · r",
+          {
+           "t": "⁵",
+           "color": "producto"
+          },
+          "⁻",
+          {
+           "t": "¹",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 5 y k = 1",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "a₅",
+         "rel": "=",
+         "der": [
+          {
+           "t": "2,4",
+           "color": "producto"
+          },
+          " · ",
+          {
+           "t": "0,8",
+           "color": "producto"
+          },
+          "⁵⁻¹"
+         ],
+         "nota": "Reemplazar a₁ = 2,4 y r = 0,8",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2,4 · 0,8",
+          {
+           "t": "⁴",
+           "color": "suma"
+          }
+         ],
+         "nota": "Resolver la resta",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2,4 · ",
+          {
+           "t": "0,4096",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "0,98304"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "En el 5.º rebote alcanza 0,98304 metros, aproximadamente 98 centímetros.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: Distancia total después de 5 rebotes",
+     "enunciado": "¿Cuál es la distancia total recorrida por la pelota después de 5 rebotes? Contar subidas y bajadas",
+     "bloques": [
+      {
+       "texto": "La pelota baja los 3 metros del comienzo y después, en cada rebote, sube y baja la misma altura. La distancia total es 3 más el doble de la suma de las alturas de los 5 rebotes:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "D = 3 + 2 · S₅"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Suma de los n primeros términos de una progresión geométrica:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "Sₙ",
+         "rel": "=",
+         "der": [
+          "a₁ · ",
+          {
+           "frac": [
+            "rⁿ − 1",
+            "r − 1"
+           ]
+          }
+         ]
+        },
+        {
+         "izq": [
+          "S",
+          {
+           "t": "₅",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "2,4",
+           "color": "producto"
+          },
+          " · ",
+          {
+           "frac": [
+            [
+             {
+              "t": "0,8⁵",
+              "color": "producto"
+             },
+             " − 1"
+            ],
+            [
+             {
+              "t": "0,8",
+              "color": "producto"
+             },
+             " − 1"
+            ]
+           ]
+          }
+         ],
+         "nota": "Reemplazar n = 5, a₁ = 2,4 y r = 0,8",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2,4 · ",
+          {
+           "frac": [
+            [
+             {
+              "t": "0,32768",
+              "color": "producto"
+             },
+             " − 1"
+            ],
+            "0,8 − 1"
+           ]
+          }
+         ],
+         "nota": "Resolver la potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2,4 · ",
+          {
+           "frac": [
+            {
+             "t": "−0,67232",
+             "color": "suma"
+            },
+            {
+             "t": "−0,2",
+             "color": "suma"
+            }
+           ],
+           "color": "suma"
+          }
+         ],
+         "nota": "Resolver las restas",
+         "notaColor": "suma"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "2,4 · ",
+          {
+           "t": "3,3616",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver el cociente",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "8,06784"
+        }
+       ]
+      },
+      {
+       "texto": "Distancia total:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "D",
+         "rel": "=",
+         "der": "3 + 2 · S₅"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "3 + 2 · ",
+          {
+           "t": "8,06784",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar S₅",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "3 + ",
+          {
+           "t": "16,13568",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver el producto",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "19,13568"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "Después de 5 rebotes recorre 19,13568 metros, aproximadamente 19,14 metros.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: se cuenta también la bajada que sigue al 5.º rebote, porque la consigna pide contar subidas y bajadas. Si se cortara en el punto más alto del 5.º rebote, habría que restar esa última bajada (0,98304 metros).",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    },
+    {
+     "numero": "c",
+     "marcador": "1.c: Cantidad total de rebotes",
+     "enunciado": "Si la pelota deja de rebotar cuando la altura es menor a 1 cm ¿Cuántos rebotes da en total?",
+     "bloques": [
+      {
+       "texto": "La altura del rebote n es aₙ = 2,4 · 0,8ⁿ⁻¹, y 1 centímetro son 0,01 metros. Se busca desde qué n la altura es menor que 0,01:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "2,4 · 0,8ⁿ⁻¹",
+         "rel": "<",
+         "der": "0,01"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             {
+              "t": "2,4",
+              "tachar": true
+             },
+             " · 0,8ⁿ⁻¹"
+            ],
+            [
+             {
+              "t": "2,4",
+              "color": "producto",
+              "tachar": true
+             }
+            ]
+           ]
+          }
+         ],
+         "rel": "<",
+         "der": [
+          {
+           "frac": [
+            "0,01",
+            [
+             {
+              "t": "2,4",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Dividir por 2,4 en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "0,8ⁿ⁻¹",
+         "rel": "<",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "240"
+           ]
+          }
+         ]
+        },
+        {
+         "izq": [
+          {
+           "t": "log",
+           "color": "producto"
+          },
+          " 0,8ⁿ⁻¹"
+         ],
+         "rel": "<",
+         "der": [
+          {
+           "t": "log",
+           "color": "producto"
+          },
+          " ",
+          {
+           "frac": [
+            "1",
+            "240"
+           ]
+          }
+         ],
+         "nota": "Aplicar logaritmo en los dos miembros",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "(n − 1) ·",
+           "color": "producto"
+          },
+          " log 0,8"
+         ],
+         "rel": "<",
+         "der": [
+          "log ",
+          {
+           "frac": [
+            "1",
+            "240"
+           ]
+          }
+         ],
+         "nota": "Logaritmo de una potencia",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            [
+             "(n − 1) · ",
+             {
+              "t": "log 0,8",
+              "tachar": true
+             }
+            ],
+            [
+             {
+              "t": "log 0,8",
+              "color": "producto",
+              "tachar": true
+             }
+            ]
+           ]
+          }
+         ],
+         "rel": ">",
+         "der": [
+          {
+           "frac": [
+            [
+             "log ",
+             {
+              "frac": [
+               "1",
+               "240"
+              ]
+             }
+            ],
+            [
+             {
+              "t": "log 0,8",
+              "color": "producto"
+             }
+            ]
+           ]
+          }
+         ],
+         "nota": "Dividir por log 0,8 (es negativo: la desigualdad se invierte)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": "n − 1",
+         "rel": ">",
+         "der": [
+          {
+           "t": "24,56…",
+           "color": "producto"
+          }
+         ],
+         "nota": "Resolver el cociente",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "n − 1",
+          {
+           "t": " + 1",
+           "color": "suma"
+          }
+         ],
+         "rel": ">",
+         "der": [
+          "24,56…",
+          {
+           "t": " + 1",
+           "color": "suma"
+          }
+         ],
+         "nota": "Sumar 1 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "n",
+         "rel": ">",
+         "der": "25,56…"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "texto": "El primer natural mayor que 25,56… es 26: el rebote 26 ya no llega a 1 centímetro, así que el último es el 25.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "La pelota da 25 rebotes en total.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Verificación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "a₂₅",
+         "rel": "=",
+         "der": [
+          "2,4 · 0,8²⁴ ≈ 0,0113 metros = 1,13 centímetros ",
+          {
+           "marca": "ok"
+          }
+         ]
+        },
+        {
+         "izq": "a₂₆",
+         "rel": "=",
+         "der": [
+          "2,4 · 0,8²⁵ ≈ 0,0091 metros = 0,91 centímetros, menor que 1 centímetro ",
+          {
+           "marca": "ok"
+          }
+         ]
+        }
+       ],
+       "entero": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 2: p → ¬(¬q → r) solo con ∧ y ¬",
+   "enunciado": "Transformar la proposición: p → ¬(¬q → r) en otra equivalente que contenga solo conectivos «∧» y «¬»",
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": "p → ¬(¬q → r)"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        {
+         "t": "¬p ∨",
+         "color": "producto"
+        },
+        " ¬(¬q → r)"
+       ],
+       "nota": "Ley del condicional",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "¬p ∨ ¬(",
+        {
+         "t": "¬¬q ∨ r",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Ley del condicional",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "¬p ∨ (",
+        {
+         "t": "¬¬¬q ∧ ¬r",
+         "color": "producto"
+        },
+        ")"
+       ],
+       "nota": "Ley de De Morgan",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "¬p ∨ (",
+        {
+         "t": "¬q",
+         "color": "producto"
+        },
+        " ∧ ¬r)"
+       ],
+       "nota": "Ley de involución",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        "¬p ∨ ",
+        {
+         "t": "¬¬",
+         "color": "producto"
+        },
+        "(¬q ∧ ¬r)"
+       ],
+       "nota": "Ley de involución",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "≡",
+       "der": [
+        {
+         "t": "¬[p ∧ ¬(¬q ∧ ¬r)]",
+         "color": "producto"
+        }
+       ],
+       "nota": "Ley de De Morgan",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "p → ¬(¬q → r) ≡ ¬[p ∧ ¬(¬q ∧ ¬r)]",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "seccion": "Verificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Las dos proposiciones tienen la misma tabla de verdad:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p → ¬(¬q → r)",
+          "color": "#1971c2"
+         },
+         {
+          "texto": "¬[p ∧ ¬(¬q ∧ ¬r)]",
+          "color": "#1971c2"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, q, r",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "colorResultado": true,
+        "clasificar": false,
+        "simplificar": false,
+        "titulos": false
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "induccion"
+   ],
+   "marcador": "Ejercicio 3: Inducción 7ⁿ − 1 divisible por 6",
+   "enunciado": "Demuestre por inducción que para todo número entero, siendo n ≥ 0, se cumple que 7ⁿ − 1 es divisible por 6",
+   "bloques": [
+    {
+     "texto": "Un entero es divisible por 6 si es igual a 6 por un entero. Se demuestra por inducción. Como la consigna dice n ≥ 0, el primer valor es n = 0.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 1: Probar para n = 0",
+        "color": "azul"
+       }
+      },
+      {
+       "der": [
+        "7",
+        {
+         "t": "⁰",
+         "color": "producto"
+        },
+        " − 1"
+       ],
+       "nota": "Reemplazar n = 0",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " − 1"
+       ],
+       "nota": "7⁰ = 1",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "0",
+         "color": "suma"
+        }
+       ],
+       "nota": "Resolver la resta",
+       "notaColor": "suma"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "6 · 0",
+         "color": "producto"
+        },
+        " ",
+        {
+         "marca": "ok"
+        }
+       ],
+       "nota": "Escribir 0 = 6 · 0, con 0 ∈ ℤ",
+       "notaColor": "producto"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "7⁰ − 1 = 6 · 0 con 0 ∈ ℤ, por lo tanto 7⁰ − 1 es divisible por 6.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 2: Probar que P(k) → P(k + 1)",
+        "color": "azul"
+       }
+      },
+      {
+       "der": {
+        "t": "Hipótesis de inducción, P(k):",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": "∃p ∈ ℤ: 7ᵏ − 1 = 6p",
+       "caja": "#e8590c"
+      },
+      {
+       "der": {
+        "t": "Tesis, P(k + 1):",
+        "color": "azul"
+       }
+      },
+      {
+       "rel": "",
+       "der": "∃q ∈ ℤ: 7ᵏ⁺¹ − 1 = 6q"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Demostración, partiendo de la hipótesis:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "7ᵏ − 1",
+       "rel": "=",
+       "der": "6p"
+      },
+      {
+       "izq": [
+        "(7ᵏ − 1)",
+        {
+         "t": " · 7",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "6p",
+        {
+         "t": " · 7",
+         "color": "producto"
+        }
+       ],
+       "nota": "Multiplicar ambos miembros por 7",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "7ᵏ",
+        {
+         "t": " · 7",
+         "color": "producto"
+        },
+        " − 1",
+        {
+         "t": " · 7",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": "6p · 7",
+       "nota": "Propiedad distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "7",
+        {
+         "t": "ᵏ⁺¹",
+         "color": "producto"
+        },
+        " − 1 · 7"
+       ],
+       "rel": "=",
+       "der": "6p · 7",
+       "nota": "Producto de potencias de igual base",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "7ᵏ⁺¹ − ",
+        {
+         "t": "7",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "t": "42p",
+         "color": "producto"
+        }
+       ],
+       "nota": "Resolver los productos",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        "7ᵏ⁺¹ − 7",
+        {
+         "t": " + 6",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "42p",
+        {
+         "t": " + 6",
+         "color": "suma"
+        }
+       ],
+       "nota": "Sumar 6 en ambos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        "7ᵏ⁺¹ ",
+        {
+         "t": "− 1",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": "42p + 6",
+       "nota": "Resolver la suma",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "7ᵏ⁺¹ − 1",
+       "rel": "=",
+       "der": [
+        {
+         "t": "6 · (",
+         "color": "producto"
+        },
+        "7p ",
+        {
+         "t": "+",
+         "color": "producto"
+        },
+        " 1",
+        {
+         "t": ")",
+         "color": "producto"
+        }
+       ],
+       "nota": "Sacar factor común 6",
+       "notaColor": "producto"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "→ p es entero, por hipótesis.",
+       "color": "azul"
+      },
+      {
+       "der": "→ 7p es entero, porque el producto de enteros es entero.",
+       "color": "azul"
+      },
+      {
+       "der": "→ 7p + 1 es entero, porque la suma de enteros es entera.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "7ᵏ⁺¹ − 1 = 6 · (7p + 1), con 7p + 1 ∈ ℤ",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Partiendo de la hipótesis, se llegó a que 7ᵏ⁺¹ − 1 es igual a 6 por un entero, es decir, es múltiplo de 6. Por lo tanto P(k) → P(k + 1). Como vale P(0), por inducción:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "7ⁿ − 1 es divisible por 6 para todo entero n ≥ 0",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: si se empieza en n = 1, la demostración no dice nada de n = 0, que la consigna incluye.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 4: Potencias pares de i",
+   "enunciado": "Sea la unidad imaginaria i = √(−1), determinar y demostrar una fórmula que permita elevar esta unidad a cualquier exponente par.",
+   "bloques": [
+    {
+     "seccion": "Determinar la fórmula",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Se calculan las primeras potencias pares, usando que i² = −1:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "i²",
+         "rel": "=",
+         "der": "−1"
+        },
+        {
+         "izq": "i⁴",
+         "rel": "=",
+         "der": "i² · i² = (−1) · (−1) = 1"
+        },
+        {
+         "izq": "i⁶",
+         "rel": "=",
+         "der": "i⁴ · i² = 1 · (−1) = −1"
+        },
+        {
+         "izq": "i⁸",
+         "rel": "=",
+         "der": "i⁶ · i² = (−1) · (−1) = 1"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los resultados se alternan: −1, 1, −1, 1, … Son las potencias de −1, y el exponente de −1 es la mitad del exponente de i.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Demostración",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "→ Hipótesis: n es par, es decir, n = 2k con k ∈ ℕ",
+         "color": "azul"
+        },
+        {
+         "der": "→ Tesis: iⁿ = (−1)ᵏ",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "iⁿ"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "i",
+          {
+           "t": "²ᵏ",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar n = 2k",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          "i²",
+          {
+           "t": ")ᵏ",
+           "color": "producto"
+          }
+         ],
+         "nota": "Potencia de una potencia",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "(",
+          {
+           "t": "−1",
+           "color": "producto"
+          },
+          ")ᵏ"
+         ],
+         "nota": "Reemplazar i² = −1",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Partiendo de la hipótesis, se llegó a la tesis. Como n = 2k, k es la mitad de n:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "iⁿ = (−1)ᵏ, con n = 2k",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Si k es par (n es múltiplo de 4), iⁿ = 1. Si k es impar (n es par y no es múltiplo de 4), iⁿ = −1.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Ejemplos",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "i¹⁰⁰",
+         "rel": "=",
+         "der": "(−1)⁵⁰ = 1"
+        },
+        {
+         "izq": "i⁴²",
+         "rel": "=",
+         "der": "(−1)²¹ = −1"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: la fórmula también se escribe con n: iⁿ = (−1) elevado a n/2, para n par.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 5: Operaciones con ℕ, ℤ, ℚ, 𝕀 y ℝ",
+   "enunciado": [
+    "Sean los conjuntos de ℕ, ℤ, ℚ, 𝕀 e ℝ. Considerando al conjunto ℝ como el U, determinar el resultado",
+    "[(ℝ − ℚ) ∪ (𝕀 − ℤ)] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+   ],
+   "bloques": [
+    {
+     "texto": "Se usan las relaciones entre los conjuntos numéricos: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, 𝕀 = ℝ − ℚ (los reales que no son racionales) y ℚ ∩ 𝕀 = ∅.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: la consigna no pone corchetes entre la unión y la diferencia. Se resuelve primero la unión y después la diferencia, en el orden en que están escritas.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": "[(ℝ − ℚ) ∪ (𝕀 − ℤ)] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "[",
+        {
+         "t": "𝕀",
+         "color": "producto"
+        },
+        " ∪ (𝕀 − ℤ)] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "ℝ − ℚ = 𝕀",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "[𝕀 ∪ ",
+        {
+         "t": "𝕀",
+         "color": "producto"
+        },
+        "] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "𝕀 − ℤ = 𝕀, porque ningún irracional es entero",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "𝕀",
+         "color": "producto"
+        },
+        " ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "Ley de idempotencia",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "𝕀 ∪ [",
+        {
+         "t": "∅",
+         "color": "producto"
+        },
+        " ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "ℚ ∩ 𝕀 = ∅",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "𝕀 ∪ [",
+        {
+         "t": "ℝ",
+         "color": "producto"
+        },
+        " ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "Ley de identidad",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "𝕀 ∪ ",
+        {
+         "t": "ℝ",
+         "color": "producto"
+        },
+        " − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "Ley de dominación (ℝ es el universal)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "ℝ",
+         "color": "producto"
+        },
+        " − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "Ley de dominación (ℝ es el universal)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "ℝ − [",
+        {
+         "t": "ℚ",
+         "color": "producto"
+        },
+        " ∩ (ℤ ∪ ℕ)]"
+       ],
+       "nota": "Ley de identidad (ℝ es el universal)",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "ℝ − [ℚ ∩ ",
+        {
+         "t": "ℤ",
+         "color": "producto"
+        },
+        "]"
+       ],
+       "nota": "ℤ ∪ ℕ = ℤ, porque ℕ ⊂ ℤ",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "ℝ − ",
+        {
+         "t": "ℤ",
+         "color": "producto"
+        }
+       ],
+       "nota": "ℚ ∩ ℤ = ℤ, porque ℤ ⊂ ℚ",
+       "notaColor": "producto"
+      }
+     ],
+     "notas": "arriba",
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "[(ℝ − ℚ) ∪ (𝕀 − ℤ)] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)] = ℝ − ℤ",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "El resultado son todos los números reales que no son enteros, es decir, ℤ′.",
+     "color": "azul"
+    },
+    {
+     "texto": "Nota para el estudiante: si se resuelve primero la diferencia de los dos últimos corchetes, queda 𝕀 ∪ (ℝ − ℤ), que también es ℝ − ℤ, porque todo irracional es un real que no es entero.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  }
+ ]
+}

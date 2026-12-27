@@ -12,6 +12,8 @@ Exámenes: 2. Ejercicios: 9. Un ejercicio que junta varios temas aparece en cada
 | [Espacios vectoriales](#tema-espacios-vectoriales) | 2 |
 | [Aplicaciones lineales](#tema-aplicaciones-lineales) | 3 |
 
+Todavía sin ejercicios: Matrices, Determinantes, Sistemas de ecuaciones lineales, Grafos.
+
 <a id="tema-vectores"></a>
 
 ## Vectores

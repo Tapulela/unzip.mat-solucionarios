@@ -12,6 +12,34 @@ Los ejercicios por tema están en el [banco de preguntas](../banco/finales.md).
 
 ## Índice
 
+- [Resuelto] [2026-12-16 - Final regular](2026-12-16%20-%20final%20-%20regular/) — tomado el 16/12/2026
+  - [Consigna](2026-12-16%20-%20final%20-%20regular/consigna.png)
+  - [Resolución](2026-12-16%20-%20final%20-%20regular/solucion.json)
+  - [Solo consignas](2026-12-16%20-%20final%20-%20regular/consignas.json)
+- [Resuelto] [2026-09-30 - Final regular](2026-09-30%20-%20final%20-%20regular/) — tomado el 30/09/2026
+  - [Consigna](2026-09-30%20-%20final%20-%20regular/consigna.png)
+  - [Resolución](2026-09-30%20-%20final%20-%20regular/solucion.json)
+  - [Solo consignas](2026-09-30%20-%20final%20-%20regular/consignas.json)
+- [Resuelto] [2026-08-26 - Final regular](2026-08-26%20-%20final%20-%20regular/) — tomado el 26/08/2026
+  - [Consigna](2026-08-26%20-%20final%20-%20regular/consigna.png)
+  - [Resolución](2026-08-26%20-%20final%20-%20regular/solucion.json)
+  - [Solo consignas](2026-08-26%20-%20final%20-%20regular/consignas.json)
+- [Resuelto] [2026-08-12 - Final libre](2026-08-12%20-%20final%20-%20libre/) — tomado el 12/08/2026
+  - [Consigna](2026-08-12%20-%20final%20-%20libre/consigna.png)
+  - [Resolución](2026-08-12%20-%20final%20-%20libre/solucion.json)
+  - [Solo consignas](2026-08-12%20-%20final%20-%20libre/consignas.json)
+- [Resuelto] [2026-08-12 - Final regular](2026-08-12%20-%20final%20-%20regular/) — tomado el 12/08/2026
+  - [Consigna](2026-08-12%20-%20final%20-%20regular/consigna.png)
+  - [Resolución](2026-08-12%20-%20final%20-%20regular/solucion.json)
+  - [Solo consignas](2026-08-12%20-%20final%20-%20regular/consignas.json)
+- [Resuelto] [2026-07-29 - Final regular](2026-07-29%20-%20final%20-%20regular/) — tomado el 29/07/2026
+  - [Consigna](2026-07-29%20-%20final%20-%20regular/consigna.png)
+  - [Resolución](2026-07-29%20-%20final%20-%20regular/solucion.json)
+  - [Solo consignas](2026-07-29%20-%20final%20-%20regular/consignas.json)
+- [Resuelto] [2026-05-20 - Final regular](2026-05-20%20-%20final%20-%20regular/) — tomado el 20/05/2026
+  - [Consigna](2026-05-20%20-%20final%20-%20regular/consigna.png)
+  - [Resolución](2026-05-20%20-%20final%20-%20regular/solucion.json)
+  - [Solo consignas](2026-05-20%20-%20final%20-%20regular/consignas.json)
 - [Resuelto] [2026-03-25 - Final regular](2026-03-25%20-%20final%20-%20regular/) — tomado el 25/03/2026
   - [Consigna](2026-03-25%20-%20final%20-%20regular/consigna.png)
   - [Resolución](2026-03-25%20-%20final%20-%20regular/solucion.json)

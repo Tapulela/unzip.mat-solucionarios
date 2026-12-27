@@ -1,0 +1,112 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 2 — Examen final teórico",
+ "subtitulo": "Consignas · Sin fecha",
+ "tema": "Examen final teórico",
+ "cabecera": "Matemática 2\nExamen final teórico - Sin fecha",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 2",
+  "institucion": "AUSC-PUC-LSI",
+  "tp": "Examen final teórico",
+  "fuente": "Foto del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Eliminación gaussiana y Rouché-Frobenius",
+   "enunciado": "En el contexto de sistemas de ecuaciones lineales:",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: Método de eliminación gaussiana",
+     "enunciado": "Explique en qué consiste el método de eliminación gaussiana.",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: Clasificación según Rouché-Frobenius",
+     "enunciado": "Dado un sistema de ecuaciones lineales no homogéneo, se pide que clasifique el tipo de solución según el teorema de Rouché-Frobenius.",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Determinante de orden n y propiedades",
+   "enunciado": "Explique forma de cálculo de un determinante de orden n. Enuncie dos propiedades que verifican los determinantes, dando un ejemplo en cada caso.",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Condiciones para ser base",
+   "enunciado": "Enumere las condiciones para que un conjunto de vectores formen una base de un espacio vectorial.",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: ¿F(x, y, z) = (x − y, y + z) es lineal?",
+   "enunciado": [
+    "Defina aplicación lineal y determine si la aplicación F: ℝ³ → ℝ² definida por",
+    "F(x, y, z) = (x − y, y + z)",
+    "es lineal."
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Verdadero o falso",
+   "enunciado": "Responda verdadero o falso, según corresponda. Justifique en cada caso.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: v⃗ × u⃗ = 0⃗ implica ortogonales",
+     "enunciado": "Los vectores v⃗ y u⃗ tienen direcciones ortogonales cuando v⃗ × u⃗ = 0.",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: (3, 5) en gen{(1, 1), (2, 4)}",
+     "enunciado": "El vector (3, 5) está contenido en el espacio generado por {(1, 1), (2, 4)}.",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "5.c: Tres vectores LI en ℝ³ forman una base",
+     "enunciado": "Cualesquiera tres vectores linealmente independientes en ℝ³ forman una base para ℝ³.",
+     "bloques": []
+    },
+    {
+     "numero": "d",
+     "marcador": "5.d: F lineal ⇒ F(x · y) = F(x) · F(y)",
+     "enunciado": "Si F es una aplicación lineal, entonces F(x · y) = F(x) · F(y).",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

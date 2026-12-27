@@ -1,0 +1,93 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 29 de julio de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 29/07/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Pelota que rebota",
+   "enunciado": "Una pelota se deja caer desde 3 metros de altura. En cada rebote sube hasta el 80 % de la altura anterior.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: Altura del 5.º rebote",
+     "enunciado": "¿Qué altura alcanza en el 5to rebote?",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: Distancia total después de 5 rebotes",
+     "enunciado": "¿Cuál es la distancia total recorrida por la pelota después de 5 rebotes? Contar subidas y bajadas",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "1.c: Cantidad total de rebotes",
+     "enunciado": "Si la pelota deja de rebotar cuando la altura es menor a 1 cm ¿Cuántos rebotes da en total?",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: p → ¬(¬q → r) solo con ∧ y ¬",
+   "enunciado": "Transformar la proposición: p → ¬(¬q → r) en otra equivalente que contenga solo conectivos «∧» y «¬»",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Inducción 7ⁿ − 1 divisible por 6",
+   "enunciado": "Demuestre por inducción que para todo número entero, siendo n ≥ 0, se cumple que 7ⁿ − 1 es divisible por 6",
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Potencias pares de i",
+   "enunciado": "Sea la unidad imaginaria i = √(−1), determinar y demostrar una fórmula que permita elevar esta unidad a cualquier exponente par.",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Operaciones con ℕ, ℤ, ℚ, 𝕀 y ℝ",
+   "enunciado": [
+    "Sean los conjuntos de ℕ, ℤ, ℚ, 𝕀 e ℝ. Considerando al conjunto ℝ como el U, determinar el resultado",
+    "[(ℝ − ℚ) ∪ (𝕀 − ℤ)] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+   ],
+   "bloques": []
+  }
+ ]
+}

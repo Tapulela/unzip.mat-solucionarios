@@ -1,0 +1,257 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 2 — Examen final libre",
+ "subtitulo": "Consignas · 25 de febrero de 2026",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 2\nExamen final libre - 25/02/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 2",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final libre",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: A² y existencia de A · B y B · A",
+   "enunciado": [
+    "Sean:",
+    [
+     "A = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "",
+        ""
+       ],
+       [
+        "a",
+        [
+         {
+          "frac": [
+           "1",
+           "2"
+          ]
+         }
+        ]
+       ],
+       [
+        "",
+        ""
+       ],
+       [
+        "0",
+        "a"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")",
+     "   B = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "b",
+        "b",
+        "1"
+       ],
+       [
+        "0",
+        "b",
+        "−1"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")"
+    ],
+    "Calcule en caso de ser posible:"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: A²",
+     "enunciado": "A²",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: ¿Cuándo existen A · B y B · A?",
+     "enunciado": "Caracterizar para qué valores de a y b existen A · B y B · A",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Plano por A, B y C",
+   "enunciado": "Halle la ecuación general del plano que pasa por los puntos: A(1, 0, 2), B(2, 1, 1), C(0, 1, 3)",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Subespacio S, base y dimensión",
+   "enunciado": [
+    "Sean el espacio vectorial (ℝ³, +, ℝ, ·), y el conjunto S de las ternas ordenadas de ℝ tales que la tercera componente es igual a la suma de las dos primeras, es decir:",
+    "S = {(x₁, x₂, x₃) ∈ ℝ³ / x₃ = x₁ + x₂}",
+    "Se pide que: a) determinar si se trata de un subespacio vectorial, encuentre una base para este, y establezca su dimensión."
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Grafo de 5 vértices",
+   "enunciado": [
+    "Sea G un grafo simple con",
+    "V = {1, 2, 3, 4, 5} y",
+    "E = {(1, 2), (1, 3), (2, 3), (2, 4), (3, 5)}",
+    "Se pide:"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: ¿Es conexo?",
+     "enunciado": "Indicar si el grafo es conexo",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: ¿Camino o ciclo euleriano?",
+     "enunciado": "Determinar si posee camino euleriano o ciclo euleriano",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "4.c: Matriz de adyacencia",
+     "enunciado": "Establezca la matriz de adyacencia",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Hallar A a partir de A⁻¹",
+   "enunciado": [
+    "Halle A considerando:",
+    [
+     "A⁻¹ = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        [
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        [
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        "0"
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        [
+         "−",
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        [
+         {
+          "frac": [
+           "3",
+           "10"
+          ]
+         }
+        ],
+        "1"
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        [
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        [
+         "−",
+         {
+          "frac": [
+           "3",
+           "10"
+          ]
+         }
+        ],
+        "0"
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")"
+    ]
+   ],
+   "bloques": []
+  }
+ ]
+}

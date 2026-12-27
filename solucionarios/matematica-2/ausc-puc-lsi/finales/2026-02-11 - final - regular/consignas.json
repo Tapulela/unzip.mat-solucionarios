@@ -1,0 +1,335 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 2 — Examen final regular",
+ "subtitulo": "Consignas · 11 de febrero de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 2\nExamen final regular - 11/02/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 2",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Operaciones con matrices",
+   "enunciado": [
+    [
+     "Sean A = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "1",
+        "0"
+       ],
+       [
+        "2",
+        "1"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")",
+     "  B = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "3",
+        "4"
+       ],
+       [
+        "−1",
+        "2"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")",
+     "  C = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "0",
+        "1"
+       ],
+       [
+        "5",
+        "−2"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")"
+    ],
+    "Calcular:"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: A − B",
+     "enunciado": "A − B",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: A − 2C",
+     "enunciado": "A − 2C",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "1.c: C · (A + B)",
+     "enunciado": "C · (A + B)",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Hallar A a partir de A⁻¹",
+   "enunciado": [
+    "Hallar A considerando",
+    [
+     "A⁻¹ = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        [
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        [
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        "0"
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        [
+         "−",
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        [
+         {
+          "frac": [
+           "3",
+           "10"
+          ]
+         }
+        ],
+        "1"
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        [
+         {
+          "frac": [
+           "1",
+           "5"
+          ]
+         }
+        ],
+        [
+         "−",
+         {
+          "frac": [
+           "3",
+           "10"
+          ]
+         }
+        ],
+        "0"
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")"
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Plano por P perpendicular a una recta",
+   "enunciado": [
+    "Hallar la ecuación general del plano que pasa por el punto P(−1, 3, 2) y que es perpendicular a la recta",
+    [
+     {
+      "frac": [
+       "x + 1",
+       "−2"
+      ]
+     },
+     " = ",
+     {
+      "frac": [
+       "y − 4",
+       "1"
+      ]
+     },
+     " = ",
+     {
+      "frac": [
+       "z + 3",
+       "5"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: L: M₂(ℝ) → M₂(ℝ)",
+   "enunciado": [
+    "Sea la aplicación lineal L: M₂(ℝ) → M₂(ℝ) definida por",
+    [
+     "L ",
+     "(",
+     {
+      "tabla": [
+       [
+        "a",
+        "b"
+       ],
+       [
+        "c",
+        "d"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")",
+     " = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "0",
+        "a − d"
+       ],
+       [
+        "−a",
+        "a + 2c"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")"
+    ]
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "4.a: ¿Es lineal?",
+     "enunciado": "Probar si se trata de una aplicación lineal",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "4.b: Núcleo e imagen",
+     "enunciado": "Determinar núcleo e imagen",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "4.c: ¿Inyectiva, sobreyectiva o biyectiva?",
+     "enunciado": "Analizar si es inyectiva, sobreyectiva o biyectiva",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Productos entre vectores y paralelismo",
+   "enunciado": [
+    "Considere los vectores:",
+    "u⃗ = (2, −1/4, 7);  v⃗ = (−8, 1, 5)",
+    "Hallar"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: u⃗ · (v⃗ × v⃗)",
+     "enunciado": "u⃗ · (v⃗ × v⃗)",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: (u⃗ · v⃗) × v⃗",
+     "enunciado": "(u⃗ · v⃗) × v⃗",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "5.c: u⃗ paralelo a v⃗",
+     "enunciado": "Modifique una coordenada de u⃗ para que estos resulten paralelos",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

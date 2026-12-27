@@ -1,0 +1,2234 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 30 de septiembre de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 30/09/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "induccion"
+   ],
+   "marcador": "Ejercicio 1: Inducción 1 + 5 + 5² + … + 5ⁿ",
+   "enunciado": [
+    "Demostrar por inducción",
+    [
+     "1 + 5 + 5² + ⋯ + 5ⁿ = ",
+     {
+      "frac": [
+       "1",
+       "4"
+      ]
+     },
+     "(5ⁿ − 1)"
+    ]
+   ],
+   "bloques": [
+    {
+     "pasos": [
+      {
+       "der": {
+        "t": "Paso 1: Probar para n = 1",
+        "color": "azul"
+       }
+      },
+      {
+       "izq": [
+        "1 + 5",
+        {
+         "t": "¹",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "1",
+          "4"
+         ]
+        },
+        "(5",
+        {
+         "t": "¹",
+         "color": "producto"
+        },
+        " − 1)"
+       ],
+       "nota": "Reemplazar n = 1",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "t": "6",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          "1",
+          "4"
+         ]
+        },
+        " · ",
+        {
+         "t": "4",
+         "color": "suma"
+        }
+       ],
+       "nota": "Resolver la suma y la resta",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "6",
+       "rel": "≠",
+       "der": [
+        {
+         "t": "1",
+         "color": "producto"
+        },
+        " ",
+        {
+         "marca": "mal"
+        }
+       ],
+       "nota": "Resolver el producto",
+       "notaColor": "producto"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "La igualdad no se cumple para n = 1: el miembro izquierdo vale 6 y el derecho vale 1. Entonces n = 1 es un contraejemplo.",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": "La igualdad, tal como está escrita, es falsa: no se puede demostrar por inducción",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: la suma de la izquierda tiene un término de más. La fórmula de la derecha es la suma hasta 5ⁿ⁻¹, no hasta 5ⁿ. Esa igualdad sí vale para todo n ≥ 1, y se demuestra a continuación.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Demostración de la igualdad con 5ⁿ⁻¹",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          "1 + 5 + 5² + ⋯ + 5ⁿ⁻¹ = ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5ⁿ − 1)"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": {
+          "t": "Paso 1: Probar para n = 1",
+          "color": "azul"
+         }
+        },
+        {
+         "izq": [
+          "5",
+          {
+           "t": "¹",
+           "color": "producto"
+          },
+          "⁻¹"
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5",
+          {
+           "t": "¹",
+           "color": "producto"
+          },
+          " − 1)"
+         ],
+         "nota": "Reemplazar n = 1 (la suma tiene un solo término)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "5",
+          {
+           "t": "⁰",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          " · ",
+          {
+           "t": "4",
+           "color": "suma"
+          }
+         ],
+         "nota": "Resolver las restas",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "t": "1",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "t": "1",
+           "color": "producto"
+          },
+          " ",
+          {
+           "marca": "ok"
+          }
+         ],
+         "nota": "5⁰ = 1 y resolver el producto",
+         "notaColor": "producto"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": {
+          "t": "Paso 2: Plantear para n = k (hipótesis de inducción)",
+          "color": "azul"
+         }
+        },
+        {
+         "rel": "",
+         "der": [
+          "1 + 5 + 5² + ⋯ + 5ᵏ⁻¹ = ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5ᵏ − 1)"
+         ],
+         "caja": "#e8590c"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": {
+          "t": "Paso 3: Probar para n = k + 1",
+          "color": "azul"
+         }
+        },
+        {
+         "der": [
+          "1 + 5 + ⋯ + 5ᵏ⁻¹",
+          " + ",
+          "5",
+          {
+           "t": "⁽ᵏ⁺¹⁾",
+           "color": "producto"
+          },
+          "⁻¹",
+          " = ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5",
+          {
+           "t": "ᵏ⁺¹",
+           "color": "producto"
+          },
+          " − 1)"
+         ],
+         "libre": true,
+         "nota": "Reemplazar n = k + 1",
+         "notaColor": "producto",
+         "arriba": [
+          {
+           "de": 0,
+           "a": 0,
+           "texto": "k términos",
+           "color": "suma"
+          },
+          {
+           "de": 2,
+           "a": 4,
+           "texto": "término k + 1",
+           "color": "suma"
+          }
+         ],
+         "marcar": {
+          "de": 0,
+          "a": 0,
+          "texto": [
+           "Aplicar hipótesis de inducción"
+          ],
+          "color": "#e8590c"
+         }
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "#e8590c"
+            },
+            {
+             "t": "4",
+             "color": "#e8590c"
+            }
+           ],
+           "color": "#e8590c"
+          },
+          {
+           "t": "(5ᵏ − 1)",
+           "color": "#e8590c"
+          },
+          " + 5",
+          {
+           "t": "ᵏ",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5ᵏ⁺¹ − 1)"
+         ],
+         "nota": "Resolver (k + 1) − 1 = k",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            {
+             "t": "1",
+             "color": "producto"
+            },
+            {
+             "t": "4",
+             "color": "producto"
+            }
+           ],
+           "color": "producto"
+          },
+          {
+           "t": "(",
+           "color": "producto"
+          },
+          "5ᵏ − 1 ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " 4 · 5ᵏ",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5ᵏ⁺¹ − 1)"
+         ],
+         "nota": "Sacar factor común 1/4 (5ᵏ = 1/4 · 4 · 5ᵏ)",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(",
+          {
+           "t": "5ᵏ + 4 · 5ᵏ",
+           "color": "producto"
+          },
+          " − 1)"
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5ᵏ⁺¹ − 1)"
+         ],
+         "nota": "Propiedad conmutativa",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(",
+          {
+           "t": "5ᵏ · (",
+           "color": "producto"
+          },
+          "1 ",
+          {
+           "t": "+",
+           "color": "producto"
+          },
+          " 4",
+          {
+           "t": ")",
+           "color": "producto"
+          },
+          " − 1)"
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5ᵏ⁺¹ − 1)"
+         ],
+         "nota": "Sacar factor común 5ᵏ",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5ᵏ · ",
+          {
+           "t": "5",
+           "color": "suma"
+          },
+          " − 1)"
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5ᵏ⁺¹ − 1)"
+         ],
+         "nota": "Resolver el paréntesis",
+         "notaColor": "suma"
+        },
+        {
+         "izq": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(",
+          {
+           "t": "5ᵏ⁺¹",
+           "color": "producto"
+          },
+          " − 1)"
+         ],
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5ᵏ⁺¹ − 1) ",
+          {
+           "marca": "ok"
+          }
+         ],
+         "nota": "Producto de potencias de igual base",
+         "notaColor": "producto"
+        }
+       ],
+       "notas": "arriba"
+      },
+      {
+       "texto": "Vale para n = k + 1. Por inducción:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": [
+          "1 + 5 + 5² + ⋯ + 5ⁿ⁻¹ = ",
+          {
+           "frac": [
+            "1",
+            "4"
+           ]
+          },
+          "(5ⁿ − 1) para todo n ≥ 1"
+         ],
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Nota para el estudiante: si la suma llega hasta 5ⁿ, la fórmula correcta es 1/4 (5ⁿ⁺¹ − 1). Con n = 1 da 1/4 · 24 = 6, que es 1 + 5.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "funciones"
+   ],
+   "marcador": "Ejercicio 2: Función con racionales e irracionales",
+   "enunciado": [
+    "Sea la aplicación f: ℝ → ℝ dada por",
+    [
+     "f(x) = ",
+     {
+      "sistema": [
+       "x si es racional",
+       "π si es irracional"
+      ]
+     }
+    ],
+    "Razonar si es inyectiva y si es sobreyectiva"
+   ],
+   "bloques": [
+    {
+     "texto": "f deja igual a los racionales y manda a todos los irracionales al mismo número, π.",
+     "color": "azul"
+    },
+    {
+     "seccion": "¿Es inyectiva?",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x₁, x₂ ∈ A: f(x₁) = f(x₂) → x₁ = x₂",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "₁, ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "₂ ∈ ℝ: f(",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "₁) = f(",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "₂) → ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "₁ = ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": "₂",
+           "color": "azul"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo. √2 y √3 son irracionales, así que los dos van a π:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x₁ = √2, x₂ = √3  ⇒  f(√2) = f(√3) → √2 = √3"
+        },
+        {
+         "rel": "",
+         "der": "x₁ = √2, x₂ = √3  ⇒  π = π → √2 = √3",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "f no es inyectiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "¿Es sobreyectiva?",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀y ∈ B, ∃x ∈ A: f(x) = y",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∈ ℝ, ∃",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " ∈ ℝ: f(",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ") = ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Los valores de f son los racionales (imagen de ellos mismos) y π (imagen de los irracionales):",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "Im(f) = ℚ ∪ {π}"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "√2 está en el codominio ℝ, pero no es racional ni es π. No hay ningún x con f(x) = √2: si x es racional, f(x) = x es racional, y si x es irracional, f(x) = π.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "f no es sobreyectiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "texto": "Como no es inyectiva ni sobreyectiva, f tampoco es biyectiva.",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "sucesiones"
+   ],
+   "marcador": "Ejercicio 3: k para que sea progresión aritmética",
+   "enunciado": [
+    "Hallar el valor de k tal que la sucesión sea una progresión aritmética",
+    "(k − 1), (k + 3), (3k − 1)"
+   ],
+   "bloques": [
+    {
+     "texto": "En una progresión aritmética, la diferencia entre dos términos seguidos es siempre la misma:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "a₂ − a₁",
+       "rel": "=",
+       "der": "a₃ − a₂"
+      },
+      {
+       "izq": [
+        {
+         "t": "(k + 3)",
+         "color": "producto"
+        },
+        " − ",
+        {
+         "t": "(k − 1)",
+         "color": "producto"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "t": "(3k − 1)",
+         "color": "producto"
+        },
+        " − ",
+        {
+         "t": "(k + 3)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Reemplazar a₁, a₂ y a₃",
+       "notaColor": "producto"
+      },
+      {
+       "izq": [
+        {
+         "t": "k",
+         "tachar": true
+        },
+        " + 3 ",
+        {
+         "t": "− k",
+         "tachar": true
+        },
+        " + 1"
+       ],
+       "rel": "=",
+       "der": "3k − 1 − k − 3",
+       "nota": "Quitar los paréntesis"
+      },
+      {
+       "izq": [
+        {
+         "t": "4",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "t": "2k − 4",
+         "color": "suma"
+        }
+       ],
+       "nota": "Sumar los términos semejantes",
+       "notaColor": "suma"
+      },
+      {
+       "izq": [
+        "4",
+        {
+         "t": " + 4",
+         "color": "suma"
+        }
+       ],
+       "rel": "=",
+       "der": [
+        "2k ",
+        {
+         "t": "− 4",
+         "tachar": true
+        },
+        {
+         "t": " + 4",
+         "color": "suma",
+         "tachar": true
+        }
+       ],
+       "nota": "Sumar 4 en los dos miembros",
+       "notaColor": "suma"
+      },
+      {
+       "izq": "8",
+       "rel": "=",
+       "der": "2k"
+      },
+      {
+       "izq": [
+        {
+         "frac": [
+          "8",
+          [
+           {
+            "t": "2",
+            "color": "producto"
+           }
+          ]
+         ]
+        }
+       ],
+       "rel": "=",
+       "der": [
+        {
+         "frac": [
+          [
+           {
+            "t": "2",
+            "tachar": true
+           },
+           "k"
+          ],
+          [
+           {
+            "t": "2",
+            "color": "producto",
+            "tachar": true
+           }
+          ]
+         ]
+        }
+       ],
+       "nota": "Dividir por 2 en los dos miembros",
+       "notaColor": "producto"
+      },
+      {
+       "izq": "4",
+       "rel": "=",
+       "der": "k"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "k = 4",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Se reemplaza k = 4 en los tres términos:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "izq": "a₁",
+       "rel": "=",
+       "der": "4 − 1 = 3"
+      },
+      {
+       "izq": "a₂",
+       "rel": "=",
+       "der": "4 + 3 = 7"
+      },
+      {
+       "izq": "a₃",
+       "rel": "=",
+       "der": "3 · 4 − 1 = 11"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "La sucesión es 3, 7, 11, con diferencia d = 4.",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "relaciones-binarias"
+   ],
+   "marcador": "Ejercicio 4: xRy ⇔ y es múltiplo de x en ℕ",
+   "enunciado": [
+    "En el conjunto de los ℕ (excluido el 0) definimos la relación",
+    "xRy: y es múltiplo de x.",
+    "Clasifique la relación"
+   ],
+   "bloques": [
+    {
+     "texto": "y es múltiplo de x cuando y es igual a x por un natural, es decir, y = x · k con k ∈ ℕ. Como el 0 está excluido, k ≥ 1.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Análisis de la propiedad reflexiva",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x: x ∈ A → (x, x) ∈ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ": ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " ∈ ℕ → (",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ") ∈ R",
+           "color": "azul"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ": ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " ∈ ℕ → ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " es múltiplo de ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "→ Hipótesis:  x ∈ ℕ",
+           "color": "azul"
+          },
+          {
+           "der": "→ Tesis:  ∃k ∈ ℕ: x = x · k",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "izq": "x",
+           "rel": "=",
+           "der": "x"
+          },
+          {
+           "izq": "x",
+           "rel": "=",
+           "der": [
+            "x",
+            {
+             "t": " · 1",
+             "color": "producto"
+            }
+           ],
+           "nota": "El 1 es el neutro del producto",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "texto": "Con k = 1 ∈ ℕ, x es múltiplo de x, es decir, (x, x) ∈ R.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "R es reflexiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad simétrica",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ A: (x, y) ∈ R → (y, x) ∈ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∈ ℕ: (",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ") ∈ R → (",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ") ∈ R",
+           "color": "azul"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∈ ℕ: ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " es múltiplo de ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " → ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " es múltiplo de ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo, un caso en el que la proposición es falsa:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x = 2, y = 4  ⇒  4 es múltiplo de 2 → 2 es múltiplo de 4",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es simétrica.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "texto": "Como la propiedad simétrica no se cumple, cabe la posibilidad de que la relación sea asimétrica, por lo tanto corresponde un análisis de dicha propiedad.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Análisis de la propiedad asimétrica",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ A: (x, y) ∈ R → (y, x) ∉ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∈ ℕ: (",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ") ∈ R → (",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ") ∉ R",
+           "color": "azul"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∈ ℕ: ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " es múltiplo de ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " → ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " no es múltiplo de ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad no se cumple. Lo demostramos con un contraejemplo:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "x = 1, y = 1  ⇒  1 es múltiplo de 1 → 1 no es múltiplo de 1",
+         "valores": [
+          "V",
+          "F"
+         ]
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "R no es asimétrica.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad antisimétrica",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y ∈ A: [(x, y) ∈ R ∧ (y, x) ∈ R] → x = y",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∈ ℕ: [(",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ") ∈ R ∧ (",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ") ∈ R] → ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " ∈ ℕ: (",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": " es múltiplo de ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " ∧ ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " es múltiplo de ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ") → ",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": " = ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "→ Hipótesis:  y = x · k  y  x = y · m,  con k, m ∈ ℕ",
+           "color": "azul"
+          },
+          {
+           "der": "→ Tesis:  x = y",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "izq": "y",
+           "rel": "=",
+           "der": "x · k"
+          },
+          {
+           "izq": "y",
+           "rel": "=",
+           "der": [
+            {
+             "t": "(y · m)",
+             "color": "producto"
+            },
+            " · k"
+           ],
+           "nota": "Reemplazar x = y · m",
+           "notaColor": "producto"
+          },
+          {
+           "izq": [
+            {
+             "frac": [
+              [
+               {
+                "t": "y",
+                "tachar": true
+               }
+              ],
+              [
+               {
+                "t": "y",
+                "color": "producto",
+                "tachar": true
+               }
+              ]
+             ]
+            }
+           ],
+           "rel": "=",
+           "der": [
+            {
+             "frac": [
+              [
+               {
+                "t": "y",
+                "tachar": true
+               },
+               " · m · k"
+              ],
+              [
+               {
+                "t": "y",
+                "color": "producto",
+                "tachar": true
+               }
+              ]
+             ]
+            }
+           ],
+           "nota": "Dividir por y en los dos miembros (y ≠ 0)",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "1",
+           "rel": "=",
+           "der": "m · k"
+          }
+         ]
+        },
+        {
+         "texto": "El producto de dos naturales es 1 solo si los dos son 1. Entonces m = 1 y x = y · 1 = y. Partiendo de la hipótesis, se llegó a la tesis.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "R es antisimétrica.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Análisis de la propiedad transitiva",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Definición general:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": "∀x, y, z ∈ A: [(x, y) ∈ R ∧ (y, z) ∈ R] → (x, z) ∈ R",
+         "color": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "rel": "",
+         "der": [
+          {
+           "t": "∀",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "z",
+           "color": "suma"
+          },
+          {
+           "t": " ∈ ℕ: [(",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ") ∈ R ∧ (",
+           "color": "azul"
+          },
+          {
+           "t": "y",
+           "color": "#e8590c"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "z",
+           "color": "suma"
+          },
+          {
+           "t": ") ∈ R] → (",
+           "color": "azul"
+          },
+          {
+           "t": "x",
+           "color": "producto"
+          },
+          {
+           "t": ", ",
+           "color": "azul"
+          },
+          {
+           "t": "z",
+           "color": "suma"
+          },
+          {
+           "t": ") ∈ R",
+           "color": "azul"
+          }
+         ]
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Es decir: si y es múltiplo de x y z es múltiplo de y, entonces z es múltiplo de x. La propiedad se cumple y debe demostrarse.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Demostración",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "der": "→ Hipótesis:  y = x · k  y  z = y · m,  con k, m ∈ ℕ",
+           "color": "azul"
+          },
+          {
+           "der": "→ Tesis:  ∃p ∈ ℕ: z = x · p",
+           "color": "azul"
+          }
+         ]
+        },
+        {
+         "pasos": [
+          {
+           "izq": "z",
+           "rel": "=",
+           "der": "y · m"
+          },
+          {
+           "izq": "z",
+           "rel": "=",
+           "der": [
+            {
+             "t": "(x · k)",
+             "color": "producto"
+            },
+            " · m"
+           ],
+           "nota": "Reemplazar y = x · k",
+           "notaColor": "producto"
+          },
+          {
+           "izq": "z",
+           "rel": "=",
+           "der": [
+            "x · ",
+            {
+             "t": "(k · m)",
+             "color": "producto"
+            }
+           ],
+           "nota": "Propiedad asociativa",
+           "notaColor": "producto"
+          }
+         ]
+        },
+        {
+         "texto": "k · m es natural, porque el producto de naturales es natural. Con p = k · m, z es múltiplo de x, es decir, (x, z) ∈ R.",
+         "color": "azul"
+        }
+       ]
+      },
+      {
+       "pasos": [
+        {
+         "der": "R es transitiva.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Clasificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "R es reflexiva, antisimétrica y transitiva:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "R es una relación de orden amplio en ℕ.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "El orden es total si dos elementos cualesquiera están siempre relacionados en algún sentido, y es parcial si hay elementos que no se pueden comparar. 2 y 3 no se pueden comparar: 3 no es múltiplo de 2 y 2 no es múltiplo de 3.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "El orden es parcial.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Como no es simétrica, R no es una relación de equivalencia.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 5: Simplificar [(A ∪ D) ∪ (A − D)] ∩ (A ∪ C) ∪ [B ∩ (B ∩ C)′]",
+   "enunciado": "Simplifique [(A ∪ D) ∪ (A − D)] ∩ (A ∪ C) ∪ [B ∩ (B ∩ C)′] usando las propiedades",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la consigna no pone corchetes entre la intersección y la unión del medio. Se resuelve primero la intersección, que es el orden usual.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "pasos": [
+      {
+       "der": "[(A ∪ D) ∪ (A − D)] ∩ (A ∪ C) ∪ [B ∩ (B ∩ C)′]"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "[(A ∪ D) ∪ ",
+        {
+         "t": "(A ∩ D′)",
+         "color": "producto"
+        },
+        "] ∩ (A ∪ C) ∪ [B ∩ (B ∩ C)′]"
+       ],
+       "nota": "Definición de diferencia",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "{",
+        {
+         "t": "[A ∪ (A ∩ D′)] ∪ D",
+         "color": "producto"
+        },
+        "} ∩ (A ∪ C) ∪ [B ∩ (B ∩ C)′]"
+       ],
+       "nota": "Propiedades conmutativa y asociativa",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "(",
+        {
+         "t": "A",
+         "color": "producto"
+        },
+        " ∪ D) ∩ (A ∪ C) ∪ [B ∩ (B ∩ C)′]"
+       ],
+       "nota": "Absorción total",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "[A ∪ (D ∩ C)]",
+         "color": "producto"
+        },
+        " ∪ [B ∩ (B ∩ C)′]"
+       ],
+       "nota": "Inversa distributiva",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "[A ∪ (D ∩ C)] ∪ [B ∩ ",
+        {
+         "t": "(B′ ∪ C′)",
+         "color": "producto"
+        },
+        "]"
+       ],
+       "nota": "Ley de De Morgan",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        "[A ∪ (D ∩ C)] ∪ ",
+        {
+         "t": "(B ∩ C′)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Absorción parcial",
+       "notaColor": "producto"
+      },
+      {
+       "rel": "=",
+       "der": [
+        {
+         "t": "A ∪ (D ∩ C) ∪ (B ∩ C′)",
+         "color": "producto"
+        }
+       ],
+       "nota": "Propiedad asociativa: quitar paréntesis",
+       "notaColor": "producto"
+      }
+     ],
+     "notas": "arriba",
+     "entero": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "[(A ∪ D) ∪ (A − D)] ∩ (A ∪ C) ∪ [B ∩ (B ∩ C)′] = A ∪ (D ∩ C) ∪ (B ∩ C′)",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    }
+   ]
+  }
+ ]
+}

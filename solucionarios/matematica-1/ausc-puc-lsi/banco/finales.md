@@ -2,28 +2,49 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 27. Ejercicios: 156. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 34. Ejercicios: 191. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 23 |
-| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 16 |
-| [Relaciones binarias](#tema-relaciones-binarias) | 10 |
+| [Lógica proposicional](#tema-logica-proposicional) | 26 |
+| [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 25 |
+| [Relaciones binarias](#tema-relaciones-binarias) | 13 |
 | [Estructuras algebraicas](#tema-estructuras-algebraicas) | 12 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 10 |
-| [Números naturales y enteros](#tema-naturales-y-enteros) | 4 |
-| [Inducción](#tema-induccion) | 14 |
+| [Números naturales y enteros](#tema-naturales-y-enteros) | 5 |
+| [Inducción](#tema-induccion) | 18 |
 | [Números racionales y reales](#tema-racionales-y-reales) | 2 |
-| [Desigualdades e inecuaciones](#tema-desigualdades) | 11 |
-| [Sucesiones y progresiones](#tema-sucesiones) | 9 |
-| [Combinatoria](#tema-combinatoria) | 14 |
-| [Funciones](#tema-funciones) | 16 |
-| [Polinomios](#tema-polinomios) | 5 |
-| [Números complejos](#tema-numeros-complejos) | 20 |
+| [Desigualdades e inecuaciones](#tema-desigualdades) | 12 |
+| [Sucesiones y progresiones](#tema-sucesiones) | 14 |
+| [Combinatoria](#tema-combinatoria) | 15 |
+| [Funciones](#tema-funciones) | 21 |
+| [Polinomios](#tema-polinomios) | 7 |
+| [Números complejos](#tema-numeros-complejos) | 24 |
 
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final regular · 12 de agosto de 2026 · Ejercicio 5
+
+El siguiente circuito tiene un valor de 352 $. ¿Cuál es el ahorro si simplificamos el circuito? {\[(p ∨ q) ∧ p\] ∨ \[(q ∨ r) ∧ p\]} ∨ {\[(q ∨ ¬p) ∧ r\] ∨ (p ∧ q)}
+
+[Resolución](../finales/2026-08-12%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 12 de agosto de 2026 · Ejercicio 1
+
+Simplificar y determinar si las siguientes proposiciones lógicas son tautología, contingencia o contradicción.
+
+- **1.a** \[(p ↔ q) ∧ (q ↔ ¬r)\] ∧ \[(p ∧ r) ∨ (¬p ∧ ¬r)\]
+- **1.b** \[(p → (q ∨ r)) ∧ (q → ¬p)\] ↔ (r → p)
+
+[Resolución](../finales/2026-08-12%20-%20final%20-%20libre/solucion.json)
+
+### Examen final regular · 29 de julio de 2026 · Ejercicio 2
+
+Transformar la proposición: p → ¬(¬q → r) en otra equivalente que contenga solo conectivos «∧» y «¬»
+
+[Resolución](../finales/2026-07-29%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 25 de marzo de 2026 · Ejercicio 2
 
@@ -182,6 +203,64 @@ Formaliza el siguiente argumento, indicando qué enunciado simple corresponde a 
 
 ## Teoría de conjuntos
 
+### Examen final regular · 16 de diciembre de 2026 · Ejercicio 5
+
+Simplifique \[(A ∪ D) ∪ (A − D)\] ∩ (A ∪ C) ∪ \[B ∩ (B ∩ C)′\] usando las propiedades
+
+[Resolución](../finales/2026-12-16%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 30 de septiembre de 2026 · Ejercicio 5
+
+Simplifique \[(A ∪ D) ∪ (A − D)\] ∩ (A ∪ C) ∪ \[B ∩ (B ∩ C)′\] usando las propiedades
+
+[Resolución](../finales/2026-09-30%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 26 de agosto de 2026 · Ejercicio 2
+
+Simplificar utilizando las propiedades (A ∪ B)′ ∩ (A ∪ B′)′
+
+[Resolución](../finales/2026-08-26%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 26 de agosto de 2026 · Ejercicio 3
+
+Probar que los ℕ y los ℤ son equivalentes. ℕ ~ ℤ
+
+También: Funciones. [Resolución](../finales/2026-08-26%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 26 de agosto de 2026 · Ejercicio 4
+
+Decidir si A = {x ∈ ℕ, x \< 1} y B = {∅} son equivalentes o iguales
+
+[Resolución](../finales/2026-08-26%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 12 de agosto de 2026 · Ejercicio 4
+
+¿Cuáles son las propiedades del producto cartesiano dados dos conjuntos A y B?
+
+[Resolución](../finales/2026-08-12%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 12 de agosto de 2026 · Ejercicio 2
+
+Sea U = {1, 2, …, 10}, A = {x \< 7 ∧ x ≠ 5}, B = {x = 2k, con k ∈ ℕ}, C = {2 \< x \< 8}. Realizar los siguientes cálculos a) Aᶜ ∩ (B ∪ C) b) (A − B) ∪ (Cᶜ ∩ B) c) (A ∩ C)ᶜ − Bᶜ
+
+- **2.a** Aᶜ ∩ (B ∪ C)
+- **2.b** (A − B) ∪ (Cᶜ ∩ B)
+- **2.c** (A ∩ C)ᶜ − Bᶜ
+
+[Resolución](../finales/2026-08-12%20-%20final%20-%20libre/solucion.json)
+
+### Examen final regular · 29 de julio de 2026 · Ejercicio 5
+
+Sean los conjuntos de ℕ, ℤ, ℚ, 𝕀 e ℝ. Considerando al conjunto ℝ como el U, determinar el resultado \[(ℝ − ℚ) ∪ (𝕀 − ℤ)\] ∪ \[(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ\] − \[(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)\]
+
+[Resolución](../finales/2026-07-29%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 20 de mayo de 2026 · Ejercicio 3
+
+Sean los conjuntos de ℕ, ℤ, ℚ, 𝕀 e ℝ. Considerando al conjunto ℝ como el U, determinar el resultado \[(ℝ − ℚ) ∪ (𝕀 − ℤ)\] ∪ \[(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ\] − \[(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)\]
+
+[Resolución](../finales/2026-05-20%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 11 de marzo de 2026 · Ejercicio 1
 
 De una muestra de 200 transeúntes en la calle Florida se determinó lo siguiente: 60 eran mudos, 70 cantantes callejeros y 90 eran ciegos, de estos últimos 20 eran mudos y 30 eran cantantes callejeros. ¿Cuántos de los que son cantantes callejeros no eran ni mudos ni ciegos?
@@ -304,6 +383,24 @@ En una empresa trabajan 20 personas de las cuales 13 son casadas y 11 son profes
 <a id="tema-relaciones-binarias"></a>
 
 ## Relaciones binarias
+
+### Examen final regular · 16 de diciembre de 2026 · Ejercicio 4
+
+En el conjunto de los ℕ (excluido el 0) definimos la relación xRy: y es múltiplo de x. Clasifique la relación
+
+[Resolución](../finales/2026-12-16%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 30 de septiembre de 2026 · Ejercicio 4
+
+En el conjunto de los ℕ (excluido el 0) definimos la relación xRy: y es múltiplo de x. Clasifique la relación
+
+[Resolución](../finales/2026-09-30%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 26 de agosto de 2026 · Ejercicio 1
+
+En los Reales analizar la relación R = {(a, b) / a² + a = b² + b}, si es de orden o de equivalencia, si se puede hallar las clases.
+
+[Resolución](../finales/2026-08-26%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 11 de marzo de 2026 · Ejercicio 2
 
@@ -531,6 +628,12 @@ Dado el siguiente esquema obtenga la función de salida (S) y simplifíquela
 
 ## Números naturales y enteros
 
+### Examen final regular · 12 de agosto de 2026 · Ejercicio 3
+
+Hallar dos números primos cuyo MCM sea 330 y su diferencia es 7
+
+[Resolución](../finales/2026-08-12%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 11 de febrero de 2026 · Ejercicio 1
 
 Sea x + a = b con (a, b) ∈ ℤ, mostrar que x = b + (−a)
@@ -558,6 +661,30 @@ También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final
 <a id="tema-induccion"></a>
 
 ## Inducción
+
+### Examen final regular · 16 de diciembre de 2026 · Ejercicio 1
+
+Demostrar por inducción 1 + 5 + 5² + ⋯ + 5ⁿ = 1/4(5ⁿ − 1)
+
+[Resolución](../finales/2026-12-16%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 30 de septiembre de 2026 · Ejercicio 1
+
+Demostrar por inducción 1 + 5 + 5² + ⋯ + 5ⁿ = 1/4(5ⁿ − 1)
+
+[Resolución](../finales/2026-09-30%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 29 de julio de 2026 · Ejercicio 3
+
+Demuestre por inducción que para todo número entero, siendo n ≥ 0, se cumple que 7ⁿ − 1 es divisible por 6
+
+[Resolución](../finales/2026-07-29%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 20 de mayo de 2026 · Ejercicio 2
+
+Demostrar que xⁿ − yⁿ tiene como factor x − y para cualquier n natural
+
+También: Polinomios. [Resolución](../finales/2026-05-20%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 25 de marzo de 2026 · Ejercicio 5
 
@@ -663,6 +790,12 @@ Hallar k en z si 1/((k + 4)) − 1/((k − 7)) = 11/30 con k ≠ −4, 7
 
 ## Desigualdades e inecuaciones
 
+### Examen final libre · 12 de agosto de 2026 · Ejercicio 4
+
+Resolver por dos métodos distintos y expresar el conjunto solución de la inecuación con intervalo: −3x² − 9x + 30 = 0 \|2 − x\| \> 4 + 3x
+
+También: Polinomios. [Resolución](../finales/2026-08-12%20-%20final%20-%20libre/solucion.json)
+
 ### Examen final regular · 11 de marzo de 2026 · Ejercicio 4
 
 Determine cuántos valores enteros de k satisfacen la siguiente inecuación para que se verifique para todo x ∈ ℤ. x² − √(k − 3)x + 5 \> 0
@@ -744,6 +877,45 @@ Resolver la siguiente desigualdad: x² − x − 2 \> 0 y graficar el conjunto s
 
 ## Sucesiones y progresiones
 
+### Examen final regular · 16 de diciembre de 2026 · Ejercicio 3
+
+Hallar el valor de k tal que la sucesión sea una progresión aritmética (k − 1), (k + 3), (3k − 1)
+
+[Resolución](../finales/2026-12-16%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 30 de septiembre de 2026 · Ejercicio 3
+
+Hallar el valor de k tal que la sucesión sea una progresión aritmética (k − 1), (k + 3), (3k − 1)
+
+[Resolución](../finales/2026-09-30%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 26 de agosto de 2026 · Ejercicio 5
+
+En un laboratorio se está estudiando una bacteria que se duplica cada hora. A las 08:00 AM se inicia el cultivo con 500 bacterias:
+
+- **5.a** Hallar la fórmula del término general que da la cantidad de bacterias después de n horas.
+- **5.b** ¿Cuántas bacterias habrá a las 02:00 PM del mismo día?
+- **5.c** El tratamiento con antibiótico cuesta $ 200 por cada millón de bacterias que hay que eliminar. Si a las 08:00 PM se decide aplicar el tratamiento y eliminar toda la población, ¿cuánto costará?
+- **5.d** ¿A qué hora la población supera por primera vez 100.000 bacterias?
+
+[Resolución](../finales/2026-08-26%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 29 de julio de 2026 · Ejercicio 1
+
+Una pelota se deja caer desde 3 metros de altura. En cada rebote sube hasta el 80 % de la altura anterior.
+
+- **1.a** ¿Qué altura alcanza en el 5to rebote?
+- **1.b** ¿Cuál es la distancia total recorrida por la pelota después de 5 rebotes? Contar subidas y bajadas
+- **1.c** Si la pelota deja de rebotar cuando la altura es menor a 1 cm ¿Cuántos rebotes da en total?
+
+[Resolución](../finales/2026-07-29%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 20 de mayo de 2026 · Ejercicio 1
+
+La suma de tres primeros términos en progresión geométrica es 14. Sabiendo que si se incrementan los dos primeros en una unidad y se disminuye en la misma cantidad el tercero, los números que resultan forman una progresión aritmética. Establecer la progresión geométrica
+
+[Resolución](../finales/2026-05-20%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 11 de febrero de 2026 · Ejercicio 5
 
 La suma de tres términos de una P.A. es 45 y su producto es 2640 ¿Cuál es la razón positiva de la progresión?
@@ -806,6 +978,12 @@ La suma de los 6 primeros términos de una es 9 veces la suma de los tres primer
 <a id="tema-combinatoria"></a>
 
 ## Combinatoria
+
+### Examen final libre · 12 de agosto de 2026 · Ejercicio 5
+
+Una comisión universitaria está formada por 5 estudiantes elegidos de un grupo de 8 LSIC y 6 de ingeniería. ¿De cuántas maneras debe formarse la comisión si debe tener exactamente 3 estudiantes de LSIC y 2 de ingeniería?
+
+[Resolución](../finales/2026-08-12%20-%20final%20-%20libre/solucion.json)
 
 ### Examen final regular · 11 de febrero de 2026 · Ejercicio 3
 
@@ -899,6 +1077,40 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 <a id="tema-funciones"></a>
 
 ## Funciones
+
+### Examen final regular · 16 de diciembre de 2026 · Ejercicio 2
+
+Sea la aplicación f: ℝ → ℝ dada por f(x) = x si es racional; π si es irracional Razonar si es inyectiva y si es sobreyectiva
+
+[Resolución](../finales/2026-12-16%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 30 de septiembre de 2026 · Ejercicio 2
+
+Sea la aplicación f: ℝ → ℝ dada por f(x) = x si es racional; π si es irracional Razonar si es inyectiva y si es sobreyectiva
+
+[Resolución](../finales/2026-09-30%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 26 de agosto de 2026 · Ejercicio 3
+
+Probar que los ℕ y los ℤ son equivalentes. ℕ ~ ℤ
+
+También: Teoría de conjuntos. [Resolución](../finales/2026-08-26%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 12 de agosto de 2026 · Ejercicio 2
+
+¿Por qué no toda función tiene inversa? ¿Cuál es la condición necesaria? ¿Cuál es la condición necesaria? Incluya la interpretación gráfica.
+
+[Resolución](../finales/2026-08-12%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 20 de mayo de 2026 · Ejercicio 5
+
+Un charco circular de agua se está evaporando y disminuye lentamente su tamaño. Después de t minutos, el radio del charco mide 18/(2t + 3) pulgadas; en otras palabras, el radio es una función del tiempo:
+
+- **5.a** Exprese el área en función del radio
+- **5.b** Exprese las funciones simples f, g y la compuesta f ∘ g
+- **5.c** El valor del área a los 10 minutos
+
+[Resolución](../finales/2026-05-20%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 25 de marzo de 2026 · Ejercicio 1
 
@@ -1016,6 +1228,18 @@ Dadas las funciones: a) determine el dominio de definición, b) la composición 
 
 ## Polinomios
 
+### Examen final libre · 12 de agosto de 2026 · Ejercicio 4
+
+Resolver por dos métodos distintos y expresar el conjunto solución de la inecuación con intervalo: −3x² − 9x + 30 = 0 \|2 − x\| \> 4 + 3x
+
+También: Desigualdades e inecuaciones. [Resolución](../finales/2026-08-12%20-%20final%20-%20libre/solucion.json)
+
+### Examen final regular · 20 de mayo de 2026 · Ejercicio 2
+
+Demostrar que xⁿ − yⁿ tiene como factor x − y para cualquier n natural
+
+También: Inducción. [Resolución](../finales/2026-05-20%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 25 de marzo de 2026 · Ejercicio 1
 
 Explique cuándo la siguiente función es lineal: y = (x³ − ax² + bx − 2b)/(x² + x + 1)
@@ -1051,6 +1275,35 @@ Sabiendo que P(x) y Q(x) son polinomios de tercer grado cuyo MCD es (x² − n²
 <a id="tema-numeros-complejos"></a>
 
 ## Números complejos
+
+### Examen final regular · 12 de agosto de 2026 · Ejercicio 1
+
+Una de las raíces octavas de un número complejo, z, es −1 + i. Halla el valor de z de polar y trigonométrica.
+
+[Resolución](../finales/2026-08-12%20-%20final%20-%20regular/solucion.json)
+
+### Examen final libre · 12 de agosto de 2026 · Ejercicio 3
+
+Sea z = 3 + 2i, w = 1 − 4i. Realizar los siguientes cálculos a) z + w b) z − w c) z · w d) z / w
+
+- **3.a** z + w
+- **3.b** z − w
+- **3.c** z · w
+- **3.d** z/w
+
+[Resolución](../finales/2026-08-12%20-%20final%20-%20libre/solucion.json)
+
+### Examen final regular · 29 de julio de 2026 · Ejercicio 4
+
+Sea la unidad imaginaria i = √(−1), determinar y demostrar una fórmula que permita elevar esta unidad a cualquier exponente par.
+
+[Resolución](../finales/2026-07-29%20-%20final%20-%20regular/solucion.json)
+
+### Examen final regular · 20 de mayo de 2026 · Ejercicio 4
+
+Expresar en forma trigonométrica si z₁ = −i, z₂ = √3 + i, z₃ = √8 cis(45°) y z₄ = 2 · cis(180°) (4z̅₁ · z₂²)/(z₃ + z₄)
+
+[Resolución](../finales/2026-05-20%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 25 de febrero de 2026 · Ejercicio 2
 

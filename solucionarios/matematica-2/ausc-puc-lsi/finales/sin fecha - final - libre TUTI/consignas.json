@@ -1,0 +1,193 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 2 — Examen final libre",
+ "subtitulo": "Consignas · Sin fecha",
+ "tema": "Examen final libre",
+ "cabecera": "Matemática 2\nExamen final libre - Sin fecha",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 2",
+  "institucion": "AUSC-PUC-LSI",
+  "tp": "Examen final libre",
+  "fuente": "Foto del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Sistema de 3 × 3",
+   "enunciado": [
+    [
+     {
+      "sistema": [
+       "2x + 3y + 4z = 20",
+       "3x − y − z = −10",
+       "−x + 2y − 3z = −6"
+      ]
+     }
+    ]
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "1.a: Gauss-Jordan",
+     "enunciado": "Resuelva el siguiente sistema por el método de Gauss-Jordan",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "1.b: Rango y Rouché-Frobenius",
+     "enunciado": "Determine el rango y analice la solución por Rouché-Frobenius",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "1.c: Determinante de A y de A⁻¹",
+     "enunciado": "Calcule el determinante de la matriz de coeficientes y el determinante de su matriz inversa",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: Recta perpendicular a un plano",
+   "enunciado": "Hallar las ecuaciones vectorial, paramétrica y simétrica de la recta que contiene al punto P(1, −2, 5) y es perpendicular al plano α: 3x − 2y + z + 2 = 0.",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Producto, determinante e inversa",
+   "enunciado": [
+    "Dadas las matrices:",
+    [
+     "A = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "1",
+        "0"
+       ],
+       [
+        "1",
+        "−1"
+       ],
+       [
+        "2",
+        "1"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")",
+     "   B = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "−1",
+        "2",
+        "−3"
+       ],
+       [
+        "0",
+        "−1",
+        "5"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")",
+     "  y  C = ",
+     "(",
+     {
+      "tabla": [
+       [
+        "1",
+        "2",
+        "−2"
+       ],
+       [
+        "−1",
+        "1",
+        "0"
+       ]
+      ],
+      "alinear": "centro"
+     },
+     ")"
+    ],
+    "iv. Resolver D = A · B",
+    "v. Hallar el determinante de la matriz D",
+    "vi. Hallar la inversa de D"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "3.a: D = A · B",
+     "enunciado": "iv. Resolver D = A · B",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "3.b: Determinante de D",
+     "enunciado": "v. Hallar el determinante de la matriz D",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "3.c: Inversa de D",
+     "enunciado": "vi. Hallar la inversa de D",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Teoría 1: Ecuaciones de la recta en ℝ³",
+   "enunciado": "Dados un punto P(x₀, y₀, z₀) y un vector v⃗ = (a, b, c). Deducir justificando las ecuaciones vectorial, paramétrica y simétrica de la recta en ℝ³. Representar gráficamente y justificar los pasos que realice.",
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Teoría 2: Propiedades de los determinantes",
+   "enunciado": "Enunciar tres propiedades de los determinantes y utilizar matrices de 3 × 3 para demostrar al menos dos de ellas.",
+   "bloques": []
+  },
+  {
+   "numero": 6,
+   "marcador": "Ejercicio 6: Teoría 3: Operaciones entre vectores",
+   "enunciado": "Definir las operaciones entre vectores y enunciar aplicaciones. Justificar.",
+   "bloques": []
+  },
+  {
+   "numero": 7,
+   "marcador": "Ejercicio 7: Teoría 4: Matrices y k · (A + B) = k · A + k · B",
+   "enunciado": "Definir matrices y demostrar la distributividad del producto de escalares respecto de la suma de matrices.",
+   "bloques": []
+  }
+ ]
+}

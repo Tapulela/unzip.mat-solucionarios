@@ -1,0 +1,110 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 20 de mayo de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 20/05/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Consigna del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: Progresión geométrica con suma 14",
+   "enunciado": "La suma de tres primeros términos en progresión geométrica es 14. Sabiendo que si se incrementan los dos primeros en una unidad y se disminuye en la misma cantidad el tercero, los números que resultan forman una progresión aritmética. Establecer la progresión geométrica",
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: xⁿ − yⁿ tiene como factor x − y",
+   "enunciado": "Demostrar que xⁿ − yⁿ tiene como factor x − y para cualquier n natural",
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Operaciones con ℕ, ℤ, ℚ, 𝕀 y ℝ",
+   "enunciado": [
+    "Sean los conjuntos de ℕ, ℤ, ℚ, 𝕀 e ℝ. Considerando al conjunto ℝ como el U, determinar el resultado",
+    "[(ℝ − ℚ) ∪ (𝕀 − ℤ)] ∪ [(ℚ ∩ 𝕀) ∪ ℝ ∪ ℕ] − [(ℝ ∩ ℚ) ∩ (ℤ ∪ ℕ)]"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Cociente en forma trigonométrica",
+   "enunciado": [
+    "Expresar en forma trigonométrica si z₁ = −i, z₂ = √3 + i, z₃ = √8 cis(45°) y z₄ = 2 · cis(180°)",
+    {
+     "frac": [
+      "4z̅₁ · z₂²",
+      "z₃ + z₄"
+     ]
+    }
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Charco de agua que se evapora",
+   "enunciado": [
+    "Un charco circular de agua se está evaporando y disminuye lentamente su tamaño. Después de t minutos, el radio del charco mide",
+    {
+     "frac": [
+      "18",
+      "2t + 3"
+     ]
+    },
+    "pulgadas; en otras palabras, el radio es una función del tiempo:"
+   ],
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "5.a: Área en función del radio",
+     "enunciado": "Exprese el área en función del radio",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "5.b: Funciones f, g y f ∘ g",
+     "enunciado": "Exprese las funciones simples f, g y la compuesta f ∘ g",
+     "bloques": []
+    },
+    {
+     "numero": "c",
+     "marcador": "5.c: Área a los 10 minutos",
+     "enunciado": "El valor del área a los 10 minutos",
+     "bloques": []
+    }
+   ]
+  }
+ ]
+}

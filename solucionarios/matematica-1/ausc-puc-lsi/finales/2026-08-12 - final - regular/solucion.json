@@ -1,0 +1,1241 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Resolución · 12 de agosto de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 12/08/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Foto del examen (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "temas": [
+    "numeros-complejos"
+   ],
+   "marcador": "Ejercicio 1: z a partir de una raíz octava",
+   "enunciado": "Una de las raíces octavas de un número complejo, z, es −1 + i. Halla el valor de z de polar y trigonométrica.",
+   "bloques": [
+    {
+     "texto": "Que w = −1 + i sea una raíz octava de z quiere decir que w⁸ = z. Se escribe w en forma trigonométrica y se eleva a la octava.",
+     "color": "azul"
+    },
+    {
+     "seccion": "Forma trigonométrica de w",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Parte real a = −1 y parte imaginaria b = 1. Como a < 0 y b > 0, w está en el segundo cuadrante y φ = 180° − α.",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "|w|",
+         "rel": "=",
+         "der": [
+          {
+           "raiz": "a² + b²"
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": [
+            {
+             "t": "(−1)² + 1²",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Reemplazar a y b",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "raiz": [
+            {
+             "t": "1 + 1",
+             "color": "producto"
+            }
+           ]
+          }
+         ],
+         "nota": "Resolver las potencias",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "√2"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "α",
+         "rel": "=",
+         "der": [
+          "arctg ",
+          {
+           "frac": [
+            "1",
+            "1"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "arctg 1"
+        },
+        {
+         "rel": "=",
+         "der": "45°"
+        },
+        {
+         "izq": "φ",
+         "rel": "=",
+         "der": "180° − α"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "180° − ",
+          {
+           "t": "45°",
+           "color": "producto"
+          }
+         ],
+         "nota": "Reemplazar α",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": "135°"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "w = √2(cos 135° + i sen 135°)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Cálculo de z",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "izq": "z",
+         "rel": "=",
+         "der": "w⁸"
+        },
+        {
+         "rel": "=",
+         "der": "[√2(cos 135° + i sen 135°)]⁸"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(√2)⁸[cos (8 · 135°) + i sen (8 · 135°)]",
+           "color": "producto"
+          }
+         ],
+         "nota": "De Moivre",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "16",
+           "color": "producto"
+          },
+          "(cos ",
+          {
+           "t": "1080°",
+           "color": "producto"
+          },
+          " + i sen ",
+          {
+           "t": "1080°",
+           "color": "producto"
+          },
+          ")"
+         ],
+         "nota": "Resolver la potencia y los productos",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "16(cos ",
+          {
+           "t": "0°",
+           "color": "suma"
+          },
+          " + i sen ",
+          {
+           "t": "0°",
+           "color": "suma"
+          },
+          ")"
+         ],
+         "nota": "Restar 3 giros completos: 1080° − 3 · 360° = 0°",
+         "notaColor": "suma"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "texto": "En forma polar se escribe el módulo y, como subíndice, el argumento:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "Forma polar: z = 16_{0°}",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "Forma trigonométrica: z = 16(cos 0° + i sen 0°)",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true,
+       "alLado": true
+      },
+      {
+       "texto": "Nota para el estudiante: en forma binómica z = 16. Se puede verificar sin la forma trigonométrica: (−1 + i)² = −2i, (−2i)² = −4 y (−4)² = 16.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "temas": [
+    "funciones"
+   ],
+   "marcador": "Ejercicio 2: ¿Por qué no toda función tiene inversa?",
+   "enunciado": "¿Por qué no toda función tiene inversa? ¿Cuál es la condición necesaria? ¿Cuál es la condición necesaria? Incluya la interpretación gráfica.",
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: la consigna repite la pregunta por la condición necesaria. Es probable que la segunda fuera por la condición suficiente: se responden las dos.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Por qué no toda función tiene inversa",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "La inversa de f: A → B es la función f⁻¹: B → A que hace el camino contrario: si f(a) = b, entonces f⁻¹(b) = a. Para que f⁻¹ sea función, a cada b de B le tiene que corresponder un a de A, y uno solo. Eso puede fallar de dos maneras:",
+       "color": "azul"
+      },
+      {
+       "texto": "→ Si f no es inyectiva, hay un b que es imagen de dos elementos de A, y f⁻¹(b) tendría dos valores (falla la unicidad).",
+       "color": "azul"
+      },
+      {
+       "texto": "→ Si f no es sobreyectiva, hay un b que no es imagen de ningún elemento, y f⁻¹(b) no existe (falla la existencia).",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Condición necesaria y suficiente",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Condición necesaria: si f tiene inversa, entonces f es biyectiva (inyectiva y sobreyectiva). Condición suficiente: si f es biyectiva, entonces f tiene inversa. Las dos juntas:",
+       "color": "azul"
+      },
+      {
+       "pasos": [
+        {
+         "der": "f: A → B tiene inversa ⇔ f es biyectiva",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Que f sea biyectiva quiere decir que cumple las dos condiciones:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "→ Inyectiva:  ∀x₁, x₂ ∈ A: f(x₁) = f(x₂) → x₁ = x₂",
+         "color": "azul"
+        },
+        {
+         "der": "→ Sobreyectiva:  ∀y ∈ B, ∃x ∈ A: f(x) = y",
+         "color": "azul"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Interpretación gráfica",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Una función real de una variable es biyectiva si toda recta horizontal que pasa por un valor del codominio corta al gráfico en un solo punto. Si alguna lo corta en más de uno, no es inyectiva; si alguna no lo corta, no es sobreyectiva.",
+       "color": "azul"
+      },
+      {
+       "seccion": "Sin inversa: f: ℝ → ℝ, f(x) = x²",
+       "bloques": [
+        {
+         "texto": "La recta y = 4 corta al gráfico en dos puntos, porque f(−2) = f(2) = 4: f no es inyectiva. Tampoco es sobreyectiva: la recta y = −1 no lo corta.",
+         "color": "azul"
+        },
+        {
+         "generador": "funcion",
+         "op": {
+          "filas": [
+           {
+            "nombre": "f",
+            "texto": "x => x**2",
+            "color": "#1971c2",
+            "puntos": "-2, 2"
+           },
+           {
+            "nombre": "y",
+            "texto": "x => 4",
+            "color": "#e8590c"
+           },
+           {
+            "nombre": "y",
+            "texto": "x => -1",
+            "color": "#e03131"
+           }
+          ],
+          "yAuto": false,
+          "tamano": "mini",
+          "escalaIgual": false,
+          "tamNumeros": "S",
+          "fuente": "normal",
+          "grosor": "normal",
+          "cuadricula": true,
+          "cuadrada": true,
+          "soloEnteros": true,
+          "ocultarNumeros": false,
+          "referencia": false,
+          "marcarExtremos": false,
+          "titulos": false,
+          "xMin": "-4",
+          "xMax": "4",
+          "yMin": "-2",
+          "yMax": "6"
+         }
+        }
+       ]
+      },
+      {
+       "seccion": "Con inversa: f: ℝ → ℝ, f(x) = 2x − 2",
+       "bloques": [
+        {
+         "texto": "Cada recta horizontal corta al gráfico en un solo punto. El gráfico de f⁻¹(x) = x/2 + 1 (en verde) es el simétrico del de f (en azul) respecto de la recta y = x (en gris).",
+         "color": "azul"
+        },
+        {
+         "generador": "funcion",
+         "op": {
+          "filas": [
+           {
+            "nombre": "f",
+            "texto": "x => 2*x - 2",
+            "color": "#1971c2"
+           },
+           {
+            "nombre": "g",
+            "texto": "x => x/2 + 1",
+            "color": "#2f9e44"
+           },
+           {
+            "nombre": "y",
+            "texto": "x => x",
+            "color": "#868e96"
+           }
+          ],
+          "yAuto": false,
+          "tamano": "mini",
+          "escalaIgual": false,
+          "tamNumeros": "S",
+          "fuente": "normal",
+          "grosor": "normal",
+          "cuadricula": true,
+          "cuadrada": true,
+          "soloEnteros": true,
+          "ocultarNumeros": false,
+          "referencia": false,
+          "marcarExtremos": false,
+          "titulos": false,
+          "xMin": "-4",
+          "xMax": "5",
+          "yMin": "-4",
+          "yMax": "5"
+         }
+        }
+       ]
+      },
+      {
+       "texto": "Nota para el estudiante: a veces se puede elegir otro dominio y otro codominio para que haya inversa. Por ejemplo, f: [0, ∞) → [0, ∞), f(x) = x² es biyectiva y su inversa es f⁻¹(x) = √x.",
+       "color": "gris",
+       "tam": "S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "temas": [
+    "naturales-y-enteros"
+   ],
+   "marcador": "Ejercicio 3: Dos primos con MCM 330 y diferencia 7",
+   "enunciado": "Hallar dos números primos cuyo MCM sea 330 y su diferencia es 7",
+   "bloques": [
+    {
+     "texto": "Sean p y q los números, con p mayor que q. Como la diferencia es 7, son distintos. Dos primos distintos no tienen factores en común, así que su mínimo común múltiplo es el producto:",
+     "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "rel": "",
+       "der": [
+        {
+         "sistema": [
+          "p · q = 330",
+          "p − q = 7"
+         ]
+        }
+       ]
+      }
+     ],
+     "entero": true
+    },
+    {
+     "seccion": "Resolución del sistema",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "De la segunda ecuación, p = q + 7. Se reemplaza en la primera:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "p · q",
+         "rel": "=",
+         "der": "330"
+        },
+        {
+         "izq": [
+          {
+           "t": "(q + 7)",
+           "color": "producto"
+          },
+          " · q"
+         ],
+         "rel": "=",
+         "der": "330",
+         "nota": "Reemplazar p = q + 7",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          {
+           "t": "q² + 7q",
+           "color": "producto"
+          }
+         ],
+         "rel": "=",
+         "der": "330",
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "izq": [
+          "q² + 7q",
+          {
+           "t": " − 330",
+           "color": "suma"
+          }
+         ],
+         "rel": "=",
+         "der": [
+          "330",
+          {
+           "t": " − 330",
+           "color": "suma"
+          }
+         ],
+         "nota": "Restar 330 en los dos miembros",
+         "notaColor": "suma"
+        },
+        {
+         "izq": "q² + 7q − 330",
+         "rel": "=",
+         "der": "0"
+        }
+       ]
+      },
+      {
+       "texto": "Para factorizar q² + 7q − 330 se aplica descomposición, caso x² + bx + c: se buscan dos números que sumen 7 y cuyo producto sea −330, que son 22 y −15:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "q² + 7q − 330"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "q² + ",
+          {
+           "t": "(22 − 15)q",
+           "color": "b"
+          },
+          " − 330"
+         ],
+         "nota": "Escribir 7q como (22 − 15)q",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "q² + ",
+          {
+           "t": "22q − 15q",
+           "color": "b"
+          },
+          " − 330"
+         ],
+         "nota": "Propiedad distributiva",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "q(",
+           "color": "caso"
+          },
+          "q ",
+          {
+           "t": "+",
+           "color": "caso"
+          },
+          " 22",
+          {
+           "t": ")",
+           "color": "caso"
+          },
+          " − 15q − 330"
+         ],
+         "nota": "Sacar factor común q en el primer grupo",
+         "notaColor": "caso"
+        },
+        {
+         "rel": "=",
+         "der": [
+          "q(q + 22) ",
+          {
+           "t": "− 15(",
+           "color": "b"
+          },
+          "q ",
+          {
+           "t": "+",
+           "color": "b"
+          },
+          " 22",
+          {
+           "t": ")",
+           "color": "b"
+          }
+         ],
+         "nota": "Sacar factor común −15 en el segundo",
+         "notaColor": "b"
+        },
+        {
+         "rel": "=",
+         "der": [
+          {
+           "t": "(q + 22)(",
+           "color": "producto"
+          },
+          "q ",
+          {
+           "t": "−",
+           "color": "producto"
+          },
+          " 15",
+          {
+           "t": ")",
+           "color": "producto"
+          }
+         ],
+         "nota": "Sacar factor común (q + 22)",
+         "notaColor": "producto"
+        }
+       ]
+      },
+      {
+       "texto": "Reemplazando la factorización en la ecuación:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "(q + 22)(q − 15)",
+         "rel": "=",
+         "der": "0",
+         "llave": true
+        },
+        {
+         "rama": "q₁",
+         "der": "−22",
+         "nota": [
+          "Un producto es 0 si algún factor es 0:",
+          "q + 22 = 0 o q − 15 = 0"
+         ],
+         "notaColor": "producto"
+        },
+        {
+         "rama": "q₂",
+         "der": "15"
+        }
+       ]
+      },
+      {
+       "texto": "q = −22 no sirve, porque los primos son positivos. Con q = 15 resulta p = 15 + 7 = 22. Pero 15 = 3 · 5 y 22 = 2 · 11 no son primos.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "pasos": [
+      {
+       "der": "No existen dos números primos con MCM 330 y diferencia 7.",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "texto": "Nota para el estudiante: se ve también en la factorización 330 = 2 · 3 · 5 · 11: tiene cuatro factores primos, y el producto de dos primos tiene solo dos.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "texto": "Nota para el estudiante: la consigna probablemente quiso decir «primos entre sí» (sin factores comunes). 15 y 22 son primos entre sí, su MCM es 15 · 22 = 330 y su diferencia es 22 − 15 = 7. Leída así, la respuesta sería 15 y 22.",
+     "color": "gris",
+     "tam": "S"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "temas": [
+    "teoria-de-conjuntos"
+   ],
+   "marcador": "Ejercicio 4: Propiedades del producto cartesiano",
+   "enunciado": "¿Cuáles son las propiedades del producto cartesiano dados dos conjuntos A y B?",
+   "bloques": [
+    {
+     "texto": "El producto cartesiano de A y B es el conjunto de los pares ordenados con la primera componente en A y la segunda en B:",
+     "color": "azul",
+     "unir": true
+    },
+    {
+     "pasos": [
+      {
+       "der": "A × B = {(x, y) / x ∈ A ∧ y ∈ B}",
+       "color": "azul",
+       "caja": "azul"
+      }
+     ],
+     "entero": true
+    },
+    {
+     "seccion": "Propiedades",
+     "marcador": true,
+     "bloques": [
+      {
+       "seccion": "1. Cardinal",
+       "bloques": [
+        {
+         "texto": "Si A y B son finitos, la cantidad de pares es el producto de las cantidades de elementos:",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "|A × B| = |A| · |B|"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "2. Conjunto vacío",
+       "bloques": [
+        {
+         "texto": "El producto es vacío solo si alguno de los dos conjuntos es vacío, porque entonces no hay con qué armar los pares:",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "A × B = ∅ ⇔ A = ∅ ∨ B = ∅"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "3. No es conmutativo",
+       "bloques": [
+        {
+         "texto": "Los pares son ordenados: (x, y) no es lo mismo que (y, x) si x ≠ y. Solo hay igualdad si los conjuntos son iguales o si alguno es vacío:",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "A × B = B × A ⇔ A = B ∨ A = ∅ ∨ B = ∅"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "4. No es asociativo",
+       "bloques": [
+        {
+         "texto": "Con un tercer conjunto C, los elementos de (A × B) × C son de la forma ((x, y), z) y los de A × (B × C), de la forma (x, (y, z)). Si ninguno de los tres es vacío:",
+         "color": "azul"
+        },
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "(A × B) × C ≠ A × (B × C)"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "5. Es distributivo respecto de la unión, la intersección y la diferencia",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "A × (B ∪ C) = (A × B) ∪ (A × C)"
+          },
+          {
+           "rel": "",
+           "der": "A × (B ∩ C) = (A × B) ∩ (A × C)"
+          },
+          {
+           "rel": "",
+           "der": "A × (B − C) = (A × B) − (A × C)"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      },
+      {
+       "seccion": "6. Conserva la inclusión",
+       "bloques": [
+        {
+         "pasos": [
+          {
+           "rel": "",
+           "der": "A ⊂ C ∧ B ⊂ D → A × B ⊂ C × D"
+          }
+         ],
+         "entero": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "seccion": "Ejemplo",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Con A = {1, 2} y B = {a, b, c}:",
+       "color": "azul",
+       "unir": true
+      },
+      {
+       "pasos": [
+        {
+         "izq": "A × B",
+         "rel": "=",
+         "der": "{(1, a), (1, b), (1, c), (2, a), (2, b), (2, c)}"
+        },
+        {
+         "izq": "B × A",
+         "rel": "=",
+         "der": "{(a, 1), (a, 2), (b, 1), (b, 2), (c, 1), (c, 2)}"
+        }
+       ],
+       "entero": true
+      },
+      {
+       "texto": "Los dos tienen 2 · 3 = 6 elementos, pero son distintos: por ejemplo, (1, a) está en A × B y no en B × A.",
+       "color": "azul"
+      }
+     ]
+    },
+    {
+     "seccion": "Demostración de la distributiva respecto de la unión",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "(x, y) ∈ A × (B ∪ C)"
+        },
+        {
+         "rel": "⇔",
+         "der": [
+          {
+           "t": "x ∈ A ∧ y ∈ (B ∪ C)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Definición de producto cartesiano",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "⇔",
+         "der": [
+          "x ∈ A ∧ ",
+          {
+           "t": "(y ∈ B ∨ y ∈ C)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Definición de unión",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "⇔",
+         "der": [
+          {
+           "t": "(x ∈ A ∧ y ∈ B) ∨ (x ∈ A ∧ y ∈ C)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "⇔",
+         "der": [
+          {
+           "t": "(x, y) ∈ A × B",
+           "color": "producto"
+          },
+          " ∨ ",
+          {
+           "t": "(x, y) ∈ A × C",
+           "color": "producto"
+          }
+         ],
+         "nota": "Definición de producto cartesiano",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "⇔",
+         "der": [
+          {
+           "t": "(x, y) ∈ (A × B) ∪ (A × C)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Definición de unión",
+         "notaColor": "producto"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "texto": "Los dos conjuntos tienen los mismos elementos, por lo tanto son iguales.",
+       "color": "azul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "temas": [
+    "logica-proposicional"
+   ],
+   "marcador": "Ejercicio 5: Ahorro al simplificar un circuito",
+   "enunciado": [
+    "El siguiente circuito tiene un valor de 352 $. ¿Cuál es el ahorro si simplificamos el circuito?",
+    "{[(p ∨ q) ∧ p] ∨ [(q ∨ r) ∧ p]} ∨ {[(q ∨ ¬p) ∧ r] ∨ (p ∧ q)}"
+   ],
+   "bloques": [
+    {
+     "texto": "Nota para el estudiante: en el examen el circuito está dibujado. La proposición del enunciado es su traducción: en serie es ∧ y en paralelo es ∨.",
+     "color": "gris",
+     "tam": "S"
+    },
+    {
+     "seccion": "Circuito original",
+     "marcador": true,
+     "bloques": [
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "(((p ∨ q) ∧ p) ∨ ((q ∨ r) ∧ p)) ∨ (((q ∨ ¬p) ∧ r) ∨ (p ∧ q))",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 3,
+        "nombres": "p, q, r",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "colorResultado": true,
+        "clasificar": false,
+        "mostrarTabla": false,
+        "simplificar": false,
+        "interruptores": true,
+        "diseno": "abierto",
+        "circuitoDe": "original",
+        "titulos": false
+       }
+      }
+     ]
+    },
+    {
+     "seccion": "Simplificación",
+     "marcador": true,
+     "bloques": [
+      {
+       "pasos": [
+        {
+         "der": "{[(p ∨ q) ∧ p] ∨ [(q ∨ r) ∧ p]} ∨ {[(q ∨ ¬p) ∧ r] ∨ (p ∧ q)}"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "{",
+          {
+           "t": "p",
+           "color": "producto"
+          },
+          " ∨ [(q ∨ r) ∧ p]} ∨ {[(q ∨ ¬p) ∧ r] ∨ (p ∧ q)}"
+         ],
+         "nota": "Absorción total",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "p",
+           "color": "producto"
+          },
+          " ∨ {[(q ∨ ¬p) ∧ r] ∨ (p ∧ q)}"
+         ],
+         "nota": "Absorción total",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "[p ∨ (p ∧ q)]",
+           "color": "producto"
+          },
+          " ∨ [(q ∨ ¬p) ∧ r]"
+         ],
+         "nota": "Propiedades conmutativa y asociativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "p",
+           "color": "producto"
+          },
+          " ∨ [(q ∨ ¬p) ∧ r]"
+         ],
+         "nota": "Absorción total",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "[p ∨ (q ∨ ¬p)] ∧ (p ∨ r)",
+           "color": "producto"
+          }
+         ],
+         "nota": "Propiedad distributiva",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "[",
+          {
+           "t": "(p ∨ ¬p) ∨ q",
+           "color": "producto"
+          },
+          "] ∧ (p ∨ r)"
+         ],
+         "nota": "Propiedades conmutativa y asociativa",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          "(",
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∨ q) ∧ (p ∨ r)"
+         ],
+         "nota": "Ley de complemento",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "V",
+           "color": "producto"
+          },
+          " ∧ (p ∨ r)"
+         ],
+         "nota": "Ley de dominación",
+         "notaColor": "producto"
+        },
+        {
+         "rel": "≡",
+         "der": [
+          {
+           "t": "p ∨ r",
+           "color": "producto"
+          }
+         ],
+         "nota": "Ley de identidad",
+         "notaColor": "producto"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "El circuito simplificado es p ∨ r",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    },
+    {
+     "seccion": "Circuito simplificado",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "Los interruptores p y r van en paralelo.",
+       "color": "azul"
+      },
+      {
+       "generador": "tabla",
+       "op": {
+        "filas": [
+         {
+          "texto": "p ∨ r",
+          "color": "#1e1e1e"
+         }
+        ],
+        "nVars": 2,
+        "nombres": "p, r",
+        "tamTexto": "M",
+        "fuente": "normal",
+        "intermedias": false,
+        "colorResultado": true,
+        "clasificar": false,
+        "mostrarTabla": false,
+        "simplificar": false,
+        "interruptores": true,
+        "diseno": "abierto",
+        "circuitoDe": "original",
+        "titulos": false
+       }
+      }
+     ]
+    },
+    {
+     "seccion": "Ahorro",
+     "marcador": true,
+     "bloques": [
+      {
+       "texto": "El circuito original tiene 11 interruptores y el simplificado, 2.",
+       "color": "azul"
+      },
+      {
+       "texto": "Nota para el estudiante: la consigna no da el precio de cada interruptor: se supone que todos valen lo mismo y que el valor del circuito es solo el de sus interruptores.",
+       "color": "gris",
+       "tam": "S"
+      },
+      {
+       "pasos": [
+        {
+         "izq": "Precio de cada interruptor",
+         "rel": "=",
+         "der": [
+          {
+           "frac": [
+            "352",
+            "11"
+           ]
+          }
+         ]
+        },
+        {
+         "rel": "=",
+         "der": "32"
+        },
+        {
+         "izq": "Circuito simplificado",
+         "rel": "=",
+         "der": "2 · 32"
+        },
+        {
+         "rel": "=",
+         "der": "64"
+        },
+        {
+         "izq": "Ahorro",
+         "rel": "=",
+         "der": "352 − 64"
+        },
+        {
+         "rel": "=",
+         "der": "288"
+        }
+       ],
+       "notas": "arriba",
+       "entero": true
+      },
+      {
+       "pasos": [
+        {
+         "der": "Si se simplifica el circuito, el ahorro es de $ 288.",
+         "color": "azul",
+         "caja": "azul"
+        }
+       ],
+       "entero": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
