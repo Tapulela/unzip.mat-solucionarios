@@ -2,28 +2,34 @@
 
 <!-- Se genera con node herramientas/armar-banco.mjs: no se edita a mano. -->
 
-Exámenes: 26. Ejercicios: 151. Un ejercicio que junta varios temas aparece en cada uno.
+Exámenes: 27. Ejercicios: 156. Un ejercicio que junta varios temas aparece en cada uno.
 
 | Tema | Ejercicios |
 |---|---|
-| [Lógica proposicional](#tema-logica-proposicional) | 22 |
+| [Lógica proposicional](#tema-logica-proposicional) | 23 |
 | [Teoría de conjuntos](#tema-teoria-de-conjuntos) | 16 |
 | [Relaciones binarias](#tema-relaciones-binarias) | 10 |
-| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 11 |
+| [Estructuras algebraicas](#tema-estructuras-algebraicas) | 12 |
 | [Álgebra de Boole](#tema-algebra-de-boole) | 10 |
 | [Números naturales y enteros](#tema-naturales-y-enteros) | 4 |
-| [Inducción](#tema-induccion) | 13 |
-| [Números racionales y reales](#tema-racionales-y-reales) | 1 |
+| [Inducción](#tema-induccion) | 14 |
+| [Números racionales y reales](#tema-racionales-y-reales) | 2 |
 | [Desigualdades e inecuaciones](#tema-desigualdades) | 11 |
 | [Sucesiones y progresiones](#tema-sucesiones) | 9 |
 | [Combinatoria](#tema-combinatoria) | 14 |
-| [Funciones](#tema-funciones) | 15 |
-| [Polinomios](#tema-polinomios) | 4 |
+| [Funciones](#tema-funciones) | 16 |
+| [Polinomios](#tema-polinomios) | 5 |
 | [Números complejos](#tema-numeros-complejos) | 20 |
 
 <a id="tema-logica-proposicional"></a>
 
 ## Lógica proposicional
+
+### Examen final regular · 25 de marzo de 2026 · Ejercicio 2
+
+Sean p, q, r proposiciones lógicas. Utilizando solo propiedades, demostrar que la proposición se cumple o no: \[(p ∨ q) ∧ (¬p ∨ r) ∧ ¬r\] → q
+
+[Resolución](../finales/2026-03-25%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 11 de febrero de 2026 · Ejercicio 2
 
@@ -376,6 +382,15 @@ En el conjunto de los números reales ℝ definimos la relación S por: aSb ⇔ 
 
 ## Estructuras algebraicas
 
+### Examen final regular · 25 de marzo de 2026 · Ejercicio 3
+
+Se define el operador Δ como a² Δ b = a² + ab. a) Si satisface (x⁴ Δ x²) Δ (x² Δ x) = 2 Δ \[x⁴ Δ (−x²)\], calcule el valor de x⁴(x⁴ + 2). b) Analice la estructura de Δ.
+
+- **3.a** (x⁴ Δ x²) Δ (x² Δ x) = 2 Δ \[x⁴ Δ (−x²)\]
+- **3.b** Analice la estructura de Δ.
+
+[Resolución](../finales/2026-03-25%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 25 de febrero de 2026 · Ejercicio 5
 
 Si a ∗ b = 3a + 2b + 1 y a # b = a² − ab + b² a) Determine las estructuras algebraicas de ∗ y # b) Halle n en 4 # n = 2 ∗ n
@@ -544,6 +559,12 @@ También: Lógica proposicional. [Resolución](../finales/2024-07-31%20-%20final
 
 ## Inducción
 
+### Examen final regular · 25 de marzo de 2026 · Ejercicio 5
+
+Demostrar por inducción: 1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2) = (n(n + 1)(2n + 7))/6
+
+[Resolución](../finales/2026-03-25%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 11 de marzo de 2026 · Ejercicio 5
 
 Verifique por inducción que 1² + 3² + 5² + … + (2n − 1)² = (n(4n² − 1))/3
@@ -625,6 +646,12 @@ Demostrar por inducción matemática que 7 · 16ⁿ⁻¹ + 3 es divisible entre 
 <a id="tema-racionales-y-reales"></a>
 
 ## Números racionales y reales
+
+### Examen final regular · 25 de marzo de 2026 · Ejercicio 4
+
+Sean a, b, c ∈ ℝ de modo que a + b + c = 1 y ab + ac + bc = 1/3. Halle el valor de T = (6a + 6b + 6c − 27abc · (9a² + 9b² + 9c²))/((1/3a + 1/3b + 1/3c)³)
+
+[Resolución](../finales/2026-03-25%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final regular · 13 de agosto de 2025 · Ejercicio 2
 
@@ -873,6 +900,12 @@ Dado el siguiente programa de ordenador, calcular el número de veces que ejecut
 
 ## Funciones
 
+### Examen final regular · 25 de marzo de 2026 · Ejercicio 1
+
+Explique cuándo la siguiente función es lineal: y = (x³ − ax² + bx − 2b)/(x² + x + 1)
+
+También: Polinomios. [Resolución](../finales/2026-03-25%20-%20final%20-%20regular/solucion.json)
+
 ### Examen final regular · 8 de octubre de 2025 · Ejercicio 4
 
 Sea la función f(x) = √(2 + x − x²) Hallar el dominio de f y f⁻¹, si es posible (sino explique)
@@ -982,6 +1015,12 @@ Dadas las funciones: a) determine el dominio de definición, b) la composición 
 <a id="tema-polinomios"></a>
 
 ## Polinomios
+
+### Examen final regular · 25 de marzo de 2026 · Ejercicio 1
+
+Explique cuándo la siguiente función es lineal: y = (x³ − ax² + bx − 2b)/(x² + x + 1)
+
+También: Funciones. [Resolución](../finales/2026-03-25%20-%20final%20-%20regular/solucion.json)
 
 ### Examen final libre · 11 de febrero de 2026 · Ejercicio 4
 

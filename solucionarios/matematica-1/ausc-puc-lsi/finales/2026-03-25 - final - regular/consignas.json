@@ -1,0 +1,143 @@
+{
+ "formato": "unzip.mat/solucion@1",
+ "titulo": "Matemática 1 — Examen final regular",
+ "subtitulo": "Consignas · 25 de marzo de 2026",
+ "tema": "Examen final regular",
+ "cabecera": "Matemática 1\nExamen final regular - 25/03/2026",
+ "pie": "Hoja {n} de {total}",
+ "meta": {
+  "materia": "Matemática 1",
+  "institucion": "AUSC-PUC-LSI",
+  "anio": 2026,
+  "tp": "Examen final regular",
+  "fuente": "Transcripción del examen final regular del 25/03/2026 (consigna.png, en esta carpeta)",
+  "autores": [
+   "unzip.mat"
+  ],
+  "estado": "borrador"
+ },
+ "estilo": {
+  "fuente": "normal",
+  "tam": "M",
+  "notas": true,
+  "fuenteEnunciado": "codigo",
+  "tamEnunciado": 22,
+  "numeracion": {
+   "ejercicio": "Ejercicio {n}:",
+   "item": "{n}.{i}"
+  },
+  "sangriaEnunciado": 24,
+  "margenes": {
+   "sup": 10,
+   "inf": 10,
+   "ext": 10,
+   "lomo": 15
+  },
+  "dobleFaz": true,
+  "continuacion": true
+ },
+ "ejercicios": [
+  {
+   "numero": 1,
+   "marcador": "Ejercicio 1: ¿Cuándo es lineal la función?",
+   "enunciado": [
+    "Explique cuándo la siguiente función es lineal:",
+    [
+     "y = ",
+     {
+      "frac": [
+       "x³ − ax² + bx − 2b",
+       "x² + x + 1"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 2,
+   "marcador": "Ejercicio 2: [(p ∨ q) ∧ (¬p ∨ r) ∧ ¬r] → q",
+   "enunciado": [
+    "Sean p, q, r proposiciones lógicas. Utilizando solo propiedades, demostrar que la proposición se cumple o no:",
+    "[(p ∨ q) ∧ (¬p ∨ r) ∧ ¬r] → q"
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 3,
+   "marcador": "Ejercicio 3: Operador a² Δ b = a² + ab",
+   "enunciado": "Se define el operador Δ como a² Δ b = a² + ab.",
+   "items": [
+    {
+     "numero": "a",
+     "marcador": "3.a: Valor de x⁴(x⁴ + 2)",
+     "enunciado": "(x⁴ Δ x²) Δ (x² Δ x) = 2 Δ [x⁴ Δ (−x²)]",
+     "bloques": []
+    },
+    {
+     "numero": "b",
+     "marcador": "3.b: Estructura de Δ",
+     "enunciado": "Analice la estructura de Δ.",
+     "bloques": []
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "marcador": "Ejercicio 4: Valor de T",
+   "enunciado": [
+    "Sean a, b, c ∈ ℝ de modo que a + b + c = 1 y ab + ac + bc = 1/3. Halle el valor de",
+    [
+     "T = ",
+     {
+      "frac": [
+       "6a + 6b + 6c − 27abc · (9a² + 9b² + 9c²)",
+       [
+        "(",
+        {
+         "frac": [
+          "1",
+          "3a"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          "1",
+          "3b"
+         ]
+        },
+        " + ",
+        {
+         "frac": [
+          "1",
+          "3c"
+         ]
+        },
+        ")³"
+       ]
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  },
+  {
+   "numero": 5,
+   "marcador": "Ejercicio 5: Inducción, 1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2)",
+   "enunciado": [
+    "Demostrar por inducción:",
+    [
+     "1 · 3 + 2 · 4 + 3 · 5 + … + n(n + 2) = ",
+     {
+      "frac": [
+       "n(n + 1)(2n + 7)",
+       "6"
+      ]
+     }
+    ]
+   ],
+   "bloques": []
+  }
+ ]
+}
