@@ -492,7 +492,28 @@
      "marcador": true,
      "bloques": [
       {
-       "texto": "Definición: f es inyectiva si ∀a, b ∈ ℚ: f(a) = f(b) → a = b."
+       "texto": "Definición general:",
+       "unir": true
+      },
+      {
+       "texto": "∀a, b: a, b ∈ Dom f ∧ f(a) = f(b) → a = b",
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "unir": true
+      },
+      {
+       "texto": "∀a, b: a, b ∈ ℚ ∧ f(a) = f(b) → a = b",
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "unir": true
+      },
+      {
+       "texto": "∀a, b: a, b ∈ ℚ ∧ 3a − 2 = 3b − 2 → a = b",
+       "alLado": true
       },
       {
        "texto": "Sean a, b ∈ ℚ tales que f(a) = f(b):",
@@ -623,7 +644,28 @@
      "marcador": true,
      "bloques": [
       {
-       "texto": "Definición: f es sobreyectiva si ∀y ∈ ℚ, ∃x ∈ ℚ tal que f(x) = y."
+       "texto": "Definición general:",
+       "unir": true
+      },
+      {
+       "texto": "∀y: y ∈ Codom f → ∃x ∈ Dom f: f(x) = y",
+       "alLado": true
+      },
+      {
+       "texto": "Definición aplicada:",
+       "unir": true
+      },
+      {
+       "texto": "∀y: y ∈ ℚ → ∃x ∈ ℚ: f(x) = y",
+       "alLado": true
+      },
+      {
+       "texto": "Es decir:",
+       "unir": true
+      },
+      {
+       "texto": "∀y: y ∈ ℚ → ∃x ∈ ℚ: 3x − 2 = y",
+       "alLado": true
       },
       {
        "texto": "Sea y ∈ ℚ. Se busca x tal que f(x) = y:",

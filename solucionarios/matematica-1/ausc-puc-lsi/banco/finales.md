@@ -426,7 +426,7 @@ En ℝ⁺ definimos las operaciones binarias internas ∗ y ∘ tal que a ∗ b 
 
 ### Examen final libre · 27 de marzo de 2025 · Ejercicio 5
 
-Dada la operación ∗ en el conjunto A = {1, 5, 8, 12}, a través de la tabla establezca las propiedades que cumple y su estructura.
+Dada la operación ∗ (producto módulo 13) en el conjunto A = {1, 5, 8, 12}, a través de la tabla establezca las propiedades que cumple y su estructura.
 
 [Resolución](../finales/2025-03-27%20-%20final%20-%20libre/solucion.json)
 

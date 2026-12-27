@@ -411,7 +411,7 @@
      "alLado": "centro"
     },
     {
-     "texto": "Nota para el estudiante: el 5 queda afuera porque anula el denominador, y el 12 porque ahí la fracción vale 0, y 0 < 0 es falso. Verificación con un valor de cada intervalo: x = 0 da (2 + 0)/(0 − 5) = −2/5 < 2 (sí está en A), x = 6 da 8/1 = 8 (no está) y x = 13 da 15/8 < 2 (sí está).",
+     "texto": "Nota para el estudiante: el 5 queda afuera porque anula el denominador, y el 12 porque ahí la fracción vale (2 + 12)/(12 − 5) = 14/7 = 2, y 2 < 2 es falso. Verificación con un valor de cada intervalo: x = 0 da (2 + 0)/(0 − 5) = −2/5 < 2 (sí está en A), x = 6 da 8/1 = 8 (no está) y x = 13 da 15/8 < 2 (sí está).",
      "color": "gris",
      "tam": "S"
     }
@@ -1150,7 +1150,7 @@
         },
         "] → (p ∨ q)"
        ],
-       "nota": "Ley distributiva",
+       "nota": "Propiedad distributiva",
        "notaColor": "producto"
       },
       {

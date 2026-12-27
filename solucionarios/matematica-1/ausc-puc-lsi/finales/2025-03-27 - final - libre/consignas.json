@@ -113,7 +113,7 @@
   {
    "numero": 5,
    "marcador": "Ejercicio 5: Estructura de (A, ∗) con A = {1, 5, 8, 12}",
-   "enunciado": "Dada la operación ∗ en el conjunto A = {1, 5, 8, 12}, a través de la tabla establezca las propiedades que cumple y su estructura.",
+   "enunciado": "Dada la operación ∗ (producto módulo 13) en el conjunto A = {1, 5, 8, 12}, a través de la tabla establezca las propiedades que cumple y su estructura.",
    "bloques": []
   },
   {

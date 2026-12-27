@@ -2171,6 +2171,30 @@
    "enunciado": "Si la función f : ℝ → B ⊆ ℝ tal que f(x) = |x − 2| − x es sobreyectiva, determine el conjunto B",
    "bloques": [
     {
+     "texto": "Definición general:",
+     "unir": true
+    },
+    {
+     "texto": "∀y: y ∈ Codom f → ∃x ∈ Dom f: f(x) = y",
+     "alLado": true
+    },
+    {
+     "texto": "Definición aplicada:",
+     "unir": true
+    },
+    {
+     "texto": "∀y: y ∈ B → ∃x ∈ ℝ: f(x) = y",
+     "alLado": true
+    },
+    {
+     "texto": "Es decir:",
+     "unir": true
+    },
+    {
+     "texto": "∀y: y ∈ B → ∃x ∈ ℝ: |x − 2| − x = y",
+     "alLado": true
+    },
+    {
      "texto": "f es sobreyectiva cuando todo elemento del codominio B es imagen de algún x del dominio, es decir, cuando B es igual a la imagen de f. Por eso hay que hallar la imagen de f.",
      "color": "azul"
     },

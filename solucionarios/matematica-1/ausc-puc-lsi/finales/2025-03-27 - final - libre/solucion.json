@@ -1582,7 +1582,7 @@
                       "color": "suma"
                     }
                   ],
-                  "nota": "Restar 2x ambos miembros",
+                  "nota": "Restar 2x en ambos miembros",
                   "notaColor": "suma"
                 },
                 {
@@ -1606,7 +1606,7 @@
                       "color": "suma"
                     }
                   ],
-                  "nota": "Restar 5 ambos miembros",
+                  "nota": "Restar 5 en ambos miembros",
                   "notaColor": "suma"
                 },
                 {
@@ -1687,7 +1687,7 @@
                       "color": "suma"
                     }
                   ],
-                  "nota": "Restar 4 ambos miembros",
+                  "nota": "Restar 4 en ambos miembros",
                   "notaColor": "suma"
                 },
                 {
@@ -1847,7 +1847,7 @@
         "estructuras-algebraicas"
       ],
       "marcador": "Ejercicio 5: Estructura de (A, ∗) con A = {1, 5, 8, 12}",
-      "enunciado": "Dada la operación ∗ en el conjunto A = {1, 5, 8, 12}, a través de la tabla establezca las propiedades que cumple y su estructura.",
+      "enunciado": "Dada la operación ∗ (producto módulo 13) en el conjunto A = {1, 5, 8, 12}, a través de la tabla establezca las propiedades que cumple y su estructura.",
       "bloques": [
         {
           "pasos": [
@@ -1899,7 +1899,7 @@
           "entero": true
         },
         {
-          "texto": "Nota para el estudiante: en la foto del examen el símbolo de la operación (arriba a la izquierda de la tabla) no se lee bien; acá se la llama ∗.",
+          "texto": "Nota para el estudiante: en la tabla del examen el símbolo de la operación es «·13», el producto módulo 13: se multiplica y se toma el resto de dividir por 13. Por ejemplo, 5 · 8 = 40 = 3 · 13 + 1, entonces 5 ∗ 8 = 1. Acá se la llama ∗.",
           "color": "gris",
           "tam": "S"
         },
@@ -1907,8 +1907,22 @@
           "seccion": "Análisis de la ley de composición interna",
           "marcador": true,
           "bloques": [
-            "Definición general: ∀a, b: a ∈ G ∧ b ∈ G → a ∗ b ∈ G",
-            "Definición aplicada: ∀a, b: a ∈ A ∧ b ∈ A → a ∗ b ∈ A",
+            {
+              "texto": "Definición general:",
+              "unir": true
+            },
+            {
+              "texto": "∀x, y: x ∈ A ∧ y ∈ A → x ∗ y ∈ A",
+              "alLado": true
+            },
+            {
+              "texto": "Definición aplicada:",
+              "unir": true
+            },
+            {
+              "texto": "∀a, b: a, b ∈ {1, 5, 8, 12} → a ∗ b ∈ {1, 5, 8, 12}",
+              "alLado": true
+            },
             "En la tabla, todos los resultados son 1, 5, 8 o 12, que pertenecen a A. Se cumple."
           ]
         },
@@ -1916,8 +1930,22 @@
           "seccion": "Análisis de la propiedad asociativa",
           "marcador": true,
           "bloques": [
-            "Definición general: ∀a, b, c ∈ G: (a ∗ b) ∗ c = a ∗ (b ∗ c)",
-            "Definición aplicada: ∀a, b, c ∈ A: (a ∗ b) ∗ c = a ∗ (b ∗ c)",
+            {
+              "texto": "Definición general:",
+              "unir": true
+            },
+            {
+              "texto": "∀x, y, z ∈ A: (x ∗ y) ∗ z = x ∗ (y ∗ z)",
+              "alLado": true
+            },
+            {
+              "texto": "Definición aplicada:",
+              "unir": true
+            },
+            {
+              "texto": "∀a, b, c ∈ {1, 5, 8, 12}: (a ∗ b) ∗ c = a ∗ (b ∗ c)",
+              "alLado": true
+            },
             "Como A tiene 4 elementos, cada uno de a, b y c puede tomar 4 valores: hay 4³ = 64 posibilidades. Se escriben las dos primeras y la última; las demás se verifican igual.",
             {
               "texto": "a = 1, b = 1, c = 1:",
@@ -2021,8 +2049,22 @@
           "seccion": "Análisis de la propiedad conmutativa",
           "marcador": true,
           "bloques": [
-            "Definición general: ∀a, b ∈ G: a ∗ b = b ∗ a",
-            "Definición aplicada: ∀a, b ∈ A: a ∗ b = b ∗ a",
+            {
+              "texto": "Definición general:",
+              "unir": true
+            },
+            {
+              "texto": "∀x, y ∈ A: x ∗ y = y ∗ x",
+              "alLado": true
+            },
+            {
+              "texto": "Definición aplicada:",
+              "unir": true
+            },
+            {
+              "texto": "∀a, b ∈ {1, 5, 8, 12}: a ∗ b = b ∗ a",
+              "alLado": true
+            },
             {
               "texto": "La tabla es simétrica con respecto a la diagonal principal: cada resultado se repite en el lugar opuesto.",
               "unir": true
@@ -2204,7 +2246,22 @@
           "seccion": "Análisis de la existencia de elemento neutro",
           "marcador": true,
           "bloques": [
-            "Definición general: ∃e ∈ G / ∀a ∈ G: a ∗ e = a",
+            {
+              "texto": "Definición general:",
+              "unir": true
+            },
+            {
+              "texto": "∃e ∈ A / ∀x ∈ A: x ∗ e = x",
+              "alLado": true
+            },
+            {
+              "texto": "Definición aplicada:",
+              "unir": true
+            },
+            {
+              "texto": "∃e ∈ {1, 5, 8, 12} / ∀a ∈ {1, 5, 8, 12}: a ∗ e = a",
+              "alLado": true
+            },
             {
               "texto": "El neutro es 1, porque en la tabla la columna del 1 repite los valores de a:",
               "unir": true
@@ -2329,7 +2386,22 @@
           "seccion": "Análisis de la existencia de elemento inverso",
           "marcador": true,
           "bloques": [
-            "Definición general: ∀a ∈ G, ∃a' ∈ G / a ∗ a' = e",
+            {
+              "texto": "Definición general:",
+              "unir": true
+            },
+            {
+              "texto": "∀x ∈ A, ∃x' ∈ A / x ∗ x' = e",
+              "alLado": true
+            },
+            {
+              "texto": "Definición aplicada:",
+              "unir": true
+            },
+            {
+              "texto": "∀a ∈ {1, 5, 8, 12}, ∃a' ∈ {1, 5, 8, 12} / a ∗ a' = 1",
+              "alLado": true
+            },
             {
               "texto": "En la fila de cada elemento se busca el 1 (el neutro):",
               "unir": true

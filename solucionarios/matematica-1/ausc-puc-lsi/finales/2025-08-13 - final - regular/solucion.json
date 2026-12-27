@@ -2156,8 +2156,26 @@
      "tam": "S"
     },
     {
-     "texto": "Vale para n = k + 1: por inducción, vale para todo n ∈ ℕ.",
+     "texto": "Los dos miembros son iguales: vale para n = k + 1. Como vale para n = 1 y P(k) → P(k + 1), por inducción vale para todo n ∈ ℕ:",
      "color": "azul"
+    },
+    {
+     "pasos": [
+      {
+       "der": [
+        "1 · 2 + 2 · 3 + … + n · (n + 1) = ",
+        {
+         "frac": [
+          "n(n + 1)(n + 2)",
+          "3"
+         ]
+        },
+        ", para todo n ∈ ℕ"
+       ],
+       "color": "azul",
+       "caja": "azul"
+      }
+     ]
     }
    ]
   }
